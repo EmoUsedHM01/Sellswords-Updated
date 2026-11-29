@@ -343,7 +343,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 			this.m.TurnsLeft = this.Tactical.Entities.getHostilesNum() <= 1 ? 99 : this.m.TurnsLeft;
 	}
 
-	function onDeath()
+	function onDeath(_fatalityType)
 	{
 		this.onRemoved();
 	}
