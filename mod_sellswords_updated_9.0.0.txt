@@ -1,5 +1,10 @@
 9.0.0 changes
 
+...\scripts\arena\compositions\ssu_desperados_arena_composition.nut
+...\scripts\arena\compositions\ssu_hashshashins_arena_composition.nut
+...\scripts\arena\compositions\ssu_orc_warlock_arena_composition.nut
+The BD+ Arena compositions now only load when Blazing Deserts+ is installed, without it they failed to load and could stop saves from loading
+
 ...\scripts\!mods_preload\mod_sellswords.nut
 ...\scripts\entity\tactical\enemies\ssu_dryad_lindy.nut
 ...\scripts\entity\tactical\enemies\ssu_dryad_snake.nut
