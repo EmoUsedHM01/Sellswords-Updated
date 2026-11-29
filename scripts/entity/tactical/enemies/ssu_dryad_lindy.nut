@@ -400,6 +400,12 @@ this.ssu_dryad_lindy <- this.inherit("scripts/entity/tactical/actor", {
 			this.m.Hitpoints = b.Hitpoints * 1.5;
 			this.m.ActionPoints = b.ActionPoints + 5;
 		}
+
+		if (::Is_MC_Exist)
+		{
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_lindwurm_acid"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_lindwurm_body"));
+		}
 		
 		if (!this.Tactical.State.isScenarioMode())
 		{

@@ -28,7 +28,7 @@
 		}		
 	}
 
-	q.makeMiniboss <- function()
+	local makeMiniboss = function()
 	{
 		if (!this.actor.makeMiniboss())
 		{
@@ -48,5 +48,10 @@
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));
 		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
-	}
+	};
+
+	if (::Is_MC_Exist)
+		q.makeMiniboss = @(__original) makeMiniboss;
+	else
+		q.makeMiniboss <- makeMiniboss;
 });

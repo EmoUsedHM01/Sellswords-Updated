@@ -4,6 +4,14 @@
 ...\scripts\entity\tactical\enemies\ssu_dryad_lindy.nut
 ...\scripts\entity\tactical\enemies\ssu_dryad_snake.nut
 ...\scripts\entity\tactical\enemies\ssu_dryad_wolf.nut
+...\mod_sellswords\hooks_breditor\scripts\ssu_breditor_patch.nut
+...\mod_sellswords\hooks\entity\tactical\enemies\goblin_wolfrider.nut
+Restored Magic Concept compatibility, SSU now loads after it and wins where both change the same function
+
+...\scripts\!mods_preload\mod_sellswords.nut
+...\scripts\entity\tactical\enemies\ssu_dryad_lindy.nut
+...\scripts\entity\tactical\enemies\ssu_dryad_snake.nut
+...\scripts\entity\tactical\enemies\ssu_dryad_wolf.nut
 ...\mod_sellswords\load.nut
 ...\mod_sellswords\hooks_breditor\scripts\ssu_breditor_patch.nut
 ...\ui\mods\mod_nggh_breditor_add_on.js < deleted

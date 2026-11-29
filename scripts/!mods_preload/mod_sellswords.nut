@@ -17,7 +17,7 @@
 ::Mod_Sellswords.HooksMod.require("mod_msu >= 1.9.0", "mod_modern_hooks >= 0.5.4", "mod_legends >= 19.5.0-alpha1");
 ::Mod_Sellswords.HooksMod.conflictWith("mod_ROTU", "mod_fantasybro", "modMoreArrows", "mod_background_perks");
 
-::Mod_Sellswords.HooksMod.queue(">mod_msu", ">mod_legends", ">mod_breditor", "<mod_ACU", "<mod_world_editor_legends", function()
+::Mod_Sellswords.HooksMod.queue(">mod_msu", ">mod_legends", ">mod_breditor", ">mod_nggh_magic_concept", "<mod_ACU", "<mod_world_editor_legends", function()
 {
 	::Mod_Sellswords.Mod <- ::MSU.Class.Mod(::Mod_Sellswords.ID, ::Mod_Sellswords.Version, ::Mod_Sellswords.Name);
 	::Mod_Sellswords.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, "https://github.com/EmoUsedHM01/Sellswords-Updated");
@@ -110,6 +110,7 @@
 	});
 
 	if (!("Is_AC_Exist" in this.getroottable())) ::Is_AC_Exist <- ::mods_getRegisteredMod("mod_ACU") != null;
+	if (!("Is_MC_Exist" in this.getroottable())) ::Is_MC_Exist <- ::Hooks.hasMod("mod_nggh_magic_concept");
 	if (!("Is_BR_Exist" in this.getroottable())) ::Is_BR_Exist <- ::IO.enumerateFiles("scripts/ui/screens/world/").find("scripts/ui/screens/world/world_breditor_screen") != null;
 
 	::Hooks.registerLateJS("ui/mods/mod_sellswords/ssu_auto_level.js");

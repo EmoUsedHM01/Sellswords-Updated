@@ -277,6 +277,14 @@ this.ssu_dryad_snake <- this.inherit("scripts/entity/tactical/actor", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_anticipation"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_stalwart"));
 		}
+
+		if (::Is_MC_Exist)
+		{
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_serpent_bite"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_serpent_drag"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_serpent_giant"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_serpent_venom"));
+		}
 	}
 
 });

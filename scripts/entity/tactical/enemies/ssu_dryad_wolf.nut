@@ -295,6 +295,14 @@ this.ssu_dryad_wolf <- this.inherit("scripts/entity/tactical/actor", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_stalwart"));
 		}
+
+		if (::Is_MC_Exist)
+		{
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_wolf_bite"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_wolf_enrage"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_wolf_rabies"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_nggh_wolf_thick_hide"));
+		}
 	}
 
 });

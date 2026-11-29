@@ -10,6 +10,13 @@
 		// the dryad trees have their own tab, so they come out of Magic
 		ret.Magic = ret.Magic.filter(@(_idx, _tree) ret.Dryad.find(_tree) == null);
 
+		if (::Is_MC_Exist)
+		{
+			ret.Hex <- clone ::Const.Perks.HexArtTrees;
+			ret.Charm <- clone ::Const.Perks.CharmArtTrees;
+			ret.Beast <- clone ::Const.Perks.HexenBeastTrees;
+		}
+
 		return ret;
 	}
 
