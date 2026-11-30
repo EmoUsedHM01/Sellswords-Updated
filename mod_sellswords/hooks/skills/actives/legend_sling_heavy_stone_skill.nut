@@ -1,8 +1,14 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_sling_heavy_stone_skill", function ( q ) {
 
+	q.create = @(__original) function()
+	{
+		__original();
+		this.m.ActionPointCost = 6;
+	}
+
 	q.getTooltip = @(__original) function()
 	{
-		local ret = this.getRangedTooltip(this.getDefaultTooltip());
+		local ret = this.getDefaultTooltip();
 
 		if (this.getContainer().getActor().getCurrentProperties().IsSpecializedInStaffStun == true)
 		{
