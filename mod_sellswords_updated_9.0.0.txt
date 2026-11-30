@@ -1,5 +1,8 @@
 9.0.0 changes
 
+...\mod_sellswords\config\ssu_z_blueprint_defs.nut
+The Skeleton and Zombie Potion crafts are listed under Alchemy in the taxidermist
+
 ...\mod_sellswords\hooks\skills\actives\legend_sling_heavy_stone_skill.nut
 Sling Heavy Stone costs 6 AP instead of 7, and its tooltip no longer shows the range twice
 

@@ -212,6 +212,7 @@
 				Num = 1
 			}
 		],
+		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
 			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement]
 		]
@@ -227,6 +228,7 @@
 				Num = 1
 			}
 		],
+		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
 			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement]
 		]
