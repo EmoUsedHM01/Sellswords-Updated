@@ -1,5 +1,8 @@
 9.0.0 changes
 
+...\scripts\!mods_preload\mod_sellswords.nut
+Now requires Legends 20.0.0
+
 ...\mod_sellswords\config\ssu_z_blueprint_defs.nut
 The Skeleton and Zombie Potion crafts are listed under Alchemy in the taxidermist
 

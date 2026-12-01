@@ -14,7 +14,7 @@
 
 ::Mod_Sellswords.HooksMod <- ::Hooks.register(::Mod_Sellswords.ID, ::Mod_Sellswords.Version, ::Mod_Sellswords.Name);
 
-::Mod_Sellswords.HooksMod.require("mod_msu >= 1.9.0", "mod_modern_hooks >= 0.5.4", "mod_legends >= 19.5.0-alpha1");
+::Mod_Sellswords.HooksMod.require("mod_msu >= 1.9.0", "mod_modern_hooks >= 0.5.4", "mod_legends >= 20.0.0");
 ::Mod_Sellswords.HooksMod.conflictWith("mod_ROTU", "mod_fantasybro", "modMoreArrows", "mod_background_perks");
 
 ::Mod_Sellswords.HooksMod.queue(">mod_msu", ">mod_legends", ">mod_breditor", ">mod_nggh_magic_concept", "<mod_ACU", "<mod_world_editor_legends", function()

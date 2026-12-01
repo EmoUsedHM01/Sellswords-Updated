@@ -6071,6 +6071,16 @@ Unleash an arcing barrage of lightning!
 	Descriptions4 = ["haunting the living"]
 };
 
+// mod_sellswords\config\ssu_z_cabal_perk_trees.nut
+::Mod_Sellswords.Strings.ssu_z_cabal_perk_trees <- {
+	PreserverName = "Preservation",
+	PreserverDescriptions = ["preserving the dead"],
+	PuppetMasterName = "Puppetry",
+	PuppetMasterDescriptions = ["pulling the strings of the dead"],
+	ReanimatorName = "Reanimation",
+	ReanimatorDescriptions = ["raising the dead"]
+};
+
 // mod_sellswords\config\ssu_scenarios.nut
 ::Mod_Sellswords.Strings.ssu_scenarios <- {
 	Group = "Sellswords Updated"

@@ -189,7 +189,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_necromancer_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_necrosavant_background", ["scripts/skills/perks/perk_legend_night_raider"], [{def = ::Legends.Perk.LegendNightRaider, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_necrosavant_background", ["scripts/skills/perks/perk_legend_darkflight"], [{def = ::Legends.Perk.LegendDarkflight, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_nightwatch_background", ["scripts/skills/perks/perk_legend_night_raider"], [{def = ::Legends.Perk.LegendNightRaider, level = 0, optional = false}]);
 
@@ -197,11 +197,11 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_preserver_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_puppet_background", ["scripts/skills/perks/perk_nine_lives"], [{def = ::Legends.Perk.NineLives, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_puppet_background", ["scripts/skills/perks/perk_colossus"], [{def = ::Legends.Perk.Colossus, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_puppet_master_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_puppet_master_background", ["scripts/skills/perks/perk_legend_possession"], [{def = ::Legends.Perk.LegendPossession, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_reanimator_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_reanimator_background", ["scripts/skills/perks/perk_ssu_necro_summon_zombie"], [{def = ::Legends.Perk.SsuNecroSummonZombie, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_seer_background", ["scripts/skills/perks/perk_fortified_mind"], [{def = ::Legends.Perk.FortifiedMind, level = 0, optional = false}]);
 
@@ -267,7 +267,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/retired_soldier_background", ["scripts/skills/perks/perk_legend_back_to_basics"], [{def = ::Legends.Perk.LegendBackToBasics, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/sellsword_background", ["scripts/skills/perks/perk_legend_back_to_basics"], [{def = ::Legends.Perk.LegendBackToBasics, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/sellsword_background", ["scripts/skills/perks/perk_ssu_blockskilled"], [{def = ::Legends.Perk.SsuBlockskilled, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/ssu_dryad_archer_background", ["scripts/skills/perks/perk_legend_ballistics"], [{def = ::Legends.Perk.LegendBallistics, level = 0, optional = false}]);
 
