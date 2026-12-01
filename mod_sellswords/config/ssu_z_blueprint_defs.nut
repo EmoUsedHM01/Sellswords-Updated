@@ -214,7 +214,8 @@
 		],
 		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
-			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement]
+			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement],
+			["scripts/skills/special/ssu_necro_alchemy", ::Mod_Sellswords.ScriptRequirement]
 		]
 	},
 	SsuNecroZombiePotion = {
@@ -230,7 +231,8 @@
 		],
 		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
-			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement]
+			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement],
+			["scripts/skills/special/ssu_necro_alchemy", ::Mod_Sellswords.ScriptRequirement]
 		]
 	},
 	SsuSalad = {

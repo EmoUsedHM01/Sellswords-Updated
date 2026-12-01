@@ -971,6 +971,12 @@ Added Desperado, Hashshashin and Orc Warlock fights to the Blazing Deserts+ aren
 Hashshashins now carry a Flash Pot or Fire Pot in their off hand and a second weapon in their bag, which they draw into the off hand to dual wield once the pot is thrown
 Hashshashins gain Flux, Ambidextrous, Net Mastery and Quick Hands
 
+...\scripts\skills\special\ssu_necro_alchemy.nut < new
+...\mod_sellswords\hooks\scenarios\ssu_necro_alchemy.nut < new
+...\mod_sellswords\config\ssu_z_blueprint_defs.nut
+...\mod_sellswords\strings.nut
+The Zombie and Skeleton Potions can now be crafted in every undead origin (The Cabal, Risen Legion, Master Necromancer and the Lorekeeper), through a hidden flag every bro of those origins has
+
 
 ----------------------------------------------------------------------------------------------------------------------------
 

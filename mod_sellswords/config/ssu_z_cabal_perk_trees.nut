@@ -57,16 +57,18 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 		::Const.Perks.SwordTree,
 		::Const.Perks.CleaverTree,
 		::Const.Perks.PolearmTree,
-		::Const.Perks.SlingTree
+		::Const.Perks.SlingTree,
+		::Const.Perks.CrossbowTree
 	],
 	Defense = [
-		::Const.Perks.LightArmorTree,
-		::Const.Perks.ClothArmorTree
+		::Const.Perks.ClothArmorTree,
+		::Const.Perks.LightArmorTree
 	],
 	Traits = [
 		::Const.Perks.IntelligentTree,
 		::Const.Perks.CalmTree,
-		::Const.Perks.FastTree,
+		::Const.Perks.InspirationalTree,
+		::Const.Perks.SturdyTree,
 		::Const.Perks.AgileTree
 	],
 	Class = [],
@@ -110,8 +112,8 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 		::Const.Perks.ShieldTree
 	],
 	Defense = [
-		::Const.Perks.LightArmorTree,
-		::Const.Perks.ClothArmorTree
+		::Const.Perks.ClothArmorTree,
+		::Const.Perks.LightArmorTree
 	],
 	Traits = [
 		::Const.Perks.IntelligentTree,

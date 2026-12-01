@@ -6071,6 +6071,12 @@ Unleash an arcing barrage of lightning!
 	Descriptions4 = ["haunting the living"]
 };
 
+// scripts\skills\special\ssu_necro_alchemy.nut
+::Mod_Sellswords.Strings.ssu_necro_alchemy <- {
+	Name = "Necromantic Alchemy",
+	Description = "Someone in an undead company always knows how to brew the potions that bind the dead."
+};
+
 // mod_sellswords\config\ssu_z_cabal_perk_trees.nut
 ::Mod_Sellswords.Strings.ssu_z_cabal_perk_trees <- {
 	PreserverName = "Preservation",
