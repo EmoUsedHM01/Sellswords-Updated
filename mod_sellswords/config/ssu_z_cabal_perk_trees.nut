@@ -127,6 +127,9 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 	]
 };
 
+// the Cabal's puppets get the Wiederganger tree like SSU's own zombies
+::Legends.BackgroundPerkTrees.LegendPuppet.Class.push(::Const.Perks.ZombieClassTree);
+
 // without a fixed tree the background builds one from the trees above
 foreach (background in ["legend_preserver", "legend_puppet_master", "legend_reanimator"])
 {
