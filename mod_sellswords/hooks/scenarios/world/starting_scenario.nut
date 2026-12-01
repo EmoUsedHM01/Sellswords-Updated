@@ -4,7 +4,7 @@
 		return;
 
 	// the scenario is asked last when a settlement puts its recruit pool together
-	q.onUpdateDraftList = @(__original) function ( _list, _gender = null )
+	q.onUpdateDraftList = @(__original) function ( _list )
 	{
 		__original(_list);
 		::Mod_Sellswords.HookHelper.addSellswordsToDraftList(_list);
