@@ -1,10 +1,8 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/return_item_contract", function(q)
 {
-	q.start = @( __original ) function()
+	q.start = @() function()
 	{
-		local crstrength = this.World.State.getPlayer().getStrength();
-		crstrength = this.Math.min(50 * crstrength, 400);	
-		this.m.Payment.Pool = crstrength * this.getPaymentMult() * this.Math.pow(this.getDifficultyMult(), this.Const.World.Assets.ContractRewardPOW) * this.getReputationToPaymentMult();
+		this.m.Payment.Pool = this.Math.min(50 * this.World.State.getPlayer().getStrength(), 400) * this.getPaymentMult() * this.Math.pow(this.getDifficultyMult(), this.Const.World.Assets.ContractRewardPOW) * this.getReputationToPaymentMult();
 
 		if (this.Math.rand(1, 100) <= 33)
 		{
@@ -16,18 +14,9 @@
 			this.m.Payment.Completion = 1.0;
 		}
 
-		local items = [
-			"Rare Coin Collection",
-			"Ceremonial Staff",
-			"Idol of Fertility",
-			"Golden Talisman",
-			"Tome of Arcane Knowledge",
-			"Lockbox",
-			"Demonic Statuette",
-			"Crystal Skull"
-		];
-		local r = this.Math.rand(0, items.len() - 1);
-		this.m.Flags.set("Item", items[r]);
+		if (!this.m.Flags.has("Item"))
+			this.m.Flags.set("Item", ::Legends.Array.rand(this.m.StolenItemNames));
+
 		this.contract.start();
 	}
 

@@ -130,13 +130,6 @@
 			}
 		}
 		
-		_object.m.ValidEffects <- [
-			"effects.legend_rations_effect",
-			"effects.legend_pudding_effect",
-			"effects.legend_pie_effect",
-			"effects.legend_porridge_effect"
-		];
-
 		_object.create = @(__original) function()
 		{
 			__original();

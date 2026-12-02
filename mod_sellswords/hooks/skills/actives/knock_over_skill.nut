@@ -10,29 +10,4 @@
 			this.m.ActionPointCost += 1;
 	}
 
-	q.onUse = @( __original ) function ( _user, _targetTile )
-	{
-		this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectBash);
-		local success = this.attackEntity(_user, _targetTile.getEntity());
-		if (!_user.isAlive() || _user.isDying())
-			return success;
-
-		if (success && _targetTile.IsOccupiedByActor)
-		{
-			local target = _targetTile.getEntity();
-
-			if ((_user.getCurrentProperties().IsSpecializedInMaces || this.Math.rand(1, 100) <= this.m.StunChance))
-			{
-				if (!target.getCurrentProperties().IsImmuneToStun && !target.getSkills().hasSkill("effects.stunned"))
-				{
-					target.getSkills().add(this.new("scripts/skills/effects/stunned_effect"));
-
-					if (!_user.isHiddenToPlayer() && _targetTile.IsVisibleForPlayer)
-						this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.knock_over_skill.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
-				}
-			}
-		}
-		return success;
-	}
-
 });

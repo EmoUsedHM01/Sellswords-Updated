@@ -25,62 +25,12 @@
 
 	q.onGetBackgroundTooltip = @(__original) function( _background, _tooltip )
 	{
-		if (_background.getID() != "background.slave")
+		__original(_background, _tooltip);
+
+		foreach( line in _tooltip )
 		{
-			if (_background.getID() == "background.wildman")
-			{
-				_tooltip.pop();
-				_tooltip.push({
-					id = 16,
-					type = "text",
-					icon = "ui/icons/xp_received.png",
-					text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip1
-				});
-			}
-			else if (_background.getID() == "background.apprentice")
-			{
-				_tooltip.pop();
-			}
-			else if (_background.getID() == "background.historian")
-			{
-				_tooltip.pop();
-				_tooltip.push({
-					id = 16,
-					type = "text",
-					icon = "ui/icons/xp_received.png",
-					text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip2
-				});
-			}
-			else
-			{
-				_tooltip.push({
-					id = 16,
-					type = "text",
-					icon = "ui/icons/xp_received.png",
-					text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip3
-				});
-			}
-		}
-		else
-		{
-			_tooltip.push({
-				id = 16,
-				type = "text",
-				icon = "ui/icons/xp_received.png",
-				text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip4
-			});
-			_tooltip.push({
-				id = 17,
-				type = "text",
-				icon = "ui/icons/xp_received.png",
-				text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip5
-			});
-			_tooltip.push({
-				id = 18,
-				type = "text",
-				icon = "ui/icons/days_wounded.png",
-				text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip6
-			});
+			if (("text" in line) && line.text == "Limited to character level 7")
+				line.text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip5;
 		}
 	}
 });

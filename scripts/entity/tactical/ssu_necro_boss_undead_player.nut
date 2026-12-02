@@ -17,7 +17,7 @@ this.ssu_necro_boss_undead_player <- this.inherit("scripts/entity/tactical/ssu_n
 		local inTraining = this.new("scripts/skills/traits/legend_intensive_training_trait");
 		local maxTraits = 0;
 
-		if (!this.getSkills().hasSkill("trait.legend_intensive_training_trait"))
+		if (!this.getSkills().hasSkill("trait.legend_intensive_training"))
 			this.m.Skills.add(inTraining);
 
 		if (_addTraits)

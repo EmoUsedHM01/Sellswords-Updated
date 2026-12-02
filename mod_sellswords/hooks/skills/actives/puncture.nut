@@ -93,26 +93,18 @@
 			}
 		}
 	};
-	q.onAfterUpdate = @( __original ) function ( _properties )
+	q.getTooltip = @(__original) function()
 	{
-		if (_properties.IsSpecializedInDaggers)
-		{
-			this.m.FatigueCostMult = this.Const.Combat.WeaponSpecFatigueMult;
-			this.m.ActionPointCost -= 1;
-		}
-	};
-	q.getTooltip = @( __original ) function ()
-	{
-		local ret = this.getDefaultTooltip();
+		local ret = __original();
 		ret.extend([
 			{
-				id = 7,
+				id = 8,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
 				text = ::Mod_Sellswords.Strings.puncture.Tooltip1
 			},
 			{
-				id = 8,
+				id = 9,
 				type = "text",
 				icon = "ui/icons/special.png",
 				text = ::Mod_Sellswords.Strings.puncture.Tooltip2

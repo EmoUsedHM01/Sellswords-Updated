@@ -22,8 +22,6 @@
 		if (this.World.Assets.getOrigin().getID() == "scenario.militia")
 			broScale = 0.66;
 
-		local zombieSummonLevel = 0;
-		local skeletonSummonLevel = 0;
 		local count = 0;
 		local dc = this.World.getTime().Days;
 		local dclevel = 0;
@@ -45,23 +43,6 @@
 
 			if (bro.getSkills().hasSkill("perk.legend_pacifist"))
 				continue;
-
-			function setSummonLevel(skillPrefix, summonLevel) // Cleaner to call a function
-			{
-				local skills = bro.getSkills();
-				
-				if (skills.hasSkill(skillPrefix + "_high"))
-					return 7;
-				else if (skills.hasSkill(skillPrefix + "_med"))
-					return 5;
-				else if (skills.hasSkill(skillPrefix + "_low"))
-					return 2;
-				
-				return summonLevel;
-			}
-
-			zombieSummonLevel = setSummonLevel("perk.legend_spawn_zombie", zombieSummonLevel);
-			skeletonSummonLevel = setSummonLevel("perk.legend_spawn_skeleton", skeletonSummonLevel);
 
 			local brolevel = bro.getLevel();
 
@@ -144,7 +125,7 @@
 			if (this.World.Assets.getOrigin().getID() == "scenario.gladiators" || this.World.Assets.getOrigin().getID() == "scenario.lone_wolf" || this.World.Assets.getOrigin().getID() == "scenario.ssu_lone_wolf_easy")
 				gearvalue = this.Math.max(gearvalue - 5, 0.5);
 
-			if (this.World.Assets.getOrigin().getID() == "scenario.legend_risen_legion")
+			if (this.World.Assets.getOrigin().getID() == "scenario.legends_risen_legion")
 				gearvalue = this.Math.max(gearvalue - 4, 0.5);
 
 			if (this.World.Assets.getOrigin().getID() == "scenario.legends_noble" || this.World.Assets.getOrigin().getID() == "scenario.legends_party" || this.World.Assets.getOrigin().getID() == "scenario.ssu_sellswords" || this.World.Assets.getOrigin().getID() == "scenario.trader")
@@ -190,62 +171,6 @@
 			default:
 				this.m.Strength *= 0.85;
 				break;
-		}
-
-		if (zombieSummonLevel == 0 && skeletonSummonLevel == 0)
-			return;
-
-		local stash = this.World.Assets.getStash().getItems();
-		local zCount = 0;
-		local sCount = 0;
-
-		foreach( item in stash )
-		{
-			if (item == null)
-				continue;
-
-			switch(item.getID())
-			{
-			case "spawns.zombie":
-				if (zombieSummonLevel == 0)
-					continue;
-
-				zCount = ++zCount;
-				zCount = zCount;
-				break;
-
-			case "spawns.skeleton":
-				if (skeletonSummonLevel == 0)
-					continue;
-
-				sCount = ++sCount;
-				sCount = sCount;
-				break;
-			}
-		}
-
-		if (zCount > 1)
-		{
-			zCount = this.Math.floor(zCount / 2.0);
-
-			for( local i = 0; i < zCount; i = i )
-			{
-				this.m.Strength += 3 + (zombieSummonLevel / 2 + (zombieSummonLevel - 1)) * 2.0;
-				i = ++i;
-				i = i;
-			}
-		}
-
-		if (sCount > 1)
-		{
-			sCount = this.Math.floor(sCount / 2.0);
-
-			for( local i = 0; i < sCount; i = i )
-			{
-				this.m.Strength += 3 + (skeletonSummonLevel / 2 + (skeletonSummonLevel - 1)) * 2.0;
-				i = ++i;
-				i = i;
-			}
 		}
 	};
 });

@@ -1,10 +1,5 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_piercing_bolt_skill", function ( q ) {
 
-	q.onItemSet = @(__original) function()
-	{
-		this.m.MaxRange = this.m.Item.getRangeMax();
-	}
-
 	q.create = @(__original) function()
 	{
 		__original();
@@ -19,7 +14,7 @@
 
 	q.isHidden = @(__original) function()
 	{
-		return !this.getContainer().getActor().isArmedWithRangedWeapon() || !this.getContainer().hasSkill("perk.legend_piercing_shot");
+		return !this.getContainer().getActor().isArmedWithRangedWeapon();
 	}
 
 	// comment this out and think about it later

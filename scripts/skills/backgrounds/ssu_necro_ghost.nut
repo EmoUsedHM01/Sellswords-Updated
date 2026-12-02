@@ -34,7 +34,7 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 			"trait.fear_undead",
 			"trait.fear_greenskins",
 			"trait.fear_beasts",
-			"trait.legend_fear_dark",
+			"trait.legend_nyctophobia",
 			"trait.fearless",
 			"trait.gluttonous",
 			"trait.greedy",
@@ -61,15 +61,15 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 			"trait.legend_ambitious",
 			"trait.legend_fear_nobles",
 			"trait.legend_hate_nobles",
-			"trait.legend_frail",
-			"trait.steady_hands",
-			"trait.talented",
+			"trait.fragile",
+			"trait.legend_steady_hands",
+			"trait.legend_talented",
 			"trait.legend_pragmatic",
 			"trait.legend_unpredictable",
 			"trait.legend_slack",
 			"trait.legend_sureshot",
 			"trait.legend_double_tongued",
-			"trait.legend_gift_of_people",
+			"trait.legend_charming",
 			"trait.legend_seductive"
 		];
 

@@ -118,9 +118,9 @@
 
 	q.makeMiniboss = @( __original ) function()
 	{
-		if (!this.actor.makeMiniboss())
+		if (!__original())
 			return false;
-		
+
 		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}

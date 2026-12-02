@@ -35,7 +35,7 @@
 	q.isHidden = @( __original ) function()
 	{
 		local shield = 1;
-		if (this.getContainer().hasSkill("actives.shieldwall") || this.getContainer().hasSkill("actives.legend_fortify_skill"))
+		if (this.getContainer().hasSkill("actives.shieldwall"))
 		{
 			shield = 0;
 		}

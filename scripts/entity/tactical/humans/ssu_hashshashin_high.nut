@@ -195,7 +195,7 @@ this.ssu_hashshashin_high <- this.inherit("scripts/entity/tactical/human", {
 			[1, "ssu_hashshashin_armor_high"],				
 		]);	
 		
-		armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_armor_cloak_fur_hyena"));
+		armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_hyena_fur_cloak"));
 		
 		this.m.Items.equip(armor);		
 

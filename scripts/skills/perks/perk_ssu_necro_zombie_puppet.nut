@@ -17,7 +17,7 @@ this.perk_ssu_necro_zombie_puppet <- this.inherit("scripts/skills/skill", {
 	{
 		local skills = [
 			"effects.possessed_undead",
-			"effects.legend_possessed_undead",
+			"effects.legend_possessed",
 			"effects.ssu_necro_ghost_possessed"
 		];
 		local isPass = false;

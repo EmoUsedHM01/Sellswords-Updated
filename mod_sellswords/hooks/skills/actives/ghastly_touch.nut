@@ -28,7 +28,7 @@
 			return true;
 		}
 
-		return this.skill.isHidden();
+		return __original();
 	}
 	
 	q.onUpdate = @(__original) function( _properties )
@@ -37,11 +37,13 @@
 	
 	q.onAfterUpdate = @(__original) function( _properties )
 	{
+		__original(_properties);
 		if (this.getContainer().hasSkill("perk.ssu_necro_ghost_ghastly_touch")) this.m.ActionPointCost -= 1;
 	}
 	
 	q.onAnySkillUsed = @(__original) function( _skill, _targetEntity, _properties )
 	{
+		__original(_skill, _targetEntity, _properties);
 		if (_skill == this)
 		{
 			_properties.DamageRegularMin += 15;

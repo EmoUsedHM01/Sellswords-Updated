@@ -193,42 +193,49 @@
 		}
 	}
 
-	q.makeMiniboss = @(__original) function ()
+	// the Legends champion with the SSU named spontoon added
+	q.makeMiniboss = @() function()
 	{
 		if (!this.actor.makeMiniboss())
+		{
 			return false;
+		}
 
 		this.getSprite("miniboss").setBrush("bust_miniboss");
-		local r = this.Math.rand(1, 4);
-		local armor = clone this.Const.Items.NamedSouthernArmors;
-		local helmets = clone this.Const.Items.NamedSouthernHelmets;
+		local r = ::Math.rand(1, 4);
+
+		local armor = clone ::Const.Items.NamedSouthernArmors;
+		local helmets = clone ::Const.Items.NamedSouthernHelmets;
 
 		if (r == 1)
 		{
-			r = this.Math.rand(1, 100);
-			if (r <= 90)
-			{
-				this.m.Items.equip(this.new("scripts/items/" + this.Const.Items.NamedSouthernMeleeWeapons[this.Math.rand(0, this.Const.Items.NamedSouthernMeleeWeapons.len() - 1)]));
-			}
+			if (::Math.rand(1, 100) <= 10)
+				this.m.Items.equip(::new("scripts/items/weapons/named/ssu_named_spontoon"));
 			else
-			{
-				this.m.Items.equip(this.new("scripts/items/weapons/named/ssu_named_spontoon"));
-			}			
+				this.m.Items.equip(this.new("scripts/items/" + ::Const.Items.NamedSouthernMeleeWeapons[::Math.rand(0, ::Const.Items.NamedSouthernMeleeWeapons.len() - 1)]));
 		}
 		else if (r == 2)
 		{
-			this.m.Items.equip(this.new("scripts/items/" + this.Const.Items.NamedSouthernShields[this.Math.rand(0, this.Const.Items.NamedSouthernShields.len() - 1)]));
+			this.m.Items.equip(this.new("scripts/items/" + ::Const.Items.NamedSouthernShields[::Math.rand(0, ::Const.Items.NamedSouthernShields.len() - 1)]));
 		}
 		else if (r == 3)
 		{
-			this.m.Items.equip(::Legends.Items.pickArmor(::Legends.Items.convNameToList(armor)));
+			this.m.Items.equip(::Legends.Items.pickArmor(
+				::Legends.Items.convNameToList(
+					armor
+				)
+				));
 		}
 		else
 		{
-			this.m.Items.equip(::Legends.Items.pickHelmet(::Legends.Items.convNameToList(helmets)));
+			this.m.Items.equip(::Legends.Items.pickHelmet(
+				::Legends.Items.convNameToList(
+					helmets
+				)
+			));
 		}
 
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
+		::Legends.Perks.grant(this, ::Legends.Perk.Underdog);
 		return true;
 	}
 

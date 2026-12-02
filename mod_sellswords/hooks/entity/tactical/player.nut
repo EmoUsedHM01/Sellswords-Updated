@@ -39,7 +39,8 @@
 		if (_m == this.Const.MoraleState.Confident && this.m.Skills.hasSkill("trait.insecure"))
 			return;
 
-		if ((this.m.Skills.hasSkill("effects.ancient_priest_potion") || this.getFlags().has("vampire_l")) && _m < 3)
+		// the Lord Strain of the Vampire Sequence keeps morale from falling below Steady
+		if (this.getFlags().has("vampire_l") && _m < this.Const.MoraleState.Steady)
 			return;
 
 		if (_m == this.Const.MoraleState.Fleeing && this.m.Skills.hasSkill("trait.oath_of_valor"))
@@ -49,39 +50,6 @@
 			this.World.Statistics.getFlags().increment("OathtakersBrosConfident");
 
 		this.actor.setMoraleState(_m);
-	}
-
-	q.checkMorale = @(__original) function( _change, _difficulty, _type = this.Const.MoraleCheckType.Default, _showIconBeforeMoraleIcon = "", _noNewLine = false )
-	{
-		if (_change < 0 && (this.m.Skills.hasSkill("effects.ancient_priest_potion") || this.getFlags().has("vampire_l")))
-		{
-			this.logInfo("Reached");
-
-			if (this.m.MoraleState < 3)
-				this.actor.setMoraleState(3);
-
-			return false;
-		}
-
-		if (_change > 0 && this.m.MoraleState == this.Const.MoraleState.Steady && this.m.Skills.hasSkill("trait.insecure"))
-			return false;
-
-		if (_change < 0 && this.m.MoraleState == this.Const.MoraleState.Breaking && this.m.Skills.hasSkill("trait.oath_of_valor"))
-			return false;
-
-		if (_change > 0 && this.m.Skills.hasSkill("trait.optimist"))
-			_difficulty = _difficulty + 5;
-		else if (_change < 0 && this.m.Skills.hasSkill("trait.pessimist"))
-			_difficulty = _difficulty - 5;
-		else if (this.m.Skills.hasSkill("trait.irrational"))
-			_difficulty = _difficulty + (this.Math.rand(0, 1) == 0 ? 10 : -10);
-		else if (this.m.Skills.hasSkill("trait.mad"))
-			_difficulty = _difficulty + (this.Math.rand(0, 1) == 0 ? 15 : -15);
-
-		if (_change < 0 && _type == this.Const.MoraleCheckType.MentalAttack && this.m.Skills.hasSkill("trait.superstitious"))
-			_difficulty = _difficulty - 10;
-
-		return this.actor.checkMorale(_change, _difficulty, _type, _showIconBeforeMoraleIcon, _noNewLine);
 	}
 
 	q.getTryoutCost = @(__original) function ()

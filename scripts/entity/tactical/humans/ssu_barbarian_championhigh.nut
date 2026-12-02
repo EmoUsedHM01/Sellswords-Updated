@@ -199,7 +199,7 @@ this.ssu_barbarian_championhigh <- this.inherit("scripts/entity/tactical/human",
 				[1, "ssu_barb_chosen_ni"]				
 		]);	
 		
-		armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_armor_cloak_pelt_wolf_dire"));
+		armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_direwolf_pelt_cloak"));
 		
 		this.m.Items.equip(armor);
 

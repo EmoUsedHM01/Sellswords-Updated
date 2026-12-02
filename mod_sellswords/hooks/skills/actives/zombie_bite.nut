@@ -47,7 +47,7 @@
 			return true;
 		}
 
-		return this.skill.isHidden();
+		return __original();
 	}
 
 	q.onUse = @(__original) function( _user, _targetTile )
@@ -101,6 +101,7 @@
 
 	q.onCombatFinished = @(__original) function()
 	{
+		__original();
 		while(this.m.SpawnedUndead.len() != 0)
 		{
 			local pair = this.m.SpawnedUndead.pop();

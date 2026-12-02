@@ -25,7 +25,7 @@ this.perk_ssu_navigator <- this.inherit("scripts/skills/skill", {
 					local nextTile = myTile.getNextTile(i);
 					if (nextTile.IsOccupiedByActor)
 					{
-						if (nextTile.getEntity().getFaction() == this.getContainer().getActor().getFaction() && !nextTile.getEntity().getSkills().hasSkill("effects.legend_steps_guided"))
+						if (nextTile.getEntity().getFaction() == this.getContainer().getActor().getFaction() && !nextTile.getEntity().getSkills().hasSkill("effects.ssu_steps_guided_temp"))
 						{
 							nextTile.getEntity().getSkills().add(this.new("scripts/skills/effects/ssu_steps_guided_temp"));							
 						}
@@ -47,7 +47,7 @@ this.perk_ssu_navigator <- this.inherit("scripts/skills/skill", {
 					local nextTile = myTile.getNextTile(i);
 					if (nextTile.IsOccupiedByActor)
 					{
-						if (nextTile.getEntity().getFaction() == this.getContainer().getActor().getFaction() && !nextTile.getEntity().getSkills().hasSkill("effects.legend_steps_guided"))
+						if (nextTile.getEntity().getFaction() == this.getContainer().getActor().getFaction() && !nextTile.getEntity().getSkills().hasSkill("effects.ssu_steps_guided_temp"))
 						{
 							nextTile.getEntity().getSkills().add(this.new("scripts/skills/effects/ssu_steps_guided_temp"));							
 						}

@@ -150,13 +150,12 @@
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
 		::Legends.Perks.remove(this, ::Legends.Perk.Colossus);
-		::Legends.Perks.grant(this, ::Legends.Perk.Nimble);
+		if (!::Legends.Perks.has(this, ::Legends.Perk.Nimble))
+			::Legends.Perks.grant(this, ::Legends.Perk.Nimble);
+
 		::Legends.Perks.grant(this, ::Legends.Perk.LegendAssuredConquest);
 		::Legends.Perks.grant(this, ::Legends.Perk.CripplingStrikes);
-		::Legends.Perks.grant(this, ::Legends.Effect.BerserkerMushrooms);
-		if (::Legends.isLegendaryDifficulty()) {
-			::Legends.Perks.grant(this, ::Legends.Perk.Nimble);
-		}
+		::Legends.Effects.grant(this, ::Legends.Effect.BerserkerMushrooms);
 		return true;
 	}
 

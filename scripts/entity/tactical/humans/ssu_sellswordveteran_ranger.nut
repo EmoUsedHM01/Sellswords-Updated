@@ -209,9 +209,9 @@ this.ssu_sellswordveteran_ranger <- this.inherit("scripts/entity/tactical/human"
 		]);		
 
 		local upgrade = [
-			"cloak/legend_armor_cloak_fur_unhold",
-			"cloak/legend_armor_cloak_fur_unhold",
-			"cloak/legend_armor_cloak_fur_hyena",
+			"cloak/legend_unhold_fur_cloak",
+			"cloak/legend_unhold_fur_cloak",
+			"cloak/legend_hyena_fur_cloak",
 			"armor_upgrades/legend_bone_platings_upgrade",			
 		];
 		upgrade = this.new("scripts/items/legend_armor/" + upgrade[this.Math.rand(0, upgrade.len() - 1)]);

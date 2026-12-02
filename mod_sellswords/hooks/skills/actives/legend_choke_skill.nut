@@ -89,7 +89,7 @@
 	{
 		local mainhand = this.m.Container.getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
 		local offhand = this.m.Container.getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Offhand);
-		return (mainhand == null || this.getContainer().hasSkill("effects.disarmed")) && this.skill.isUsable();
+		return (mainhand == null || this.getContainer().hasSkill("effects.disarmed")) && __original();
 	}
 
 	q.onAnySkillUsed = @( __original) function ( _skill, _targetEntity, _properties )

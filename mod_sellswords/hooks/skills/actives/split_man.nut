@@ -11,45 +11,34 @@
 	q.isHidden = @( __original ) function()
 	{
 		local shield = 1;
-		if (this.getContainer().hasSkill("actives.shieldwall") || this.getContainer().hasSkill("actives.legend_fortify_skill"))
+		if (this.getContainer().hasSkill("actives.shieldwall"))
 		{
 			shield = 0;
 		}
 		return this.m.IsOrcWeapon == true && shield == 1;
 	}	
 
-	q.onUse = @( __original ) function( _user, _targetTile )
+	q.followUpAttack = @() function( _tag )
 	{
-		this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectBash);
-		local targetEntity = _targetTile.getEntity();
-		local success = this.attackEntity(_user, _targetTile.getEntity());
-
-		if (!_user.isAlive() || _user.isDying())
+		if (_tag.Success && this.m.ApplyBonusToBodyPart != -1 && !_tag.TargetTile.IsEmpty && !::Legends.S.isEntityNullOrDead(_tag.User, _tag.TargetEntity) && this.getContainer() != null)
 		{
-			return success;
-		}
-
-		if (success && this.m.ApplyBonusToBodyPart != -1 && !_targetTile.IsEmpty && targetEntity.isAlive())
-		{
-			if (this.getContainer().hasSkill("perk.ssu_hack_spm"))
-			{
-				this.m.crcriticalbonus = 1;
-			}		
-			local p = this.getContainer().buildPropertiesForUse(this, targetEntity);
-			local hitInfo = clone this.Const.Tactical.HitInfo;
-			local damageRegular = this.Math.rand(p.DamageRegularMin, p.DamageRegularMax) * p.DamageRegularMult * this.m.crcriticalbonus * p.MeleeDamageMult * p.DamageTotalMult;
-			local damageArmor = this.Math.rand(p.DamageRegularMin, p.DamageRegularMax) * p.DamageArmorMult * this.m.crcriticalbonus;
-			local damageDirect = this.Math.minf(1.0, p.DamageDirectMult * (this.m.DirectDamageMult + p.DamageDirectAdd + p.DamageDirectMeleeAdd));	 //this is a factor between 0 and 1		
-			hitInfo.DamageRegular = damageRegular;
-			hitInfo.DamageArmor = damageArmor;
+			this.m.crcriticalbonus = this.getContainer().hasSkill("perk.ssu_hack_spm") ? 1 : 0.5;
+			local p = this.getContainer().buildPropertiesForUse(this, _tag.TargetEntity);
+			local hitInfo = clone ::Const.Tactical.HitInfo;
+			local damageMult = p.MeleeDamageMult * p.DamageTotalMult;
+			local damageRegular = ::Math.rand(p.DamageRegularMin, p.DamageRegularMax) * p.DamageRegularMult * this.m.crcriticalbonus;
+			local damageArmor = ::Math.rand(p.DamageRegularMin, p.DamageRegularMax) * p.DamageArmorMult * this.m.crcriticalbonus;
+			local damageDirect = ::Math.minf(1.0, p.DamageDirectMult * (this.m.DirectDamageMult + p.DamageDirectAdd + p.DamageDirectMeleeAdd));
+			hitInfo.DamageRegular = damageRegular * damageMult;
+			hitInfo.DamageArmor = damageArmor * damageMult;
 			hitInfo.DamageDirect = damageDirect;
 			hitInfo.BodyPart = this.m.ApplyBonusToBodyPart;
 			hitInfo.BodyDamageMult = 1.0;
-			targetEntity.onDamageReceived(this.getContainer().getActor(), this, hitInfo);
-			this.m.ApplyBonusToBodyPart = -1;
+			hitInfo.FatalityChanceMult = 1.0;
+			_tag.TargetEntity.onDamageReceived(_tag.User, this, hitInfo);
 		}
 
-		return success;
+		this.m.ApplyBonusToBodyPart = -1;
 	}
 
 	q.onAnySkillUsed = @( __original ) function( _skill, _targetEntity, _properties )

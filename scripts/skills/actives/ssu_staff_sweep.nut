@@ -77,7 +77,7 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 
 		local attacker = this.getContainer().getActor();
 
-		if (!_targetEntity.getCurrentProperties().IsImmuneToStun && this.getContainer().hasSkill("perk.legend_mastery_staff_stun"))
+		if (!_targetEntity.getCurrentProperties().IsImmuneToStun && this.getContainer().hasSkill("perk.legend_staff_spins"))
 		{
 			_targetEntity.getSkills().add(this.new("scripts/skills/effects/dazed_effect"));
 

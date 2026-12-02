@@ -19,18 +19,11 @@
 		return ret;
 	};
 
-	q.onUpdate = @(__original) function ( _properties )
+	q.onUpdate = @(__original) function( _properties )
 	{
-		if (this.canDoubleGrip())
-		{
-			local cof = 1.0;
+		__original(_properties);
 
-			if (::Legends.Perks.has(this, ::Legends.Perk.SsuGrandslam))
-			{
-				cof = cof + 0.25;
-			}
-
-			_properties.MeleeDamageMult *= cof;
-		}
-	};
+		if (this.canDoubleGrip() && ::Legends.Perks.has(this, ::Legends.Perk.SsuGrandslam))
+			_properties.MeleeDamageMult *= 1.25;
+	}
 });

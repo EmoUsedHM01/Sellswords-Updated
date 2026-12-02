@@ -30,9 +30,6 @@ this.ssu_necro_ghost_knight_boss_racial <- ::inherit("scripts/skills/skill", {
 		// Prevent Nimble cheese
 		if (_targetEntity.getSkills().hasSkill("perk.nimble"))
 			_properties.DamageTotalMult *= 1.5;
-
-		if (_targetEntity.getSkills().hasSkill("perk.legend_ubernimble"))
-			_properties.DamageTotalMult *= 1.5;
 	}
 
 	function onTurnStart()

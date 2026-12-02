@@ -15,6 +15,7 @@
 	
 	q.onBuildPerkTree = @(__original) function(_background)
 	{
+		__original(_background);
 		this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendEscapeArtist);
 	}
 });

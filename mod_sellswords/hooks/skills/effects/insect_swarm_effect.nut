@@ -41,21 +41,17 @@
 
 	q.onUpdate = @(__original) function( _properties )
 	{
-		if (this.getContainer().hasSkill("perk.hold_out"))
+		if (!this.getContainer().hasSkill("perk.hold_out"))
 		{
-			_properties.MeleeSkillMult *= 0.63;
-			_properties.RangedSkillMult *= 0.63;
-			_properties.MeleeDefenseMult *= 0.63;
-			_properties.RangedDefenseMult *= 0.63;
-			_properties.InitiativeMult *= 0.63;
+			__original(_properties);
+			return;
 		}
-		else
-		{
-			_properties.MeleeSkillMult *= 0.5;
-			_properties.RangedSkillMult *= 0.5;
-			_properties.MeleeDefenseMult *= 0.5;
-			_properties.RangedDefenseMult *= 0.5;
-			_properties.InitiativeMult *= 0.5;
-		}		
+
+		_properties.MeleeSkillMult *= 0.63;
+		_properties.RangedSkillMult *= 0.63;
+		_properties.MeleeDefenseMult *= 0.63;
+		_properties.RangedDefenseMult *= 0.63;
+		_properties.InitiativeMult *= 0.63;
+		_properties.BlockMult *= 0.63;
 	}		
 });

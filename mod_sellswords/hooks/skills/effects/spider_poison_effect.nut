@@ -1,30 +1,16 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/spider_poison_effect", function ( q ) {
 
-	q.applyDamage = @(__original) function()
+	q.getDamage = @(__original) function()
 	{
-		if (this.m.LastRoundApplied != this.Time.getRound())
-		{
-			this.m.LastRoundApplied = this.Time.getRound();
-			this.spawnIcon("status_effect_54", this.getContainer().getActor().getTile());
+		local damage = __original();
 
-			if (this.m.SoundOnUse.len() != 0)
-				this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect * 1.0, this.getContainer().getActor().getPos());
+		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
+			damage *= 2;
 
-			local hitInfo = clone this.Const.Tactical.HitInfo;
-			hitInfo.DamageRegular = this.m.Damage;
+		if (this.getContainer().hasSkill("perk.hold_out"))
+			damage *= 0.75;
 
-			if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
-				hitInfo.DamageRegular = 2 * this.m.Damage;
-
-			if (this.getContainer().hasSkill("perk.hold_out"))
-				hitInfo.DamageRegular *= 0.75;
-
-			hitInfo.DamageDirect = 1.0;
-			hitInfo.BodyPart = this.Const.BodyPart.Body;
-			hitInfo.BodyDamageMult = 1.0;
-			hitInfo.FatalityChanceMult = 0.0;
-			this.getContainer().getActor().onDamageReceived(this.getEffectOwner(), this, hitInfo);
-		}
+		return damage;
 	}
 
 });

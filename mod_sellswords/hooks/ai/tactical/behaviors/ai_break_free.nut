@@ -34,11 +34,11 @@
 		//usually break free from web before i can attack is a wise choice
 		if (_entity.getSkills().hasSkill("effects.web"))
 		{
-			score * 2;
+			score *= 2;
 		}		
 		if (_entity.getSkills().hasSkill("effects.web") && this.m.Skill.getChance() >= 50 && _entity.getActionPoints() >= apBreakfreebeforeattack)
 		{
-			score * 1.5;
+			score *= 1.5;
 		}		
 		
 		//----------offensive enemies-----------	
@@ -84,12 +84,12 @@
 
 		if (this.m.Skill.getChance() <= 30 && _entity.getTile().hasZoneOfControlOtherThan(_entity.getAlliedFactions()))
 		{
-			score * 0.25;
+			score *= 0.25;
 		}
 		
 		if (this.m.Skill.getChance() >= 75)
 		{
-			score * 3;
+			score *= 3;
 		}		
 
 		return this.Const.AI.Behavior.Score.BreakFree * score;

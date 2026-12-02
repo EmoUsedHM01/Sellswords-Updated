@@ -87,11 +87,7 @@
 			}
 			
 			local item = t.getItems().getItemAtSlot(this.Const.ItemSlot.Offhand);
-			if (item != null && (item.getID() == "shield.legend_parrying_dagger" || item.getID() == "shield.legend_named_parrying_dagger"))
-			{
-				continue;				
-			}
-			else if (item != null && item.m.IsIndestructible)
+			if (item != null && item.m.IsIndestructible)
 			{
 				continue;
 			}

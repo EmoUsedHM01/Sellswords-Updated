@@ -56,6 +56,7 @@
 	
 	q.onAdded = @(__original) function()
 	{
+		__original();
 		local actor = this.getContainer().getActor();
 		if (!actor.isPlayerControlled())
 		{

@@ -102,11 +102,7 @@
 
 	if (faction == this.Const.Faction.Player || faction == this.Const.Faction.Civilian || faction == this.Const.Faction.NobleHouse)
 	{
-		local sanctify = _entity.getSkills().getSkillByID("effects.legend_sanctified_effect");
-
-		if (sanctify != null)
-			sanctify.onRefresh();
-		else if (faction == this.Const.Faction.Player && _entity.getBackground() != null && _entity.getBackground().isBackgroundType(this.Const.BackgroundType.ConvertedCultist))
+		if (faction == this.Const.Faction.Player && _entity.getBackground() != null && _entity.getBackground().isBackgroundType(this.Const.BackgroundType.ConvertedCultist))
 		{
 			local hitInfo = clone this.Const.Tactical.HitInfo;
 			hitInfo.DamageRegular = this.Math.rand(10, 20);

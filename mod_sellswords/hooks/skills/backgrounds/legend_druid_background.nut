@@ -2,7 +2,7 @@
 	
 	q.getTooltip = @(__original) function()
 	{
-		local ret = this.character_background.getTooltip();
+		local ret = __original();
 		ret.push({
 			id = 12,
 			type = "text",

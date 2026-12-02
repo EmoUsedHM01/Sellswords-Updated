@@ -12,6 +12,7 @@
 	
 	q.onAdded = @(__original) function()
 	{
+		__original();
 		if (!this.getContainer().getActor().isPlayerControlled())
 		{
 			return;
@@ -26,24 +27,16 @@
 	
 	q.getTooltip = @(__original) function()
 	{
-		return [
+		local ret = __original();
+		ret.extend([
 			{
-				id = 1,
-				type = "title",
-				text = this.getName()
-			},
-			{
-				id = 2,
-				type = "description",
-				text = this.getDescription()
-			},
-			{
-				id = 3
+				id = 3,
 				type = "text",
 				icon = "ui/icons/special.png",
 				text = ::Mod_Sellswords.Strings.legend_mummy_racial.Tooltip
 			}
-		];
+		]);
+		return ret;
 	}
 
 });

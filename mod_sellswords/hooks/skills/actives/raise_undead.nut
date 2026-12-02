@@ -54,6 +54,7 @@
 
 	q.onCombatFinished = @(__original) function()
 	{
+		__original();
 		while(this.m.SpawnedUndead.len() != 0)
 		{
 			local pair = this.m.SpawnedUndead.pop();

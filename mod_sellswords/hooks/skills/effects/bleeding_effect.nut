@@ -28,6 +28,7 @@
 
 	q.onUpdate = @(__original) function ( _properties )
 	{
+		__original(_properties);
 		if (this.m.bleed_type == 5)
 		{
 			this.m.Name = ::Mod_Sellswords.Strings.bleeding_effect.Name;
@@ -42,14 +43,12 @@
 		return __original() * (this.getContainer().getActor().getSkills().hasSkill("perk.hold_out") ? 0.75 : 1.0);
 	}
 
-	q.getDescription = @(__original) function ()
+	q.getDescription = @(__original) function()
 	{
-		if (this.m.bleed_type == 1)
-			return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.bleeding_effect.Text1, this.m.Damage, this.m.TurnsLeft);
-		else if (this.m.bleed_type == 5)
+		if (this.m.bleed_type == 5)
 			return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.bleeding_effect.Text2, this.m.Damage, this.m.TurnsLeft);
-		else
-			return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.bleeding_effect.Text1, this.m.Damage, this.m.TurnsLeft);
+
+		return __original();
 	}
 
 });

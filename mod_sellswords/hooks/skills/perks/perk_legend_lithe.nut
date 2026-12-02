@@ -5,13 +5,6 @@
 		return (::Math.floor(this.getHitpointsDamageReduction() * 100) >= 100 && ::Math.floor(this.getArmorDamageReduction() * 100) >= 100);
 	}
 
-	q.getTooltip = @( __original ) function()
-	{
-		local tooltip = this.skill.getTooltip();
-		tooltip.extend(this.getDynamicTooltip());
-		return tooltip;
-	}
-
 	q.getDynamicTooltip = @( __original ) function( _actor = null )
 	{
 		local tooltip = [];

@@ -12,17 +12,10 @@
 	
 	q.onAnySkillUsed = @(__original) function( _skill, _targetEntity, _properties )
 	{
-		if (this.Tactical.TurnSequenceBar.getActiveEntity() == null || this.Tactical.TurnSequenceBar.getActiveEntity().getID() != this.getContainer().getActor().getID())
-		{
-			if (!this.getContainer().getActor().getCurrentProperties().IsSpecializedInSwords)
-			{
-				_properties.MeleeSkill -= 10;
-			}
+		__original(_skill, _targetEntity, _properties);
+		local active = this.Tactical.TurnSequenceBar.getActiveEntity();
 
-			if (::Legends.Perks.has(this, ::Legends.Perk.SsuGrandslam))
-			{
-				_properties.MeleeSkill -= 15;
-			}
-		}
+		if ((active == null || active.getID() != this.getContainer().getActor().getID()) && ::Legends.Perks.has(this, ::Legends.Perk.SsuGrandslam))
+			_properties.MeleeSkill -= 15;
 	}
 });

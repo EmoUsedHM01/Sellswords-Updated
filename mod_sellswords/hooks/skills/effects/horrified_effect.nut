@@ -19,7 +19,7 @@
 			this.m.Container.removeByID("effects.shieldwall");
 			this.m.Container.removeByID("effects.spearwall");
 			this.m.Container.removeByID("effects.riposte");
-			this.m.Container.removeByID("effects.return_favor");
+			this.m.Container.removeByID("effects.legend_return_favor");
 			this.m.Container.removeByID("effects.possessed_undead");
 		}
 		else

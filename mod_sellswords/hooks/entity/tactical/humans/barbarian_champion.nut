@@ -128,32 +128,44 @@
 		}
 	}
 
-	q.makeMiniboss = @( __original ) function()
+	// the Legends champion with the SSU armor and helmets added
+	q.makeMiniboss = @() function()
 	{
 		if (!this.actor.makeMiniboss())
+		{
 			return false;
+		}
 
 		this.getSprite("miniboss").setBrush("bust_miniboss");
-		local weapons = this.Const.Items.NamedBarbarianWeapons;
-		local r = this.Math.rand(1, 3);
-
-		if (r == 1)
-		{
-			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
+		local weapons = ::Const.Items.NamedBarbarianWeapons;
+		local armor = ::Const.Items.NamedBarbarianArmors;
+		local helmets = ::Const.Items.NamedBarbarianHelmets;
+		::Legends.Perks.grant(this, ::Legends.Perk.Fearsome);
+		local r = ::Math.rand(1, 4);
+		if (::Math.rand(1, 100) <= 5) {
+			weapons = ::Const.Items.NamedBarbarianWeaponsHigh;
+			this.m.Items.equip(this.new("scripts/items/" + weapons[::Math.rand(0, weapons.len() - 1)]));
+			return true;
 		}
-		else if (r == 2)
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "ssu_barbarian_champion_fur"],
-				[1, "ssu_barbarian_champion_skull"],
-			]));
+		if (r == 1) {
+			this.m.Items.equip(this.new("scripts/items/" + weapons[::Math.rand(0, weapons.len() - 1)]));
 		}
-		else
-		{
-			this.m.Items.equip(::Legends.Items.pickHelmet([
-				[1, "ssu_barbarian_champion_skull"],
-				[1, "ssu_barbarian_champion_spiked"],
-			]));
+		else if (r == 2) {
+			local weightName = ::Legends.Items.convNameToList(armor);
+			weightName.extend([[1, "ssu_barbarian_champion_fur"], [1, "ssu_barbarian_champion_skull"]]);
+			this.m.Items.equip(::Legends.Items.pickArmor(weightName));
+		}
+		else if (r == 3) {
+			local weapons = [
+				"weapons/named/legend_named_heavy_throwing_axe",
+				"weapons/named/legend_named_heavy_javelin"
+			];
+			this.m.Items.addToBag(this.new("scripts/items/" + weapons[::Math.rand(0, weapons.len() - 1)]));
+		}
+		else {
+			local weightName = ::Legends.Items.convNameToList(helmets);
+			weightName.extend([[1, "ssu_barbarian_champion_skull"], [1, "ssu_barbarian_champion_spiked"]]);
+			this.m.Items.equip(::Legends.Items.pickHelmet(weightName));
 		}
 
 		return true;

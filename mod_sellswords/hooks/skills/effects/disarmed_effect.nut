@@ -22,7 +22,7 @@
 				this.m.WeaponID = items.getItemAtSlot(this.Const.ItemSlot.Mainhand).getInstanceID();
 				this.m.Container.removeByID("effects.spearwall");
 				this.m.Container.removeByID("effects.riposte");
-				this.m.Container.removeByID("effects.return_favor");
+				this.m.Container.removeByID("effects.legend_return_favor");
 			}
 			else
 			{

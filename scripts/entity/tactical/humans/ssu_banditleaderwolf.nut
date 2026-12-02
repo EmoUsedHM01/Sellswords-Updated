@@ -216,7 +216,7 @@ this.ssu_banditleaderwolf <- this.inherit("scripts/entity/tactical/human", {
 				[1, "light_scale_armor"]
 			]);		
 			
-			armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_armor_cloak_pelt_wolf_white"));
+			armor.setUpgrade(this.new("scripts/items/legend_armor/cloak/legend_armor_white_wolf_pelt_cloak"));
 
 			this.m.Items.equip(armor);
 

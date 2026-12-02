@@ -183,10 +183,9 @@
 	}	
 	q.makeMiniboss = @( __original ) function()
 	{
-		if (!this.actor.makeMiniboss())
+		if (!__original())
 			return false;
 
-		this.getSprite("miniboss").setBrush("bust_miniboss");
 		local weapons = [
 			"weapons/named/legend_named_rusty_greatsword",
 			"weapons/named/legend_named_rusty_warcleaver",

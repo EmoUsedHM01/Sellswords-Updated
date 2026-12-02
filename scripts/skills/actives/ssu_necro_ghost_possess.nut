@@ -68,7 +68,6 @@ this.ssu_necro_ghost_possess <- this.inherit("scripts/skills/skill", {
 		local skills = [
 			"effects.charmed",
 			"effects.charmed_captive",
-			"effects.legend_intensely_charmed",
 			"effects.ssu_necro_ghost_possessed",
 			"trait.player"
 		];

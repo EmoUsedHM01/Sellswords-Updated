@@ -9,160 +9,16 @@
 		this.m.IsUsingHitchance = false;
 	};
 	
-	q.getTooltip = @(__original) function()
-	{
-		local ret = [
-			{
-				id = 1,
-				type = "title",
-				text = this.getName()
-			},
-			{
-				id = 2,
-				type = "description",
-				text = this.getDescription()
-			},
-			{
-				id = 3,
-				type = "text",
-				text = this.getCostString()
-			},
-			{
-				id = 4,
-				type = "text",
-				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.throw_dirt_skill.Tooltip
-			}
-		];
-		return ret;
-	};
-	
 	q.isUsable = @( __original ) function()
 	{
 		return this.skill.isUsable();
 	};
 	
+	// Throw Dirt stays usable more than once per battle
 	q.onUse = @( __original ) function( _user, _targetTile )
 	{
-		if (_targetTile.getEntity().isAlliedWithPlayer())
-		{
-			local effect = {
-				Delay = 0,
-				Quantity = 20,
-				LifeTimeQuantity = 20,
-				SpawnRate = 400,
-				Brushes = [
-					"sand_dust_01"
-				],
-				Stages = [
-					{
-						LifeTimeMin = 0.1,
-						LifeTimeMax = 0.2,
-						ColorMin = ::createColor("eeeeee00"),
-						ColorMax = ::createColor("ffffff00"),
-						ScaleMin = 0.5,
-						ScaleMax = 0.5,
-						RotationMin = 0,
-						RotationMax = 359,
-						VelocityMin = 60,
-						VelocityMax = 100,
-						DirectionMin = ::createVec(-0.7, -0.6),
-						DirectionMax = ::createVec(-0.6, -0.6),
-						SpawnOffsetMin = ::createVec(-35, -15),
-						SpawnOffsetMax = ::createVec(35, 20)
-					},
-					{
-						LifeTimeMin = 0.75,
-						LifeTimeMax = 1.0,
-						ColorMin = ::createColor("eeeeeeee"),
-						ColorMax = ::createColor("ffffffff"),
-						ScaleMin = 0.5,
-						ScaleMax = 0.75,
-						VelocityMin = 60,
-						VelocityMax = 100,
-						ForceMin = ::createVec(0, 0),
-						ForceMax = ::createVec(0, 0)
-					},
-					{
-						LifeTimeMin = 0.1,
-						LifeTimeMax = 0.2,
-						ColorMin = ::createColor("eeeeee00"),
-						ColorMax = ::createColor("ffffff00"),
-						ScaleMin = 0.75,
-						ScaleMax = 1.0,
-						VelocityMin = 0,
-						VelocityMax = 0,
-						ForceMin = ::createVec(0, -100),
-						ForceMax = ::createVec(0, -100)
-					}
-				]
-			};
-			this.Tactical.spawnParticleEffect(false, effect.Brushes, _targetTile, effect.Delay, effect.Quantity, effect.LifeTimeQuantity, effect.SpawnRate, effect.Stages, this.createVec(30, 70));
-		}
-		else
-		{
-			local effect = {
-				Delay = 0,
-				Quantity = 20,
-				LifeTimeQuantity = 20,
-				SpawnRate = 400,
-				Brushes = [
-					"sand_dust_01"
-				],
-				Stages = [
-					{
-						LifeTimeMin = 0.1,
-						LifeTimeMax = 0.2,
-						ColorMin = ::createColor("eeeeee00"),
-						ColorMax = ::createColor("ffffff00"),
-						ScaleMin = 0.5,
-						ScaleMax = 0.5,
-						RotationMin = 0,
-						RotationMax = 359,
-						VelocityMin = 60,
-						VelocityMax = 100,
-						DirectionMin = ::createVec(0.6, -0.6),
-						DirectionMax = ::createVec(0.7, -0.6),
-						SpawnOffsetMin = ::createVec(-35, -15),
-						SpawnOffsetMax = ::createVec(35, 20)
-					},
-					{
-						LifeTimeMin = 1.0,
-						LifeTimeMax = 1.25,
-						ColorMin = ::createColor("eeeeeeee"),
-						ColorMax = ::createColor("ffffffff"),
-						ScaleMin = 0.5,
-						ScaleMax = 0.75,
-						VelocityMin = 60,
-						VelocityMax = 100,
-						ForceMin = ::createVec(0, 0),
-						ForceMax = ::createVec(0, 0)
-					},
-					{
-						LifeTimeMin = 0.1,
-						LifeTimeMax = 0.2,
-						ColorMin = ::createColor("eeeeee00"),
-						ColorMax = ::createColor("ffffff00"),
-						ScaleMin = 0.75,
-						ScaleMax = 1.0,
-						VelocityMin = 0,
-						VelocityMax = 0,
-						ForceMin = ::createVec(0, -100),
-						ForceMax = ::createVec(0, -100)
-					}
-				]
-			};
-			this.Tactical.spawnParticleEffect(false, effect.Brushes, _targetTile, effect.Delay, effect.Quantity, effect.LifeTimeQuantity, effect.SpawnRate, effect.Stages, ::createVec(-30, 70));
-		}
-
-		_targetTile.getEntity().getSkills().add(::new("scripts/skills/effects/distracted_effect"));
-		this.Tactical.getShaker().shake(_targetTile.getEntity(), _user.getTile(), 4);
-
-		if (!_user.isHiddenToPlayer() && _targetTile.IsVisibleForPlayer)
-		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.throw_dirt_skill.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(_targetTile.getEntity())));
-		}
-
-		return true;
-	};
+		local ret = __original(_user, _targetTile);
+		::Legends.Effects.remove(_user, ::Legends.Effect.LegendThrewSand);
+		return ret;
+	}
 });

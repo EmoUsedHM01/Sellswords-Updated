@@ -33,7 +33,6 @@ this.ssu_dryad_warrior_background <- ::inherit("scripts/skills/backgrounds/chara
 			"trait.insecure",
 			"trait.asthmatic",
 			"trait.legend_light",
-			"trait.legend_frail",
 			"trait.legend_seductive"
 		];
 		this.m.ExcludedTalents = [

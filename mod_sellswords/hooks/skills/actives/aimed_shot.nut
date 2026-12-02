@@ -60,15 +60,4 @@
 		return true;
 	}
 
-	q.onAnySkillUsed = @( __original) function ( _skill, _targetEntity, _properties )
-	{
-		if (_skill == this)
-		{
-			_properties.RangedSkill += this.m.AdditionalAccuracy;
-			_properties.HitChanceAdditionalWithEachTile += this.m.AdditionalHitChance;
-
-			_properties.DamageRegularMult *= 1.1;
-		}
-	}
-
 });

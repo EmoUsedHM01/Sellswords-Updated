@@ -12,6 +12,7 @@
 
 	q.onAdded = @(__original) function()
 	{
+		__original();
 		if (this.getContainer().getActor().isPlayerControlled())
 		{
 			this.m.ActionPointCost = 7;
@@ -21,17 +22,8 @@
 
 	q.getTooltip = @(__original) function()
 	{
-		return [
-			{
-				id = 1,
-				type = "title",
-				text = this.getName()
-			},
-			{
-				id = 2,
-				type = "description",
-				text = this.getDescription()
-			},
+		local ret = __original();
+		ret.extend([
 			{
 				id = 3,
 				type = "text",
@@ -55,7 +47,8 @@
 				icon = "ui/icons/damage_received.png",
 				text = ::Mod_Sellswords.Strings.miasma_skill.Tooltip3
 			}
-		];
+		]);
+		return ret;
 	}
 
 	q.onTargetSelected = @(__original) function( _targetTile )

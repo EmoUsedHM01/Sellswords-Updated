@@ -219,7 +219,6 @@
 ::Mod_Sellswords.add_direwolf <- function (_actor, complete) {
 
 	::Mod_Sellswords.addSequence(_actor, "direwolf", complete);
-	_actor.getSkills().add(this.new("scripts/skills/effects/alp_potion_effect"));
 
 	if (complete)
 	{

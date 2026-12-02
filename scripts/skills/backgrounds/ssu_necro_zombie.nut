@@ -58,15 +58,14 @@ this.ssu_necro_zombie <- this.inherit("scripts/skills/backgrounds/character_back
 			"trait.legend_ambitious",
 			"trait.legend_fear_nobles",
 			"trait.legend_hate_nobles",
-			"trait.flabby",
-			"trait.steady_hands",
-			"trait.talented",
+			"trait.legend_steady_hands",
+			"trait.legend_talented",
 			"trait.legend_pragmatic",
 			"trait.legend_unpredictable",
 			"trait.legend_slack",
 			"trait.legend_sureshot",
 			"trait.legend_double_tongued",
-			"trait.legend_gift_of_people",
+			"trait.legend_charming",
 			"trait.legend_seductive"
 		];
 

@@ -262,9 +262,10 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 		this.m.dashCost = 4;
 
 		local skills = [
-			"perk.legend_blend_in",
-			"perk.legend_small_target",
-			"perk.legend_fashionable"
+			"perk.legend_himshaw",
+			"perk.legend_recuperation",
+			"perk.legend_evasion",
+			"perk.legend_freedom_of_movement"
 		];
 
 		foreach( skillID in skills ) // Iterate over the skill IDs

@@ -200,51 +200,41 @@
 		}			
 	}
 
-	q.makeMiniboss = @( __original ) function ()
+	// the Legends champion with the SSU named spontoon added
+	q.makeMiniboss = @() function()
 	{
-		if (!this.actor.makeMiniboss())
-		{
+		if (!this.actor.makeMiniboss()) {
 			return false;
 		}
 
 		this.getSprite("miniboss").setBrush("bust_miniboss");
-		local shields = clone this.Const.Items.NamedShields;
+		local shields = clone ::Const.Items.NamedShields;
 		shields.extend([
 			"shields/named/named_bandit_kite_shield",
 			"shields/named/named_bandit_heater_shield"
 		]);
-		local r = this.Math.rand(1, 4);
+		local r = ::Math.rand(1, 100);
 
-		if (r == 1)
-		{
-			r = this.Math.rand(1, 100);
-			if (r <= 90)
-			{
-				this.m.Items.equip(this.new("scripts/items/" + this.Const.Items.NamedMeleeWeapons[this.Math.rand(0, this.Const.Items.NamedMeleeWeapons.len() - 1)]));
-			}
+		if (r < 30) {
+			local incompatibleWeapons = ["weapons/named/named_battle_whip", "weapons/named/named_dagger", "weapons/named/named_estoc"];
+			local namedWeaponArray = clone ::Const.Items.NamedMeleeWeapons.filter(@(_, _weapon) (incompatibleWeapons.find(_weapon) == null));  // Temporary solution to prevent these minibosses from spawning with bad or incompatible weapons
+			if (::Math.rand(1, 100) <= 10)
+				this.getItems().equip(::new("scripts/items/weapons/named/ssu_named_spontoon"));
 			else
-			{
-				this.m.Items.equip(this.new("scripts/items/weapons/named/ssu_named_spontoon"));
-			}				
-		}
-		else if (r == 2)
-		{
-			this.m.Items.equip(this.new("scripts/items/" + shields[this.Math.rand(0, shields.len() - 1)]));
-		}
-		else if (r == 3)
-		{
-			local named = this.Const.Items.NamedArmors;
+				this.getItems().equip(::Legends.Items.pickItem(namedWeaponArray.map(@(_it)[1, _it]), "scripts/items/"));
+		} else if (r < 60) {
+			local named = ::Const.Items.NamedArmors;
 			local weightName = ::Legends.Items.convNameToList(named);
 			this.m.Items.equip(::Legends.Items.pickArmor(weightName));
-		}
-		else
-		{
-			local named = this.Const.Items.NamedHelmets;
+		} else if (r < 90) {
+			local named = ::Const.Items.NamedHelmets;
 			local weightName = ::Legends.Items.convNameToList(named);
 			this.m.Items.equip(::Legends.Items.pickHelmet(weightName));
+		} else {
+			this.m.Items.equip(this.new("scripts/items/" + shields[::Math.rand(0, shields.len() - 1)]));
 		}
 
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
+		::Legends.Perks.grant(this, ::Legends.Perk.Underdog);
 		return true;
 	}
 

@@ -55,14 +55,6 @@
 		];
 	}
 
-	q.onVerifyTarget = @(__original) function( _originTile, _targetTile )
-	{
-		if (!this.skill.onVerifyTarget(_originTile, _targetTile))
-			return false;
-
-		return true;
-	}
-
 	q.isViableTarget = @(__original) function( _user, _target )
 	{
 	}

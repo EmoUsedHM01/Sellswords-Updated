@@ -15,7 +15,14 @@ this.ssu_steps_guided_temp <- this.inherit("scripts/skills/skill", {
 	function onUpdate( _properties )
 	{
 		local actor = this.getContainer().getActor();
-		actor.m.ActionPointCosts = this.Const.PathfinderMovementAPCost;
+
+		// same rules as the Legends Pathfinder perk
+		if (::Legends.Effects.has(actor, ::Legends.Effect.LegendLevitating))
+			return;
+
+		if (!actor.getSkills().hasSkill("injury.maimed_foot"))
+			actor.m.ActionPointCosts = this.Const.PathfinderMovementAPCost;
+
 		actor.m.FatigueCosts = clone this.Const.PathfinderMovementFatigueCost;
 		actor.m.LevelActionPointCost = 0;
 	}

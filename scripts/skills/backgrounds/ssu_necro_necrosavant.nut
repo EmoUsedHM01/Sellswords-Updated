@@ -16,7 +16,7 @@ this.ssu_necro_necrosavant <- this.inherit("scripts/skills/backgrounds/character
 			"trait.brave",
 			"trait.athletic",
 			"trait.brute",
-			"trait.eagleyes",
+			"trait.eagle_eyes",
 			"trait.huge",
 			"trait.loyal",
 			"trait.tough",

@@ -4,55 +4,16 @@
 
 	q.getTooltip = @(__original) function()
 	{
-		local ret = this.getDefaultTooltip();
-		ret.push({
-			id = 7,
-			type = "text",
-			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.Strings.strike_skill.Tooltip1
-		});
+		local ret = __original();
 
-		if (this.m.ApplyAxeMastery)
-		{
-			if (!this.getContainer().getActor().getCurrentProperties().IsSpecializedInPolearms)
-			{
-				ret.push({
-					id = 6,
-					type = "text",
-					icon = "ui/icons/hitchance.png",
-					text = ::Mod_Sellswords.Strings.strike_skill.Tooltip2
-				});
-			}
-			if (this.getContainer().hasSkill("perk.ssu_hack_spm"))
-			{
-				ret.extend([
-					{
-						id = 6,
-						type = "text",
-						icon = "ui/icons/special.png",
-						text = ::Mod_Sellswords.Strings.strike_skill.Tooltip3
-					}
-				]);	
-			}
-		}
-		else
+		if (this.m.ApplyAxeMastery && this.getContainer().hasSkill("perk.ssu_hack_spm"))
 		{
 			ret.push({
 				id = 6,
 				type = "text",
-				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.strike_skill.Tooltip4
+				icon = "ui/icons/special.png",
+				text = ::Mod_Sellswords.Strings.strike_skill.Tooltip3
 			});
-
-			if (!this.getContainer().getActor().getCurrentProperties().IsSpecializedInPolearms)
-			{
-				ret.push({
-					id = 6,
-					type = "text",
-					icon = "ui/icons/hitchance.png",
-					text = ::Mod_Sellswords.Strings.strike_skill.Tooltip5
-				});
-			}
 		}
 
 		return ret;
@@ -60,22 +21,17 @@
 
 	q.onAfterUpdate = @(__original) function( _properties )
 	{
-		this.m.FatigueCostMult = _properties.IsSpecializedInAxes ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
-		this.m.FatigueCostMult = _properties.IsSpecializedInPolearms ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
-		this.m.ActionPointCost = _properties.IsSpecializedInPolearms ? 5 : 6;
+		__original(_properties);
 
-		local actor = this.getContainer().getActor().get();
-		if (actor.getSkills().getSkillByID("perk.ssu_grandslam"))
+		if (this.getContainer().hasSkill("perk.ssu_grandslam"))
 			this.m.ActionPointCost += 1;
 	}
 
 	q.onUse = @(__original) function( _user, _targetTile )
 	{
 		if (!this.m.ApplyAxeMastery || !this.getContainer().hasSkill("perk.ssu_hack_spm"))
-		{
-			this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectSplitShield);
-			return this.attackEntity(_user, _targetTile.getEntity());
-		}			
+			return __original(_user, _targetTile);
+
 		this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectSplitShield);
 		local targetEntity = _targetTile.getEntity();
 		local success = this.attackEntity(_user, _targetTile.getEntity());
@@ -109,23 +65,6 @@
 		if (_skill == this)
 		{
 			this.m.ApplyBonusToBodyPart = _bodyPart == this.Const.BodyPart.Body ? this.Const.BodyPart.Head : this.Const.BodyPart.Body;
-		}
-	}
-
-	q.onAnySkillUsed = @(__original) function( _skill, _targetEntity, _properties )
-	{
-		if (_skill == this)
-		{
-			if (!this.m.ApplyAxeMastery)
-			{
-				_properties.MeleeSkill += 5;
-			}
-
-			if (_targetEntity != null && !this.getContainer().getActor().getCurrentProperties().IsSpecializedInPolearms && this.getContainer().getActor().getTile().getDistanceTo(_targetEntity.getTile()) == 1)
-			{
-				_properties.MeleeSkill += -15;
-				this.m.HitChanceBonus = -10;
-			}
 		}
 	}
 

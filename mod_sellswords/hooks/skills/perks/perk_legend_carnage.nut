@@ -15,7 +15,7 @@
 		local actors = this.Tactical.Entities.getAllInstancesAsArray();
 
 		foreach( a in actors )
-			if (a.getSkills().hasSkill("effects.bleeding") || a.getSkills().hasSkill("effects.legend_grazed_effect"))
+			if (a.getSkills().hasSkill("effects.bleeding") || a.getSkills().hasSkill("effects.legend_grazed"))
 				bleeders = bleeders + 1.0;
 
 		return bleeders;

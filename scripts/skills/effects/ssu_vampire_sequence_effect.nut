@@ -26,7 +26,7 @@ this.ssu_vampire_sequence_effect <- this.inherit("scripts/skills/effects/ssu_seq
 			::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.LegendDarkflight, 6);
 	}
 
-	// the Lord Strain also keeps morale from falling below Steady, which is done in the player hook
+	// the Lord Strain also keeps morale from falling below Steady, which is done in the setMoraleState player hook
 	function onUpdate( _properties )
 	{
 		_properties.MeleeSkill += this.isStrong() ? 15 : 5;

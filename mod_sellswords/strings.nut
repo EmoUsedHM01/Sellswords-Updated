@@ -2460,11 +2460,6 @@ Unleash an arcing barrage of lightning!
 	Description = "A legion of walking dead, back to claim from the living what was once theirs."
 };
 
-// mod_sellswords\hooks\factions\actions\send_undead_roamers_action.nut
-::Mod_Sellswords.Strings.send_undead_roamers_action <- {
-	Description = "Something seems wrong."
-};
-
 // mod_sellswords\hooks\items\accessory\legend_heartwood_sap_flask_item.nut
 ::Mod_Sellswords.Strings.legend_heartwood_sap_flask_item <- {
 	Tooltip = "This character will gather all his physical strength and willpower to become indomitable for three turns"
@@ -2617,12 +2612,7 @@ Unleash an arcing barrage of lightning!
 // mod_sellswords\hooks\scenarios\world\manhunters_scenario.nut
 ::Mod_Sellswords.Strings.manhunters_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 8, and will die if struck down. However, they are 50% cheaper to buy in towns.[/p]",
-	Tooltip1 = "[color=%negative%]-25%[/color] Experience Gain",
-	Tooltip2 = "[color=%positive%]+5%[/color] Experience Gain",
-	Tooltip3 = "[color=%negative%]-10%[/color] Experience Gain",
-	Tooltip4 = "[color=%positive%]+10%[/color] Experience Gain",
-	Tooltip5 = "Limited to character level 10",
-	Tooltip6 = "Is permanently dead if struck down and will not survive with a permanent injury"
+	Tooltip5 = "Limited to character level 10"
 };
 
 // mod_sellswords\hooks\scenarios\world\trader_scenario.nut
@@ -2679,13 +2669,6 @@ Unleash an arcing barrage of lightning!
 	Log2 = "{1} hexes {2}"
 };
 
-// mod_sellswords\hooks\skills\actives\hook.nut
-::Mod_Sellswords.Strings.hook <- {
-	Tooltip1 = "Has a range of [color=%positive%]2[/color] tiles",
-	Tooltip2 = "Has a [color=%positive%]100%[/color] chance to stagger on a hit",
-	Tooltip3 = "Has [color=%positive%]{1}%[/color] chance to hit"
-};
-
 // mod_sellswords\hooks\skills\actives\horrific_scream.nut
 ::Mod_Sellswords.Strings.horrific_scream <- {
 	Description = "Let out a piercing, unworldly sound that is sure to distress anyone unfortunate enough to hear it.",
@@ -2708,11 +2691,6 @@ Unleash an arcing barrage of lightning!
 // mod_sellswords\hooks\skills\actives\knock_out.nut
 ::Mod_Sellswords.Strings.knock_out <- {
 	Tooltip = "For each negative effect your target has, deal [color=%positive%]33%[/color] more damage",
-	Log = "{1} has stunned {2} for one turn"
-};
-
-// mod_sellswords\hooks\skills\actives\knock_over_skill.nut
-::Mod_Sellswords.Strings.knock_over_skill <- {
 	Log = "{1} has stunned {2} for one turn"
 };
 
@@ -2817,18 +2795,12 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\skills\actives\strike_skill.nut
 ::Mod_Sellswords.Strings.strike_skill <- {
-	Tooltip1 = "Has a range of [color=%positive%]2[/color] tiles",
-	Tooltip2 = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent",
-	Tooltip3 = "Do a free extra attack with [color=%positive%]25%[/color] damage(not regarded as critical strikes) on a hit",
-	Tooltip4 = "Has [color=%positive%]+5%[/color] chance to hit",
-	Tooltip5 = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy"
+	Tooltip3 = "Do a free extra attack with [color=%positive%]25%[/color] damage on a hit"
 };
 
 // mod_sellswords\hooks\skills\actives\throw_dirt_skill.nut
 ::Mod_Sellswords.Strings.throw_dirt_skill <- {
-	Description = "Throws dirt or sand to distract the enemy. Reduces Initiative, damage output and Block of the target by 35% for one turn. Wild Nomad used sand-attack!",
-	Tooltip = "Leaves the target [color=%status%]Distracted[/color] for one turn, which reduces their Damage, Initiative and Block by [color=%negative%]35%[/color]",
-	Log = "{1} throws dirt in {2}\'s face to distract them"
+	Description = "Throws dirt or sand to distract the enemy. Reduces Initiative, damage output and Block of the target by 35% for one turn. Wild Nomad used sand-attack!"
 };
 
 // mod_sellswords\hooks\skills\actives\zombie_bite.nut
@@ -2849,11 +2821,6 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "[color=%positive%]+15%[/color] Damage when unarmed"
 };
 
-// mod_sellswords\hooks\skills\backgrounds\legend_beggar_commander_op_background.nut
-::Mod_Sellswords.Strings.legend_beggar_commander_op_background <- {
-	Log = "The framed beggar learned [color=%negative%]{1}[/color] from {2}"
-};
-
 // mod_sellswords\hooks\skills\backgrounds\legend_berserker_background.nut
 ::Mod_Sellswords.Strings.legend_berserker_background <- {
 	Tooltip = "[color=%positive%]+15%[/color] Damage when unarmed"
@@ -2869,23 +2836,10 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "Davkul sees this one as spent goods without any value and will never ask you to sacrifice them."
 };
 
-// mod_sellswords\hooks\skills\effects\alp_potion_effect.nut
-::Mod_Sellswords.Strings.alp_potion_effect <- {
-	Tooltip1 = "Not affected by nighttime penalties\n[color=%positive%]+1[/color] Vision.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\ancient_priest_potion_effect.nut
-::Mod_Sellswords.Strings.ancient_priest_potion_effect <- {
-	Tooltip1 = "Morale cannot be reduced below Steady\n[color=%positive%]+10[/color] Resolve.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
 // mod_sellswords\hooks\skills\effects\bleeding_effect.nut
 ::Mod_Sellswords.Strings.bleeding_effect <- {
 	Log = "{1} had his bleeding wound quickly close thanks to his unnatural physiology",
 	Name = "Bleeding from grazes",
-	Text1 = "This character is bleeding profusely from a recently received wound and will lose [color=%negative%]{1}[/color] hitpoints each turn for [color=%negative%]{2}[/color] more turn(s).",
 	Text2 = "This character is bleeding slowly from multiple recent deep grazes [color=%negative%]{1}[/color] hitpoints each turn for [color=%negative%]{2}[/color] more turn(s)."
 };
 
@@ -2899,12 +2853,6 @@ Unleash an arcing barrage of lightning!
 	Description = "This character has a debilitating attack prepared. Hitting a target will temporarily reduce their ability to inflict damage and increase damage recieved for three turns. Effect removes itself on turn end after a succesful hit or after 3 attacks. Works on Attacks of Opportunity"
 };
 
-// mod_sellswords\hooks\skills\effects\direwolf_potion_effect.nut
-::Mod_Sellswords.Strings.direwolf_potion_effect <- {
-	Tooltip1 = "Attacks that miss have [color=%positive%]50%[/color] of their Fatigue cost refunded\n[color=%positive%]+10[/color] Fatigue.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
 // mod_sellswords\hooks\skills\effects\disarmed_effect.nut
 ::Mod_Sellswords.Strings.disarmed_effect <- {
 	Log = "{1} quickly recovers from being disarmed thanks to his unnatural physiology"
@@ -2915,54 +2863,15 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} regained his focus thanks to his unnatural physiology"
 };
 
-// mod_sellswords\hooks\skills\effects\fallen_hero_potion_effect.nut
-::Mod_Sellswords.Strings.fallen_hero_potion_effect <- {
-	Tooltip1 = "This character accumulates no Fatigue from enemy attacks, whether they hit or miss\n[color=%positive%]+10[/color] Hitpoints.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\geist_potion_effect.nut
-::Mod_Sellswords.Strings.geist_potion_effect <- {
-	Tooltip1 = "An additional [color=%positive%]10%[/color] of damage ignores armor when using melee weapons.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\goblin_grunt_potion_effect.nut
-::Mod_Sellswords.Strings.goblin_grunt_potion_effect <- {
-	Tooltip1 = "The Action Point costs of the Rotation and Footwork skills are reduced by [color=%positive%]1[/color]. Does not stack with other reductions.",
-	Tooltip2 = "The Fatigue costs of the Rotation and Footwork skills are reduced by [color=%positive%]50%[/color]. Does not stack with other reductions.\n[color=%positive%]+10[/color] Initiative.",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\goblin_overseer_potion_effect.nut
-::Mod_Sellswords.Strings.goblin_overseer_potion_effect <- {
-	Tooltip1 = "An additional [color=%positive%]5%[/color] of damage ignores armor when using bows or crossbows.\n[color=%positive%]+10[/color] Ranged Skill.\n[color=%positive%]+10[/color] Ranged Defense.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\honor_guard_potion_effect.nut
-::Mod_Sellswords.Strings.honor_guard_potion_effect <- {
-	Tooltip1 = "This character takes between [color=%positive%]25%[/color] and [color=%positive%]50%[/color] less damage from piercing attacks, such as those from bows or spears.\n[color=%positive%]+10[/color] Hitpoints.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
 // mod_sellswords\hooks\skills\effects\horrified_effect.nut
 ::Mod_Sellswords.Strings.horrified_effect <- {
 	Log = "{1} resists being frozen with fear thanks to his unnatural physiology"
 };
 
-// mod_sellswords\hooks\skills\effects\hyena_potion_effect.nut
-::Mod_Sellswords.Strings.hyena_potion_effect <- {
-	Tooltip1 = "Damage received from the Bleeding status effect is reduced by [color=%negative%]50%[/color].\n[color=%positive%]+10[/color] Hitpoints.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
 // mod_sellswords\hooks\skills\effects\indomitable_effect.nut
 ::Mod_Sellswords.Strings.indomitable_effect <- {
 	Tooltip1 = "Only receive [color=%positive%]{1}%[/color] of any damage",
-	Tooltip2 = "Base Resolve will be increased by [color=%positive%]{1}%[/color]",
-	Tooltip3 = "Become immune to being stunned",
-	Tooltip4 = "Become immune to being knocked back or grabbed"
+	Tooltip2 = "Base Resolve will be increased by [color=%positive%]{1}%[/color]"
 };
 
 // mod_sellswords\hooks\skills\effects\insect_swarm_effect.nut
@@ -3040,27 +2949,6 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "[color=%negative%]-{1}[/color] Initiative"
 };
 
-// mod_sellswords\hooks\skills\effects\lindwurm_potion_effect.nut
-::Mod_Sellswords.Strings.lindwurm_potion_effect <- {
-	Tooltip1 = "This character\'s blood burns with acid, damaging adjacent attackers whenever they deal hitpoint damage.",
-	Tooltip3 = "This character has the blood of Dragons coursing through them.\n[color=%positive%]+15[/color] Hitpoints.\n[color=%positive%]+15%[/color] additional damage with attacks.",
-	Tooltip4 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\nachzehrer_potion_effect.nut
-::Mod_Sellswords.Strings.nachzehrer_potion_effect <- {
-	Text = "This character\'s body has mutated to regrow skin and muscle tissue much more quickly than normal and they gain the speed of nachzehrer. Deep injuries heal much faster than normal as a result. They also seem to have developed a hunger for fresh meat, but that\'s probably unrelated.",
-	Tooltip2 = "Reduces the time it takes to heal from any injury by one day, down to a mininum of one day.\n[color=%positive%]+10[/color] Initiative.",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\necrosavant_potion_effect.nut
-::Mod_Sellswords.Strings.necrosavant_potion_effect <- {
-	Tooltip2 = "Heal [color=%positive%]15%[/color] of hitpoint damage inflicted on adjacent enemies that have blood\n[color=%positive%]+10[/color] Hitpoints.\n[color=%positive%]+5[/color] Melee Skill.",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them",
-	Log = "{1} heals for {2} points"
-};
-
 // mod_sellswords\hooks\skills\effects\net_effect.nut
 ::Mod_Sellswords.Strings.net_effect <- {
 	Tooltip1 = "[color=%negative%]Unable to move[/color]",
@@ -3070,63 +2958,11 @@ Unleash an arcing barrage of lightning!
 	Tooltip5 = "[color=%negative%]-50%[/color] Block"
 };
 
-// mod_sellswords\hooks\skills\effects\orc_berserker_potion_effect.nut
-::Mod_Sellswords.Strings.orc_berserker_potion_effect <- {
-	Name = "Hyperactive Glands",
-	Tooltip1 = "This character gains two stacks of Rage each time they take hitpoint damage, and loses one stack at the end of each turn.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\orc_warlord_potion_effect.nut
-::Mod_Sellswords.Strings.orc_warlord_potion_effect <- {
-	Name = "Improved Limbic System",
-	Tooltip1 = "Using orc weapons no longer imposes additional fatigue costs\n[color=%positive%]+10[/color] Fatigue.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\orc_warrior_potion_effect.nut
-::Mod_Sellswords.Strings.orc_warrior_potion_effect <- {
-	Tooltip2 = "[color=%positive%]33%[/color] chance to resist the Dazed, Staggered, Stunned, Distracted, and Withered status effects\n[color=%positive%]+10[/color] Hitpoints.",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\orc_young_potion_effect.nut
-::Mod_Sellswords.Strings.orc_young_potion_effect <- {
-	Name = "Shock Absorbant Wrists",
-	Text = "This character\'s wrists have mutated in such a way that the they dampen the initial shock of opposing forces. In more practical terms, this lets them hit harder. They can also make some pretty outlandish shadow puppets.",
-	Tooltip2 = "Attacks do [color=%positive%]+10%[/color] additional damage",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
 // mod_sellswords\hooks\skills\effects\overwhelmed_effect.nut
 ::Mod_Sellswords.Strings.overwhelmed_effect <- {
 	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Skill",
 	Tooltip2 = "[color=%negative%]-{1}%[/color] Ranged Skill",
 	Hover = "[color=%negative%]-{1}%[/color] "
-};
-
-// mod_sellswords\hooks\skills\effects\schrat_potion_effect.nut
-::Mod_Sellswords.Strings.schrat_potion_effect <- {
-	Name = "Schrat Symbiosis",
-	Text = "With the proper concoction, and implanting the heart of schrat into the body, the test subject can form a symbiosis with the heart, gaining the abilities and properties of a Schrat.",
-	Tooltip1 = "Greatly reduces any form of piercing damage, but you take 100% more burning damage.",
-	Tooltip3 = "Immune to being knocked back or grabbed.",
-	Tooltip4 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
-};
-
-// mod_sellswords\hooks\skills\effects\serpent_potion_effect.nut
-::Mod_Sellswords.Strings.serpent_potion_effect <- {
-	Name = "Venom Glands",
-	Text = "This character has developed venom glands that allow them to produce poison strong enough to kill any man. Sadly they do not have the fangs of a snake or spider to deliver this venom and have to resort using piercing or cutting weapons to apply it.",
-	Tooltip2 = "Piercing or cutting attacks poison the target.\n[color=%positive%]+15[/color] Initiative.\n[color=%positive%]+5[/color] Melee Skill.",
-	Tooltip3 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them",
-	Log = "{1} is poisoned"
-};
-
-// mod_sellswords\hooks\skills\effects\skeleton_warrior_potion_effect.nut
-::Mod_Sellswords.Strings.skeleton_warrior_potion_effect <- {
-	Tooltip1 = "Reduces the Fatigue cost of the \'Shieldwall\' skill by [color=%positive%]{1}%[/color]\n[color=%positive%]+10[/color] Melee Defense.\n[color=%positive%]+10[/color] Fatigue.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
 };
 
 // mod_sellswords\hooks\skills\effects\staggered_effect.nut
@@ -3136,24 +2972,10 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\skills\effects\stunned_effect.nut
 ::Mod_Sellswords.Strings.stunned_effect <- {
-	Tooltip1 = "[color=%negative%]-35%[/color] Melee Defense",
-	Tooltip2 = "[color=%negative%]-35%[/color] Ranged Defense",
-	Log1 = "{1} resists the Stun with {2} and is Dazed instead.",
+	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Defense",
+	Tooltip2 = "[color=%negative%]-{1}%[/color] Ranged Defense",
 	Log2 = "{1} shakes off the stun but loses {2}",
 	Log3 = "{1} shook off being stunned thanks to his unnatural physiology"
-};
-
-// mod_sellswords\hooks\skills\effects\unhold_potion_effect.nut
-::Mod_Sellswords.Strings.unhold_potion_effect <- {
-	Tooltip2 = "Heals [color=%positive%]5[/color] Hitpoints each turn. Cannot heal if poisoned.",
-	Tooltip4 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them",
-	Log1 = "{1}\'s Hyperactive Cell Growth mutation regenerated {2} hitpoints"
-};
-
-// mod_sellswords\hooks\skills\effects\wiederganger_potion_effect.nut
-::Mod_Sellswords.Strings.wiederganger_potion_effect <- {
-	Tooltip1 = "The threshold to sustain injuries on getting hit is increased by [color=%positive%]33%[/color].\n[color=%positive%]+10[/color] Hitpoints.",
-	Tooltip2 = "Further mutations may cause this character\'s genes to spiral out of control, crippling them"
 };
 
 // mod_sellswords\hooks\skills\effects\withered_effect.nut

@@ -1,15 +1,12 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_citystate_army_action", function ( q ) {
 
-	q.onExecute = @(__original) function( _faction )
+	q.onExecute = @() function( _faction )
 	{
 		local potential_origins = [];
 
-		foreach( s in _faction.getSettlements() )
-		{
-			if (s.getLastSpawnTime() + 300.0 > this.Time.getVirtualTimeF())
-			{
+		foreach (s in _faction.getSettlements()) {
+			if (s.getLastSpawnTime() + 300.0 > ::Time.getVirtualTimeF())
 				continue;
-			}
 
 			potential_origins.push({
 				D = s,
@@ -17,8 +14,7 @@
 			});
 		}
 
-		if (potential_origins.len() == 0)
-		{
+		if (potential_origins.len() == 0) {
 			return;
 		}
 
@@ -27,143 +23,88 @@
 		local spawnpoints = [];
 		spawnpoints.push(myTile);
 
-		foreach( a in origin.getAttachedLocations() )
-		{
-			if (a.isActive() && a.isMilitary())
-			{
+		foreach (a in origin.getAttachedLocations()) {
+			if (a.isActive() && a.isMilitary()) {
 				spawnpoints.push(a.getTile());
 			}
 		}
 
-		local activeContract = this.World.Contracts.getActiveContract();
-		local settlements = this.World.EntityManager.getSettlements();
-		local lowest_distance = 99999;
-		local best_settlement;
+		local sites = [
+			"location.holy_site.oracle",
+			"location.holy_site.meteorite",
+			"location.holy_site.vulcano"
+		];
+		local locations = ::World.EntityManager.getLocations();
+		local activeContract = ::World.Contracts.getActiveContract();
+		local target;
+		local closestDist = 9000;
 
-		foreach( s in settlements )
-		{
-			if (this.World.FactionManager.isAllied(_faction.getID(), s.getFaction()))
-			{
-				continue;
-			}
+		foreach (v in locations) {
+			foreach (s in sites) {
+				if (v.getTypeID() == s && (v.getFaction() == 0 || !::World.FactionManager.isAllied(_faction.getID(), v.getFaction())) && (activeContract == null || !activeContract.isTileUsed(v.getTile()))) {
+					local d = myTile.getDistanceTo(v.getTile());
 
-			if (activeContract != null && (activeContract.getHome().getID() == s.getID() || activeContract.getOrigin().getID() == s.getID()))
-			{
-				continue;
-			}
-
-			if (s.getActiveAttachedLocations() == 0)
-			{
-				continue;
-			}
-
-			local d = myTile.getDistanceTo(s.getTile());
-
-			if (d <= lowest_distance && !s.isIsolatedFromLocation(origin))
-			{
-				local skip = true;
-
-				foreach( l in s.getAttachedLocations() )
-				{
-					if (l.isActive() && l.isUsable())
-					{
-						skip = false;
-						break;
+					if (d < closestDist) {
+						target = v;
+						closestDist = d;
 					}
 				}
-
-				if (skip)
-				{
-					continue;
-				}
-
-				lowest_distance = d;
-				best_settlement = s;
 			}
 		}
 
-		if (best_settlement == null)
-		{
+		if (target == null) {
 			return;
 		}
 
-		local locations = best_settlement.getAttachedLocations();
-		local targets = [];
+		local num = target.getFaction() == 0 ? 1 : spawnpoints.len();
 
-		foreach( l in locations )
-		{
-			if (l.isActive() && l.isUsable())
-			{
-				targets.push(l);
-			}
-		}
-		local dc = this.World.getTime().Days;
-		dc = this.Math.min(dc, 300);		
+		local days = ::Math.min(::World.getTime().Days, 300);
 
-		for( local i = 0; i != this.Math.min(2, spawnpoints.len()); i = i )
-		{
-			local party;
-			if (dc < 150)
-			{
-				party = _faction.spawnEntity(spawnpoints[i], "Regiment of " + _faction.getNameOnly(), true, this.Const.World.Spawn.Southern, this.Math.rand(80, 120) * this.getScaledDifficultyMult());
-			}
-			else if (dc >= 150)
-			{
-				party = _faction.spawnEntity(spawnpoints[i], "Regiment of " + _faction.getNameOnly(), true, this.Const.World.Spawn.SsuSouthernenhanced, this.Math.rand(80 + 0.1 * dc, 135) * this.getScaledDifficultyMult());
-			}			
+		for (local i = 0; i < num; i = ++i) {
+			local party = _faction.spawnEntity(spawnpoints[i], "Regiment of " + _faction.getNameOnly(), true, days >= 150 ? ::Const.World.Spawn.SsuSouthernenhanced : ::Const.World.Spawn.Southern, (days >= 150 ? ::Math.rand(80 + 0.1 * days, 135) : ::Math.rand(90, 120)) * this.getScaledDifficultyMult());
 			party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + _faction.getBannerString());
 			party.setDescription(::Mod_Sellswords.Strings.send_citystate_army_action.Description);
-			party.setFootprintType(this.Const.World.FootprintsType.CityState);
+			party.setFootprintType(::Const.World.FootprintsType.CityState);
 			party.getFlags().set("IsRandomlySpawned", true);
-			party.getLoot().Money = this.Math.rand(100, 300);
-			party.getLoot().ArmorParts = this.Math.rand(10, 35);
-			party.getLoot().Medicine = this.Math.rand(5, 15);
-			party.getLoot().Ammo = this.Math.rand(10, 40);
-			local r = this.Math.rand(1, 4);
+			party.getLoot().Money = ::Math.rand(50, 200);
+			party.getLoot().ArmorParts = ::Math.rand(0, 25);
+			party.getLoot().Medicine = ::Math.rand(0, 3);
+			party.getLoot().Ammo = ::Math.rand(0, 30);
+			local r = ::Math.rand(1, 4);
 
-			if (r <= 2)
-			{
+			if (r <= 2) {
 				party.addToInventory("supplies/rice_item");
-			}
-			else if (r == 3)
-			{
+			} else if (r == 3) {
 				party.addToInventory("supplies/dates_item");
-			}
-			else if (r == 4)
-			{
+			} else if (r == 4) {
 				party.addToInventory("supplies/dried_lamb_item");
 			}
 
-			local arr = [
-				"trade/silk_item",
-				"trade/silk_item",
-				"trade/incense_item",
-				"trade/spices_item"
-			];
-
-			for( local i = 0; i < this.Math.round(r / 2); i++ )
-			{
-				party.addToInventory(arr[r - 1]);
-			}
+			this.onPartySpawned(party);
 
 			local c = party.getController();
-			local target = targets[this.Math.rand(0, targets.len() - 1)];
 			local move = this.new("scripts/ai/world/orders/move_order");
 			move.setDestination(target.getTile());
+			move.setRoadsOnly(false);
+			move.setAvoidSettlements(true);
 			c.addOrder(move);
-			local raid = this.new("scripts/ai/world/orders/raid_order");
-			raid.setTime(40.0);
-			raid.setTargetTile(target.getTile());
-			c.addOrder(raid);
-			local back = this.new("scripts/ai/world/orders/move_order");
-			back.setDestination(spawnpoints[i]);
-			c.addOrder(back);
-			local despawn = this.new("scripts/ai/world/orders/despawn_order");
-			c.addOrder(despawn);
-			i = ++i;
+			local attack = this.new("scripts/ai/world/orders/attack_zone_order");
+			attack.setTargetTile(target.getTile());
+			c.addOrder(attack);
+			local occupy = this.new("scripts/ai/world/orders/occupy_order");
+			occupy.setTarget(target);
+			occupy.setTime(10.0);
+			c.addOrder(occupy);
+
+			if (i == 0) {
+				local guard = this.new("scripts/ai/world/orders/guard_order");
+				guard.setTarget(target.getTile());
+				guard.setTime(240.0);
+				c.addOrder(guard);
+			}
 		}
 
 		origin.setLastSpawnTimeToNow();
 		return true;
-	};
+	}
 });

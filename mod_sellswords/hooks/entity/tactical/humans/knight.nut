@@ -277,49 +277,99 @@
 			]));
 		}			
 	}
-	q.makeMiniboss = @( __original ) function()
+	// the Legends champion with the SSU named armor and helmet added
+	q.makeMiniboss = @() function()
 	{
-		if (!this.actor.makeMiniboss())
+		if (!this.actor.makeMiniboss()) {
 			return false;
+		}
+
+		local banner = 9;
+
+		if (("State" in ::Tactical) && ::Tactical.State != null && !::Tactical.State.isScenarioMode()) {
+			banner = ::World.FactionManager.getFaction(this.getFaction()).getBanner();
+		} else {
+			banner = this.getFaction();
+		}
+
+		if (::Tactical.State.isScenarioMode()) {
+			banner = 9;
+		}
 
 		this.getSprite("miniboss").setBrush("bust_miniboss");
 		local weapons = [
 			"weapons/named/named_axe",
-			"weapons/named/named_greatsword",
+			"weapons/named/legend_named_zweihander",
+			"weapons/named/legend_named_flamberge",
 			"weapons/named/named_mace",
 			"weapons/named/named_sword",
-			"weapons/named/legend_named_longsword"
+			"weapons/named/legend_named_longsword",
+			"weapons/named/named_poleaxe"
 		];
-		local shields = clone this.Const.Items.NamedShields;
-		local r = this.Math.rand(1, 4);
+		local shields = clone ::Const.Items.NamedShields;
+		local armor = [
+			"armor/named/brown_coat_of_plates_armor",
+			"armor/named/golden_scale_armor",
+			"armor/named/green_coat_of_plates_armor",
+			"armor/named/heraldic_mail_armor"
+		];
 
-		if (r == 1)
-		{
-			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
+		local r = ::Math.rand(1, 3);
+
+		if (r == 1) {
+			this.m.Items.equip(this.new("scripts/items/" + weapons[::Math.rand(0, weapons.len() - 1)]));
+		} else if (r == 2) {
+			this.m.Items.equip(this.new("scripts/items/" + shields[::Math.rand(0, shields.len() - 1)]));
+		} else {
+			local armors = ::Legends.Items.convNameToList(armor);
+			armors.extend([
+				[1, "ssu_named_full_armor_cloth"],
+				[1, "ssu_named_full_armor_chain"],
+				[1, "ssu_named_full_armor_plate"]
+			]);
+			local h = ::Legends.Items.pickArmor(armors);
+
+			if (::Math.rand(1, 100) <= 75 && ::Const.DLC.Unhold) {
+				local upgrades = [
+					"armor_upgrades/legend_armor_pauldrons_shoulderplates_heraldic",
+					"armor_upgrades/legend_joint_cover_upgrade",
+					"armor_upgrades/legend_mail_patch_upgrade"
+				];
+				local r = ::Math.rand(0, upgrades.len() - 1);
+				local pauldrons = ::new("scripts/items/legend_armor/" + upgrades[r]);
+
+				if (r == 0) {
+					local bannerVariants = {
+						[3] = 4,
+						[4] = 3,
+						[6] = 1,
+						[7] = 5,
+						[9] = 3,
+						[10] = 5
+					};
+					if (banner in bannerVariants) {
+						pauldrons.setVariant(bannerVariants[banner]);
+						pauldrons.updateVariant();
+					}
+					h.setUpgrade(pauldrons);
+				}
+			}
+
+			this.m.Items.equip(h);
 		}
-		else if (r == 2)
-		{
-			this.m.Items.equip(this.new("scripts/items/" + shields[this.Math.rand(0, shields.len() - 1)]));
-		}
-		else if (r == 3)	
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "ssu_named_full_armor_cloth"],	
-				[1, "ssu_named_full_armor_chain"],		
-				[1, "ssu_named_full_armor_plate"],					
-			]));
-		}
-		else
-		{
-			this.m.Items.equip(::Legends.Items.pickHelmet([
-				[
-					1,
-					"ssu_named_full_helmet"
-				]
-			]));
-		}
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_killing_frenzy"));
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
+		this.m.Items.equip(::Legends.Items.pickHelmet([
+			[3, ::Legends.Helmet.Named.legend_frogmouth_helm_crested_painted],
+			[3, ::Legends.Helmet.Named.bascinet_named],
+			[3, ::Legends.Helmet.Named.kettle_helm_named],
+			[3, ::Legends.Helmet.Named.deep_cervelliere_named],
+			[3, ::Legends.Helmet.Named.barbute_named],
+			[3, ::Legends.Helmet.Named.italo_norman_helm_named],
+			[1, ::Legends.Helmet.Named.legend_helm_full_named],
+			[3, "ssu_named_full_helmet"]
+		]));
+
+		::Legends.Perks.grant(this, ::Legends.Perk.KillingFrenzy);
+		::Legends.Perks.grant(this, ::Legends.Perk.HoldOut);
 		return true;
 	}
 

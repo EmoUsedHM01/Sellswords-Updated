@@ -17,46 +17,22 @@
 	}
 
 	q.onTargetHit = @(__original) function( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
-	{	
-		if (this.Time.getFrame() != this.m.Frame)
-		{
-			this.m.Frame = this.Time.getFrame();
-			if (this.m.SpecialAttacksLeft <= 0)
-				this.removeSelf();
-			this.m.SpecialAttacksLeft -= 1;
-		}
-			
-		if (!this.isGarbage() && _skill.isAttack() && _targetEntity.isAlive() && !_targetEntity.isDying())
-		{
-			if (this.m.SoundOnHit.len() > 0)
-				this.Sound.play(this.m.SoundOnHit[this.Math.rand(0, this.m.SoundOnHit.len() - 1)], this.Const.Sound.Volume.Skill, _targetEntity.getPos());
+	{
+		__original(_skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor);
 
-			local effect = this.new("scripts/skills/effects/debilitated_effect");
-			_targetEntity.getSkills().add(effect);
-
-			if (this.m.AttacksLeft == 1)
-				--this.m.AttacksLeft;
-		}
+		if (this.m.AttacksLeft == 1)
+			--this.m.AttacksLeft;
 	}
 
-	q.onTargetMissed = @() function(  _skill, _targetEntity )
+	q.removeEffectAfterAllTargetsHit = @(__original) function( _skill )
 	{
-		if (_targetEntity == null)
+		if (this.Time.getFrame() == this.m.Frame)
 			return;
 
-		if (!_targetEntity.isAttackable())
-			return;
-			
-		if (!this.isGarbage() && _skill.isAttack())
-		{
-			if (this.Time.getFrame() != this.m.Frame)
-			{
-				this.m.Frame = this.Time.getFrame();
-				if (this.m.SpecialAttacksLeft <= 0)
-					this.removeSelf();
-				this.m.SpecialAttacksLeft -= 1;
-			}
-		}
+		this.m.Frame = this.Time.getFrame();
+
+		if (--this.m.SpecialAttacksLeft <= 0)
+			__original(_skill);
 	}
 
 	q.onTurnEnd <- function()
