@@ -54,7 +54,6 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 
 ::Legends.BackgroundPerkTrees.LegendPreserver <- {
 	Weapon = [
-		::Const.Perks.SwordTree,
 		::Const.Perks.CleaverTree,
 		::Const.Perks.PolearmTree,
 		::Const.Perks.SlingTree,
@@ -118,7 +117,8 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 	Traits = [
 		::Const.Perks.IntelligentTree,
 		::Const.Perks.CalmTree,
-		::Const.Perks.ViciousTree
+		::Const.Perks.ViciousTree,
+		::Const.Perks.IndestructibleTree
 	],
 	Class = [],
 	Magic = [
