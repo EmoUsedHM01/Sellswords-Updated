@@ -3704,7 +3704,6 @@ These effects run the Legends version with the SSU changes on top
 ...\mod_sellswords\hooks\skills\actives\hook.nut
 ...\mod_sellswords\hooks\skills\actives\rotation.nut
 ...\mod_sellswords\hooks\skills\actives\split_man.nut
-...\mod_sellswords\hooks\skills\actives\bandage_ally_skill.nut
 ...\mod_sellswords\hooks\skills\actives\puncture.nut
 ...\mod_sellswords\hooks\skills\actives\aimed_shot.nut
 ...\mod_sellswords\hooks\skills\actives\knock_over_skill.nut
@@ -3752,6 +3751,9 @@ Hostile humans with the Direwolf Sequence get only the Direwolf Sequence, no lon
 
 ...\mod_sellswords\hooks\entity\tactical\player.nut
 Removed the morale check hook, Legends handles it now
+
+...\mod_sellswords\hooks\skills\actives\bandage_ally_skill.nut
+Removed bandage hook cause there are no perks for it anymore
 
 
 ----------------------------------------------------------------------------------------------------------------------------
