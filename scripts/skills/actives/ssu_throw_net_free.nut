@@ -11,7 +11,7 @@ this.ssu_throw_net_free <- this.inherit("scripts/skills/skill", {
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_throw_net_free.Description;
 		this.m.Icon = "skills/ssu_active_073.png";
 		this.m.IconDisabled = "skills/ssu_active_073_sw.png";
-		this.m.Overlay = "active_73";
+		this.m.Overlay = "ssu_throw_net_free";
 		this.m.SoundOnUse = [
 			"sounds/combat/throw_net_01.wav",
 			"sounds/combat/throw_net_02.wav"

@@ -7,8 +7,8 @@ this.ssu_swordlance <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_swordlance.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_swordlance.Description;
 		this.m.Categories = ::Mod_Sellswords.Strings.ssu_swordlance.Categories;
-		this.m.IconLarge = "weapons/melee/ssu_swordlance_03.png";
-		this.m.Icon = "weapons/melee/ssu_swordlance_03_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_refined_swordlance_01.png";
+		this.m.Icon = "weapons/melee/ssu_refined_swordlance_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.ItemType = this.Const.Items.ItemType.Weapon | this.Const.Items.ItemType.MeleeWeapon | this.Const.Items.ItemType.TwoHanded;
@@ -16,7 +16,7 @@ this.ssu_swordlance <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.AddGenericSkill = true;
 		this.m.ShowQuiver = false;
 		this.m.ShowArmamentIcon = true;
-		this.m.ArmamentIcon = "ssu_swordlance";
+		this.m.ArmamentIcon = "ssu_icon_refined_swordlance_01";
 		this.m.Value = 3000;
 		this.m.ShieldDamage = 0;
 		this.m.Condition = 96.0;

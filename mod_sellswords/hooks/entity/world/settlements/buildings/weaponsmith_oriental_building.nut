@@ -4,26 +4,6 @@
 	{
 		_list.extend([
 			{
-				R = 80,
-				P = 1.0,
-				S = "weapons/ssu_spontoon01"
-			},
-			{
-				R = 85,
-				P = 1.0,
-				S = "weapons/ssu_spontoon02"
-			},
-			{
-				R = 90,
-				P = 1.0,
-				S = "weapons/ssu_spontoon03"
-			},
-			{
-				R = 99,
-				P = 2.0,
-				S = "weapons/named/ssu_named_spontoon"
-			},
-			{
 				R = 90,
 				P = 1.0,
 				S = "weapons/ssu_polemace"

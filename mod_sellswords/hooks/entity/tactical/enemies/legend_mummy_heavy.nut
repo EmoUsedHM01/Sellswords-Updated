@@ -40,10 +40,6 @@
 			[
 				1,
 				"legend_named_great_khopesh"
-			],
-			[
-				1,
-				"named_fan_axe"
 			]				
 		];
 		local weaponAdd = ::Legends.Items.pickItem(weapons, "scripts/items/weapons/named/");

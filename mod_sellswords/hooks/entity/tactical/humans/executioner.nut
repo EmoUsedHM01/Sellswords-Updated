@@ -49,7 +49,7 @@
 				"weapons/oriental/two_handed_scimitar",
 				"weapons/oriental/two_handed_scimitar",
 				"weapons/two_handed_hammer",
-				"weapons/ssu_spontoon03",					
+				"weapons/legend_halberd",					
 			];
 
 			if (this.Const.DLC.Unhold)

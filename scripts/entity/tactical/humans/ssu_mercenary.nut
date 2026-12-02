@@ -171,7 +171,7 @@ this.ssu_mercenary <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/military_pick",
 					"weapons/legend_ranged_flail",
 					"weapons/polehammer",
-					"weapons/ssu_spontoon01",					
+					"weapons/legend_halberd",					
 				];
 			}
 			else if (dc <= 100)
@@ -210,7 +210,7 @@ this.ssu_mercenary <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/winged_mace",	
 					"weapons/longaxe",
 					"weapons/polehammer",
-					"weapons/ssu_spontoon02",					
+					"weapons/legend_halberd",					
 				];
 			}
 			else if(dc <= 150)
@@ -236,7 +236,7 @@ this.ssu_mercenary <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/winged_mace",	
 					"weapons/longaxe",
 					"weapons/polehammer",
-					"weapons/ssu_spontoon03",					
+					"weapons/legend_halberd",					
 				];					
 			}
 			else if(dc > 150)
@@ -262,7 +262,7 @@ this.ssu_mercenary <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/winged_mace",	
 					"weapons/ssu_longaxe",
 					"weapons/ssu_polehammer",
-					"weapons/ssu_spontoon03",					
+					"weapons/legend_halberd",					
 				];					
 			}			
 			

@@ -95,7 +95,7 @@ this.ssu_nomad_scavenger <- this.inherit("scripts/entity/tactical/human", {
 			"weapons/oriental/polemace",
 			"weapons/oriental/polemace",			
 			"weapons/oriental/two_handed_saif",
-			"weapons/ssu_spontoon02",				
+			"weapons/legend_halberd",				
 			"weapons/battle_whip",
 		];
 

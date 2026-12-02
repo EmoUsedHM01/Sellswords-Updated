@@ -1,0 +1,73 @@
+<brush name="gfx/ssu_equipment.png" version="17">
+
+	<sprite id="ssu_bust_hyena_helm_01" offsetY="35" ic="FF3B4B5C" width="140" height="248" img="entity\helmets\bust_hyena_helm_01.png" left="-31" right="47" top="-29" bottom="61" />
+	<sprite id="ssu_bust_hyena_helm_01_damaged" offsetY="35" ic="FF394758" width="140" height="248" img="entity\helmets\bust_hyena_helm_01_damaged.png" left="-31" right="47" top="-29" bottom="61" />
+	<sprite id="ssu_bust_hyena_helm_01_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF3A4959" width="191" height="185" img="entity\helmets\bust_hyena_helm_01_dead.png" left="-72" right="20" top="-70" bottom="8" />
+	<sprite id="ssu_bust_death_knight_great_helm" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm.png" left="-28" right="46" top="-25" bottom="82" />
+	<sprite id="ssu_bust_death_knight_great_helm_damaged" offsetY="35" ic="FF34415B" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm_damaged.png" left="-28" right="46" top="-25" bottom="82" />
+	<sprite id="ssu_bust_death_knight_great_helm_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF35425C" width="191" height="185" img="entity\helmets\bust_death_knight_great_helm_dead.png" left="-79" right="25" top="-69" bottom="7" />
+	<sprite id="ssu_bust_death_knight_vanity" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_death_knight_vanity.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_death_knight_vanity_damaged" offsetY="35" ic="FF34415B" width="140" height="248" img="entity\helmets\bust_death_knight_vanity_damaged.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_death_knight_vanity_dead" offsetX="6" offsetY="10" f="64F0" f1="-20" f2="-35" ic="FF23272B" width="191" height="185" img="entity\helmets\bust_death_knight_vanity_dead.png" left="-85" right="21" top="-90" bottom="8" />
+	<sprite id="ssu_bust_death_knight_great_helm_02" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm_02.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_death_knight_great_helm_02_damaged" offsetY="35" ic="FF34415B" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm_02_damaged.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_death_knight_great_helm_02_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF35425C" width="191" height="185" img="entity\helmets\bust_death_knight_great_helm_02_dead.png" left="-79" right="25" top="-69" bottom="7" />
+	<sprite id="ssu_bust_named_red_and_gold_band_helmet" offsetY="35" ic="FF1D2B47" width="140" height="248" img="entity\helmets\bust_named_red_and_gold_band_helmet.png" left="-38" right="40" top="-48" bottom="86" />
+	<sprite id="ssu_bust_named_red_and_gold_band_helmet_damaged" offsetY="35" ic="FF1C2944" width="140" height="248" img="entity\helmets\bust_named_red_and_gold_band_helmet_damaged.png" left="-38" right="40" top="-48" bottom="86" />
+	<sprite id="ssu_bust_named_red_and_gold_band_helmet_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF1D2B45" width="191" height="185" img="entity\helmets\bust_named_red_and_gold_band_helmet_dead.png" left="-65" right="51" top="-85" bottom="23" />
+	<sprite id="ssu_bust_southern_wrap_vanity" offsetY="35" ic="FF1D2B47" width="140" height="248" img="entity\helmets\bust_southern_wrap_vanity.png" left="-38" right="40" top="-48" bottom="86" />
+	<sprite id="ssu_bust_southern_wrap_vanity_damaged" offsetY="35" ic="FF1C2944" width="140" height="248" img="entity\helmets\bust_southern_wrap_vanity_damaged.png" left="-38" right="40" top="-48" bottom="86" />
+	<sprite id="ssu_bust_southern_wrap_vanity_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF1D2B45" width="191" height="185" img="entity\helmets\bust_southern_wrap_vanity_dead.png" left="-65" right="51" top="-85" bottom="23" />
+	<sprite id="ssu_bust_named_conic_helmet" offsetY="35" ic="FF374052" width="140" height="248" img="entity\helmets\bust_named_conic_helmet.png" left="-47" right="51" top="-27" bottom="103" />
+	<sprite id="ssu_bust_named_conic_helmet_damaged" offsetY="35" ic="FF353D4F" width="140" height="248" img="entity\helmets\bust_named_conic_helmet_damaged.png" left="-47" right="51" top="-27" bottom="103" />
+	<sprite id="ssu_bust_named_conic_helmet_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF363F51" width="191" height="185" img="entity\helmets\bust_named_conic_helmet_dead.png" left="-84" right="28" top="-80" bottom="26" />
+	<sprite id="ssu_bust_named_nordic_helmet" offsetY="35" ic="FF3B4B5C" width="140" height="248" img="entity\helmets\bust_named_nordic_helmet.png" left="-31" right="47" top="-29" bottom="61" />
+	<sprite id="ssu_bust_named_nordic_helmet_damaged" offsetY="35" ic="FF394758" width="140" height="248" img="entity\helmets\bust_named_nordic_helmet_damaged.png" left="-31" right="47" top="-29" bottom="61" />
+	<sprite id="ssu_bust_named_nordic_helmet_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF3A4959" width="191" height="185" img="entity\helmets\bust_named_nordic_helmet_dead.png" left="-72" right="20" top="-70" bottom="8" />
+	<sprite id="ssu_bust_named_steppe_helmet_with_mail" offsetY="35" ic="FF383D5F" width="104" height="142" img="entity\helmets\bust_named_steppe_helmet_with_mail.png" left="-34" right="36" top="-32" bottom="61" />
+	<sprite id="ssu_bust_named_steppe_helmet_with_mail_damaged" offsetY="35" ic="FF353857" width="104" height="142" img="entity\helmets\bust_named_steppe_helmet_with_mail_damaged.png" left="-34" right="36" top="-32" bottom="61" />
+	<sprite id="ssu_bust_named_steppe_helmet_with_mail_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF353957" width="131" height="125" img="entity\helmets\bust_named_steppe_helmet_with_mail_dead.png" left="-54" right="28" top="-64" bottom="13" />
+	<sprite id="ssu_bust_adorned_full_helm" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_adorned_full_helm.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_adorned_full_helm_damaged" offsetY="35" ic="FF34415B" width="140" height="248" img="entity\helmets\bust_adorned_full_helm_damaged.png" left="-28" right="46" top="-20" bottom="88" />
+	<sprite id="ssu_bust_adorned_full_helm_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF35425C" width="191" height="185" img="entity\helmets\bust_adorned_full_helm_dead.png" left="-79" right="25" top="-69" bottom="7" />
+	
+	<sprite id="ssu_bust_knightly_fullhelm_00" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_knightly_fullhelm_00.png" left="-28" right="46" top="-25" bottom="83" />
+	<sprite id="ssu_bust_knightly_fullhelm_00_damaged" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_knightly_fullhelm_00_damaged.png" left="-28" right="46" top="-25" bottom="83" />
+	<sprite id="ssu_bust_knightly_fullhelm_00_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF203336" width="131" height="125" img="entity\helmets\bust_knightly_fullhelm_00_dead.png" left="-79" right="25" top="-69" bottom="7" />
+	
+	<sprite id="ssu_bust_armor_hauberk_sleevless_named_00" offsetY="35" ic="FF2A3545" width="104" height="142" img="entity\bodies\bust_armor_hauberk_sleevless_named_00.png" left="-48" right="46" top="-54" bottom="10" />
+	<sprite id="ssu_bust_armor_hauberk_sleevless_named_00_damaged" offsetY="35" ic="FF293342" width="104" height="142" img="entity\bodies\bust_armor_hauberk_sleevless_named_00_damaged.png" left="-49" right="45" top="-53" bottom="11" />
+	<sprite id="ssu_bust_armor_hauberk_sleevless_named_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF222A36" width="131" height="125" img="entity\bodies\bust_armor_hauberk_sleevless_named_00_dead.png" left="-59" right="57" top="-54" bottom="58" />
+	<sprite id="ssu_bust_named_heraldic_mail" offsetY="35" ic="FF364049" width="140" height="248" img="entity\bodies\bust_named_heraldic_mail.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_named_heraldic_mail_damaged" offsetY="35" ic="FF333941" width="140" height="248" img="entity\bodies\bust_named_heraldic_mail_damaged.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_named_heraldic_mail_dead" offsetX="6" offsetY="10" f="64FE" ic="FF303841" width="191" height="185" img="entity\bodies\bust_named_heraldic_mail_dead.png" left="-61" right="63" top="-59" bottom="57" />
+	<sprite id="ssu_bust_named_plated_mail_hauberk" offsetY="35" ic="FF364049" width="140" height="248" img="entity\bodies\bust_named_plated_mail_hauberk.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_named_plated_mail_hauberk_damaged" offsetY="35" ic="FF333941" width="140" height="248" img="entity\bodies\bust_named_plated_mail_hauberk_damaged.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_named_plated_mail_hauberk_dead" offsetX="6" offsetY="10" f="64FE" ic="FF303841" width="191" height="185" img="entity\bodies\bust_named_plated_mail_hauberk_dead.png" left="-61" right="63" top="-59" bottom="57" />
+	<sprite id="ssu_bust_adorned_mail_shirt_00" offsetY="35" ic="FF364049" width="140" height="248" img="entity\bodies\bust_adorned_mail_shirt_00.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_adorned_mail_shirt_00_damaged" offsetY="35" ic="FF333941" width="140" height="248" img="entity\bodies\bust_adorned_mail_shirt_00_damaged.png" left="-48" right="46" top="-54" bottom="18" />
+	<sprite id="ssu_bust_adorned_mail_shirt_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF303841" width="191" height="185" img="entity\bodies\bust_adorned_mail_shirt_00_dead.png" left="-61" right="63" top="-59" bottom="57" />
+	<sprite id="ssu_bust_adorned_warriors_plate_00" offsetY="35" ic="FF2A3337" width="140" height="248" img="entity\bodies\bust_adorned_warriors_plate_00.png" left="-57" right="45" top="-74" bottom="16" />
+	<sprite id="ssu_bust_adorned_warriors_plate_00_damaged" offsetY="35" ic="FF283033" width="140" height="248" img="entity\bodies\bust_adorned_warriors_plate_00_damaged.png" left="-57" right="45" top="-74" bottom="16" />
+	<sprite id="ssu_bust_adorned_warriors_plate_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF273137" width="191" height="185" img="entity\bodies\bust_adorned_warriors_plate_00_dead.png" left="-61" right="71" top="-71" bottom="57" />
+	<sprite id="ssu_bust_adorned_heavy_plate_00" offsetY="35" ic="FF2A3545" width="104" height="142" img="entity\bodies\bust_adorned_heavy_plate_00.png" left="-48" right="46" top="-54" bottom="10" />
+	<sprite id="ssu_bust_adorned_heavy_plate_00_damaged" offsetY="35" ic="FF293342" width="104" height="142" img="entity\bodies\bust_adorned_heavy_plate_00_damaged.png" left="-49" right="45" top="-53" bottom="11" />
+	<sprite id="ssu_bust_adorned_heavy_plate_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF222A36" width="131" height="125" img="entity\bodies\bust_adorned_heavy_plate_00_dead.png" left="-59" right="57" top="-54" bottom="58" />
+	<sprite id="ssu_bust_leather_lamellar_heavy_rotten_00" offsetY="35" ic="FF2A3545" width="104" height="142" img="entity\bodies\bust_leather_lamellar_heavy_rotten_00.png" left="-48" right="46" top="-54" bottom="10" />
+	<sprite id="ssu_bust_leather_lamellar_heavy_rotten_00_damaged" offsetY="35" ic="FF293342" width="104" height="142" img="entity\bodies\bust_leather_lamellar_heavy_rotten_00_damaged.png" left="-49" right="45" top="-53" bottom="11" />
+	<sprite id="ssu_bust_leather_lamellar_heavy_rotten_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF222A36" width="131" height="125" img="entity\bodies\bust_leather_lamellar_heavy_rotten_00_dead.png" left="-59" right="57" top="-54" bottom="58" />
+	<sprite id="ssu_bust_leather_lamellar_harness_heavy_rotten_00" offsetY="35" ic="FF2A3545" width="104" height="142" img="entity\bodies\bust_leather_lamellar_harness_heavy_rotten_00.png" left="-48" right="46" top="-54" bottom="10" />
+	<sprite id="ssu_bust_leather_lamellar_harness_heavy_rotten_00_damaged" offsetY="35" ic="FF293342" width="104" height="142" img="entity\bodies\bust_leather_lamellar_harness_heavy_rotten_00_damaged.png" left="-49" right="45" top="-53" bottom="11" />
+	<sprite id="ssu_bust_leather_lamellar_harness_heavy_rotten_00_dead" offsetX="6" offsetY="10" f="64FE" ic="FF222A36" width="131" height="125" img="entity\bodies\bust_leather_lamellar_harness_heavy_rotten_00_dead.png" left="-59" right="57" top="-54" bottom="58" />
+	<sprite id="ssu_bust_named_noble_mail_armor" offsetY="35" ic="FF1F202B" width="140" height="248" img="entity\bodies\bust_named_noble_mail_armor.png" left="-47" right="45" top="-52" bottom="18" />
+	<sprite id="ssu_bust_named_noble_mail_armor_damaged" offsetY="35" ic="FF1F1F2A" width="140" height="248" img="entity\bodies\bust_named_noble_mail_armor_damaged.png" left="-47" right="45" top="-52" bottom="18" />
+	<sprite id="ssu_bust_named_noble_mail_armor_dead" offsetX="6" offsetY="10" f="64FE" ic="FF21242B" width="191" height="185" img="entity\bodies\bust_named_noble_mail_armor_dead.png" left="-59" right="57" top="-53" bottom="49" />
+	<sprite id="ssu_bust_named_sellswords_armor" offsetY="35" ic="FF2A3545" width="104" height="142" img="entity\bodies\bust_named_sellswords_armor.png" left="-48" right="46" top="-54" bottom="10" />
+	<sprite id="ssu_bust_named_sellswords_armor_damaged" offsetY="35" ic="FF293342" width="104" height="142" img="entity\bodies\bust_named_sellswords_armor_damaged.png" left="-49" right="45" top="-53" bottom="11" />
+	<sprite id="ssu_bust_named_sellswords_armor_dead" offsetX="6" offsetY="10" f="64FE" ic="FF222A36" width="131" height="125" img="entity\bodies\bust_named_sellswords_armor_dead.png" left="-59" right="57" top="-54" bottom="58" />
+	<sprite id="ssu_bust_barbarian_helmet_01" offsetY="35" ic="FF373D47" width="104" height="142" img="entity\helmets\bust_barbarian_helmet_01.png" left="-29" right="31" top="-29" bottom="53" />
+	<sprite id="ssu_bust_barbarian_helmet_01_damaged" offsetY="35" ic="FF363C46" width="104" height="142" img="entity\helmets\bust_barbarian_helmet_01_damaged.png" left="-29" right="31" top="-29" bottom="53" />
+	<sprite id="ssu_bust_barbarian_helmet_01_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF373E47" width="131" height="125" img="entity\helmets\bust_barbarian_helmet_01_dead.png" left="-48" right="22" top="-63" bottom="5" />
+	
+	
+</brush>

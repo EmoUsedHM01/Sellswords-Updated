@@ -19,9 +19,9 @@ this.ssu_orc_packleader_medium_armor <- this.inherit("scripts/items/armor/armor"
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_03_armor_03";
-		this.m.SpriteDamaged = "ssu_bust_orc_03_armor_03_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_03_armor_03_dead";
+		this.m.Sprite = "ssu_bust_orc_packleader_armor_03";
+		this.m.SpriteDamaged = "ssu_bust_orc_packleader_armor_03_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_packleader_armor_03_dead";
 	}
 
 });

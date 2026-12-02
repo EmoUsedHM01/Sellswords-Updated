@@ -27,10 +27,10 @@ this.ssu_death_knight_vanity <- this.inherit("scripts/items/legend_helmets/legen
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_helmet_62";
-		this.m.SpriteDamaged = "ssu_bust_helmet_62_damaged";
-		this.m.SpriteCorpse = "ssu_bust_helmet_62_dead";
-		this.m.Icon = "helmets/ssu_inventory_helmet_62.png";
+		this.m.Sprite = "ssu_bust_death_knight_vanity";
+		this.m.SpriteDamaged = "ssu_bust_death_knight_vanity_damaged";
+		this.m.SpriteCorpse = "ssu_bust_death_knight_vanity_dead";
+		this.m.Icon = "helmets/ssu_inventory_death_knight_vanity.png";
 		this.m.IconLarge = this.m.Icon;
 		this.m.OverlayIcon = this.m.Icon;
 		this.m.OverlayIconLarge = this.m.OverlayIcon;

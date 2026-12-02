@@ -15,7 +15,7 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Description;
 		this.m.Icon = "skills/ssu_active_03.png";
 		this.m.IconDisabled = "skills/active_106_sw.png";
-		this.m.Overlay = "active_106";
+		this.m.Overlay = "ssu_throw_acid_flask_02";
 		this.m.SoundOnUse = [
 			"sounds/combat/throw_ball_01.wav",
 			"sounds/combat/throw_ball_02.wav",

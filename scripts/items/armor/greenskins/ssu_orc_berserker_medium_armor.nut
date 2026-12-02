@@ -21,9 +21,9 @@ this.ssu_orc_berserker_medium_armor <- this.inherit("scripts/items/armor/armor",
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_02_armor_02";
-		this.m.SpriteDamaged = "ssu_bust_orc_02_armor_02_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_02_armor_02_dead";
+		this.m.Sprite = "ssu_bust_orc_vanguard_armor_02";
+		this.m.SpriteDamaged = "ssu_bust_orc_vanguard_armor_02_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_vanguard_armor_02_dead";
 	}
 
 });

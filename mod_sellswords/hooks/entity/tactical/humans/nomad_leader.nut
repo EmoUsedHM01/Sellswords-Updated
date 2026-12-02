@@ -79,7 +79,7 @@
 				weapons.extend([
 					"weapons/oriental/two_handed_scimitar",
 					"weapons/oriental/two_handed_scimitar",
-					"weapons/ssu_spontoon03"						
+					"weapons/legend_halberd"						
 				]);
 			}
 
@@ -193,7 +193,7 @@
 		}
 	}
 
-	// the Legends champion with the SSU named spontoon added
+	// the Legends champion with the named halberd added
 	q.makeMiniboss = @() function()
 	{
 		if (!this.actor.makeMiniboss())
@@ -210,7 +210,7 @@
 		if (r == 1)
 		{
 			if (::Math.rand(1, 100) <= 10)
-				this.m.Items.equip(::new("scripts/items/weapons/named/ssu_named_spontoon"));
+				this.m.Items.equip(::new("scripts/items/weapons/named/legend_named_halberd"));
 			else
 				this.m.Items.equip(this.new("scripts/items/" + ::Const.Items.NamedSouthernMeleeWeapons[::Math.rand(0, ::Const.Items.NamedSouthernMeleeWeapons.len() - 1)]));
 		}

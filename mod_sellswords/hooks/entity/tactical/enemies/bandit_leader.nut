@@ -93,7 +93,7 @@
 					"weapons/greataxe",
 					"weapons/legend_swordstaff",
 					"weapons/warbrand",
-					"weapons/ssu_spontoon03",
+					"weapons/legend_halberd",
 				]);
 			}
 
@@ -200,7 +200,7 @@
 		}			
 	}
 
-	// the Legends champion with the SSU named spontoon added
+	// the Legends champion with the named halberd added
 	q.makeMiniboss = @() function()
 	{
 		if (!this.actor.makeMiniboss()) {
@@ -219,7 +219,7 @@
 			local incompatibleWeapons = ["weapons/named/named_battle_whip", "weapons/named/named_dagger", "weapons/named/named_estoc"];
 			local namedWeaponArray = clone ::Const.Items.NamedMeleeWeapons.filter(@(_, _weapon) (incompatibleWeapons.find(_weapon) == null));  // Temporary solution to prevent these minibosses from spawning with bad or incompatible weapons
 			if (::Math.rand(1, 100) <= 10)
-				this.getItems().equip(::new("scripts/items/weapons/named/ssu_named_spontoon"));
+				this.getItems().equip(::new("scripts/items/weapons/named/legend_named_halberd"));
 			else
 				this.getItems().equip(::Legends.Items.pickItem(namedWeaponArray.map(@(_it)[1, _it]), "scripts/items/"));
 		} else if (r < 60) {

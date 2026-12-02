@@ -6,8 +6,8 @@ this.ssu_ranged_flail <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_ranged_flail";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_ranged_flail.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_ranged_flail.Description;
-		this.m.IconLarge = "weapons/melee/ssu_legend_flail_ranged_03.png";
-		this.m.Icon = "weapons/melee/ssu_legend_flail_ranged_03_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_refined_poleflail_01.png";
+		this.m.Icon = "weapons/melee/ssu_refined_poleflail_01_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Flail;
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
@@ -17,7 +17,7 @@ this.ssu_ranged_flail <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.AddGenericSkill = true;
 		this.m.ShowQuiver = false;
 		this.m.ShowArmamentIcon = true;
-		this.m.ArmamentIcon = "ssu_icon_flail_ranged_03";
+		this.m.ArmamentIcon = "ssu_icon_refined_poleflail_01";
 		this.m.Value = 2900;
 		this.m.ShieldDamage = 0;
 		this.m.Condition = 96.0;

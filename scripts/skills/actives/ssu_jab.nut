@@ -6,9 +6,9 @@ this.ssu_jab <- this.inherit("scripts/skills/skill", {
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_jab.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_jab.Description;
 		this.m.KilledString = "Impaled";
-		this.m.Icon = "skills/ssu_spontoon_jab.png";
-		this.m.IconDisabled = "skills/ssu_spontoon_jab_sw.png";
-		this.m.Overlay = "ssu_spontoon_skill_19_02";
+		this.m.Icon = "skills/ssu_jab.png";
+		this.m.IconDisabled = "skills/ssu_jab_sw.png";
+		this.m.Overlay = "ssu_jab";
 		this.m.SoundOnUse = [
 			"sounds/combat/impale_01.wav",
 			"sounds/combat/impale_02.wav",

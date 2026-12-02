@@ -34,8 +34,8 @@ this.ssu_named_katar <- this.inherit("scripts/items/weapons/named/named_weapon",
 
 	function updateVariant()
 	{
-		this.m.IconLarge = "weapons/melee/ssu_legend_katar_02.png";
-		this.m.Icon = "weapons/melee/ssu_legend_katar_02_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_katar_02.png";
+		this.m.Icon = "weapons/melee/ssu_katar_02_70x70.png";
 		this.m.ArmamentIcon = "ssu_icon_katar_02";
 	}
 

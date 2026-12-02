@@ -305,7 +305,7 @@ this.ssu_orc_vanguard <- this.inherit("scripts/entity/tactical/actor", {
 		injury_body.setBrush("bust_orc_02_body_injured");
 		this.addSprite("armor");
 		local head = this.addSprite("head");
-		head.setBrush("ssu_bust_orc_02_head_0" + this.Math.rand(1, 3));
+		head.setBrush("ssu_bust_orc_vanguard_head_0" + this.Math.rand(1, 3));
 		head.Saturation = body.Saturation;
 		head.Color = body.Color;
 		local tattoo_head = this.addSprite("tattoo_head");

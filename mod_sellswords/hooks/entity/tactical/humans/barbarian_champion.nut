@@ -64,8 +64,7 @@
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Mainhand))
 		{
 			local weapons = [
-				"weapons/barbarians/ssu_barbarian_hammer",
-				"weapons/barbarians/ssu_barbarian_mace",	
+				"weapons/barbarians/skull_hammer",
 				"weapons/barbarians/crude_axe",
 				"weapons/barbarians/blunt_cleaver",
 				"weapons/barbarians/rusty_warblade",

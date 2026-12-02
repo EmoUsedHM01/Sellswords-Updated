@@ -1,0 +1,44 @@
+<brush name="gfx/ssu_weapons.png" version="17">
+
+	<sprite id="ssu_icon_refined_poleflail_01" offsetY="35" f2="-50" ic="FF42464C" width="130" height="142" img="weapon\icon_refined_poleflail_01.png" left="-62" right="18" />
+	<sprite id="ssu_icon_refined_poleflail_01_bloodied" offsetY="35" f2="-50" ic="FF343946" width="130" height="142" img="weapon\icon_refined_poleflail_01_bloodied.png" left="-62" right="18" />
+	<sprite id="ssu_icon_refined_longaxe_01" offsetY="35" f2="-50" ic="FF424B55" width="124" height="142" img="weapon\icon_refined_longaxe_01.png" left="-59" right="11" top="-61" bottom="53" />
+	<sprite id="ssu_icon_refined_longaxe_01_bloodied" offsetY="35" f2="-50" ic="FF343B4F" width="124" height="142" img="weapon\icon_refined_longaxe_01_bloodied.png" left="-59" right="11" top="-61" bottom="53" />
+	<sprite id="ssu_war_axe" offsetY="35" ic="FF4D545F" width="130" height="142" img="weapon\icon_war_axe.png" left="10" right="64" top="-59" bottom="13" />
+	<sprite id="ssu_war_axe_bloodied" offsetY="35" ic="FF404757" width="130" height="142" img="weapon\icon_war_axe_bloodied.png" left="10" right="64" top="-59" bottom="13" />
+	<sprite id="ssu_icon_staff_01" offsetY="35" f2="-50" ic="FF4E5860" width="104" height="142" img="weapon\icon_staff_01.png" left="-52" right="12" top="-64" bottom="54" />
+	<sprite id="ssu_icon_staff_01_bloodied" offsetY="35" f2="-50" ic="FF3D4758" width="130" height="142" img="weapon\icon_staff_01_bloodied.png" left="-52" right="12" top="-64" bottom="52" />
+	<sprite id="ssu_icon_refined_polehammer_01" offsetY="35" f2="-50" ic="FF424952" width="150" height="160" img="weapon\icon_refined_polehammer_01.png" left="-59" right="11" top="-61" bottom="53" />
+	<sprite id="ssu_icon_refined_polehammer_01_bloodied" offsetY="35" f2="-50" ic="FF3C424F" width="150" height="160" img="weapon\icon_refined_polehammer_01_bloodied.png" left="-59" right="11" top="-61" bottom="53" />
+	<sprite id="icon_wildmen_07_3" offsetY="35" f2="-50" ic="FF34526B" width="94" height="102" img="weapon\icon_wildmen_07_3.png" left="-61" right="33" top="-67" bottom="35" />
+	<sprite id="icon_wildmen_07_3_bloodied" offsetY="35" f2="-50" ic="FF2D4864" width="94" height="102" img="weapon\icon_wildmen_07_3_bloodied.png" left="-61" right="33" top="-67" bottom="35" />
+	<sprite id="ssu_icon_refined_polemace_01" offsetY="35" f2="-50" ic="FF394359" width="130" height="142" img="weapon\icon_refined_polemace_01.png" left="-63" right="3" top="-55" bottom="65" />
+	<sprite id="ssu_icon_refined_polemace_01_bloodied" offsetY="35" f2="-50" ic="FF333D56" width="130" height="142" img="weapon\icon_refined_polemace_01_bloodied.png" left="-63" right="3" top="-55" bottom="65" />
+	<sprite id="ssu_icon_refined_swordlance_01" offsetY="35" f2="-50" ic="FF3E4556" width="130" height="142" img="weapon\icon_refined_swordlance_01.png" left="-64" right="0" top="-55" bottom="71" />
+	<sprite id="ssu_icon_refined_swordlance_01_bloodied" offsetY="35" f2="-50" ic="FF383E52" width="130" height="142" img="weapon\icon_refined_swordlance_01_bloodied.png" left="-64" right="0" top="-55" bottom="71" />
+	<sprite id="ssu_icon_katar_02" offsetY="35" f2="-50" ic="FF777B83" width="104" height="142" img="weapon\icon_katar_02.png" left="-3" right="47" top="-57" bottom="7" />
+	<sprite id="ssu_icon_katar_02_bloodied" offsetY="35" f2="-50" ic="FF636778" width="104" height="142" img="weapon\icon_katar_02_bloodied.png" left="-3" right="47" top="-57" bottom="7" />
+	<sprite id="ssu_pickaxe_two_handed" offsetY="35" f2="-50" ic="FF5D5F67" width="94" height="102" img="weapon\icon_pickaxe_two_handed.png" left="-61" right="33" top="-67" bottom="35" />
+	<sprite id="ssu_pickaxe_two_handed_bloodied" offsetY="35" f2="-50" ic="FF484B5D" width="94" height="102" img="weapon\icon_pickaxe_two_handed_bloodied.png" left="-61" right="33" top="-67" bottom="35" />
+	<sprite id="ssu_kriegsmesser" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_kriegsmesser.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_kriegsmesser_bloodied" offsetY="35" f2="-50" ic="FF4E4E54" width="130" height="142" img="weapon\icon_kriegsmesser_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_icon_advanced_firelance_01_empty" offsetY="35" f2="-50" ic="FF354153" width="200" height="142" img="weapon\icon_advanced_firelance_01_empty.png" left="-48" right="116" top="-47" bottom="1" />
+	<sprite id="ssu_icon_advanced_firelance_01_loaded" offsetY="35" f2="-50" ic="FF354253" width="200" height="142" img="weapon\icon_advanced_firelance_01_loaded.png" left="-48" right="116" top="-47" bottom="1" />
+
+	<sprite id="ssu_ice_axe" offsetY="35" f2="-50" ic="FF5D5F67" width="104" height="142" img="weapon\icon_ice_axe.png" left="-51" right="29" top="-53" bottom="41" />
+	<sprite id="ssu_ice_axe_bloodied" offsetY="35" f2="-50" ic="FF484B5D" width="104" height="142" img="weapon\icon_ice_axe_bloodied.png" left="-51" right="29" top="-53" bottom="41" />
+	<sprite id="ssu_lightning_sword" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_lightning_sword.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_lightning_sword_bloodied" offsetY="35" f2="-50" ic="FF4E4E54" width="130" height="142" img="weapon\icon_lightning_sword_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_earth_hammer" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_earth_hammer.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_earth_hammer_bloodied" offsetY="35" f2="-50" ic="FF4E4E54" width="130" height="142" img="weapon\icon_earth_hammer_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_bone_cleaver" offsetY="35" ic="FF4D545F" width="130" height="142" img="weapon\icon_bone_cleaver_1h.png" left="-2" right="55" top="-56" bottom="46" />
+	<sprite id="ssu_bone_cleaver_bloodied" offsetY="35" ic="FF404757" width="130" height="142" img="weapon\icon_bone_cleaver_1h_bloodied.png" left="-2" right="55" top="-56" bottom="46" />
+	<sprite id="ssu_bone_cleaver_united" offsetY="35" ic="FF4D545F" width="130" height="142" img="weapon\icon_bone_cleaver_1h.png" left="-2" right="55" top="-56" bottom="46" />
+	<sprite id="ssu_bone_cleaver_united_bloodied" offsetY="35" ic="FF404757" width="180" height="142" img="weapon\icon_bone_cleaver_1h_united_bloodied.png" left="-18" right="86" top="-56" bottom="46" />
+	<sprite id="ssu_ghost_spear" offsetY="35" f2="-50" ic="FF4E5860" width="104" height="142" img="weapon\icon_ghost_spear.png" left="-55" right="15" top="-64" bottom="86" />
+	<sprite id="ssu_ghost_spear_bloodied" offsetY="35" f2="-50" ic="FF3D4758" width="130" height="142" img="weapon\icon_ghost_spear_bloodied.png" left="-55" right="15" top="-64" bottom="86" />
+	<sprite id="ssu_ghost_spear_boss" offsetY="35" f2="-50" ic="FF4E5860" width="104" height="142" img="weapon\icon_ghost_spear_boss.png" left="-55" right="15" top="-64" bottom="86" />
+	<sprite id="ssu_ghost_spear_boss_bloodied" offsetY="35" f2="-50" ic="FF3D4758" width="130" height="142" img="weapon\icon_ghost_spear_boss_bloodied.png" left="-55" right="15" top="-64" bottom="86" />
+
+
+</brush>

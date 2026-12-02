@@ -34,10 +34,10 @@ this.ssu_named_steppe_helmet_with_mail <- this.inherit("scripts/items/legend_hel
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_helmet_204";
-		this.m.SpriteDamaged = "ssu_bust_helmet_204_damaged";
-		this.m.SpriteCorpse = "ssu_bust_helmet_204_dead";
-		this.m.Icon = "helmets/ssu_inventory_helmet_204.png";
+		this.m.Sprite = "ssu_bust_named_steppe_helmet_with_mail";
+		this.m.SpriteDamaged = "ssu_bust_named_steppe_helmet_with_mail_damaged";
+		this.m.SpriteCorpse = "ssu_bust_named_steppe_helmet_with_mail_dead";
+		this.m.Icon = "helmets/ssu_inventory_named_steppe_helmet_with_mail.png";
 		this.m.IconLarge = this.m.Icon;
 		this.m.OverlayIcon = this.m.Icon;
 		this.m.OverlayIconLarge = this.m.OverlayIcon;

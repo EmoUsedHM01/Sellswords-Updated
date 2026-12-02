@@ -159,7 +159,7 @@ this.ssu_desperado <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/greataxe",
 					"weapons/two_handed_flail",
 					"weapons/legend_military_goedendag",
-					"weapons/ssu_heavy_goedendag",					
+					"weapons/legend_military_goedendag",					
 					"weapons/two_handed_flanged_mace",
 					"weapons/two_handed_hammer"				
 			];
@@ -201,7 +201,7 @@ this.ssu_desperado <- this.inherit("scripts/entity/tactical/human", {
 			"weapons/named/named_greataxe",
 			"weapons/named/named_two_handed_flail",
 			"weapons/named/legend_named_military_goedendag",
-			"weapons/named/ssu_named_goedendag",					
+			"weapons/named/legend_named_military_goedendag",					
 			"weapons/named/named_two_handed_mace",
 			"weapons/named/named_two_handed_hammer"				
 		];

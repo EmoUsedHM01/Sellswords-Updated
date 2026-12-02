@@ -8,11 +8,6 @@
 		{
 			_list.extend([
 				{
-					R = 60,
-					P = 1.0,
-					S = "weapons/ssu_spontoon03"
-				},
-				{
 					R = 80,
 					P = 1.0,
 					S = "weapons/ssu_polehammer"

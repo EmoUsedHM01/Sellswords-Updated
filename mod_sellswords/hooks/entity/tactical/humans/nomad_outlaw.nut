@@ -36,7 +36,7 @@
 			"weapons/oriental/two_handed_saif",
 			"weapons/two_handed_wooden_hammer",
 			"weapons/woodcutters_axe",
-			"weapons/ssu_spontoon01",				
+			"weapons/legend_halberd",				
 			"weapons/battle_whip"
 		];
 

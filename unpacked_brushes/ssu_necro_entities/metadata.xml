@@ -1,0 +1,44 @@
+<brush name="gfx/ssu_necro_entities.png" version="17" b1="2" b5="0">
+
+	<sprite id="figure_player_ssu_necro_lorekeeper" offsetY="20" ic="FF384556" width="68" height="106" img="entity\figure_player_lorekeeper.png" left="-25" right="27" top="-40" bottom="12" />
+
+	<sprite id="world_ruins_undead_stronghold" ic="FF354244" width="240" height="180" img="location\ruins_undead_stronghold.png" />
+	
+	<sprite id="ghost_mind_control" offsetY="35" ic="FFD9DAEC" width="184" height="222" img="effects\ghost_mind_control.png" left="-23" right="33" top="16" bottom="86" />
+	<sprite id="ghost_possess_eyes" offsetY="35" ic="FFFFFFFE" width="104" height="142" img="effects\ghost_possess_eyes.png" left="-4" right="34" top="7" bottom="29" />
+	<sprite id="true_mind_control" offsetY="35" ic="FFD9DAEC" width="184" height="222" img="effects\true_mind_control.png" left="-32" right="33" top="16" bottom="86" />
+	<sprite id="undead_rage_eyes" offsetY="35" ic="FFFFFFFE" width="104" height="142" img="effects\undead_rage_eyes.png" left="-4" right="34" top="7" bottom="29" />
+
+	<sprite id="active_101" ic="FF2E326F" img="skills\active_101.png" />
+	<sprite id="active_219" ic="FF2E326F" img="skills\active_219.png" />
+	<sprite id="ssu_active_banshee" ic="FF2E326F" img="skills\active_banshee.png" />
+	<sprite id="active_black_book" ic="FF2E326F" img="skills\active_black_book.png" />
+	<sprite id="active_ghost_phase" ic="FF2E326F" img="skills\active_ghost_phase.png" />
+	<sprite id="active_ghost_possess" ic="FF2E326F" img="skills\active_ghost_possess.png" />
+	<sprite id="ssu_active_summon_skeleton" ic="FF2E326F" img="skills\active_summon_skeleton.png" />
+	<sprite id="ssu_active_summon_zombie" ic="FF2E326F" img="skills\active_summon_zombie.png" />
+	<sprite id="ssu_active_summon_zombie_dog" ic="FF2E326F" img="skills\active_summon_zombie_dog.png" />
+	<sprite id="racial_ghost" ic="FF2E326F" img="skills\racial_ghost.png" />
+	
+	<sprite id="racial_ghost_mini" offsetY="35" ic="FF2E326F" img="skills\mini\racial_ghost_mini.png" />
+	<sprite id="perk_32_mini" offsetY="35" ic="FF2E326F" img="skills\mini\perk_32_mini.png" />
+	
+	<sprite id="ssu_bust_zombie_dog_body_01" offsetY="25" ic="FF242B3A" width="104" height="142" img="entity\bust_zombie_dog_body_01.png" left="-31" right="29" top="-38" bottom="12" />
+	<sprite id="ssu_bust_zombie_dog_body_01_injured" offsetY="25" ic="FF111134" width="104" height="142" img="entity\bust_zombie_dog_body_01_injured.png" left="-22" right="30" top="-31" bottom="27" />
+	<sprite id="ssu_bust_zombie_dog_body_01_dead" offsetY="8" ic="FF22293E" img="entity\bust_zombie_dog_body_01_dead.png" left="-58" right="59" />
+	<sprite id="ssu_bust_zombie_dog_body_01_dead_arrows" offsetY="8" f="64FA" ic="FF434A4F" width="117" height="64" img="entity\bust_zombie_dog_body_01_dead_arrows.png" left="26" right="58" />
+	<sprite id="ssu_bust_zombie_dog_body_01_dead_javelin" offsetY="8" f="64FA" ic="FF151C29" width="117" height="130" img="entity\bust_zombie_dog_body_01_dead_javelin.png" left="-6" right="54" top="-21" bottom="63" />
+	<sprite id="ssu_bust_zombie_dog_head_01" offsetY="25" ic="FF2B3144" width="104" height="142" img="entity\bust_zombie_dog_head_01.png" left="-9" right="47" top="-17" bottom="27" />
+	<sprite id="ssu_bust_zombie_dog_head_01_dead" offsetY="8" f="64FE" f1="-10" f2="-15" ic="FF272C3F" width="117" height="64" img="entity\bust_zombie_dog_head_01_dead.png" left="-37" right="19" top="-32" bottom="8" />
+	<sprite id="ssu_bust_zombie_dog_head_01_dead_bloodpool" offsetY="8" f="6420" f1="-10" f2="-15" width="117" height="64" img="entity\bust_zombie_dog_head_01_dead_bloodpool.png" left="-32" right="28" top="-32" bottom="12" />
+
+	<sprite id="ssu_bust_ghost_praetorian" offsetY="35" ic="FF1B2126" width="150" height="162" img="entity\bust_ghost_praetorian.png" left="-75" right="75" top="-57" bottom="105" />
+	<sprite id="ssu_bust_ghost_fragment_01" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_01.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_02" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_02.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_03" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_03.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_04" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_04.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_05" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_05.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_06" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_06.png" left="-52" right="42" top="-43" bottom="79" />
+	<sprite id="ssu_bust_ghost_fragment_07" offsetY="22" ic="FF1B2126" width="104" height="122" img="entity\bust_ghost_fragment_07.png" left="-52" right="42" top="-43" bottom="79" />
+
+</brush>

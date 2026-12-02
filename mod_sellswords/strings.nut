@@ -71,12 +71,9 @@
 	SsuOathbringer = ["Oathbringer", "Oathbringers"],
 	SsuBarbhunter = ["Barbarian Hunter", "Barbarian Hunters"],
 	SsuMercenary = ["Mercenary", "Mercenaries"],
-	SsuPeasantgravedigger = ["Gravedigger", "Gravediggers"],
-	SsuPeasantherbalist = ["Herbalist", "Herbalists"],
 	SsuPeasantblacksmith = ["Blacksmith", "Blacksmiths"],
 	SsuPeasantbutcher = ["Butcher", "Butchers"],
 	SsuPeasantminstrel = ["Minstrel", "Minstrels"],
-	SsuPeasantjuggler = ["Juggler", "Jugglers"],
 	SsuBanditleaderwolf = ["Disguised Bandit Leader", "Disguised Bandit Leaders"],
 	SsuDesperadoHigh = ["Desperado", "Desperados"],
 	SsuHashshashinHigh = ["Hashshashin", "Hashshashins"],
@@ -84,7 +81,6 @@
 	SsuDesperadoWeak = ["Desperado", "Desperados"],
 	SsuRetiredsoldier = ["Retired Soldier", "Retired Soldiers"],
 	SsuRetiredsoldierpol = ["Retired Soldier", "Retired Soldiers"],
-	SsuPeasantkiller = ["Killer", "Killers"],
 	SsuZombieswordmaster = ["Yaksha", "Yakshas"],
 	SsuOutlander = ["Outlander", "Outlanders"],
 	SsuInfantry = ["Infantry", "Infantries"],
@@ -1530,17 +1526,6 @@ Take advantage of the fear in their eyes.
 • Gain [color=%positive%]+5[/color] melee skill and half that as ranged skill for each difference in morale tier, and an additional [color=%positive%]1[/color] for each 20% of their accumulated Fatigue.
 ";
 
-::Const.Strings.PerkName.SsuRapidmarch <- "Rapid March";
-
-::Const.Strings.PerkDescription.SsuRapidmarch <- @"
-Teach your allies to move more efficiently.
-
-[color=%active%][u]Active:[/u][/color]
-• Unlocks the [color=%skill%]Rapid March[/color] skill which targets an adjacent ally and reduces the AP cost for movement by [color=%negative%]1[/color] for each tile, but [color=%positive%]doubles[/color] the Fatigue cost.
-
-• Costs [color=%negative%]3[/color] AP and [color=%negative%]10[/color] Fatigue.
-";
-
 ::Const.Strings.PerkName.SsuReachadvantage <- "Reach Advantage";
 
 ::Const.Strings.PerkDescription.SsuReachadvantage <- @"
@@ -2156,7 +2141,6 @@ Unleash an arcing barrage of lightning!
 	SsuBlockmaster = true,
 	SsuDiscipline = true,
 	SsuRavager = true,
-	SsuRapidmarch = true,
 	SsuReachadvantage = true,
 	SsuAssistance = true,
 	SsuParthianshot = true,
@@ -2535,12 +2519,6 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.legend_cooking_spices_trade_item <- {
 	Tooltip1 = "Can be used in recipes 4 times",
 	Tooltip2 = "Uses remaining: {1}/4"
-};
-
-// mod_sellswords\hooks\items\weapons\barbarians\skull_hammer.nut
-::Mod_Sellswords.Strings.skull_hammer <- {
-	Name = "Two-Handed Rusty Hammer",
-	Description = "A crude metal hammer used with two hands to crush both armor and its wearer alike."
 };
 
 // mod_sellswords\hooks\items\weapons\greenskins\legend_man_mangler.nut
@@ -3955,12 +3933,6 @@ Unleash an arcing barrage of lightning!
 	Description = "An ancient dressing for the priests of a civilisation long past. The priests that would wear this were often the centrepiece of horrific ritualistic sacrifice, offering their body and soul on an grim altar to appease their ancient Gods."
 };
 
-// scripts\items\legend_helmets\helm\ssu_adorned_closed_flat_top_with_mail.nut
-::Mod_Sellswords.Strings.ssu_adorned_closed_flat_top_with_mail <- {
-	Name = "Adorned Closed Flat Top",
-	Description = "A closed helmet with complete faceguard and mail to protect the neck. Heavily worn from extensive use, but adorned with relics and well-maintained."
-};
-
 // scripts\items\legend_helmets\helm\ssu_adorned_full_helm.nut
 ::Mod_Sellswords.Strings.ssu_adorned_full_helm <- {
 	Name = "Dumet Full Helm",
@@ -4188,23 +4160,6 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.ssu_helmet_barbarian_berserker <- {
 	Name = "Northern Berserker Band",
 	Description = "A sturdy yet decorative eye-covering worn by berserkers of the northern tribes."
-};
-
-// scripts\items\legend_helmets\top\ssu_named_mask.nut
-::Mod_Sellswords.Strings.ssu_named_mask <- {
-	Description = "An exquisit metal faceplate in the shape of a faceguard resembles a fearsome warrior that is about to strike his enemy."
-};
-
-// scripts\items\legend_helmets\vanity\ssu_adorned_closed_flat_top_with_mail_vanity.nut
-::Mod_Sellswords.Strings.ssu_adorned_closed_flat_top_with_mail_vanity <- {
-	Name = "Adorned Hood",
-	Description = "Heavily worn from extensive use, but adorned with relics and well-maintained."
-};
-
-// scripts\items\legend_helmets\vanity\ssu_adorned_heavy_vanity.nut
-::Mod_Sellswords.Strings.ssu_adorned_heavy_vanity <- {
-	Name = "Relic Ornament",
-	Description = "Adorned with relics and lovingly maintained despite its extensive use, this is the helmet of a true questing knight."
 };
 
 // scripts\items\legend_helmets\vanity\ssu_death_knight_vanity.nut
@@ -4451,20 +4406,6 @@ Unleash an arcing barrage of lightning!
 	Description2 = "A spent and shattered flask. If the company has \"Alchemy Tools\", this item is refilled after each battle, consuming 30 ammunition per use."
 };
 
-// scripts\items\weapons\barbarians\ssu_barbarian_hammer.nut
-::Mod_Sellswords.Strings.ssu_barbarian_hammer <- {
-	Name = "Two-Handed Skull Hammer",
-	Description = "A crude metal hammer used with two hands to crush both armor and its wearer alike.",
-	Categories = "Hammer, Two-Handed"
-};
-
-// scripts\items\weapons\barbarians\ssu_barbarian_mace.nut
-::Mod_Sellswords.Strings.ssu_barbarian_mace <- {
-	Name = "Horn Decorated Mace",
-	Description = "A huge club fitted with skulls and horns, showing primitive but cruel prowess. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.",
-	Categories = "Mace, Two-Handed"
-};
-
 // scripts\items\weapons\barbarians\ssu_war_axe.nut
 ::Mod_Sellswords.Strings.ssu_war_axe <- {
 	Name = "Fiery War Axe",
@@ -4538,17 +4479,6 @@ Unleash an arcing barrage of lightning!
 	Description = "This longsword is a true masterpiece, with a blade that is both flexible yet extremely durable."
 };
 
-// scripts\items\weapons\named\ssu_named_fan_axe.nut
-::Mod_Sellswords.Strings.ssu_named_fan_axe <- {
-	Name = "Golden Dawn",
-	Description = "A long, two-handed axe that doubles as a very heavy fan"
-};
-
-// scripts\items\weapons\named\ssu_named_goedendag.nut
-::Mod_Sellswords.Strings.ssu_named_goedendag <- {
-	Description = "A military grade metal-reinforced hammer with a spike at the top. Can be used to thrust at the enemy, or pummel them into submission."
-};
-
 // scripts\items\weapons\named\ssu_named_katar.nut
 ::Mod_Sellswords.Strings.ssu_named_katar <- {
 	Description = "An exquisitely crafted H-shaped horizontal blade sitting above the knuckles. Has a thickened tip that is particularily effective at piercing armor but its construction prevents it from being gripped with two hands."
@@ -4578,11 +4508,6 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.ssu_named_orc_sword_2h <- {
 	Description = "A massive, crudely sharpened shard of metal that makes up for its stunted length through sheer weight. Too heavy to be used effectively by the average human.",
 	Name = "Great Bunt"
-};
-
-// scripts\items\weapons\named\ssu_named_spontoon.nut
-::Mod_Sellswords.Strings.ssu_named_spontoon <- {
-	Description = "Some spontoon-style axes which used the same shaped blades mounted on the side of the weapon with a shorter handle, it's a huge and heavy battle spear with amazing power."
 };
 
 // scripts\items\weapons\named\ssu_named_staff.nut
@@ -4659,12 +4584,6 @@ Unleash an arcing barrage of lightning!
 	Name2 = "Advanced Fire Lance (Spent)"
 };
 
-// scripts\items\weapons\ssu_heavy_goedendag.nut
-::Mod_Sellswords.Strings.ssu_heavy_goedendag <- {
-	Name = "Lucerne Hammer",
-	Description = "A military grade metal-reinforced hammer with a spike at the top. Can be used to thrust at the enemy, or pummel them into submission."
-};
-
 // scripts\items\weapons\ssu_heavy_mining_pick.nut
 ::Mod_Sellswords.Strings.ssu_heavy_mining_pick <- {
 	Name = "Two-Handed Miners Pickaxe",
@@ -4711,24 +4630,6 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.ssu_ranged_flail <- {
 	Name = "Refined Pole Flail",
 	Description = "A separate striking head attached to a pole by a chain. A rather unpredictable weapon, but useful to strike over or around shield cover."
-};
-
-// scripts\items\weapons\ssu_spontoon01.nut
-::Mod_Sellswords.Strings.ssu_spontoon01 <- {
-	Name = "Short Spear",
-	Description = "A simple pike with a short shaft. Can be used for striking and blocking, while its suitable length is designed to concentrate the force of a punch and thrust at enemies."
-};
-
-// scripts\items\weapons\ssu_spontoon02.nut
-::Mod_Sellswords.Strings.ssu_spontoon02 <- {
-	Name = "Spontoon",
-	Description = "A pair of blades or lugs on each side, giving the weapon the look of a military fork. Can be used for striking and blocking, while its suitable length is designed to concentrate the force of a punch and thrust at enemies."
-};
-
-// scripts\items\weapons\ssu_spontoon03.nut
-::Mod_Sellswords.Strings.ssu_spontoon03 <- {
-	Name = "Heavy Halberd",
-	Description = "A half-pike featured a more elaborate head than the typical pike. Can be used to thrust at the enemy, or pummel them into submission."
 };
 
 // scripts\items\weapons\ssu_swordlance.nut
@@ -5050,12 +4951,6 @@ Unleash an arcing barrage of lightning!
 	WarningEngaged = "[color=%negative%]Can not be used while engaged in melee[/color]"
 };
 
-// scripts\skills\actives\ssu_rapidmarch_skill.nut
-::Mod_Sellswords.Strings.ssu_rapidmarch_skill <- {
-	Name = "Rapid March",
-	Tooltip = "Grant a nearby ally \'Rapid March\' effect, reduced his Action Point cost for movement by [color=%positive%]1[/color] for each tile, but the Fatigue cost is doubled."
-};
-
 // scripts\skills\actives\ssu_staff_sweep.nut
 ::Mod_Sellswords.Strings.ssu_staff_sweep <- {
 	Name = "Sweep",
@@ -5071,14 +4966,6 @@ Unleash an arcing barrage of lightning!
 	Description = "The Grail ripped the Thunderskin from flesh. The Heart is the Blood's Drum, and here is its secret doctrine...",
 	Tooltip1 = "Gain [color=%positive%]+{1}[/color] action point",
 	Tooltip2 = "Will gain [color=%positive%]1[/color] more action point and cost [color=%negative%]5[/color] more fatigue each time you use it."
-};
-
-// scripts\skills\actives\ssu_strike.nut
-::Mod_Sellswords.Strings.ssu_strike <- {
-	Name = "Strike",
-	Description = "A sweeping strike in a wide arc that hits three adjacent tiles in counter-clockwise order over some distance. Be careful around your own men unless you want to relieve your payroll!",
-	Tooltip1 = "Can hit up to 2 targets",
-	Tooltip2 = "Has a range of [color=%positive%]2[/color] tiles"
 };
 
 // scripts\skills\actives\ssu_throw_acid_flask_02.nut
@@ -5561,11 +5448,6 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "Assisting attacks deal [color=%negative%]{1}%[/color] less damage",
 	Warning = "[color=%negative%]Does not trigger while engaged in melee or without a Two-Handed Melee Weapon[/color]",
 	Log = "{1} assists against {2}"
-};
-
-// scripts\skills\effects\ssu_rapidmarch_effect.nut
-::Mod_Sellswords.Strings.ssu_rapidmarch_effect <- {
-	Tooltip = "Action Point cost for movement is reduced by [color=%positive%]1[/color] for each tile, but the Fatigue cost is doubled."
 };
 
 // scripts\skills\effects\ssu_reachadvantage_effect.nut

@@ -287,14 +287,6 @@
 		Icon = "ui/perks/perk_56.png",
 		IconDisabled = "ui/perks/perk_56_sw.png"
 	},
-	SsuRapidmarch = {
-		ID = "perk.ssu_rapidmarch",
-		Script = "scripts/skills/perks/perk_ssu_rapidmarch",
-		Name = this.Const.Strings.PerkName.SsuRapidmarch,
-		Tooltip = this.Const.Strings.PerkDescription.SsuRapidmarch,
-		Icon = "ui/perks/ssu_rapidmarch.png",
-		IconDisabled = "ui/perks/ssu_rapidmarch_bw.png"
-	},
 	SsuReachadvantage = {
 		ID = "perk.ssu_reachadvantage",
 		Script = "scripts/skills/perks/perk_ssu_reachadvantage",

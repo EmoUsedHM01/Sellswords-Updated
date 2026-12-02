@@ -24,9 +24,9 @@ this.ssu_helmet_orc_packleader_medium_helm <- this.inherit("scripts/items/helmet
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_03_helmet_05";
-		this.m.SpriteDamaged = "ssu_bust_orc_03_helmet_05_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_03_helmet_05_dead";
+		this.m.Sprite = "ssu_bust_orc_packleader_helmet_05";
+		this.m.SpriteDamaged = "ssu_bust_orc_packleader_helmet_05_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_packleader_helmet_05_dead";
 	}
 
 });

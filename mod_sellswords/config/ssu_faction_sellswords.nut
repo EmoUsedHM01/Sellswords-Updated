@@ -518,66 +518,6 @@
 	FatigueRecoveryRate = 25
 };
 
-::Const.Tactical.Actor.SsuPeasantgravedigger <- {
-	XP = 275,
-	ActionPoints = 9,
-	Hitpoints = 90,
-	Bravery = 70,
-	Stamina = 130,
-	MeleeSkill = 77,
-	RangedSkill = 40,
-	MeleeDefense = 15,
-	RangedDefense = 15,
-	Initiative = 110,
-	FatigueEffectMult = 1.0,
-	MoraleEffectMult = 1.0,
-	Armor = [
-		0,
-		0
-	],
-	FatigueRecoveryRate = 20
-};
-
-::Const.Tactical.Actor.SsuPeasantherbalist <- {
-	XP = 275,
-	ActionPoints = 9,
-	Hitpoints = 70,
-	Bravery = 80,
-	Stamina = 110,
-	MeleeSkill = 70,
-	RangedSkill = 40,
-	MeleeDefense = 10,
-	RangedDefense = 10,
-	Initiative = 120,
-	FatigueEffectMult = 1.0,
-	MoraleEffectMult = 1.0,
-	Armor = [
-		0,
-		0
-	],
-	FatigueRecoveryRate = 15
-};
-
-::Const.Tactical.Actor.SsuPeasantjuggler <- {
-	XP = 275,
-	ActionPoints = 9,
-	Hitpoints = 60,
-	Bravery = 60,
-	Stamina = 110,
-	MeleeSkill = 75,
-	RangedSkill = 70,
-	MeleeDefense = 15,
-	RangedDefense = 25,
-	Initiative = 130,
-	FatigueEffectMult = 1.0,
-	MoraleEffectMult = 1.0,
-	Armor = [
-		0,
-		0
-	],
-	FatigueRecoveryRate = 15
-};
-
 ::Const.Tactical.Actor.SsuDesperadoHigh <- {
 	XP = 900,
 	ActionPoints = 9,
@@ -692,26 +632,6 @@
 	MeleeDefense = 10,
 	RangedDefense = 15,
 	Initiative = 75,
-	FatigueEffectMult = 1.0,
-	MoraleEffectMult = 1.0,
-	Armor = [
-		0,
-		0
-	],
-	FatigueRecoveryRate = 15
-};
-
-::Const.Tactical.Actor.SsuPeasantkiller <- {
-	XP = 275,
-	ActionPoints = 9,
-	Hitpoints = 75,
-	Bravery = 65,
-	Stamina = 120,
-	MeleeSkill = 65,
-	RangedSkill = 60,
-	MeleeDefense = 15,
-	RangedDefense = 15,
-	Initiative = 125,
 	FatigueEffectMult = 1.0,
 	MoraleEffectMult = 1.0,
 	Armor = [

@@ -207,7 +207,7 @@ this.ssu_sellswordveteran <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/greataxe",
 					"weapons/legend_battle_glaive",
 					"weapons/legend_military_goedendag",
-					"weapons/ssu_heavy_goedendag",			
+					"weapons/legend_military_goedendag",			
 					"weapons/two_handed_flanged_mace",
 					"weapons/two_handed_hammer",							
 					"weapons/ancient/legend_great_khopesh",
@@ -221,7 +221,7 @@ this.ssu_sellswordveteran <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/greenskins/orc_axe_2h",	
 					"weapons/barbarians/heavy_rusty_axe",	
 					"weapons/barbarians/rusty_warblade",
-					"weapons/ssu_spontoon03",						
+					"weapons/legend_halberd",						
 				];
 				this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));	
 			}	
@@ -389,7 +389,7 @@ this.ssu_sellswordveteran <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/named/named_spear",					
 					"weapons/named/named_sword",	
 					"weapons/named/named_three_headed_flail",
-					"weapons/named/ssu_named_spontoon",					
+					"weapons/named/legend_named_halberd",					
 				];
 
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_flux"));

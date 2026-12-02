@@ -1,0 +1,61 @@
+<brush name="gfx/ssu_orientation.png" version="17">
+	
+	<sprite id="ssu_barbarian_blacksmith_orientation" ic="FF22200A" img="enemy_icons\ss_barbarian_blacksmith.png" />
+	<sprite id="ssu_baron_orientation" ic="FF22200A" img="enemy_icons\ss_baron.png" />
+	<sprite id="ssu_guardsman_orientation" ic="FF22200A" img="enemy_icons\ss_guardsman.png" />
+	<sprite id="ssu_desperado_orientation" ic="FF22200A" img="enemy_icons\ss_desperado.png" />
+	<sprite id="ssu_hashshashin_orientation" ic="FF22200A" img="enemy_icons\ss_hashshashin.png" />
+	<sprite id="ssu_sellsword_orientation" ic="FF22200A" img="enemy_icons\ss_sellsword.png" />
+	<sprite id="ssu_sellsword_elite_orientation" ic="FF22200A" img="enemy_icons\ss_sellsword_elite.png" />
+	<sprite id="ssu_sellsword_ranger_orientation" ic="FF22200A" img="enemy_icons\ss_sellsword_ranger.png" />
+	<sprite id="ssu_sellsword_veteran_orientation" ic="FF22200A" img="enemy_icons\ss_sellsword_veteran.png" />
+	<sprite id="ssu_squire_orientation" ic="FF22200A" img="enemy_icons\ss_squire.png" />
+	<sprite id="ssu_zombie_swordmaster_orientation" ic="FF22200A" img="enemy_icons\ss_zombie_swordmaster.png" />
+	<sprite id="ssu_outlander_orientation" ic="FF22200A" img="enemy_icons\ss_outlander.png" />
+
+	<sprite id="ssu_infantry_orientation" ic="FF22200A" img="enemy_icons\ss_infantry.png" />
+	<sprite id="ssu_orc_pillager_orientation" ic="FF22200A" img="enemy_icons\ss_orc_pillager.png" />
+	<sprite id="ssu_orc_grunt_orientation" ic="FF22200A" img="enemy_icons\ss_orc_grunt.png" />
+	<sprite id="ssu_orc_packleader_orientation" ic="FF22200A" img="enemy_icons\ss_orc_packleader.png" />
+	<sprite id="ssu_orc_slaughterer_orientation" ic="FF22200A" img="enemy_icons\ss_orc_slaughterer.png" />
+	<sprite id="ssu_orc_warlock_orientation" ic="FF22200A" img="enemy_icons\ss_orc_warlock.png" />
+	<sprite id="ssu_retired_soldier_orientation" ic="FF22200A" img="enemy_icons\ss_retired_soldier.png" />
+	<sprite id="ssu_zombie_betrayer_orientation" ic="FF22200A" img="enemy_icons\ss_zombie_betrayer.png" />
+	<sprite id="ssu_lindwurm_slayer_orientation" ic="FF22200A" img="enemy_icons\ss_lindwurm_slayer.png" />
+	<sprite id="ssu_deathknight_orientation" ic="FF22200A" img="enemy_icons\ss_deathknight.png" />
+	<sprite id="ssu_barbarian_zerker_orientation" ic="FF2C4344" img="enemy_icons\ss_barbarian_zerker.png" />
+	
+	<sprite id="ssu_oathbringer_orientation" ic="FF22200A" img="enemy_icons\ss_oathbringer.png" />
+	<sprite id="ssu_dryad_archer_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_archer.png" />
+	<sprite id="ssu_dryad_grunt_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_grunt.png" />
+	<sprite id="ssu_dryad_shaman_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_shaman.png" />
+	<sprite id="ssu_dryad_tamer_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_tamer.png" />
+	<sprite id="ssu_dryad_boss_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_boss.png" />
+	<sprite id="ssu_dryad_warrior_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_warrior.png" />
+	<sprite id="ssu_dryad_wolf_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_wolf.png" />
+	<sprite id="ssu_dryad_snake_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_snake.png" />
+	<sprite id="ssu_dryad_unhold_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_unhold.png" />
+	<sprite id="ssu_dryad_lindy_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_lindy.png" />
+
+	
+	<sprite id="ssu_figure_ss_dryad_enemy" offsetY="20" ic="FF2D3643" width="68" height="106" img="world_entity\party\figure_ss_dryad_enemy.png" left="-17" right="23" top="-53" bottom="5" />
+	
+	<sprite id="ssu_battlerhaposdy_mini" offsetY="35" ic="FF252B48" img="mini_skills\ssu_battlerhaposdy_mini.png" />
+	<sprite id="ssu_discipline_mini" offsetY="35" ic="FF2B3C60" img="mini_skills\ssu_discipline_mini.png" />
+	<sprite id="ssu_smackdown_mini" offsetY="35" ic="FF2B3C60" img="mini_skills\ssu_smackdown_mini.png" />
+	<sprite id="ssu_assistance_mini" offsetY="35" ic="FF344955" img="mini_skills\ssu_assistance_mini.png" />
+	
+	<sprite id="ssu_active_banner_wave" ic="FF2E326F" img="skills\ssu_active_banner_wave.png" />
+	<sprite id="ssu_ghost_spear_jab" ic="FF2E326F" img="skills\ssu_ghost_spear_jab.png" />
+	<sprite id="ssu_ghost_spear_reap" ic="FF2E326F" img="skills\ssu_ghost_spear_reap.png" />
+	<sprite id="ssu_ghost_spear_strike" ic="FF2E326F" img="skills\ssu_ghost_spear_strike.png" />
+	<sprite id="ssu_charge" ic="FF2E326F" img="skills\ssu_charge.png" />
+	<sprite id="ssu_earth_hammer_smite" ic="FF2E326F" img="skills\ssu_earth_hammer_smite.png" />
+	<sprite id="ssu_throw_acid_flask_02" ic="FF2E326F" img="skills\ssu_throw_acid_flask_02.png" />
+	<sprite id="ssu_throw_net_free" ic="FF2E326F" img="skills\ssu_throw_net_free.png" />
+	<sprite id="ssu_bunt" ic="FF2E326F" img="skills\ssu_bunt.png" />
+	<sprite id="ssu_jab" ic="FF2E326F" img="skills\ssu_jab.png" />
+	<sprite id="ssu_assistance" ic="FF2E326F" img="skills\ssu_assistance.png" />
+	<sprite id="ssu_clarity" ic="FF2E326F" img="skills\ssu_clarity.png" />
+  
+</brush>

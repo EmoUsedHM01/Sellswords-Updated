@@ -19,9 +19,9 @@ this.ssu_orc_grunt_heavy_armor <- this.inherit("scripts/items/armor/armor", {
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_01_armor_04";
-		this.m.SpriteDamaged = "ssu_bust_orc_01_armor_04_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_01_armor_04_dead";
+		this.m.Sprite = "ssu_bust_orc_grunt_armor_04";
+		this.m.SpriteDamaged = "ssu_bust_orc_grunt_armor_04_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_grunt_armor_04_dead";
 	}
 
 });

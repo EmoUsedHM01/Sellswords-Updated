@@ -163,14 +163,14 @@ this.ssu_sellsword <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/greataxe",
 					"weapons/legend_battle_glaive",
 					"weapons/legend_military_goedendag",
-					"weapons/ssu_heavy_goedendag",			
+					"weapons/legend_military_goedendag",			
 					"weapons/two_handed_flanged_mace",
 					"weapons/two_handed_hammer",							
 					"weapons/military_cleaver",
 					"weapons/noble_sword",
 					"weapons/warhammer",	
 					"weapons/fighting_axe",	
-					"weapons/ssu_spontoon03",				
+					"weapons/legend_halberd",				
 				]
 			}
 			else if (v <= 65)
@@ -187,7 +187,7 @@ this.ssu_sellsword <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/oriental/heavy_southern_mace",
 					"weapons/oriental/qatal_dagger",					
 					"weapons/oriental/two_handed_scimitar",
-					"weapons/ssu_spontoon03",					
+					"weapons/legend_halberd",					
 				]
 			}
 			else if (v <= 75)

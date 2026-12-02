@@ -1008,15 +1008,7 @@ if (!("Spawn" in ::Const.World))
 				Cost = 15
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 15
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				Cost = 15
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
 				Cost = 15
 			}
 		]

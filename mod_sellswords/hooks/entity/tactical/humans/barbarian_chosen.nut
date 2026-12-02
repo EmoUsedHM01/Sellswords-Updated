@@ -72,8 +72,7 @@
 				"weapons/barbarians/heavy_rusty_axe",
 				"weapons/barbarians/rusty_warblade",
 				"weapons/barbarians/heavy_rusty_axe",
-				"weapons/barbarians/ssu_barbarian_hammer",
-				"weapons/barbarians/ssu_barbarian_mace",
+				"weapons/barbarians/skull_hammer",
 				"weapons/barbarians/crude_axe",
 				"weapons/barbarians/blunt_cleaver"
 			];

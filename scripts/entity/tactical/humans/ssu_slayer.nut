@@ -133,8 +133,7 @@ this.ssu_slayer <- this.inherit("scripts/entity/tactical/human", {
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Mainhand))
 		{
 			local weapons = [
-				"weapons/barbarians/ssu_barbarian_hammer",
-				"weapons/barbarians/ssu_barbarian_mace",
+				"weapons/barbarians/skull_hammer",
 				"weapons/greenskins/orc_axe_2h",
 			];
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));

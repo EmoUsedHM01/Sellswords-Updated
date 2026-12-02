@@ -1,0 +1,116 @@
+<brush name="gfx/ssu_orcs.png" version="17">
+
+	<sprite id="ssu_bust_orc_grunt_armor_02" offsetY="35" ic="FF212B33" width="174" height="214" img="bodies/bust_orc_grunt_armor_02.png" left="-56" right="54" top="-53" bottom="33" />
+	<sprite id="ssu_bust_orc_grunt_armor_02_damaged" offsetY="35" ic="FF212C34" width="174" height="214" img="bodies/bust_orc_grunt_armor_02_damaged.png" left="-56" right="54" top="-78" bottom="34" />
+	<sprite id="ssu_bust_orc_grunt_armor_02_dead" offsetY="12" f="6402" ic="FF202A31" width="238" height="186" img="bodies/bust_orc_grunt_armor_02_dead.png" top="-62" bottom="70" />
+	<sprite id="ssu_bust_orc_grunt_armor_02_dead_arrows" offsetY="12" f="6401" ic="FF444A50" width="238" height="186" img="bodies/bust_orc_grunt_armor_02_dead_arrows.png" left="-58" right="28" top="-4" bottom="40" />
+	<sprite id="ssu_bust_orc_grunt_armor_02_dead_javelin" offsetY="12" f="6401" ic="FF13192A" width="238" height="186" img="bodies/bust_orc_grunt_armor_02_dead_javelin.png" left="-30" right="16" top="-20" bottom="66" />
+	<sprite id="ssu_bust_orc_grunt_armor_03" offsetY="35" ic="FF1C2830" width="174" height="214" img="bodies/bust_orc_grunt_armor_03.png" left="-49" right="51" top="-54" bottom="38" />
+	<sprite id="ssu_bust_orc_grunt_armor_03_damaged" offsetY="35" ic="FF1C272F" width="174" height="214" img="bodies/bust_orc_grunt_armor_03_damaged.png" left="-48" right="52" top="-54" bottom="38" />
+	<sprite id="ssu_bust_orc_grunt_armor_03_dead" offsetY="12" f="6402" ic="FF1A252C" width="238" height="186" img="bodies/bust_orc_grunt_armor_03_dead.png" left="-79" right="65" top="-60" bottom="70" />
+	<sprite id="ssu_bust_orc_grunt_armor_03_dead_arrows" offsetY="12" f="6401" ic="FF40474C" width="238" height="186" img="bodies/bust_orc_grunt_armor_03_dead_arrows.png" left="-28" right="8" top="-23" bottom="47" />
+	<sprite id="ssu_bust_orc_grunt_armor_03_dead_javelin" offsetY="12" f="6401" ic="FF141C29" width="238" height="186" img="bodies/bust_orc_grunt_armor_03_dead_javelin.png" left="-14" right="30" top="-6" bottom="78" />
+	<sprite id="ssu_bust_orc_grunt_armor_04" offsetY="35" ic="FF21272D" width="174" height="214" img="bodies/bust_orc_grunt_armor_04.png" left="-59" right="55" top="-55" bottom="39" />
+	<sprite id="ssu_bust_orc_grunt_armor_04_damaged" offsetY="35" ic="FF1F252C" width="174" height="214" img="bodies/bust_orc_grunt_armor_04_damaged.png" left="-61" right="55" top="-78" bottom="40" />
+	<sprite id="ssu_bust_orc_grunt_armor_04_dead" offsetY="12" f="6402" ic="FF1F252B" width="238" height="186" img="bodies/bust_orc_grunt_armor_04_dead.png" left="-75" right="69" top="-60" bottom="72" />
+	<sprite id="ssu_bust_orc_grunt_armor_04_dead_arrows" offsetY="12" f="6401" ic="FF474D52" width="238" height="186" img="bodies/bust_orc_grunt_armor_04_dead_arrows.png" left="-56" right="14" top="13" bottom="67" />
+	<sprite id="ssu_bust_orc_grunt_armor_04_dead_javelin" offsetY="12" f="6401" ic="FF141C29" width="238" height="186" img="bodies/bust_orc_grunt_armor_04_dead_javelin.png" left="-34" right="10" top="-7" bottom="77" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01" offsetY="35" ic="FF293B4B" width="174" height="214" img="bodies/bust_orc_vanguard_armor_01.png" left="-55" right="49" top="-51" bottom="27" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01_damaged" offsetY="35" ic="FF263847" width="174" height="214" img="bodies/bust_orc_vanguard_armor_01_damaged.png" top="-55" bottom="27" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01_dead" offsetX="-5" offsetY="18" f="6401" ic="FF273A49" width="238" height="186" img="bodies/bust_orc_vanguard_armor_01_dead.png" left="-70" right="66" top="-48" bottom="38" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01_dead_arrows" offsetX="-5" offsetY="18" ic="FF444A50" width="238" height="186" img="bodies/bust_orc_vanguard_armor_01_dead_arrows.png" left="-32" right="36" top="-8" bottom="56" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01_dead_javelin" offsetX="-5" offsetY="18" ic="FF161D2F" width="238" height="186" img="bodies/bust_orc_vanguard_armor_01_dead_javelin.png" left="-48" right="22" top="-14" bottom="70" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02" offsetY="35" ic="FF324555" width="174" height="214" img="bodies/bust_orc_vanguard_armor_02.png" left="-52" right="54" top="-56" bottom="30" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02_damaged" offsetY="35" ic="FF2F4050" width="174" height="214" img="bodies/bust_orc_vanguard_armor_02_damaged.png" top="-56" bottom="30" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02_dead" offsetX="-5" offsetY="18" f="6401" ic="FF2B3B49" width="238" height="186" img="bodies/bust_orc_vanguard_armor_02_dead.png" left="-70" right="72" top="-56" bottom="68" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02_dead_arrows" offsetX="-5" offsetY="18" ic="FF464C51" width="238" height="186" img="bodies/bust_orc_vanguard_armor_02_dead_arrows.png" left="-23" right="39" top="-24" bottom="44" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02_dead_javelin" offsetX="-5" offsetY="18" ic="FF141B2A" width="238" height="186" img="bodies/bust_orc_vanguard_armor_02_dead_javelin.png" left="-5" right="23" top="18" bottom="92" />
+	<sprite id="ssu_bust_orc_packleader_armor_02" offsetY="35" ic="FF1A2028" width="174" height="214" img="bodies/bust_orc_packleader_armor_02.png" top="-68" bottom="48" />
+	<sprite id="ssu_bust_orc_packleader_armor_02_damaged" offsetY="35" ic="FF1A2028" width="174" height="214" img="bodies/bust_orc_packleader_armor_02_damaged.png" top="-68" bottom="48" />
+	<sprite id="ssu_bust_orc_packleader_armor_02_dead" offsetX="-5" offsetY="20" f="6402" ic="FF202730" width="238" height="186" img="bodies/bust_orc_packleader_armor_02_dead.png" left="-79" right="99" top="-77" bottom="93" />
+	<sprite id="ssu_bust_orc_packleader_armor_02_dead_arrows" offsetX="-5" offsetY="20" f="6401" ic="FF41484D" width="238" height="186" img="bodies/bust_orc_packleader_armor_02_dead_arrows.png" left="-37" right="35" top="4" bottom="60" />
+	<sprite id="ssu_bust_orc_packleader_armor_02_dead_javelin" offsetX="-5" offsetY="20" f="6401" ic="FF131A27" width="238" height="186" img="bodies/bust_orc_packleader_armor_02_dead_javelin.png" left="-47" right="25" top="-7" bottom="89" />
+	<sprite id="ssu_bust_orc_packleader_armor_03" offsetY="35" ic="FF1E222A" width="174" height="214" img="bodies/bust_orc_packleader_armor_03.png" left="-65" right="61" top="-62" bottom="50" />
+	<sprite id="ssu_bust_orc_packleader_armor_03_damaged" offsetY="35" ic="FF1E232B" width="174" height="214" img="bodies/bust_orc_packleader_armor_03_damaged.png" left="-64" right="60" top="-54" bottom="50" />
+	<sprite id="ssu_bust_orc_packleader_armor_03_dead" offsetX="-5" offsetY="20" f="6402" ic="FF232830" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead.png" top="-71" bottom="69" />
+	<sprite id="ssu_bust_orc_packleader_armor_03_dead_arrows" offsetX="-5" offsetY="20" f="6401" ic="FF434D53" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_arrows.png" left="-37" right="31" top="-10" bottom="56" />
+	<sprite id="ssu_bust_orc_packleader_armor_03_dead_javelin" offsetX="-5" offsetY="20" f="6401" ic="FF171F32" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_javelin.png" left="-33" right="29" top="-6" bottom="76" />
+	<sprite id="ssu_bust_orc_packleader_armor_04" offsetY="35" ic="FF282B31" width="174" height="214" img="bodies/bust_orc_packleader_armor_04.png" left="-64" right="60" top="-54" bottom="50" />
+	<sprite id="ssu_bust_orc_packleader_armor_04_damaged" offsetY="35" ic="FF272B30" width="174" height="214" img="bodies/bust_orc_packleader_armor_04_damaged.png" left="-64" right="60" top="-54" bottom="50" />
+	<sprite id="ssu_bust_orc_packleader_armor_04_dead" offsetX="-5" offsetY="20" f="6402" ic="FF2B2F36" width="238" height="186" img="bodies/bust_orc_packleader_armor_04_dead.png" top="-71" bottom="69" />
+	<sprite id="ssu_bust_orc_packleader_armor_04_dead_arrows" offsetX="-5" offsetY="20" f="6401" ic="FF434D53" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_arrows.png" left="-37" right="31" top="-10" bottom="56" />
+	<sprite id="ssu_bust_orc_packleader_armor_04_dead_javelin" offsetX="-5" offsetY="20" f="6401" ic="FF171F32" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_javelin.png" left="-33" right="29" top="-6" bottom="76" />
+	<sprite id="ssu_bust_orc_grunt_armor_03_dead_guts" offsetY="12" f="6401" ic="FF12134A" width="238" height="186" img="bodies/bust_orc_grunt_armor_03_dead_guts.png" left="-39" right="27" top="-6" bottom="56" />
+	<sprite id="ssu_bust_orc_grunt_armor_02_dead_guts" offsetY="12" f="6401" ic="FF111146" width="238" height="186" img="bodies/bust_orc_grunt_armor_02_dead_guts.png" left="-28" right="30" top="-21" bottom="51" />
+	<sprite id="ssu_bust_orc_grunt_armor_04_dead_guts" offsetY="12" f="6401" ic="FF12134E" width="238" height="186" img="bodies/bust_orc_grunt_armor_04_dead_guts.png" left="-47" right="25" top="-3" bottom="53" />
+	<sprite id="ssu_bust_orc_vanguard_armor_01_dead_guts" offsetX="-5" offsetY="18" ic="FF191A48" width="238" height="186" img="bodies/bust_orc_vanguard_armor_01_dead_guts.png" left="-29" right="31" top="-2" bottom="42" />
+	<sprite id="ssu_bust_orc_vanguard_armor_02_dead_guts" offsetX="-5" offsetY="18" ic="FF141547" width="238" height="186" img="bodies/bust_orc_vanguard_armor_02_dead_guts.png" left="-27" right="31" top="8" bottom="52" />
+	<sprite id="ssu_bust_orc_packleader_armor_03_dead_guts" offsetX="-5" offsetY="20" f="6401" ic="FF101042" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_guts.png" left="-54" right="22" top="9" bottom="61" />
+	<sprite id="ssu_bust_orc_packleader_armor_02_dead_guts" offsetX="-5" offsetY="20" f="6401" ic="FF101042" width="238" height="186" img="bodies/bust_orc_packleader_armor_02_dead_guts.png" left="-52" right="24" top="10" bottom="60" />
+	<sprite id="ssu_bust_orc_packleader_armor_04_dead_guts" offsetX="-5" offsetY="20" f="6401" ic="FF101042" width="238" height="186" img="bodies/bust_orc_packleader_armor_03_dead_guts.png" left="-54" right="22" top="9" bottom="61" />
+	<sprite id="ssu_bust_orc_warlock_body" offsetY="35" ic="FF1F292C" width="174" height="214" img="bodies/bust_orc_warlock_body.png" left="-64" right="86" top="-57" bottom="107" />
+	<sprite id="ssu_bust_orc_warlock_body_dead" offsetX="-12" offsetY="30" f="6403" ic="FF1A232B" width="238" height="186" img="bodies/bust_orc_warlock_body_dead.png" left="-97" right="109" top="-72" bottom="98" />
+	<sprite id="ssu_bust_orc_warlock_body_dead_arrows" offsetX="-5" offsetY="18" ic="FF474E53" width="238" height="186" img="bodies/bust_orc_warlock_body_dead_arrows.png" left="-9" right="29" top="0" bottom="54" />
+	<sprite id="ssu_bust_orc_warlock_body_dead_guts" offsetX="-5" offsetY="18" ic="FF171848" width="238" height="186" img="bodies/bust_orc_warlock_body_dead_guts.png" left="-29" right="31" top="1" bottom="45" />
+	<sprite id="ssu_bust_orc_warlock_body_dead_javelin" offsetX="-5" offsetY="18" ic="FF141A2E" width="238" height="186" img="bodies/bust_orc_warlock_body_dead_javelin.png" left="-41" right="35" top="-13" bottom="79" />
+	<sprite id="ssu_bust_orc_warlock_armor_01" offsetY="35" ic="FF1E242B" width="174" height="214" img="bodies/bust_orc_warlock_armor_01.png" left="-70" right="85" top="-67" bottom="37" />
+	<sprite id="ssu_bust_orc_warlock_armor_01_damaged" offsetY="35" ic="FF1D232B" width="174" height="214" img="bodies/bust_orc_warlock_armor_01_damaged.png" left="-70" right="85" top="-67" bottom="37" />
+	<sprite id="ssu_bust_orc_warlock_armor_01_dead" offsetX="-12" offsetY="30" f="6402" ic="FF20252E" width="238" height="186" img="bodies/bust_orc_warlock_armor_01_dead.png" left="-89" right="101" />
+	<sprite id="ssu_bust_orc_warlock_armor_01_dead_arrows" offsetX="-12" offsetY="30" f="6401" ic="FF42494E" width="238" height="186" img="bodies/bust_orc_warlock_armor_01_dead_arrows.png" left="-75" right="43" top="-1" bottom="61" />
+	<sprite id="ssu_bust_orc_warlock_armor_01_dead_javelin" offsetX="-12" offsetY="30" f="6401" ic="FF151C29" width="238" height="186" img="bodies/bust_orc_warlock_armor_01_dead_javelin.png" top="-24" bottom="82" />
+
+	<sprite id="ssu_bust_orc_grunt_head_01" offsetY="35" ic="FF365859" width="174" height="214" img="heads/bust_orc_grunt_head_01.png" left="-44" right="30" top="-19" bottom="53" />
+	<sprite id="ssu_bust_orc_grunt_head_01_dead" offsetY="12" f1="30" f2="-10" ic="FF283D46" width="238" height="186" img="heads/bust_orc_grunt_head_01_dead.png" left="7" right="67" top="-60" bottom="24" />
+	<sprite id="ssu_bust_orc_grunt_head_02" offsetY="35" ic="FF345657" width="174" height="214" img="heads/bust_orc_grunt_head_02.png" left="-43" right="31" top="-21" bottom="53" />
+	<sprite id="ssu_bust_orc_grunt_head_02_dead" offsetY="12" f1="30" f2="-10" ic="FF273C45" width="238" height="186" img="heads/bust_orc_grunt_head_02_dead.png" left="10" right="70" top="-47" bottom="23" />
+	<sprite id="ssu_bust_orc_grunt_head_03" offsetY="35" ic="FF335455" width="174" height="214" img="heads/bust_orc_grunt_head_03.png" left="-45" right="31" top="-19" bottom="51" />
+	<sprite id="ssu_bust_orc_grunt_head_03_dead" offsetY="12" f1="30" f2="-10" ic="FF263C45" width="238" height="186" img="heads/bust_orc_grunt_head_03_dead.png" left="7" right="67" top="-60" bottom="22" />
+	<sprite id="ssu_bust_orc_grunt_helmet_01" offsetY="35" ic="FF242F39" width="174" height="214" img="heads/bust_orc_grunt_helmet_01.png" left="-39" right="13" top="-20" bottom="46" />
+	<sprite id="ssu_bust_orc_grunt_helmet_01_damaged" offsetY="35" ic="FF242F38" width="174" height="214" img="heads/bust_orc_grunt_helmet_01_damaged.png" left="-39" right="13" top="-20" bottom="46" />
+	<sprite id="ssu_bust_orc_grunt_helmet_01_dead" offsetY="12" f="64FF" f1="30" f2="-10" ic="FF212B33" width="238" height="186" img="heads/bust_orc_grunt_helmet_01_dead.png" left="8" right="64" top="-42" bottom="24" />
+	<sprite id="ssu_bust_orc_vanguard_head_01" offsetY="35" ic="FF304652" width="174" height="214" img="heads/bust_orc_vanguard_head_01.png" left="-46" right="42" top="-27" bottom="59" />
+	<sprite id="ssu_bust_orc_vanguard_head_01_dead" offsetX="-5" offsetY="18" f="64FF" f1="40" f2="-10" ic="FF253544" width="238" height="186" img="heads/bust_orc_vanguard_head_01_dead.png" left="7" right="73" top="-73" bottom="25" />
+	<sprite id="ssu_bust_orc_vanguard_head_02" offsetY="35" ic="FF304753" width="174" height="214" img="heads/bust_orc_vanguard_head_02.png" left="-49" right="47" top="-27" bottom="59" />
+	<sprite id="ssu_bust_orc_vanguard_head_02_dead" offsetX="-5" offsetY="18" f="64FF" f1="40" f2="-10" ic="FF253644" width="238" height="186" img="heads/bust_orc_vanguard_head_02_dead.png" left="5" right="75" top="-65" bottom="37" />
+	<sprite id="ssu_bust_orc_vanguard_head_03" offsetY="35" ic="FF2F4653" width="174" height="214" img="heads/bust_orc_vanguard_head_03.png" top="-26" bottom="60" />
+	<sprite id="ssu_bust_orc_vanguard_head_03_dead" offsetX="-5" offsetY="18" f="64FF" f1="40" f2="-10" ic="FF263645" width="238" height="186" img="heads/bust_orc_vanguard_head_03_dead.png" left="7" right="75" top="-73" bottom="17" />
+	<sprite id="ssu_bust_orc_packleader_head_01" offsetY="35" ic="FF293940" width="174" height="214" img="heads/bust_orc_packleader_head_01.png" left="-49" right="39" top="-19" bottom="61" />
+	<sprite id="ssu_bust_orc_packleader_head_01_dead" offsetX="-5" offsetY="20" f1="40" f2="-15" ic="FF23303E" width="238" height="186" img="heads/bust_orc_packleader_head_01_dead.png" left="10" right="74" top="-73" bottom="19" />
+	<sprite id="ssu_bust_orc_packleader_head_02" offsetY="35" ic="FF2B3C43" width="174" height="214" img="heads/bust_orc_packleader_head_02.png" left="-48" right="38" top="-21" bottom="61" />
+	<sprite id="ssu_bust_orc_packleader_head_02_dead" offsetX="-5" offsetY="20" f1="40" f2="-15" ic="FF243240" width="238" height="186" img="heads/bust_orc_packleader_head_02_dead.png" left="11" right="75" top="-73" bottom="17" />
+	<sprite id="ssu_bust_orc_packleader_head_03" offsetY="35" ic="FF293840" width="174" height="214" img="heads/bust_orc_packleader_head_03.png" left="-48" right="38" top="-20" bottom="62" />
+	<sprite id="ssu_bust_orc_packleader_head_03_dead" offsetX="-5" offsetY="20" f1="40" f2="-15" ic="FF232F3D" width="238" height="186" img="heads/bust_orc_packleader_head_03_dead.png" left="12" right="74" top="-72" bottom="20" />
+	<sprite id="ssu_bust_orc_packleader_helmet_05" offsetY="35" ic="FF41454B" width="174" height="214" img="heads/bust_orc_packleader_helmet_05.png" left="-42" right="12" top="-18" bottom="58" />
+	<sprite id="ssu_bust_orc_packleader_helmet_05_damaged" offsetY="35" ic="FF43474D" width="174" height="214" img="heads/bust_orc_packleader_helmet_05_damaged.png" left="-41" right="15" top="-18" bottom="58" />
+	<sprite id="ssu_bust_orc_packleader_helmet_05_dead" offsetX="-5" offsetY="20" f="64FF" f1="40" f2="-15" ic="FF474C52" width="238" height="186" img="heads/bust_orc_packleader_helmet_05_dead.png" left="9" right="77" top="-52" bottom="20" />
+	<sprite id="ssu_bust_orc_packleader_helmet_06" offsetY="35" ic="FF494E55" width="174" height="214" img="heads/bust_orc_packleader_helmet_06.png" left="-49" right="25" top="-21" bottom="55" />
+	<sprite id="ssu_bust_orc_packleader_helmet_06_damaged" offsetY="35" ic="FF3C424A" width="174" height="214" img="heads/bust_orc_packleader_helmet_06_damaged.png" left="-49" right="29" top="-23" bottom="55" />
+	<sprite id="ssu_bust_orc_packleader_helmet_06_dead" offsetX="-5" offsetY="20" f="64FF" f1="40" f2="-15" ic="FF3F454C" width="238" height="186" img="heads/bust_orc_packleader_helmet_06_dead.png" left="2" right="76" top="-64" bottom="18" />
+	<sprite id="ssu_bust_orc_warlock_head_01" offsetY="35" ic="FF2E3E45" width="174" height="214" img="heads/bust_orc_warlock_head_01.png" left="-52" right="40" top="-32" bottom="75" />
+	<sprite id="ssu_bust_orc_warlock_head_01_dead" offsetX="-12" offsetY="30" f1="40" f2="-20" ic="FF25303C" width="238" height="186" img="heads/bust_orc_warlock_head_01_dead.png" left="-1" right="85" top="-83" bottom="19" />
+	<sprite id="ssu_bust_orc_bear_head_helm" offsetY="35" ic="FF2E343D" width="174" height="214" img="heads/bust_orc_bear_head_helm.png" left="-42" right="50" top="-28" bottom="79" />
+	<sprite id="ssu_bust_orc_bear_head_helm_damaged" offsetY="35" ic="FF2E353E" width="174" height="214" img="heads/bust_orc_bear_head_helm_damaged.png" left="-42" right="50" top="-28" bottom="79" />
+	<sprite id="ssu_bust_orc_bear_head_helm_dead" offsetY="12" f="64FF" f1="30" f2="-10" ic="FF2A3038" width="238" height="186" img="heads/bust_orc_bear_head_helm_dead.png" left="9" right="65" top="-43" bottom="57" />
+	<sprite id="ssu_bust_orc_bone_helm" offsetY="35" ic="FF2E343D" width="174" height="214" img="heads/bust_orc_bone_helm.png" left="-44" right="23" top="-18" bottom="56" />
+	<sprite id="ssu_bust_orc_bone_helm_damaged" offsetY="35" ic="FF2E353E" width="174" height="214" img="heads/bust_orc_bone_helm_damaged.png" left="-44" right="23" top="-18" bottom="56" />
+	<sprite id="ssu_bust_orc_bone_helm_dead" offsetY="12" f="64FF" f1="30" f2="-10" ic="FF2A3038" width="238" height="186" img="heads/bust_orc_bone_helm_dead.png" left="9" right="65" top="-43" bottom="57" />
+
+
+	<sprite id="ssu_named_orc_mace_2h" offsetY="35" f2="-50" ic="FF4E5860" width="104" height="142" img="weapons/named_orc_mace_2h.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_named_orc_mace_2h_bloodied" offsetY="35" f2="-50" ic="FF3D4758" width="130" height="142" img="weapons/named_orc_mace_2h_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_staff" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_staff.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_staff_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_staff_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_sword" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_sword.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_sword_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_sword_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_1h_sword" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_1h_sword.png" left="-40" right="81" top="-64" bottom="52" />
+	<sprite id="ssu_orc_1h_sword_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_1h_sword_bloodied.png" left="-40" right="81" top="-64" bottom="52" />
+	<sprite id="ssu_orc_hammer_2h_low" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_hammer_2h_low.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_hammer_2h_low_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_hammer_2h_low_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_cleaver" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_cleaver.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_cleaver_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_cleaver_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_axe" offsetY="35" f2="-50" ic="FF4D545F" width="180" height="152" img="weapons/orc_axe.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_axe_bloodied" offsetY="35" f2="-50" ic="FF404757" width="180" height="152" img="weapons/orc_axe_bloodied.png" left="-95" right="28" top="-64" bottom="52" />
+	<sprite id="ssu_orc_mace" offsetY="35" f2="-50" ic="FF3A434B" width="130" height="142" img="weapons/orc_mace.png" left="-1" right="59" top="-68" bottom="14" />
+	<sprite id="ssu_orc_mace_bloodied" offsetY="35" f2="-50" ic="FF353C49" width="130" height="142" img="weapons/orc_mace_bloodied.png" left="-1" right="59" top="-68" bottom="14" />
+
+</brush>

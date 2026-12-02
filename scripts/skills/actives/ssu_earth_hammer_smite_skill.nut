@@ -8,7 +8,7 @@ this.ssu_earth_hammer_smite_skill <- this.inherit("scripts/skills/skill", {
 		this.m.KilledString = "Crushed";
 		this.m.Icon = "skills/ssu_earth_hammer_smite.png";
 		this.m.IconDisabled = "skills/ssu_earth_hammer_smite_bw.png";
-		this.m.Overlay = "active_122";
+		this.m.Overlay = "ssu_earth_hammer_smite";
 		this.m.SoundOnUse = [
 			"sounds/combat/smash_01.wav",
 			"sounds/combat/smash_02.wav",

@@ -4,21 +4,6 @@
 	{
 		_list.extend([
 			{
-				R = 80,
-				P = 1.0,
-				S = "weapons/ssu_spontoon01"
-			},
-			{
-				R = 85,
-				P = 1.0,
-				S = "weapons/ssu_spontoon02"
-			},
-			{
-				R = 90,
-				P = 1.0,
-				S = "weapons/ssu_spontoon03"
-			},
-			{
 				R = 95,
 				P = 1.0,
 				S = "weapons/ssu_polehammer"
@@ -36,7 +21,7 @@
 			{
 				R = 97,
 				P = 2.0,
-				S = "weapons/named/ssu_named_goedendag"
+				S = "weapons/named/legend_named_military_goedendag"
 			},
 			{
 				R = 98,

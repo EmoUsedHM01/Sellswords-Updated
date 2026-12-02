@@ -175,7 +175,7 @@ this.ssu_desperado_high <- this.inherit("scripts/entity/tactical/human", {
 				"weapons/named/legend_named_infantry_axe",
 				"weapons/named/named_two_handed_flail",
 				"weapons/named/legend_named_military_goedendag",
-				"weapons/named/ssu_named_goedendag",				
+				"weapons/named/legend_named_military_goedendag",				
 				"weapons/named/named_two_handed_mace",
 				"weapons/named/named_two_handed_hammer"				
 			];

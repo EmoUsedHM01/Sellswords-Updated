@@ -116,7 +116,7 @@ this.ssu_sergeant_guest <- this.inherit("scripts/entity/tactical/player", {
 			"weapons/legend_swordstaff",
 			"weapons/legend_infantry_axe",
 			"weapons/legend_military_goedendag",
-			"weapons/ssu_heavy_goedendag"				
+			"weapons/legend_military_goedendag"				
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 

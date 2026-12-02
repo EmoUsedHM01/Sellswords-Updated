@@ -129,8 +129,7 @@ this.ssu_immortal <- this.inherit("scripts/entity/tactical/human", {
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Mainhand))
 		{
 			local weapons = [
-				"weapons/barbarians/ssu_barbarian_hammer",
-				"weapons/barbarians/ssu_barbarian_mace",
+				"weapons/barbarians/skull_hammer",
 				"weapons/barbarians/rusty_warblade",
 				"weapons/barbarians/heavy_rusty_axe"
 			];

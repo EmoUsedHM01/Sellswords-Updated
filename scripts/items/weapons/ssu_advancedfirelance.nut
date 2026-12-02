@@ -17,8 +17,8 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_advancedfirelance";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name1;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Description;
-		this.m.IconLarge = "weapons/ranged/ssu_firelance.png";
-		this.m.Icon = "weapons/ranged/ssu_firelance_70.png";
+		this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
+		this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Spear | this.Const.Items.WeaponType.Firearm;
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.ItemType = this.Const.Items.ItemType.Weapon | this.Const.Items.ItemType.Ammo | this.Const.Items.ItemType.TwoHanded;
@@ -26,7 +26,7 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.IsDroppedAsLoot = true;
 		this.m.AddGenericSkill = true;
 		this.m.ShowArmamentIcon = true;
-		this.m.ArmamentIcon = "ssu_icon_firelance_01_empty";
+		this.m.ArmamentIcon = "ssu_icon_advanced_firelance_01_empty";
 		this.m.Value = 2050;
 		this.m.Ammo = 3;
 		this.m.AmmoMax = 3;
@@ -61,16 +61,16 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 		if (this.m.Ammo > 0)
 		{
 			this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name1;
-			this.m.IconLarge = "weapons/ranged/ssu_firelance.png";
-			this.m.Icon = "weapons/ranged/ssu_firelance_70.png";
-			this.m.ArmamentIcon = "ssu_icon_firelance_01_empty";
+			this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
+			this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
+			this.m.ArmamentIcon = "ssu_icon_advanced_firelance_01_empty";
 		}
 		else
 		{
 			this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name2;
-			this.m.IconLarge = "weapons/ranged/ssu_firelance.png";
-			this.m.Icon = "weapons/ranged/ssu_firelance_70.png";
-			this.m.ArmamentIcon = "ssu_icon_firelance_01_loaded";
+			this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
+			this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
+			this.m.ArmamentIcon = "ssu_icon_advanced_firelance_01_loaded";
 		}
 
 		this.updateAppearance();

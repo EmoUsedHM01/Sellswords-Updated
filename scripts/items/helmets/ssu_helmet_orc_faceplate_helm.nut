@@ -22,9 +22,9 @@ this.ssu_helmet_orc_faceplate_helm <- this.inherit("scripts/items/helmets/helmet
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_01_helmet_01";
-		this.m.SpriteDamaged = "ssu_bust_orc_01_helmet_01_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_01_helmet_01_dead";
+		this.m.Sprite = "ssu_bust_orc_grunt_helmet_01";
+		this.m.SpriteDamaged = "ssu_bust_orc_grunt_helmet_01_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_grunt_helmet_01_dead";
 	}
 
 });

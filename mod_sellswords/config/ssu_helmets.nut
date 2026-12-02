@@ -4338,19 +4338,7 @@
 					[1, "top/legend_helmet_faceplate_flat", 1],//35,-2,300,-1		ss40,-2,350,-1
 				],
 				Vanity = [
-					[1, "vanity/ssu_adorned_closed_flat_top_with_mail_vanity"],//10,0,100			
-				]
-			},
-			{
-				Hoods = [
-					[1, "hood/legend_helmet_chain_hood"],// 75,-4,300
-				],
-				Helms = [
-					[1, "helm/ssu_adorned_closed_flat_top_with_mail"],//215,-15,3000,-2
-				],
-				Tops = [],
-				Vanity = [
-					[1, "vanity/ssu_adorned_closed_flat_top_with_mail_vanity"],//10,0,100
+					[1, "vanity/legend_helmet_chaperon"],//15,-1,200
 				]
 			}
 		]
@@ -4366,9 +4354,10 @@
 				Helms = [
 					[1, "helm/ssu_adorned_full_helm"],//210,-14,3500,-2				
 				],
-				Tops = [],
+				Tops = [
+					[1, "top/legend_helmet_helm_adornment"],//20,0,500
+				],
 				Vanity = [
-					[1, "vanity/ssu_adorned_heavy_vanity"],//10,0,100			
 				]
 			}			
 		]
@@ -4458,7 +4447,6 @@
 					[1, "helm/ssu_named_conic_helmet"],//250-270,14-16  5000				
 				],
 				Tops = [
-					[1, "top/ssu_named_mask"],//40-50,-1,-2,800
 					[1, "top/legend_helmet_facemask"],//20,-1,150,0		ss35,-1,450,-2					
 				],
 				Vanity = [
@@ -4480,7 +4468,6 @@
 					[1, "helm/ssu_named_conic_helmet"],//250-270,14-16  5000				
 				],
 				Tops = [
-					[1, "top/ssu_named_mask"],//40-50,-1,-2,800
 					[1, "top/legend_helmet_facemask"],//20,-1,150,0		ss35,-1,450,-2					
 				],
 				Vanity = []

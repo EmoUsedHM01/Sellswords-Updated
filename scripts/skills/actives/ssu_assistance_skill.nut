@@ -7,6 +7,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_assistance_skill.Description;
 		this.m.Icon = "skills/ssu_active_assistance.png";
 		this.m.IconDisabled = "skills/ssu_active_assistance_sw.png";
+		this.m.Overlay = "ssu_assistance";
 		this.m.SoundOnUse = [
 			"sounds/combat/inspire_01.wav",
 			"sounds/combat/inspire_02.wav"

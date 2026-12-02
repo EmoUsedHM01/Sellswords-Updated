@@ -66,7 +66,7 @@
 			}
 			else
 			{
-				this.m.Items.equip(this.new("scripts/items/weapons/named/ssu_named_spontoon"));
+				this.m.Items.equip(this.new("scripts/items/weapons/named/legend_named_halberd"));
 			}			
 		}
 		else
@@ -95,7 +95,7 @@
 					"weapons/legend_swordstaff",
 					"weapons/ssu_kriegsmesser",
 					"weapons/warbrand",
-					"weapons/ssu_spontoon03"						
+					"weapons/legend_halberd"						
 				]);
 			}
 

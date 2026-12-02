@@ -114,7 +114,7 @@ this.ssu_nomad_sergeant <- this.inherit("scripts/entity/tactical/human", {
 			"weapons/military_cleaver",			
 			"weapons/legend_battle_glaive",
 			"weapons/legend_military_goedendag",
-			"weapons/ssu_heavy_goedendag",
+			"weapons/legend_military_goedendag",
 			"weapons/oriental/two_handed_scimitar",			
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));

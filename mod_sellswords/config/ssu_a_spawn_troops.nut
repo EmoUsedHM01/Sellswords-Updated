@@ -297,30 +297,6 @@
 	NameList = null,
 }
 
-::Const.World.Spawn.Troops.SsuPeasantgravedigger <-
-{
-	ID = this.Const.EntityType.SsuPeasantgravedigger,
-	Variant = 1,
-	Strength = 10,
-	Cost = 20,
-	Row = -1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantgravedigger",
-	NameList = this.Const.Strings.BanditLeaderNames,
-	TitleList = null
-}
-
-::Const.World.Spawn.Troops.SsuPeasantherbalist <-
-{
-	ID = this.Const.EntityType.SsuPeasantherbalist,
-	Variant = 1,
-	Strength = 10,
-	Cost = 20,
-	Row = -1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantherbalist",
-	NameList = this.Const.Strings.BanditLeaderNames,
-	TitleList = null
-}
-
 ::Const.World.Spawn.Troops.SsuPeasantblacksmith <-
 {
 	ID = this.Const.EntityType.SsuPeasantblacksmith,
@@ -353,18 +329,6 @@
 	Cost = 10,
 	Row = 1,
 	Script = "scripts/entity/tactical/humans/ssu_peasantminstrel",
-	NameList = this.Const.Strings.BanditLeaderNames,
-	TitleList = null
-}
-
-::Const.World.Spawn.Troops.SsuPeasantjuggler <-
-{
-	ID = this.Const.EntityType.SsuPeasantjuggler,
-	Variant = 0,
-	Strength = 10,
-	Cost = 20,
-	Row = 1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantjuggler",
 	NameList = this.Const.Strings.BanditLeaderNames,
 	TitleList = null
 }
@@ -447,17 +411,6 @@
 	Cost = 20,
 	Row = 2,
 	Script = "scripts/entity/tactical/humans/ssu_retiredsoldierpol",
-	TitleList = null
-}
-
-::Const.World.Spawn.Troops.SsuPeasantkiller <-
-{
-	ID = this.Const.EntityType.SsuPeasantkiller,
-	Variant = 0,
-	Strength = 10,
-	Cost = 20,
-	Row = 1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantkiller",
 	TitleList = null
 }
 

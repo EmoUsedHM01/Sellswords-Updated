@@ -61,7 +61,7 @@
 					"weapons/two_handed_mace",
 					"weapons/longsword",
 					"weapons/longsword",
-					"weapons/ssu_spontoon01",
+					"weapons/legend_halberd",
 					"weapons/legend_infantry_axe",
 					"weapons/hooked_blade",
 					"weapons/billhook",
@@ -73,7 +73,7 @@
 					"weapons/two_handed_mace",
 					"weapons/longsword",
 					"weapons/longsword",
-					"weapons/ssu_spontoon01",
+					"weapons/legend_halberd",
 					"weapons/longaxe",
 					"weapons/legend_ranged_flail",
 				];
@@ -93,7 +93,7 @@
 					"weapons/longsword",
 					"weapons/longsword",
 					"weapons/longaxe",
-					"weapons/ssu_spontoon02",
+					"weapons/legend_halberd",
 				];
 			}				
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));				

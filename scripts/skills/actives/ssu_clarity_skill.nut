@@ -9,6 +9,7 @@ this.ssu_clarity_skill <- this.inherit("scripts/skills/skill", {
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_clarity_skill.Description;
 		this.m.Icon = "skills/ssu_clarity_skill.png";
 		this.m.IconDisabled = "skills/ssu_clarity_skill_bw.png";
+		this.m.Overlay = "ssu_clarity";
 		this.m.SoundOnUse = [];
 		this.m.Type = this.Const.SkillType.Active;
 		this.m.Order = this.Const.SkillOrder.Any;

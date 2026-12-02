@@ -28,10 +28,10 @@ this.ssu_helmet_orc_packleader_medium_helm <- this.inherit("scripts/items/legend
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_orc_03_helmet_05";
-		this.m.SpriteDamaged = "ssu_bust_orc_03_helmet_05_damaged";
-		this.m.SpriteCorpse = "ssu_bust_orc_03_helmet_05_dead";
-		this.m.Icon = "helmets/ssu_inventory_helmet_73.png";
+		this.m.Sprite = "ssu_bust_orc_packleader_helmet_05";
+		this.m.SpriteDamaged = "ssu_bust_orc_packleader_helmet_05_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_packleader_helmet_05_dead";
+		this.m.Icon = "helmets/ssu_inventory_named_conic_helmet.png";
 		this.m.IconLarge = this.m.Icon;
 		this.m.OverlayIcon = this.m.Icon;
 		this.m.OverlayIconLarge = this.m.OverlayIcon;

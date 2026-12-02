@@ -25,9 +25,9 @@ this.ssu_helmet_orc_bone_helm <- this.inherit("scripts/items/helmets/helmet", {
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_greenskin_08_helmet_01";
-		this.m.SpriteDamaged = "ssu_bust_greenskin_08_helmet_01_damaged";
-		this.m.SpriteCorpse = "ssu_bust_greenskin_08_helmet_01_dead";
+		this.m.Sprite = "ssu_bust_orc_bone_helm";
+		this.m.SpriteDamaged = "ssu_bust_orc_bone_helm_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_bone_helm_dead";
 	}
 
 });

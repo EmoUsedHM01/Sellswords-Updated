@@ -40,7 +40,7 @@
 				"weapons/legend_infantry_axe",
 				"weapons/legend_two_handed_club",
 				"weapons/two_handed_mace",
-				"weapons/ssu_spontoon01",						
+				"weapons/legend_halberd",						
 			];
 
 			if (this.Const.DLC.Unhold)

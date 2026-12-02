@@ -19,9 +19,9 @@ this.ssu_guerdan_armor <- this.inherit("scripts/items/armor/armor", {
 
 	function updateVariant()
 	{
-		this.m.Sprite = "ssu_bust_greenskin_06_armor_01";
-		this.m.SpriteDamaged = "ssu_bust_greenskin_06_armor_01_damaged";
-		this.m.SpriteCorpse = "ssu_bust_greenskin_06_armor_01_dead";
+		this.m.Sprite = "ssu_bust_orc_warlock_armor_01";
+		this.m.SpriteDamaged = "ssu_bust_orc_warlock_armor_01_damaged";
+		this.m.SpriteCorpse = "ssu_bust_orc_warlock_armor_01_dead";
 	}
 
 });

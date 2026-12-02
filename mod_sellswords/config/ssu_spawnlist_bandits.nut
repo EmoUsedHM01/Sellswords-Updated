@@ -23,25 +23,8 @@
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantgravedigger,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
-				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantkiller,
 				Cost = 20
 			}
 		]
@@ -73,25 +56,8 @@
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantgravedigger,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
-				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantkiller,
 				Cost = 20
 			}
 		]
@@ -192,30 +158,13 @@
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantgravedigger,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
-				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
 				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantkiller,
 				Cost = 20
 			}
 		]
@@ -280,30 +229,13 @@
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantgravedigger,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
-				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
 				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantkiller,
 				Cost = 20
 			}
 		]
@@ -559,30 +491,13 @@
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantgravedigger,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantherbalist,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
 				Cost = 20
 			},
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantjuggler,
-				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
 				MinR = 0.6 * 385,
-				Cost = 20
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantkiller,
 				Cost = 20
 			}
 		]

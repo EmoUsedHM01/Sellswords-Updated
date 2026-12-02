@@ -131,7 +131,7 @@
 			}
 			else if (r == 11)
 			{
-				this.m.Items.equip(this.new("scripts/items/weapons/ssu_spontoon01"));
+				this.m.Items.equip(this.new("scripts/items/weapons/legend_halberd"));
 			}				
 		}
 		else

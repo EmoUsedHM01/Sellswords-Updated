@@ -154,8 +154,7 @@ this.ssu_barbarian_king <- this.inherit("scripts/entity/tactical/human", {
 				"weapons/barbarians/heavy_rusty_axe",
 				"weapons/barbarians/rusty_warblade",
 				"weapons/barbarians/heavy_rusty_axe",
-				"weapons/barbarians/ssu_barbarian_hammer",
-				"weapons/barbarians/ssu_barbarian_mace"
+				"weapons/barbarians/skull_hammer",
 			];
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		}
