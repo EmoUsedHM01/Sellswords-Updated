@@ -39,25 +39,19 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]			
-		}			
-	],	
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
 			Type = this.Const.World.Spawn.Troops.SsuSellswordSergeant,
 			Cost = 40
-		}
-	],	
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 700,
 			Type = this.Const.World.Spawn.Troops.SsuSellswordElite,
 			Cost = 40
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 900,
@@ -79,22 +73,22 @@ if (!("Spawn" in ::Const.World))
 		{
 			Weight = 12,
 			MinR = 200,
-			MaxCount = 2,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.Gunner,
-					Cost = 30
+					Cost = 30,
+					MaxCount = 2
 				}
 			]
 		},
 		{
 			Weight = 15,
 			MinR = 200,	
-			MaxCount = 1,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuOathbringer,
-					Cost = 40,				
+					Cost = 40,
+					MaxCount = 1
 				}
 			]
 		},
@@ -146,11 +140,11 @@ if (!("Spawn" in ::Const.World))
 		{
 			Weight = 1,
 			MinR = 400,
-			MaxCount = 1,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuLindwurmSlayer,
 					Cost = 80,
+					MaxCount = 1,
 					Roll = true
 				}
 			]
@@ -191,11 +185,11 @@ if (!("Spawn" in ::Const.World))
 		{
 			Weight = 5,
 			MinR = 450,
-			MaxCount = 1,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuHedgeKnight,
 					Cost = 40,
+					MaxCount = 1,
 					MinGuards = 1,
 					MaxGuards = 2,
 					MaxGuardsWeight = 25,
@@ -215,11 +209,11 @@ if (!("Spawn" in ::Const.World))
 		{
 			Weight = 6,
 			MinR = 450,
-			MaxCount = 2,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.Swordmaster,
-					Cost = 40
+					Cost = 40,
+					MaxCount = 2
 				}
 			]
 		}		
@@ -257,25 +251,19 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]			
-		}			
-	],	
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
 			Type = this.Const.World.Spawn.Troops.SsuSellswordSergeant,
 			Cost = 40
-		}
-	],	
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 700,
 			Type = this.Const.World.Spawn.Troops.SsuSellswordElite,
 			Cost = 40
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 900,
@@ -556,7 +544,7 @@ if (!("Spawn" in ::Const.World))
 	]
 };
 
-::Const.World.Spawn.Mercenaries.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Mercenaries, [
 	{
 		MinR = 750,
 		MinCount = 1,
@@ -579,7 +567,7 @@ if (!("Spawn" in ::Const.World))
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Mercenaries, [
 	{
@@ -708,9 +696,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 80,
 			Type = this.Const.World.Spawn.Troops.StandardBearer,
 			Cost = 20
-		}		
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 400,			
 			Weight = 100,
@@ -729,9 +715,7 @@ if (!("Spawn" in ::Const.World))
 					}
 				}
 			]			
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			MinR = 625,			
 			Weight = 100,
@@ -1085,25 +1069,19 @@ if (!("Spawn" in ::Const.World))
 			MinR = 250,
 			Type = this.Const.World.Spawn.Troops.Officer,
 			Cost = 35
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 325,
 			Type = this.Const.World.Spawn.Troops.Officer,
 			Cost = 35
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 400,
 			Type = this.Const.World.Spawn.Troops.Officer,
 			Cost = 35
-		}
-	],
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
@@ -1239,9 +1217,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 100,
 			Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 			Cost = 40
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
@@ -1260,9 +1236,7 @@ if (!("Spawn" in ::Const.World))
 					}
 				}
 			]			
-		}
-	],	
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 750,
@@ -1281,9 +1255,7 @@ if (!("Spawn" in ::Const.World))
 					}
 				}
 			]			
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 900,
@@ -1623,9 +1595,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 70,
 			Type = this.Const.World.Spawn.Troops.BarbarianDrummer,
 			Cost = 20
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 650,
 			Weight = 100,

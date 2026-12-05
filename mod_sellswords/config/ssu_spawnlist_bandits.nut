@@ -16,16 +16,19 @@
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			}
 		]
 	}
@@ -49,31 +52,32 @@
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			}
 		]
 	}
 ]);
 
-::Const.World.Spawn.BanditRaiders.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditRaiders, [
 	{
 		Weight = 100,
 		MinR = 250,
+		MaxR = 499,
 		Type = this.Const.World.Spawn.Troops.BanditLeader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.BanditRaiders.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 400,
@@ -95,7 +99,7 @@
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditRaiders, [
 	{
@@ -151,16 +155,19 @@
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
@@ -171,16 +178,14 @@
 	}
 ]);
 
-::Const.World.Spawn.BanditDefenders.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditDefenders, [
 	{
 		Weight = 100,
 		MinR = 250,
+		MaxR = 499,
 		Type = this.Const.World.Spawn.Troops.BanditLeader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.BanditDefenders.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 400,
@@ -202,7 +207,7 @@
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditDefenders, [
 	{
@@ -222,16 +227,19 @@
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
@@ -297,16 +305,13 @@
 	}
 ]);
 
-::Const.World.Spawn.BanditBoss.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
 	{
 		Weight = 100,
 		MinR = 180,
 		Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.BanditBoss.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 400,
@@ -327,17 +332,14 @@
 
 			}
 		]
-	}
-];
-
-::Const.World.Spawn.BanditBoss.SsuFixed3 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 550,
 		Type = this.Const.World.Spawn.Troops.Swordmaster,
 		Cost = 40
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditBoss, [
 	{
@@ -388,16 +390,7 @@
 	}
 ]);
 
-::Const.World.Spawn.BanditArmy.SsuFixed <- [
-	{
-		MinR = 300,
-		Weight = 100,
-		Type = this.Const.World.Spawn.Troops.BanditLeader,
-		Cost = 10
-	}
-];
-
-::Const.World.Spawn.BanditArmy.SsuFixed2 <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
 	{
 		Weight = 100,
 		MinR = 400,
@@ -419,16 +412,7 @@
 			}
 		]
 	}
-];
-
-::Const.World.Spawn.BanditArmy.SsuFixed3 <- [
-	{
-		MinR = 750,
-		Weight = 100,
-		Type = this.Const.World.Spawn.Troops.BanditLeader,
-		Cost = 10
-	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditArmy, [
 	{
@@ -443,7 +427,7 @@
 		]
 	},
 	{
-		Join = ::Const.World.Spawn.Troops.BanditLeader,
+		Join = ::Const.World.Spawn.Troops.HedgeKnight,
 		Weight = 4,
 		Types = [
 			{
@@ -484,16 +468,19 @@
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
 				MinR = 0.7 * 385,
-				Cost = 20
+				Cost = 20,
+				MaxCount = 2
 			},
 			{
 				Type = this.Const.World.Spawn.Troops.SsuOutlander,
@@ -504,11 +491,11 @@
 	}
 ]);
 
-::Const.World.Spawn.BanditsDisguisedAsDirewolves.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditsDisguisedAsDirewolves, [
 	{
 		MinR = 180,
 		Weight = 100,
 		Type = this.Const.World.Spawn.Troops.SsuBanditleaderwolf,
 		Cost = 20
 	}
-];
+]);

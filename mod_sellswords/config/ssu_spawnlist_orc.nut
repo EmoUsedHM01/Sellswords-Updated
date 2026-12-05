@@ -1,22 +1,16 @@
-::Const.World.Spawn.OrcRaiders.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcRaiders, [
 	{
 		Weight = 100,
 		MinR = 350,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40,
-	}
-];
-
-::Const.World.Spawn.OrcRaiders.SsuFixed <- [
+	},
 	{
 		Weight = 100,
 		MinR = 550,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.OrcRaiders.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 750,
@@ -42,18 +36,18 @@
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcRaiders, [
 	{
-		Join = ::Const.World.Spawn.Troops.LegendOrcElite,
-		Weight = 5,
+		Weight = 1,
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuOrcWarlock,
 				MinR = 550,
 				Cost = 100,
-				Roll = true
+				Roll = true,
+				MaxCount = 2
 			}
 		]
 	},
@@ -79,62 +73,31 @@
 	}
 ]);
 
-::Const.World.Spawn.OrcDefenders.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcDefenders, [
 	{
 		Weight = 100,
 		MinR = 300,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40,
-	}
-];
-
-::Const.World.Spawn.OrcDefenders.SsuFixed <- [
+	},
 	{
 		Weight = 100,
 		MinR = 500,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40
 	}
-];
-
-::Const.World.Spawn.OrcDefenders.SsuFixed2 <- [
-	{
-		Weight = 100,
-		MinR = 700,
-		Type = this.Const.World.Spawn.Troops.OrcWarlord,
-		Cost = 40,
-		MinGuards = 1,
-		MaxGuards = 1,
-		MaxGuardsWeight = 50,
-		Guards = [
-			{
-				Type = this.Const.World.Spawn.Troops.LegendOrcBehemoth,
-				Cost = 40,
-				function Weight(scale) {
-					return 50;
-				}
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.LegendOrcElite,
-				Cost = 40,
-				function Weight(scale) {
-					return 50;
-				}
-			}
-		]
-	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcDefenders, [
 	{
-		Join = ::Const.World.Spawn.Troops.LegendOrcElite,
 		Weight = 5,
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuOrcWarlock,
 				MinR = 550,
 				Cost = 100,
-				Roll = true
+				Roll = true,
+				MaxCount = 2
 			}
 		]
 	},
@@ -160,15 +123,12 @@
 	}
 ]);
 
-::Const.World.Spawn.OrcBoss.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcBoss, [
 	{
 		Weight = 100
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.OrcBoss.SsuFixed <- [
+	},
 	{
 		Weight = 100,
 		MinR = 400,
@@ -193,31 +153,13 @@
 				}
 			}
 		]
-	}
-];
-
-::Const.World.Spawn.OrcBoss.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 600,
-		Type = this.Const.World.Spawn.Troops.OrcWarlord,
-		Cost = 40,
-		MinGuards = 1,
-		MaxGuards = 1,
-		MaxGuardsWeight = 50,
-		Guards = [
-			{
-				Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
-				Cost = 40,
-				function Weight(scale) {
-					return 100;
-				}
-			}
-		]
-	}
-];
-
-::Const.World.Spawn.OrcBoss.SsuFixed3 <- [
+		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
+		Cost = 40
+	},
 	{
 		Weight = 100,
 		MinR = 800,
@@ -236,7 +178,7 @@
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcBoss, [
 	{

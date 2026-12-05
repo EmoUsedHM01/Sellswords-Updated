@@ -1,29 +1,23 @@
-::Const.World.Spawn.Southern.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Southern, [
 	{
 		Weight = 100,
 		MinR = 325,
 		Type = this.Const.World.Spawn.Troops.Officer,
 		Cost = 35
-	}
-];
-
-::Const.World.Spawn.Southern.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 400,
 		Type = this.Const.World.Spawn.Troops.Officer,
 		Cost = 35
-	}
-];
-
-::Const.World.Spawn.Southern.SsuFixed3 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 500,
 		Type = this.Const.World.Spawn.Troops.Officer,
 		Cost = 35
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Southern, [
 	{

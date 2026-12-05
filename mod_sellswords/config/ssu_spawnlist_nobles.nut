@@ -1,4 +1,4 @@
-::Const.World.Spawn.Noble.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Noble, [
 	{
 		MinR = 400,
 		Weight = 100,
@@ -29,10 +29,7 @@
 
 			}
 		]
-	}
-];
-
-::Const.World.Spawn.Noble.SsuFixed2 <- [
+	},
 	{
 		MinR = 625,
 		Weight = 100,
@@ -64,7 +61,7 @@
 			}
 		]
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Noble, [
 	{

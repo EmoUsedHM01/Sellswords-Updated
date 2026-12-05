@@ -482,6 +482,15 @@
 		}
 	},
 
+	// adds SSU units to the Fixed list of a party list, every unit of that list that fits the resources is put into the party
+	addFixed = function( _party, _units )
+	{
+		if (!("Fixed" in _party))
+			_party.Fixed <- [];
+
+		_party.Fixed.extend(_units);
+	},
+
 	// adds SSU units to a party list of Legends without replacing anything in it
 	// a group with Join is put into the group of the list that has that unit, so its units can be picked in place of that one
 	// without Join, or if the list has no such group, the group is added on its own with its Weight

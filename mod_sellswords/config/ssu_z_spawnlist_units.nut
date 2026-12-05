@@ -182,9 +182,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]			
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 250,			
@@ -204,9 +202,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]			
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,			
@@ -226,9 +222,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]			
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 700,			
@@ -654,9 +648,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 50,
 			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
 			Cost = 5
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 480,
 			MinCount = 1,
@@ -905,9 +897,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 70,
 			Type = this.Const.World.Spawn.Troops.BarbarianDrummer,
 			Cost = 20
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 600,
 			Weight = 100,
@@ -994,78 +984,66 @@ if (!("Spawn" in ::Const.World))
 			Weight = 70,
 			Type = this.Const.World.Spawn.Troops.BarbarianDrummer,
 			Cost = 20
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 250,
 			Weight = 100,
-			Types = [
+			Type = this.Const.World.Spawn.Troops.BarbarianBeastmaster,
+			Cost = 15,
+			MinGuards = 1,
+			MaxGuards = 2,
+			MaxGuardsWeight = 50,
+			Guards = [
 				{
-					Type = this.Const.World.Spawn.Troops.BarbarianBeastmaster,
-					Cost = 15,
-					MinGuards = 1,
-					MaxGuards = 2,
-					MaxGuardsWeight = 50,
-					Guards = [
-						{
-							Type = this.Const.World.Spawn.Troops.BarbarianUnhold,
-							Cost = 50,
-							function Weight( scale )
-							{
-								local c = 100 - scale * 100;
-								return this.Math.max(20, c);
-							}
+					Type = this.Const.World.Spawn.Troops.BarbarianUnhold,
+					Cost = 50,
+					function Weight( scale )
+					{
+						local c = 100 - scale * 100;
+						return this.Math.max(20, c);
+					}
 
-						},
-						{
-							Type = this.Const.World.Spawn.Troops.BarbarianUnholdFrost,
-							Cost = 70,
-							function Weight( scale )
-							{
-								local c = 100 - (1.0 - scale) * 100;
-								return this.Math.min(80, c);
-							}
+				},
+				{
+					Type = this.Const.World.Spawn.Troops.BarbarianUnholdFrost,
+					Cost = 70,
+					function Weight( scale )
+					{
+						local c = 100 - (1.0 - scale) * 100;
+						return this.Math.min(80, c);
+					}
 
-						}
-					]
 				}
 			]
-		}
-	],	
-	SsuFixed2 = [
+		},
 		{
 			MinR = 500,
 			Weight = 100,
-			Types = [
+			Type = this.Const.World.Spawn.Troops.BarbarianBeastmaster,
+			Cost = 15,
+			MinGuards = 1,
+			MaxGuards = 2,
+			MaxGuardsWeight = 50,
+			Guards = [
 				{
-					Type = this.Const.World.Spawn.Troops.BarbarianBeastmaster,
-					Cost = 15,
-					MinGuards = 1,
-					MaxGuards = 2,
-					MaxGuardsWeight = 50,
-					Guards = [
-						{
-							Type = this.Const.World.Spawn.Troops.BarbarianUnhold,
-							Cost = 50,
-							function Weight( scale )
-							{
-								local c = 100 - scale * 100;
-								return this.Math.max(20, c);
-							}
+					Type = this.Const.World.Spawn.Troops.BarbarianUnhold,
+					Cost = 50,
+					function Weight( scale )
+					{
+						local c = 100 - scale * 100;
+						return this.Math.max(20, c);
+					}
 
-						},
-						{
-							Type = this.Const.World.Spawn.Troops.BarbarianUnholdFrost,
-							Cost = 70,
-							function Weight( scale )
-							{
-								local c = 100 - (1.0 - scale) * 100;
-								return this.Math.min(80, c);
-							}
+				},
+				{
+					Type = this.Const.World.Spawn.Troops.BarbarianUnholdFrost,
+					Cost = 70,
+					function Weight( scale )
+					{
+						local c = 100 - (1.0 - scale) * 100;
+						return this.Math.min(80, c);
+					}
 
-						}
-					]
 				}
 			]
 		}
@@ -1148,17 +1126,13 @@ if (!("Spawn" in ::Const.World))
 			MinR = 200,
 			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
 			Cost = 20
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 280,
 			Type = this.Const.World.Spawn.Troops.BanditLeader,
 			Cost = 40
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 400,
@@ -1474,25 +1448,19 @@ if (!("Spawn" in ::Const.World))
 			Weight = 1,
 			Cost = 25,
 			Roll = true
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 250,
 			Type = this.Const.World.Spawn.Troops.SsuBanditSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 400,
 			Type = this.Const.World.Spawn.Troops.SsuBanditSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 650,
@@ -1696,17 +1664,13 @@ if (!("Spawn" in ::Const.World))
 			Weight = 70,
 			Type = this.Const.World.Spawn.Troops.BarbarianDrummer,
 			Cost = 20
-		}
-	],	
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 250,
 			Type = this.Const.World.Spawn.Troops.SsuBarbarianSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
@@ -1714,9 +1678,7 @@ if (!("Spawn" in ::Const.World))
 			MaxCount = 2,			
 			Type = this.Const.World.Spawn.Troops.SsuBarbarianSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed3 = [
+		},
 		{
 			MinR = 650,
 			Weight = 100,
@@ -1897,25 +1859,19 @@ if (!("Spawn" in ::Const.World))
 			Weight = 100,
 			Type = this.Const.World.Spawn.Troops.NomadLeader,
 			Cost = 40
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 250,
 			Type = this.Const.World.Spawn.Troops.SsuNomadSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 450,
 			Type = this.Const.World.Spawn.Troops.SsuNomadSergeant,
 			Cost = 40
-		}
-	],
-	SsuFixed3 = [
+		},
 		{
 			Weight = 100,
 			MinR = 650,
@@ -2074,9 +2030,7 @@ if (!("Spawn" in ::Const.World))
 			Weight = 100,
 			Type = this.Const.World.Spawn.Troops.SsuNecromancer,
 			Cost = 10			
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Type = this.Const.World.Spawn.Troops.Necromancer,
 			Cost = 30,
@@ -2120,9 +2074,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Type = this.Const.World.Spawn.Troops.Necromancer,
 			Cost = 30,
@@ -2166,9 +2118,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			Type = this.Const.World.Spawn.Troops.Necromancer,
 			Cost = 30,
@@ -2341,17 +2291,13 @@ if (!("Spawn" in ::Const.World))
 			Weight = 100,
 			Type = this.Const.World.Spawn.Troops.SsuSlaveowner,
 			Cost = 20			
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			Weight = 100,
 			MinR = 300,
 			Type = this.Const.World.Spawn.Troops.SsuSlaveowner,
 			Cost = 40
-		}
-	],
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 500,
@@ -2428,17 +2374,13 @@ if (!("Spawn" in ::Const.World))
 			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
 			Weight = 100,
 			Cost = 10
-		}
-	],
-	SsuFixed = [
+		},
 		{
 			MinR = 300,
 			Weight = 100,
 			Type = this.Const.World.Spawn.Troops.BanditLeader,
 			Cost = 10
-		}
-	],	
-	SsuFixed2 = [
+		},
 		{
 			Weight = 100,
 			MinR = 400,
@@ -2459,9 +2401,7 @@ if (!("Spawn" in ::Const.World))
 
 				}
 			]
-		}
-	],	
-	SsuFixed3 = [
+		},
 		{
 			MinR = 750,
 			Weight = 100,
@@ -2658,7 +2598,6 @@ if (!("Spawn" in ::Const.World))
 	Fixed = [
 		{
 			Weight = 100,
-			MinR = 750,
 			Type = this.Const.World.Spawn.Troops.HedgeKnight,
 			Cost = 20,
 			Roll = true

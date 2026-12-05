@@ -1,11 +1,11 @@
-::Const.World.Spawn.Barbarians.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Barbarians, [
 	{
 		MinR = 650,
 		Weight = 100,
 		Type = this.Const.World.Spawn.Troops.SsuBarbarianKing,
 		Cost = 40
 	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Barbarians, [
 	{

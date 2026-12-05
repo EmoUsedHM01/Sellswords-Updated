@@ -1,38 +1,17 @@
-::Const.World.Spawn.GreenskinHorde.SsuLeader <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.GreenskinHorde, [
 	{
 		MinR = 400,
 		Weight = 100,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.GreenskinHorde.SsuFixed <- [
-	{
-		Weight = 100,
-		MinR = 500,
-		Type = this.Const.World.Spawn.Troops.GoblinOverseer,
-		Cost = 40
-	}
-];
-
-::Const.World.Spawn.GreenskinHorde.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 750,
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
 		Cost = 40
 	}
-];
-
-::Const.World.Spawn.GreenskinHorde.SsuFixed3 <- [
-	{
-		Weight = 100,
-		MinR = 1000,
-		Type = this.Const.World.Spawn.Troops.OrcWarlord,
-		Cost = 60
-	}
-];
+]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GreenskinHorde, [
 	{

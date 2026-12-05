@@ -3702,7 +3702,7 @@
   - `scripts/skills/actives/ssu_strike.nut` (deleted)
   - `mod_sellswords/hooks/skills/actives/thrust.nut`
 
-- Removed the SSU weapons that Legends has now: the Lucerne Hammer and named goedendag are the Legends military goedendag and its named version, the Horn Decorated Mace and Golden Dawn are gone
+- Removed the SSU weapons that Legends has now
   - `scripts/items/weapons/named/ssu_named_goedendag.nut` (deleted)
   - `scripts/items/weapons/named/ssu_named_fan_axe.nut` (deleted)
   - `scripts/items/weapons/barbarians/ssu_barbarian_mace.nut` (deleted)
@@ -3751,6 +3751,22 @@
   - `scripts/entity/tactical/humans/ssu_peasantherbalist.nut` (deleted)
   - `scripts/entity/tactical/humans/ssu_peasantjuggler.nut` (deleted)
   - `scripts/entity/tactical/humans/ssu_peasantkiller.nut` (deleted)
+
+- Reworked the SSU spawnlists for the Legends spawnlist revamp, SSU leaders now sit in the `Fixed` list of a party and no longer double the ones Legends adds
+  - `mod_sellswords/hook_helper.nut`
+  - `mod_sellswords/config/ssu_spawnlist_bandits.nut`
+  - `mod_sellswords/config/ssu_spawnlist_barbarians.nut`
+  - `mod_sellswords/config/ssu_spawnlist_greenskin_invasion.nut`
+  - `mod_sellswords/config/ssu_spawnlist_nobles.nut`
+  - `mod_sellswords/config/ssu_spawnlist_nomads.nut`
+  - `mod_sellswords/config/ssu_spawnlist_orc.nut`
+  - `mod_sellswords/config/ssu_spawnlist_southern.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_units.nut`
+  - `mod_sellswords/hooks/config/world_entity_common.nut` (deleted)
+
+- Fixed the Barbarian King's Chosen party never getting its Beastmasters and the rebellion parties never getting their Hedge Knight
+  - `mod_sellswords/config/ssu_z_spawnlist_units.nut`
 
 ## 8.5.2
 

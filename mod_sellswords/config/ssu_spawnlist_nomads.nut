@@ -1,35 +1,29 @@
-::Const.World.Spawn.NomadRaiders.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.NomadRaiders, [
 	{
 		Weight = 100,
 		MinR = 350,
 		Type = this.Const.World.Spawn.Troops.NomadLeader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.NomadRaiders.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 500,
 		Type = this.Const.World.Spawn.Troops.Executioner,
 		Cost = 60
 	}
-];
+]);
 
-::Const.World.Spawn.NomadDefenders.SsuFixed <- [
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.NomadDefenders, [
 	{
 		Weight = 100,
 		MinR = 350,
 		Type = this.Const.World.Spawn.Troops.NomadLeader,
 		Cost = 40
-	}
-];
-
-::Const.World.Spawn.NomadDefenders.SsuFixed2 <- [
+	},
 	{
 		Weight = 100,
 		MinR = 500,
 		Type = this.Const.World.Spawn.Troops.Executioner,
 		Cost = 60
 	}
-];
+]);
