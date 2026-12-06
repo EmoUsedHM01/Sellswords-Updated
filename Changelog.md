@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.2
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.1
 
 - Fixed barbarian roamers and undead ambushers not spawning, Legends changed its distance scaling call
