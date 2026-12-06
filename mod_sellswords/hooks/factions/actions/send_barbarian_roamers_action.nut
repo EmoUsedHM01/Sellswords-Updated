@@ -22,7 +22,7 @@
 
 		local settlement = this.pickWeightedRandom(settlements);
 		settlement.setLastSpawnTimeToNow();
-		local difficulty = ::Math.min(settlement.getResources(), ::Math.rand(60, 110) * ::Const.World.Scaling.getDistanceScaling(this, settlement.getTile(), true));
+		local difficulty = ::Math.min(settlement.getResources(), ::Math.rand(60, 110) * ::Const.World.Scaling.getDistanceScaling(settlement.getTile(), true));
 		local hunters = ::Math.rand(1, 100) > 80 - 0.25 * ::Math.min(40, 10 + 10 * (::World.getTime().Days / 50));
 		local party = this.getFaction().spawnEntity(settlement.getTile(), hunters ? "Barbarians Hunters" : "Barbarians", false, hunters ? ::Const.World.Spawn.BarbarianHunters : ::Const.World.Spawn.Barbarians, difficulty);
 		party.getSprite("banner").setBrush(settlement.getBanner());

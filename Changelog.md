@@ -1,5 +1,14 @@
 # Sellswords Updated Changelog
 
+## 9.0.1
+
+- Fixed barbarian roamers and undead ambushers not spawning, Legends changed its distance scaling call
+  - `mod_sellswords/hooks/factions/actions/send_barbarian_roamers_action.nut`
+  - `mod_sellswords/hooks/factions/actions/send_undead_ambushers_action.nut`
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.0
 
 - Now requires Legends 20.0.0
@@ -3736,9 +3745,6 @@
   - `mod_sellswords/hooks/items/weapons/greenskins/legend_man_mangler.nut`
   - `mod_sellswords/hooks/items/weapons/named/legend_named_longsword.nut`
 
-
------------------------------------------------------------------------------------------------------
-
 - Removed the Gravedigger, Herbalist, Juggler and Killer bandit units, Legends is dropping those peasant enemies too
   - `mod_sellswords/config/ssu_a_global.nut`
   - `mod_sellswords/config/ssu_a_spawn_troops.nut`
@@ -3771,6 +3777,9 @@
 - Removed the SSU hooks on the Legends Scaling Beggar origin, Legends removed it
   - `mod_sellswords/config/ssu_z_background_perks.nut`
   - `mod_sellswords/hooks/scenarios/world/legends_scaling_beggar_scenario.nut` (deleted)
+
+
+-----------------------------------------------------------------------------------------------------
 
 ## 8.5.2
 

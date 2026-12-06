@@ -21,7 +21,7 @@
 
 		local settlement = this.pickWeightedRandom(settlements);
 		settlement.setLastSpawnTimeToNow();
-		local difficulty = ::Math.rand(75, 120) * this.getScaledDifficultyMult() * ::Const.World.Scaling.getDistanceScaling(this, settlement.getTile(), true) * (::World.FactionManager.isUndeadScourge() ? (::Legends.isLegendaryDifficulty() ? 1.2 : 1.1) : 1.0);
+		local difficulty = ::Math.rand(75, 120) * this.getScaledDifficultyMult() * ::Const.World.Scaling.getDistanceScaling(settlement.getTile(), true) * (::World.FactionManager.isUndeadScourge() ? (::Legends.isLegendaryDifficulty() ? 1.2 : 1.1) : 1.0);
 		local party = _faction.spawnEntity(settlement.getTile(), "Undead", false, ::World.getTime().Days >= 150 ? ::Const.World.Spawn.SsuUndeadScourgeenhanced : ::Const.World.Spawn.UndeadScourge, difficulty);
 		party.getSprite("banner").setBrush(settlement.getBanner());
 		party.setDescription(::Mod_Sellswords.Strings.send_undead_ambushers_action.Description);
