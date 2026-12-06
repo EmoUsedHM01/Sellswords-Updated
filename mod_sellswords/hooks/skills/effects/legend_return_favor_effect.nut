@@ -1,5 +1,26 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_return_favor_effect", function ( q ) {
 
+	q.getTooltip = @(__original) function()
+	{
+		local ret = __original();
+		foreach (entry in ret)
+		{
+			if (entry.id == 6)
+				entry.text = ::Mod_Sellswords.Strings.legend_return_favor_effect.Tooltip1;
+			else if (entry.id == 7)
+			{
+				entry.text = ::Mod_Sellswords.Strings.legend_return_favor_effect.Tooltip2;
+				if ("param" in entry) delete entry.param;
+			}
+		}
+		return ret;
+	}
+
+	q.getActorHoverTooltip = @() function( _activeEntity, _stacks = 1 )
+	{
+		return ::Mod_Sellswords.Strings.legend_return_favor_effect.Hover;
+	}
+
 	q.onMissed = @(__original) function( _attacker, _skill )
 	{
 		if (!_skill.isRanged())

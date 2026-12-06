@@ -2894,7 +2894,10 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.legend_return_favor_effect <- {
 	Log1 = "{1} has stunned {2} for one turn",
 	Log2 = "{1} has dazed {2} for one turn",
-	Log3 = "{1} has staggered {2} for one turn"
+	Log3 = "{1} has staggered {2} for one turn",
+	Tooltip1 = "Any opponent missing with a melee attack may get debuffed with [color=%effect%]Stunned[/color], [color=%effect%]Dazed[/color] or [color=%effect%]Staggered[/color]",
+	Tooltip2 = "Has a [color=%positive%]10%[/color] chance to apply [color=%effect%]Stunned[/color], a [color=%positive%]40%[/color] chance to apply [color=%effect%]Dazed[/color] and a [color=%positive%]25%[/color] chance to apply [color=%effect%]Staggered[/color]",
+	Hover = "[color=%positive%]10%[/color] to apply [color=%effect%]Stunned[/color], [color=%positive%]40%[/color] [color=%effect%]Dazed[/color], [color=%positive%]25%[/color] [color=%effect%]Staggered[/color] to an opponent missing a melee attack"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_safeguarding_effect.nut

@@ -6,6 +6,11 @@
   - `mod_sellswords/hooks/factions/actions/send_barbarian_roamers_action.nut`
   - `mod_sellswords/hooks/factions/actions/send_undead_ambushers_action.nut`
 
+- Retaliation (the mace skill, was Return Favor) now shows the SSU odds in its tooltips: 10% Stunned, 40% Dazed, 25% Staggered
+  - `mod_sellswords/hooks/skills/actives/return_favor.nut`
+  - `mod_sellswords/hooks/skills/effects/legend_return_favor_effect.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
