@@ -4649,13 +4649,6 @@ Unleash an arcing barrage of lightning!
 	RawDescription = "%name% has only ever known the heartwoods, the world of man is strange and disgusting."
 };
 
-// scripts\scenarios\world\ssu_lone_wolf_easy_scenario.nut
-::Mod_Sellswords.Strings.ssu_lone_wolf_easy_scenario <- {
-	Name = "Not So Lone Wolf",
-	Description = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]You have been traveling for a long time, taking part in tourneys and sparring with young nobles. A hedge knight as tall as a tree, you never needed anybody for long. Is it true still?\n\n[color=#bcad8c]Lone Wolf:[/color] Start with a single experienced hedge knight and great equipment but low funds.\n[color=#bcad8c]Elite Few:[/color] Only hire top talents.\n[color=#bcad8c]Avatar:[/color] If your lone wolf dies, the campaign ends.\n[color=#bcad8c]of the Same Mind:[/color] Encounter other champions through events to join your cause.[/p]",
-	Title = "the Lone Wolf"
-};
-
 // scripts\scenarios\world\ssu_necro_lorekeeper_scenario.nut
 ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_scenario <- {
 	Name = "The Lorekeeper",

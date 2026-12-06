@@ -122,7 +122,7 @@
 			local gearvalue = mainhandvalue + offhandvalue + bodyvalue + headvalue;
 			local gearvaluecount = 0.1 * this.pow(dc / 10, 2.4000001) + 2;
 
-			if (this.World.Assets.getOrigin().getID() == "scenario.gladiators" || this.World.Assets.getOrigin().getID() == "scenario.lone_wolf" || this.World.Assets.getOrigin().getID() == "scenario.ssu_lone_wolf_easy")
+			if (this.World.Assets.getOrigin().getID() == "scenario.gladiators" || this.World.Assets.getOrigin().getID() == "scenario.lone_wolf")
 				gearvalue = this.Math.max(gearvalue - 5, 0.5);
 
 			if (this.World.Assets.getOrigin().getID() == "scenario.legends_risen_legion")

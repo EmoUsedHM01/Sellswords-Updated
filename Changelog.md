@@ -11,6 +11,18 @@
   - `mod_sellswords/hooks/skills/effects/legend_return_favor_effect.nut`
   - `mod_sellswords/strings.nut`
 
+- Removed the Not So Lone Wolf origin (you can now hire with the regular Lonewolf origin so it's not needed)
+  - `scripts/scenarios/world/ssu_lone_wolf_easy_scenario.nut` (deleted)
+  - `mod_sellswords/config/ssu_scenarios.nut`
+  - `mod_sellswords/strings.nut`
+  - `mod_sellswords/hooks/entity/world/player_party.nut`
+  - `mod_sellswords/hooks/events/events/dlc4/lone_wolf_origin_squire_event.nut`
+  - `mod_sellswords/hooks/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_berserker_event.nut`
+  - `mod_sellswords/hooks/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_blacksmith_event.nut`
+  - `mod_sellswords/hooks/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_caravan_event.nut`
+  - `mod_sellswords/hooks/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_melee_event.nut`
+  - `mod_sellswords/hooks/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_ranged_event.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
