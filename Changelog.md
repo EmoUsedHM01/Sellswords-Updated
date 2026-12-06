@@ -3768,6 +3768,10 @@
 - Fixed the Barbarian King's Chosen party never getting its Beastmasters and the rebellion parties never getting their Hedge Knight
   - `mod_sellswords/config/ssu_z_spawnlist_units.nut`
 
+- Removed the SSU hooks on the Legends Scaling Beggar origin, Legends removed it
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
+  - `mod_sellswords/hooks/scenarios/world/legends_scaling_beggar_scenario.nut` (deleted)
+
 ## 8.5.2
 
 - reverted wrong file deleted - chopeks

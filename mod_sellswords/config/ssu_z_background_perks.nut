@@ -108,8 +108,6 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_battle_sister_background", ["scripts/skills/perks/perk_legend_prayer_of_faith"], [{def = ::Legends.Perk.LegendPrayerOfFaith, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_beggar_commander_op_background", ["scripts/skills/perks/perk_legend_blend_in"], [{def = ::Legends.Perk.LegendBlendIn, level = 0, optional = false}]);
-
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_belly_dancer_background", ["scripts/skills/perks/perk_legend_manipulative"], [{def = ::Legends.Perk.LegendManipulative, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_berserker_background", ["scripts/skills/perks/perk_killing_frenzy"], [{def = ::Legends.Perk.KillingFrenzy, level = 0, optional = false}]);
