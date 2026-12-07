@@ -2936,7 +2936,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip2 = "[color=%negative%]-{1}%[/color] Melee Defense",
 	Tooltip3 = "[color=%negative%]-{1}%[/color] Ranged Defense",
 	Tooltip4 = "[color=%negative%]-{1}%[/color] Initiative",
-	Tooltip5 = "[color=%negative%]-50%[/color] Block"
+	Tooltip5 = "[color=%negative%]-{1}%[/color] Block"
 };
 
 // mod_sellswords\hooks\skills\effects\overwhelmed_effect.nut

@@ -2,7 +2,11 @@
 
 ## 9.0.2
 
-- 
+- Staggered, Distracted, Insect Swarm and Netted tooltips now show the real SSU numbers (weaker with Hold Out, -45% Block when netted)
+  - `mod_sellswords/hooks/skills/effects/staggered_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/distracted_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/insect_swarm_effect.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

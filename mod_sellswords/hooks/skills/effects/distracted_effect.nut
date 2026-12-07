@@ -45,4 +45,26 @@
 			actor.setDirty(true);
 		}
 	}		
+
+	q.getTooltip = @(__original) function()
+	{
+		local ret = __original();
+
+		if (this.getContainer().hasSkill("perk.hold_out"))
+		{
+			foreach (entry in ret)
+			{
+				if ("text" in entry)
+					entry.text = ::MSU.String.replace(entry.text, "-35%", "-26%");
+			}
+		}
+
+		return ret;
+	}
+
+	q.getActorHoverTooltip = @(__original) function( _activeEntity, _stacks = 1 )
+	{
+		local ret = __original(_activeEntity, _stacks);
+		return this.getContainer().hasSkill("perk.hold_out") ? ::MSU.String.replace(ret, "-35%", "-26%") : ret;
+	}
 });
