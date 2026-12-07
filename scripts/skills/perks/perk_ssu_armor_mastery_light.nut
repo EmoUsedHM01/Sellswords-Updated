@@ -49,9 +49,12 @@ this.perk_ssu_armor_mastery_light <- this.inherit("scripts/skills/skill", {
 	function getChance()
 	{
 		local armorFat = this.getContainer().getActor().getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]);
-		armorFat = this.Math.min(0, armorFat + 15);
-		local ret = this.Math.minf(1.0, 0.74 + this.Math.pow(this.Math.abs(armorFat), 1.23) * 0.003);
-		return ret;
+		local over = this.Math.max(0, armorFat * -1 - 15);
+
+		if (over >= 5)
+			return 1.0;
+
+		return 0.75 + 0.25 * this.Math.pow(over / 5.0, 1.23);
 	}
 
 	function onUpdate(_properties)

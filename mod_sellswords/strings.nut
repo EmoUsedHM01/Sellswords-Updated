@@ -1201,7 +1201,7 @@ Without anything weighing you down, you can jump around the battlefield unimpair
 The ability to move swiftly can seem almost like a dance if done by a true master.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Fatigue costs are reduced by up to [color=%positive%]25%[/color]. This bonus drops exponentially when wearing head and body Armor with a total penalty to Maximum Fatigue above 15.
+• Fatigue costs are reduced by up to [color=%positive%]25%[/color]. This bonus drops quickly when the combined weight of head and body Armor is above 15, and is gone at 20.
 ";
 
 ::Const.Strings.PerkName.SsuArmorMasteryMedium <- "Medium Armor Mastery";

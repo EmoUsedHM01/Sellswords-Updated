@@ -2,7 +2,11 @@
 
 ## 9.0.4
 
-- 
+- Light Armor Mastery and Nimble now give their full bonus up to 15 armor weight and nothing from 20 (the start of Medium); Light Armor Mastery reduces Fatigue costs by 25% as its text says (was 26%)
+  - `scripts/skills/perks/perk_ssu_armor_mastery_light.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_nimble.nut`
+  - `mod_sellswords/hooks/config/strings.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------
