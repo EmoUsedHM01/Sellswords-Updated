@@ -1210,9 +1210,9 @@ The ability to move swiftly can seem almost like a dance if done by a true maste
 Straps and belts, the crux of any armor. Knowing how to stay flexible while bound up is what seperates the wheat from the chaff.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Grants additional Fatigue recovery and Ranged Defense equal to your current Initiative divided by your Armor's total weight, up to a maximum of [color=%positive%]+5[/color].
+• Grants additional Fatigue recovery and Ranged Defense based on your current Initiative divided by your Armor's total weight, reaching the maximum of [color=%positive%]+5[/color] when your Initiative is three times that weight.
 
-• This bonus only applies when your Initiative is higher than three times your Armor's total weight, and drops to zero if the total Fatigue penalty is outside the range of [color=%negative%]20[/color] to [color=%negative%]40[/color].
+• This bonus only applies when the combined weight of head and body Armor is between [color=%negative%]20[/color] and [color=%negative%]40[/color].
 ";
 
 ::Const.Strings.PerkName.SsuArmorMasteryHeavy <- "Heavy Armor Mastery";

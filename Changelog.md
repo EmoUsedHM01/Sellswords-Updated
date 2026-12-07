@@ -6,6 +6,11 @@
   - `mod_sellswords/hooks/skills/perks/perk_legend_lithe.nut`
   - `mod_sellswords/strings.nut`
 
+- Armor weight thresholds now match Legends (Light 15 or under, Medium 20 to 40, Heavy 41+)
+  - `scripts/skills/effects/ssu_armor_fatigue_recovery_effect.nut`
+  - `mod_sellswords/hooks/skills/actives/footwork.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

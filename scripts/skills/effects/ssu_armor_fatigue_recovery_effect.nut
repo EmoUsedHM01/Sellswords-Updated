@@ -107,7 +107,7 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 
 	function getEncumbranceLevel()
 	{
-		if (this.getContainer().getActor().getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]) > -20)
+		if (this.getContainer().getActor().getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]) > -41)
 			return 0;
 
 		local fat = this.getContainer().getActor().getFatigueMax();
@@ -127,7 +127,7 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 	function onUpdate( _properties )
 	{
 		local fat = this.getContainer().getActor().getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]); // Returns a negative number
-		this.m.Malus = (this.Math.min(0, (fat + 20) * 0.05)).tointeger();
+		this.m.Malus = fat <= -41 ? ((fat + 20) * 0.05).tointeger() : 0; // one step at 41, then at 60, 80 and so on
 		this.m.Afterwait = this.getContainer().getActor().getInitiative() * (this.m.IsWait ? _properties.InitiativeAfterWaitMult : 1) * _properties.InitiativeForTurnOrderMult;
 
 		if (this.getContainer().hasSkill("perk.ssu_armor_mastery_heavy"))

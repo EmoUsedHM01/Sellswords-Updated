@@ -3,7 +3,7 @@
 	q.onAfterUpdate = @( __original ) function ( _properties )
 	{
 		local fat = this.getContainer().getActor().getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]) * -1;
-		this.m.FatigueCost = ::Math.min(20, 10 + fat);
+		this.m.FatigueCost = ::Math.min(20, 10 + ::Math.max(0, fat - 15));
 
 		// Legends lowers the cost when used to step to a tile, and handles Fleet-footed and the goblin grunt potion
 		__original(_properties);
