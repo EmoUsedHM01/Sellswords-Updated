@@ -5378,8 +5378,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} is chilled"
 };
 
-// scripts\skills\effects\ssu_meleeskill_effect.nut
-::Mod_Sellswords.Strings.ssu_meleeskill_effect <- {
+// scripts\skills\perks\perk_ssu_meleeskill.nut
+::Mod_Sellswords.Strings.perk_ssu_meleeskill <- {
 	Log1 = "{1} uses a feinted {2} and hits {3} (Chance: {4}, Rolled: {5})",
 	Log2 = "{1} uses a feinted {2} and misses {3} (Chance: {4}, Rolled: {5})"
 };

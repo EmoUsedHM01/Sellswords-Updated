@@ -1,6 +1,6 @@
 this.perk_ssu_meleeskill <- this.inherit("scripts/skills/skill", {
 	m = {
-		AffectedEntity = null
+		IsFollowingUp = false
 	},
 	function create()
 	{
@@ -17,57 +17,67 @@ this.perk_ssu_meleeskill <- this.inherit("scripts/skills/skill", {
 	
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
 	{
-		if (_targetEntity == null)
-		{
-			return;
-		}
-		
-		if(!_targetEntity.isAlive() || _targetEntity.isDying())
-		{
-			this.m.AffectedEntity = null;
-			return;
-		}
-		
-		// keeps the AI from planning its next action before the follow-up is done, the same way the Legends follow-up attacks do
-		if ("delayEvaluationForFollowUp" in ::Legends.S)
-			::Legends.S.delayEvaluationForFollowUp(this.getContainer().getActor(), _skill);
-
-		local entity_skills = _targetEntity.getSkills();
-		local effect = ::new("scripts/skills/effects/ssu_meleeskill_effect");
-		effect.setSkill(this.getContainer().getActor(), _skill, _targetEntity);
-		_targetEntity.getSkills().add(effect);
-		entity_skills.getSkillByID("effects.ssu_meleeskill").setSkill(this.getContainer().getActor(), _skill, _targetEntity);
-		this.m.AffectedEntity = null;
-		this.m.AffectedEntity = _targetEntity;
-
-		_targetEntity.getSkills().removeByID("effects.ssu_meleeskill");
+		this.scheduleFollowUp(_skill, _targetEntity);
 	}
-	
-	function onTargetMissed(_skill, _targetEntity)
+
+	function onTargetMissed( _skill, _targetEntity )
 	{
-		if (_targetEntity == null)
+		if (_targetEntity == null || !_targetEntity.isAttackable())
 			return;
 
-		if (!_targetEntity.isAttackable())
-			return;
-		
-		if(!_targetEntity.isAlive() || _targetEntity.isDying())
-		{
-			this.m.AffectedEntity = null;
-			return;
-		}
-		
-		// keeps the AI from planning its next action before the follow-up is done, the same way the Legends follow-up attacks do
-		if ("delayEvaluationForFollowUp" in ::Legends.S)
-			::Legends.S.delayEvaluationForFollowUp(this.getContainer().getActor(), _skill);
+		this.scheduleFollowUp(_skill, _targetEntity);
+	}
 
-		local entity_skills = _targetEntity.getSkills();
-		entity_skills.add(this.new("scripts/skills/effects/ssu_meleeskill_effect"));
-		entity_skills.getSkillByID("effects.ssu_meleeskill").setSkill(this.getContainer().getActor(), _skill, _targetEntity);
-		this.m.AffectedEntity = null;
-		this.m.AffectedEntity = _targetEntity;
+	// the follow-up is scheduled like the Legends follow-up attacks rather than the effect shit I had going on before (why did I do that?)
+	function scheduleFollowUp( _skill, _targetEntity )
+	{
+		if (this.m.IsFollowingUp || _skill == null || _skill == this)
+			return;
 
-		_targetEntity.getSkills().removeByID("effects.ssu_meleeskill");
+		local actor = this.getContainer().getActor();
+
+		if (::Legends.S.isEntityNullOrDead(actor, _targetEntity))
+			return;
+
+		::Legends.S.delayEvaluationForFollowUp(actor, _skill);
+
+		::Time.scheduleEvent(::TimeUnit.Virtual, ::Const.Combat.RiposteDelay, this.executeFollowUp.bindenv(this), {
+			Skill = _skill,
+			Target = _targetEntity,
+			Properties = this.getContainer().buildPropertiesForUse(_skill, _targetEntity)
+		});
+	}
+
+	function executeFollowUp( _tag )
+	{
+		if (this.getContainer() == null || ::MSU.isNull(_tag.Skill) || _tag.Skill.getContainer() == null)
+			return;
+
+		local actor = this.getContainer().getActor();
+		local target = _tag.Target;
+
+		if (::Legends.S.isEntityNullOrDead(actor, target) || !actor.isPlacedOnMap() || !target.isPlacedOnMap())
+			return;
+
+		_tag.Properties.DamageTotalMult *= 0.2;
+		local chance_to_hit = _tag.Skill.getHitchance(target);
+		local rolled = ::Math.rand(1, 100);
+		local log = rolled <= chance_to_hit ? ::Mod_Sellswords.Strings.perk_ssu_meleeskill.Log1 : ::Mod_Sellswords.Strings.perk_ssu_meleeskill.Log2;
+		::Tactical.EventLog.logEx(::Mod_Sellswords.text(log, ::Const.UI.getColorizedEntityName(actor), _tag.Skill.getName(), ::Const.UI.getColorizedEntityName(target), ::Math.min(95, ::Math.max(5, chance_to_hit)), rolled));
+
+		if (rolled > chance_to_hit)
+			return;
+
+		this.m.IsFollowingUp = true;
+		this.onScheduledTargetHit({
+			Skill = _tag.Skill,
+			Container = this.getContainer(),
+			User = actor,
+			TargetEntity = target,
+			Properties = _tag.Properties,
+			DistanceToTarget = actor.getTile().getDistanceTo(target.getTile())
+		});
+		this.m.IsFollowingUp = false;
 	}
 
 });

@@ -8,6 +8,10 @@
   - `mod_sellswords/hooks/config/strings.nut`
   - `mod_sellswords/strings.nut`
 
+- Fixed a crash from the Unpredictible Attacker follow-up attack, it is now scheduled like the Legends follow-up attacks
+  - `scripts/skills/perks/perk_ssu_meleeskill.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
