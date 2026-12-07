@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.4
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.3
 
 - Lithe now works at 20 to 40 armor weight like in Legends (was 25 to 35), tooltip updated
