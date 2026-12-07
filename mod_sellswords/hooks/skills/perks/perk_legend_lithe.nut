@@ -54,7 +54,7 @@
 	{
 		local actor = _actor != null ? _actor : this.getContainer().getActor();
 		local fat = actor.getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]);
-		fat = ::Math.min(::Math.max(0, fat + 25), fat + 35);
+		fat = ::Math.min(::Math.max(0, fat + 20), fat + 40);
 		if (!actor.isPlayerControlled())
 			return ::Math.minf(1.0, 1.0 - 0.25 + this.Math.pow(this.Math.abs(fat), 1.3) * 0.01);
 		else
@@ -65,7 +65,7 @@
 	{
 		local actor = _actor != null ? _actor : this.getContainer().getActor();
 		local fat = actor.getItems().getStaminaModifier([::Const.ItemSlot.Body, ::Const.ItemSlot.Head]);
-		fat = ::Math.min(::Math.max(0, fat + 25), fat + 35);
+		fat = ::Math.min(::Math.max(0, fat + 20), fat + 40);
 		if (!actor.isPlayerControlled())
 			return ::Math.minf(1.0, 1.0 - 0.25 + this.Math.pow(this.Math.abs(fat), 1.3) * 0.01);
 		else

@@ -1936,7 +1936,7 @@ Gain increased defense by balancing your Armor's weight and mobility.
 Specialize in Medium Armour! Not as nimble as some but more lithe than others!
 
 [color=%passive%][u]Passive:[/u][/color]
-• Damage to Hitpoints and Armor are reduced by [color=%positive%]25%[/color] when the total penalty to Maximum Fatigue from head and body Armor is between [color=%negative%]25[/color] and [color=%negative%]35[/color].
+• Damage to Hitpoints and Armor are reduced by [color=%positive%]25%[/color] when the combined weight of head and body Armor is between [color=%negative%]20[/color] and [color=%negative%]40[/color].
 
 • Outside this range, the bonus drops exponentially.
 ";

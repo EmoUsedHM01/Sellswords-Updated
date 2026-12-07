@@ -2,7 +2,9 @@
 
 ## 9.0.3
 
-- 
+- Lithe now works at 20 to 40 armor weight like in Legends (was 25 to 35), tooltip updated
+  - `mod_sellswords/hooks/skills/perks/perk_legend_lithe.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------
