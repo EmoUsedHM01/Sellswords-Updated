@@ -29,7 +29,7 @@
 
 		local bros = roster.getAll();
 		bros[0].setStartValuesEx([
-			"legend_peddler_commander_background"
+			::Legends.Background.LegendCommanderPeddler
 		]);
 		bros[0].setPlaceInFormation(4);
 

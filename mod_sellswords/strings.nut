@@ -1126,11 +1126,9 @@ Learn to target vitals with your piercing attacks!
 
 ::Const.Strings.PerkDescription.SsuTotalcover <- @"
 [color=%negative%][u]Requires:[/u] Shield[/color]
-Master the art of deflecting blows with your shield, and of holding it where it covers the ones beside you.
+Master the art of holding your shield where it covers the ones beside you.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Gain additional Block equal to [color=%positive%]100%[/color] of your shield's Block value.
-
 • Adjacent allies gain [color=%positive%]50%[/color] of your Block.
 
 • If multiple users with this perk are present, only the highest bonus applies.

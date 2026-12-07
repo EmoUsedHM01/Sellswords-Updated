@@ -18,12 +18,6 @@ this.perk_ssu_totalcover <- this.inherit("scripts/skills/skill", {
 		return this.getContainer().getActor().isArmedWithShield();
 	}
 
-	function onUpdate( _properties )
-	{
-		if (this.isInEffect())
-			_properties.Block += this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Offhand).getBlock();
-	}
-
 	function getSharedBlock()
 	{
 		local actor = this.getContainer().getActor();

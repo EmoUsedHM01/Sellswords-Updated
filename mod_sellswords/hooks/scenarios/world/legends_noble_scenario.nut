@@ -16,7 +16,7 @@
 
 		local bros = roster.getAll();
 		bros[0].setStartValuesEx([
-			"legend_noble_commander_background"
+			::Legends.Background.LegendCommanderNoble
 		], false);
 		bros[0].getSkills().add(this.new("scripts/skills/traits/player_character_trait"));
 		bros[0].getFlags().set("IsPlayerCharacter", true);
@@ -35,7 +35,7 @@
 		bros[0].getSkills().add(this.new("scripts/skills/traits/legend_noble_killer_trait"));
 		bros[0].getSkills().add(this.new("scripts/skills/effects_world/drunk_effect"));
 		bros[1].setStartValuesEx([
-			"legend_noble_shield"
+			::Legends.Background.LegendFootSoldier
 		], false);
 		local items = bros[1].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Offhand));
@@ -66,7 +66,7 @@
 		this.addScenarioPerk(bros[1].getBackground(), this.Const.Perks.PerkDefs.Rotation);
 		bros[1].setPlaceInFormation(3);
 		bros[2].setStartValuesEx([
-			"legend_noble_2h"
+			::Legends.Background.LegendHouseGuard
 		], false);
 		bros[2].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription2;
 		bros[2].getBackground().buildDescription(true);
@@ -83,7 +83,7 @@
 		this.addScenarioPerk(bros[2].getBackground(), this.Const.Perks.PerkDefs.Rotation);
 		bros[2].setPlaceInFormation(4);
 		bros[3].setStartValuesEx([
-			"legend_noble_shield"
+			::Legends.Background.LegendFootSoldier
 		], false);
 		local items = bros[3].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Offhand));
@@ -146,7 +146,7 @@
 		items.equip(this.new("scripts/items/supplies/legend_pudding_item"));
 		items.addToBag(this.new("scripts/items/supplies/wine_item"));
 		bros[5].setStartValuesEx([
-			"legend_noble_ranged"
+			::Legends.Background.LegendArbalester
 		], false);
 		bros[5].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription5;
 		bros[5].getBackground().buildDescription(true);

@@ -8,6 +8,14 @@
   - `mod_sellswords/hooks/skills/effects/insect_swarm_effect.nut`
   - `mod_sellswords/strings.nut`
 
+- Total Cover no longer grants additional Block from your shield, it only shares 50% of your Block with adjacent allies
+  - `scripts/skills/perks/perk_ssu_totalcover.nut`
+  - `mod_sellswords/strings.nut`
+
+- Fixed the Noble and Trader origins failing to start, their commanders used background names Legends no longer has
+  - `mod_sellswords/hooks/scenarios/world/legends_noble_scenario.nut`
+  - `mod_sellswords/hooks/scenarios/world/trader_scenario.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
