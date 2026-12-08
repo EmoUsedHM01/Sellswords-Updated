@@ -8,6 +8,22 @@
 - Champion Barbarian Blacksmiths now carry a named two-handed hammer or axe instead of a plain Blacksmith's Hammer
   - `scripts/entity/tactical/humans/ssu_barbblacksmith.nut`
 
+- Staffs now ignore 90% of armor. Staff Bash, Staff Daze, and Staff Sweep now actually update to use the staff's value (whoops)
+  - `mod_sellswords/hooks/skills/actives/bash.nut`
+  - `mod_sellswords/hooks/skills/actives/knock_out.nut`
+  - `mod_sellswords/hooks/items/weapons/legend_staff.nut`
+  - `mod_sellswords/hooks/items/weapons/legend_tipstaff.nut`
+  - `mod_sellswords/hooks/items/weapons/legend_mystic_staff.nut`
+  - `mod_sellswords/hooks/items/weapons/legend_staff_vala.nut`
+  - `scripts/items/weapons/named/ssu_named_staff.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_staff.nut`
+  - `scripts/skills/actives/ssu_staff_sweep.nut`
+
+- Goblin Staff, Named Goblin Staff, and Named Vala's Staff also ignore 90% of armor now
+  - `mod_sellswords/hooks/items/weapons/greenskins/goblin_staff.nut`
+  - `mod_sellswords/hooks/items/weapons/named/legend_named_goblin_staff.nut` (new)
+  - `mod_sellswords/hooks/items/weapons/named/legend_named_staff_vala.nut` (new)
+
 
 -----------------------------------------------------------------------------------------------------
 

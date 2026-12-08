@@ -6,7 +6,7 @@
 
 		this.m.RegularDamageMax = 25;
 		this.m.ArmorDamageMult = 0.3;
-		this.m.DirectDamageMult = 0.95;
+		this.m.DirectDamageMult = 0.9;
 	}
 	
 	q.onEquip = @(__original) function()

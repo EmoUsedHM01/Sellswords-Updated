@@ -8,12 +8,13 @@
 		"effects.dazed"
 	];
 
-	q.create = @(__original) function()
+	// the flag is set after create, so the weapon's armor penetration is taken over here
+	q.setItem = @(__original) function( _item )
 	{
-		__original();
-		if (!this.m.IsStaffBash)
-			return;
-		this.m.DirectDamageMult = 0.95;
+		__original(_item);
+
+		if (this.m.IsStaffBash && _item != null && _item.m.DirectDamageMult > this.m.DirectDamageMult)
+			this.m.DirectDamageMult = _item.m.DirectDamageMult;
 	}
 
 	q.getTooltip = @(__original) function()

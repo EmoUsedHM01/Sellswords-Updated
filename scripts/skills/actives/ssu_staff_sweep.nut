@@ -40,6 +40,15 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 		this.m.ChanceSmash = 0;
 	}
 
+	// ignores as much armor as the staff it comes from
+	function setItem( _item )
+	{
+		this.skill.setItem(_item);
+
+		if (_item != null)
+			this.m.DirectDamageMult = _item.m.DirectDamageMult;
+	}
+
 	function getTooltip()
 	{
 		local ret = this.getDefaultTooltip();

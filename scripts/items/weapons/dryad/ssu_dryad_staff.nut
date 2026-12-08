@@ -27,7 +27,7 @@ this.ssu_dryad_staff <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.RegularDamage = 35;
 		this.m.RegularDamageMax = 50;
 		this.m.ArmorDamageMult = 0.3;
-		this.m.DirectDamageMult = 0.95;
+		this.m.DirectDamageMult = 0.9;
 	}
 
 	function getTooltip()

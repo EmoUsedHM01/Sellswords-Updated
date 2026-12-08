@@ -29,7 +29,7 @@ this.ssu_named_staff <- this.inherit("scripts/items/weapons/named/named_weapon",
 		this.m.RegularDamage = 35;
 		this.m.RegularDamageMax = 40;
 		this.m.ArmorDamageMult = 0.3;
-		this.m.DirectDamageMult = 0.95;
+		this.m.DirectDamageMult = 0.9;
 		this.randomizeValues();		
 	}
 
