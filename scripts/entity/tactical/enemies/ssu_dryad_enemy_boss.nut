@@ -13,6 +13,7 @@ this.ssu_dryad_enemy_boss <- this.inherit("scripts/entity/tactical/human", {
 		this.m.HairColors = ::Const.HairColors.All;
 		this.m.Beards = null;
 		this.m.BeardChance = 0;
+		this.setGender(0);
 		this.m.AIAgent = this.new("scripts/ai/tactical/agents/zombie_agent");
 		this.m.AIAgent.setActor(this);
 	}
