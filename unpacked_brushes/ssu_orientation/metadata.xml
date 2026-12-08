@@ -44,6 +44,8 @@
 	<sprite id="ssu_discipline_mini" offsetY="35" ic="FF2B3C60" img="mini_skills\ssu_discipline_mini.png" />
 	<sprite id="ssu_smackdown_mini" offsetY="35" ic="FF2B3C60" img="mini_skills\ssu_smackdown_mini.png" />
 	<sprite id="ssu_assistance_mini" offsetY="35" ic="FF344955" img="mini_skills\ssu_assistance_mini.png" />
+	<sprite id="ssu_banner_wave_mini" offsetY="35" ic="FF344955" img="mini_skills\ssu_banner_wave_mini.png" />
+	<sprite id="ssu_totalcover_mini" offsetY="35" ic="FF344955" img="mini_skills\ssu_totalcover_mini.png" />
 	
 	<sprite id="ssu_active_banner_wave" ic="FF2E326F" img="skills\ssu_active_banner_wave.png" />
 	<sprite id="ssu_ghost_spear_jab" ic="FF2E326F" img="skills\ssu_ghost_spear_jab.png" />

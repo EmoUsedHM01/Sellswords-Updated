@@ -11,8 +11,8 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "effects.ssu_bolstered";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_bolstered_effect.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_bolstered_effect.Description;
-		this.m.Icon = "ui/perks/perk_28.png";
-		this.m.IconMini = "perk_28_mini";
+		this.m.Icon = "ui/perks/ssu_totalcover.png";
+		this.m.IconMini = "ssu_totalcover_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;
 		this.m.IsHidden = false;

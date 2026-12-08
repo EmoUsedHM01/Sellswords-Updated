@@ -1,1 +1,21 @@
 delete */scripts/skills/effects/ssu_meleeskill_effect.nut
+
+Legends 20.1 removes all peasant enemies, remove the SSU ones with it:
+delete */scripts/entity/tactical/humans/ssu_peasantblacksmith.nut
+delete */scripts/entity/tactical/humans/ssu_peasantbutcher.nut
+delete */scripts/entity/tactical/humans/ssu_peasantminstrel.nut
+delete */mod_sellswords/hooks/entity/tactical/humans/legend_peasant_farmhand.nut
+delete */mod_sellswords/hooks/entity/tactical/humans/legend_peasant_miner.nut
+delete */mod_sellswords/hooks/entity/tactical/humans/legend_peasant_poacher.nut
+delete */mod_sellswords/hooks/entity/tactical/humans/legend_peasant_witchhunter.nut
+delete */mod_sellswords/hooks/entity/tactical/humans/legend_peasant_woodsman.nut
+clean up their references in:
+  */mod_sellswords/config/ssu_a_global.nut
+  */mod_sellswords/config/ssu_a_spawn_troops.nut
+  */mod_sellswords/config/ssu_armors.nut
+  */mod_sellswords/config/ssu_helmets.nut
+  */mod_sellswords/config/ssu_spawnlist_bandits.nut
+  */mod_sellswords/config/ssu_z_spawnlist_units.nut
+  */mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut
+  */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
+  */mod_sellswords/strings.nut

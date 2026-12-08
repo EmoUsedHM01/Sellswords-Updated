@@ -147,7 +147,9 @@ this.ssu_barbblacksmith <- this.inherit("scripts/entity/tactical/human", {
 		this.getSprite("miniboss").setBrush("bust_miniboss");
 		
 		local weapons = [
-			"weapons/legend_hammer"			
+			"weapons/named/named_skullhammer",
+			"weapons/named/named_two_handed_hammer",
+			"weapons/named/named_heavy_rusty_axe"
 		];
 		
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));

@@ -5,6 +5,9 @@
 - Fixed Dryad enemies getting human female heads when they rolled as female
   - `scripts/entity/tactical/enemies/ssu_dryad_enemy_*.nut` (archer, boss, grunt, shaman, tamer, warrior)
 
+- Champion Barbarian Blacksmiths now carry a named two-handed hammer or axe instead of a plain Blacksmith's Hammer
+  - `scripts/entity/tactical/humans/ssu_barbblacksmith.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
