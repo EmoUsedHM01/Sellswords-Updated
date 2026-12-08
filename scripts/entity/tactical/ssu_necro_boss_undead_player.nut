@@ -60,6 +60,7 @@ this.ssu_necro_boss_undead_player <- this.inherit("scripts/entity/tactical/ssu_n
 		local attributes = background.buildPerkTree();
 
 		this.m.Skills.update();
+		this.fillHiringData();
 	}
 	
 });

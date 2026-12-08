@@ -866,6 +866,7 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 		}
 
 		this.m.Skills.update();
+		this.fillHiringData();
 	}
 
 	function onInit()

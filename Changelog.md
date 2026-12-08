@@ -2,7 +2,10 @@
 
 ## 9.0.6
 
-- 
+- Fixed the hire screen not opening when a Lorekeeper undead recruit was in town, their hidden hiring data (talent order, trait rolls, attribute bias) is now filled in like normal recruits
+  - `scripts/entity/tactical/ssu_necro_undead_player.nut`
+  - `scripts/entity/tactical/ssu_necro_ghost_player.nut`
+  - `scripts/entity/tactical/ssu_necro_boss_undead_player.nut`
 
 
 -----------------------------------------------------------------------------------------------------

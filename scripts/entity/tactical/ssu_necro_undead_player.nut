@@ -1181,8 +1181,33 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 		local attributes = background.buildPerkTree();
 
 		this.m.Skills.update();
+		this.fillHiringData();
 	}
 	
+	function fillHiringData()
+	{
+		this.m.Hiring.Talents = [];
+		for (local i = 0; i < ::Const.Attributes.COUNT; i++)
+			this.m.Hiring.Talents.push(i);
+
+		for (local i = ::Const.Attributes.COUNT - 1; i > 0; i--)
+		{
+			local j = ::Math.rand(0, i);
+			local temp = this.m.Hiring.Talents[i];
+			this.m.Hiring.Talents[i] = this.m.Hiring.Talents[j];
+			this.m.Hiring.Talents[j] = temp;
+		}
+
+		foreach (s in this.m.Skills.m.Skills)
+		{
+			if (s.getType() == ::Const.SkillType.Trait && !s.isHidden())
+				this.m.Hiring.Traits[s.getID()] <- ::Math.rand(1, 100);
+		}
+
+		foreach (key, _ in ::Legends.Backgrounds.BaseAttr.Default)
+			this.m.Hiring.AttributeBias[key] <- ::Math.rand(0, 100) / 100.0;
+	}
+
 	function setUndeadAppearance()
 	{
 		switch (this.m.UndeadType)
