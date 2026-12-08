@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.6
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.5
 
 - Fixed Dryad enemies getting human female heads when they rolled as female
