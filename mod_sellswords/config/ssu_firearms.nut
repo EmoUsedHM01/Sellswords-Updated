@@ -109,6 +109,18 @@
 		::Legends.Effects.grant(_target, ::Legends.Effect.Shellshocked);
 	}
 
+	function grantEnemyPerks( _actor )
+	{
+		if (!this.isFirearm(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand)))
+			return;
+
+		foreach (perk in ["ssu_take_aim", "ssu_mastery_firearm"])
+		{
+			if (!_actor.getSkills().hasSkill("perk." + perk))
+				_actor.getSkills().add(::new("scripts/skills/perks/perk_" + perk));
+		}
+	}
+
 	function addMatchlockSkills( _item )
 	{
 		_item.addSkill(::new("scripts/skills/actives/ssu_fire_shot"));

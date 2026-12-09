@@ -34,6 +34,8 @@
   - `mod_sellswords/hooks/ai/tactical/behaviors/ai_engage_ranged.nut`
   - `mod_sellswords/hooks/ai/tactical/behaviors/ai_attack_default.nut`
   - `mod_sellswords/hooks/ai/tactical/agents/military_gunner_agent.nut`
+  - `mod_sellswords/hooks/ai/tactical/agents/legend_manhunter_ranged_agent.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/legend_manhunter_veteran_ranged.nut`
   - `scripts/!mods_preload/mod_sellswords.nut`
   - `unpacked_brushes/ssu_weapons/metadata.xml`
   - `unpacked_brushes/ssu_orientation/metadata.xml`

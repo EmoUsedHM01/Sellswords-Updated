@@ -4,6 +4,7 @@
 	{
 		__original();
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_take_aim"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_mastery_firearm"));
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getEconomicDifficulty() == this.Const.Difficulty.Legendary)
 		{
