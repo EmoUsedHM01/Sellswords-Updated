@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.7
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.6
 
 - Fixed the hire screen not opening when a Lorekeeper undead recruit was in town, their hidden hiring data (talent order, trait rolls, attribute bias) is now filled in like normal recruits
