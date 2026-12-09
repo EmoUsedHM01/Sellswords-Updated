@@ -27,7 +27,8 @@
 		{
 			local actor = this.getContainer().getActor();
 			local weapon = actor.getMainhandItem();
-			if (weapon != null && !weapon.isItemType(::Const.Items.ItemType.MeleeWeapon)) return;
+			if (weapon != null && !weapon.isItemType(::Const.Items.ItemType.MeleeWeapon) || ::Legends.S.isEntityNullOrDead(_attacker, actor) || ::Tactical.TurnSequenceBar.isActiveEntity(actor))
+				return;
 
 			local distance = _attacker.getTile().getDistanceTo(actor.getTile());
 			if (distance == 1 || (weapon != null && weapon.getRangeMax() >= distance))

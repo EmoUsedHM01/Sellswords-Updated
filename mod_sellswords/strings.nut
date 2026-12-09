@@ -1566,6 +1566,69 @@ Master the ancient tactic of the Parthian Shot, allowing you to make a precise r
 • The first tile moved each turn costs no Action Points and refunds its Fatigue cost, regardless of terrain, height or other movement penalties.
 ";
 
+::Const.Strings.PerkName.SsuTakeAim <- "Take Aim";
+
+::Const.Strings.PerkDescription.SsuTakeAim <- @"
+[color=%negative%][u]Requires:[/u] Firearm[/color]
+Hold your breath, pick your mark and let the others rush in first.
+
+[color=%active%][u]Active:[/u][/color]
+• Unlocks the [color=%skill%]Take Aim[/color] skill, which makes you wait your turn, or ends it if you have already waited, and leaves you taking aim until your next firearm attack or the end of your next turn.
+
+• [color=%skill%]Fire Shot[/color] ignores hit chance penalties from distance and blocked lines of fire, and can not go astray.
+
+• [color=%skill%]Line Them Up[/color] passes by allies.
+
+• [color=%skill%]Fire Handgonne[/color] gains [color=%positive%]+1[/color] maximum range.
+
+• [color=%skill%]Fire Shell[/color] hits a single target for [color=%positive%]twice[/color] the damage and leaves it and everyone next to it [color=%status%]Shellshocked[/color].
+
+• Each shot of [color=%skill%]Rapid Shots[/color] that hits pierces through to the target behind for [color=%positive%]50%[/color] damage.
+
+• Costs [color=%negative%]2[/color] AP and [color=%negative%]10[/color] Fatigue.
+";
+
+::Const.Strings.PerkName.SsuMasteryFirearm <- "Firearm Mastery";
+
+::Const.Strings.PerkDescription.SsuMasteryFirearm <- @"
+Master the art of black powder, be it shot, shrapnel or shell.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Skills build up [color=%positive%]25%[/color] less Fatigue.
+
+• [color=%skill%]Reload[/color] costs [color=%positive%]3[/color] fewer Action Points with firearms.
+
+• [color=%skill%]Line Them Up[/color] hits one more tile.
+
+• A shell from [color=%skill%]Fire Shell[/color] lands when your turn resumes after waiting instead of at the start of your next turn.
+
+• [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a firearm.
+";
+
+::Const.Strings.PerkDescription.LegendBallistics = @"
+Be it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.
+
+[color=%passive%][u]Passive:[/u][/color]
+• An additional [color=%positive%]5%[/color] of damage inflicted with crossbows ignores armor and an additional [color=%positive%]15%[/color] if the target is 3 or less tiles away.
+
+• Gain [color=%positive%]2[/color] Ranged Damage per tile of distance between you and your target.
+";
+
+::Const.Strings.PerkDescription.LegendBarrage = @"
+Make them fight in the shade.
+
+[color=%passive%][u]Passive:[/u][/color]
+• [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.
+
+• Every firearm skill will apply [color=%status%]Shellshocked[/color] on headshots.
+
+• [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.
+
+• [color=%skill%]Volley[/color] will fire an additional shot.
+
+• [color=%skill%]Shoot Bolt[/color], [color=%skill%]Piercing Bolt[/color] and [color=%skill%]Shoot Stake[/color] headshots reduces the cost of [color=%skill%]Reload Bolt[/color] to [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.
+";
+
 ::Const.Strings.PerkName.SsuDryadSummonWolf <- "Call Verdant Hound";
 
 ::Const.Strings.PerkDescription.SsuDryadSummonWolf <- @"
@@ -2188,7 +2251,11 @@ Unleash an arcing barrage of lightning!
 	LegendConservation = true,
 	LegendChainLightning = true,
 	LegendHoldTheLine = true,
-	HoldOut = true
+	HoldOut = true,
+	SsuTakeAim = true,
+	SsuMasteryFirearm = true,
+	LegendBallistics = true,
+	LegendBarrage = true
 };
 
 // ---------------------------------------------------------------------------
@@ -5798,6 +5865,148 @@ Unleash an arcing barrage of lightning!
 // mod_sellswords\config\ssu_scenarios.nut
 ::Mod_Sellswords.Strings.ssu_scenarios <- {
 	Group = "Sellswords Updated"
+};
+
+// mod_sellswords\config\ssu_firearms.nut
+::Mod_Sellswords.Strings.ssu_firearms <- {
+	TreeName = "Firearm",
+	TreeDescriptions = [
+		"firearms"
+	],
+	AmmoLeft = "Has [color=%positive%]{1}[/color] shots left",
+	AmmoNeeded = "[color=%negative%]Needs a non-empty bag of grapeshot or shot equipped[/color]",
+	MustReload = "[color=%negative%]Must be reloaded before firing again[/color]",
+	PistolsLeft = "Has [color=%positive%]{1}[/color] loaded pistols left",
+	Range = "Has a range of [color=%positive%]{1}[/color] tiles on even ground, more if shooting downhill",
+	HitChance = "Has [color={1}]{2}%[/color] chance to hit, and [color=%negative%]{3}%[/color] per tile of distance",
+	TakeAim = "[color=%positive%]Taking aim:[/color] {1}",
+	Barrage = "Has a [color=%negative%]100%[/color] chance to Shellshock a target on a hit to the head"
+};
+
+// mod_sellswords\hooks\ambitions\ranged_mastery_ambition.nut
+::Mod_Sellswords.Strings.ranged_mastery_ambition <- {
+	ButtonText = "The company lacks competent marksmen, limiting our tactical options.\nWe shall train three men to master bow, crossbow, sling or firearm and be deadly from afar!",
+	UIText = "Have 3 men with the bow, crossbow, sling or firearm mastery perk",
+	TooltipText = "Have 3 men with the bow, crossbow, sling or firearm mastery perk."
+};
+
+// mod_sellswords\hooks\skills\actives\fire_handgonne_skill.nut
+::Mod_Sellswords.Strings.fire_handgonne_skill <- {
+	Tooltip1 = "Can hit up to 6 targets",
+	TakeAim = "has [color=%positive%]+1[/color] maximum range"
+};
+
+// mod_sellswords\hooks\skills\actives\legend_line_them_up_skill.nut
+::Mod_Sellswords.Strings.legend_line_them_up_skill <- {
+	Description = "Pack the barrel with loose powder and scrap and let it tear through everything in a straight line.",
+	Tooltip1 = "Can hit up to [color=%positive%]{1}[/color] targets in a straight line",
+	TakeAim = "passes by allies"
+};
+
+// mod_sellswords\hooks\items\ammo\large_powder_bag.nut
+::Mod_Sellswords.Strings.large_powder_bag <- {
+	Name = "Dense Fragmentation Bag",
+	Description = "A heavy bag of black powder packed tight with jagged scrap, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
+	Tooltips = [
+		"Handgonnes use [color=%skill%]Fire Handgonne[/color] and Matchlocks use [color=%skill%]Line Them Up[/color] while this is equipped",
+		"Firearm skills hit a second time, but each hit deals only [color=%negative%]75%[/color] damage",
+		"Each attack costs the firearm [color=%negative%]3[/color] times the usual durability"
+	]
+};
+
+// mod_sellswords\hooks\items\ammo\powder_bag.nut
+::Mod_Sellswords.Strings.powder_bag <- {
+	Name = "Grapeshot Bag",
+	Description = "A bag of black powder and loose grapeshot, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
+	Tooltip1 = "Handgonnes use [color=%skill%]Fire Handgonne[/color] and Matchlocks use [color=%skill%]Line Them Up[/color] while this is equipped"
+};
+
+// scripts\items\ammo\ssu_lead_shot.nut
+::Mod_Sellswords.Strings.ssu_lead_shot <- {
+	Name = "Lead Shot",
+	Description = "A bag of lead shot and measured powder charges, used for blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
+	Tooltip1 = "Contains shot for [color=%positive%]{1}[/color] uses",
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Matchlocks use [color=%skill%]Fire Shot[/color] and Handgonnes use [color=%skill%]Fire Shell[/color] while this is equipped"
+};
+
+// scripts\items\ammo\ssu_tungsten_shot.nut
+::Mod_Sellswords.Strings.ssu_tungsten_shot <- {
+	Name = "Tungsten Shot",
+	Description = "A bag of heavier tungsten shot, used for blackpowder firearms. Comes with an experimental blackpowder formula which allows the firearm to deliver more power. Is automatically refilled after each battle if you have enough ammunition.",
+	Tooltips = [
+		"Firearm skills deal [color=%positive%]50%[/color] more damage",
+		"Each attack costs the firearm [color=%negative%]3[/color] times the usual durability"
+	]
+};
+
+// scripts\items\weapons\named\ssu_named_matchlock.nut
+::Mod_Sellswords.Strings.ssu_named_matchlock <- {
+	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. This model in particular was made with precision and care which befits a true master craftsman. Requires almost a full turn to reload."
+};
+
+// scripts\items\weapons\ssu_flintlocks.nut
+::Mod_Sellswords.Strings.ssu_flintlocks <- {
+	Name1 = "Brace of Flintlocks",
+	Name2 = "Brace of Flintlocks (Spent)",
+	Description = "A full brace of five light pistols, each fired once and then holstered. Able to propel bullets over short distances and is effective even against heavily armored targets. Spent pistols can be reloaded one at a time from a bag of grapeshot or shot, and all of them are refilled after each battle if you have enough ammunition.",
+	Categories = "Firearm, One-Handed"
+};
+
+// scripts\items\weapons\ssu_matchlock.nut
+::Mod_Sellswords.Strings.ssu_matchlock <- {
+	Name = "Matchlock Arquebus",
+	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. Loaded from a Grapeshot Bag it scatters shrapnel in a line instead. Requires almost a full turn to reload.",
+	Categories = "Firearm, Two-Handed"
+};
+
+// scripts\skills\actives\ssu_fire_shell.nut
+::Mod_Sellswords.Strings.ssu_fire_shell <- {
+	Name = "Fire Shell",
+	Description = "Point the barrel to the sky and lob a shell at the enemy. It takes its time to come down, but nothing it lands on will be able to dodge it.",
+	Tooltip1 = "Hits the target tile and every tile around it, always hits and leaves those struck [color=%status%]Shellshocked[/color]",
+	Tooltip2 = "Ends your turn, the shell lands at the start of your next turn",
+	Tooltip3 = "Makes you wait, the shell lands when your turn resumes and ends it",
+	TakeAim = "hits only the target tile for [color=%positive%]twice[/color] the damage and shellshocks everyone next to it",
+	Log1 = "{1} fires a shell high in the air",
+	Log2 = "A shell impacts on the battlefield"
+};
+
+// scripts\skills\actives\ssu_fire_shot.nut
+::Mod_Sellswords.Strings.ssu_fire_shot <- {
+	Name = "Fire Shot",
+	Description = "A quick pull of the trigger to fire a single precise shot. Must be reloaded after each shot to be able to fire again.",
+	TakeAim = "ignores hit chance penalties from distance and blocked lines of fire, and can not go astray"
+};
+
+// scripts\skills\actives\ssu_rapid_shots.nut
+::Mod_Sellswords.Strings.ssu_rapid_shots <- {
+	Name = "Rapid Shots",
+	Description = "A rapid frenzy of trigger pulling that empties every pistol still loaded into a single target, one attack for each.",
+	Tooltip1 = "Fires all [color=%positive%]{1}[/color] loaded pistols, each as a separate attack",
+	Tooltip2 = "[color=%negative%]No loaded pistols left[/color]",
+	TakeAim = "each shot that hits pierces through to the target behind for [color=%positive%]50%[/color] damage"
+};
+
+// scripts\skills\actives\ssu_take_aim.nut
+::Mod_Sellswords.Strings.ssu_take_aim <- {
+	Name = "Take Aim",
+	Description = "Steady your firearm and wait for the right moment. Makes you wait your turn, or ends it if you have already waited, and improves your next firearm attack.",
+	Bonuses = [
+		"[color=%skill%]Fire Shot[/color] ignores hit chance penalties from distance and blocked lines of fire, and can not go astray",
+		"[color=%skill%]Line Them Up[/color] passes by allies",
+		"[color=%skill%]Fire Handgonne[/color] has [color=%positive%]+1[/color] maximum range",
+		"[color=%skill%]Fire Shell[/color] hits only the target tile for [color=%positive%]twice[/color] the damage and shellshocks everyone next to it",
+		"Each shot of [color=%skill%]Rapid Shots[/color] that hits pierces through to the target behind for [color=%positive%]50%[/color] damage"
+	],
+	NeedsFirearm = "[color=%negative%]Requires a firearm[/color]",
+	Log = "{1} takes aim"
+};
+
+// scripts\skills\effects\ssu_take_aim_effect.nut
+::Mod_Sellswords.Strings.ssu_take_aim_effect <- {
+	Name = "Taking Aim",
+	Description = "This character is taking careful aim. The next firearm attack is improved, after which the effect is lost. It also wears off at the end of the turn."
 };
 
 // mod_sellswords\config\ssu_z_perks_tree_special.nut

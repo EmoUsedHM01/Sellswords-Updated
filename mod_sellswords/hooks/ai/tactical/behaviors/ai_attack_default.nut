@@ -4,7 +4,8 @@
 		"actives.ssu_earth_hammer_smite",
 		"actives.ssu_bone_cleaver_slash",
 		"actives.ssu_bone_cleaver_flurry",
-		"actives.ssu_ghost_spear_strike"
+		"actives.ssu_ghost_spear_strike",
+		::Legends.Actives.getID(::Legends.Active.LegendImprovisedStrike)
 	])
 
 });

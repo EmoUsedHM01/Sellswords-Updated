@@ -59,5 +59,9 @@
 	<sprite id="ssu_jab" ic="FF2E326F" img="skills\ssu_jab.png" />
 	<sprite id="ssu_assistance" ic="FF2E326F" img="skills\ssu_assistance.png" />
 	<sprite id="ssu_clarity" ic="FF2E326F" img="skills\ssu_clarity.png" />
+	<sprite id="ssu_fire_shell" ic="FF2E326F" img="skills\ssu_fire_shell.png" />
+	<sprite id="ssu_rapid_shots" ic="FF2E326F" img="skills\ssu_rapid_shots.png" />
+	<sprite id="ssu_take_aim" ic="FF2E326F" img="skills\ssu_take_aim.png" />
+	<sprite id="ssu_take_aim_mini" offsetY="35" ic="FF344955" img="mini_skills\ssu_take_aim_mini.png" />
   
 </brush>

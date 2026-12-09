@@ -18,3 +18,24 @@ if (index != null)
 
 // Bow tree
 ::Const.Perks.BowTree.Tree[2].push(::Const.Perks.PerkDefs.SsuParthianshot);
+
+// Firearm tree
+::Const.Perks.FirearmTree <- {
+	ID = "FirearmTree",
+	Name = ::Mod_Sellswords.Strings.ssu_firearms.TreeName,
+	Icon = "ui/perks/ssu_mastery_firearm.png",
+	Descriptions = ::Mod_Sellswords.Strings.ssu_firearms.TreeDescriptions,
+	Attributes = clone ::Legends.Backgrounds.EmptyAttr,
+	Tree = [
+		[],
+		[::Const.Perks.PerkDefs.SsuTakeAim],
+		[],
+		[::Const.Perks.PerkDefs.SsuMasteryFirearm],
+		[::Const.Perks.PerkDefs.LegendHeightenedReflexes, ::Const.Perks.PerkDefs.LegendKeenEyesight],
+		[],
+		[]
+	]
+};
+
+::Const.Perks.WeaponTrees.Tree.push(::Const.Perks.FirearmTree);
+::Const.Perks.RangedWeaponTrees.Tree.push(::Const.Perks.FirearmTree);

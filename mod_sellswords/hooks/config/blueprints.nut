@@ -9,3 +9,4 @@
 ::Legends.Blueprints.BlueprintDefObjects[::Legends.Blueprint.LegendHexenIchorPotion].Cost = 300;
 ::Legends.Blueprints.BlueprintDefObjects[::Legends.Blueprint.LegendSkinGhoulBloodFlask].Cost = 300;
 ::Legends.Blueprints.BlueprintDefObjects[::Legends.Blueprint.LegendStollwurmBloodFlask].Cost = 300;
+::Legends.Blueprints.BlueprintDefObjects[::Legends.Blueprint.LargePowderBag].Cost = 1250;

@@ -260,5 +260,23 @@
 		Category = ::Legends.Profession.LegendMealPreparation,
 		ProfessionRequired = true,
 		BlueprintType = "Cooking"
+	},
+	SsuTungstenShot = {
+		ID = "blueprint.ssu_tungsten_shot",
+		Script = "scripts/crafting/blueprints/ssu_tungsten_shot_blueprint",
+		ItemScript = "scripts/items/ammo/ssu_tungsten_shot",
+		Cost = 1250,
+		Ingredients = [
+			{
+				Script = "scripts/items/misc/hyena_fur_item",
+				Num = 1
+			},
+			{
+				Script = "scripts/items/misc/serpent_skin_item",
+				Num = 1
+			}
+		],
+		Category = ::Legends.Profession.LegendLeatherworking,
+		ProfessionRequired = true
 	}
 }, ::Mod_Sellswords.Blueprint);

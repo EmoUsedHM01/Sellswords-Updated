@@ -20,6 +20,73 @@
   - `mod_sellswords/hooks/config/tactical_entity_common.nut`
   - `mod_sellswords/strings.nut`
 
+- Matchlocks Updated is now integrated into SSU
+  - `scripts/items/weapons/ssu_matchlock.nut`
+  - `scripts/items/weapons/named/ssu_named_matchlock.nut`
+  - `scripts/items/weapons/ssu_flintlocks.nut`
+  - `scripts/items/ammo/ssu_lead_shot.nut`
+  - `scripts/items/ammo/ssu_tungsten_shot.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/gunner.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_oriental_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut`
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_attack_handgonne.nut`
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_engage_ranged.nut`
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_attack_default.nut`
+  - `mod_sellswords/hooks/ai/tactical/agents/military_gunner_agent.nut`
+  - `scripts/!mods_preload/mod_sellswords.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+  - `mod_sellswords/strings.nut`
+
+- Firearms now change with the ammo they are loaded from, so you get different skills with Grapeshot than regular Shot
+  - `mod_sellswords/config/ssu_firearms.nut`
+  - `scripts/skills/actives/ssu_fire_shot.nut`
+  - `scripts/skills/actives/ssu_fire_shell.nut`
+  - `mod_sellswords/hooks/skills/actives/fire_handgonne_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_line_them_up_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/reload_handgonne_skill.nut`
+  - `mod_sellswords/hooks/items/ammo/ammo.nut`
+  - `mod_sellswords/hooks/items/weapons/oriental/handgonne.nut`
+  - `mod_sellswords/hooks/items/weapons/named/named_handgonne.nut`
+  - `mod_sellswords/strings.nut`
+
+- The Brace of Flintlocks got a small rework into a viable continued-use weapon
+  - `scripts/items/weapons/ssu_flintlocks.nut`
+  - `scripts/skills/actives/ssu_rapid_shots.nut`
+  - `mod_sellswords/hooks/skills/actives/reload_handgonne_skill.nut`
+
+- Added the Firearm perk tree with Take Aim, Firearm Mastery, Heightened Reflexes and Keen Eyesight
+  - `scripts/skills/perks/perk_ssu_take_aim.nut`
+  - `scripts/skills/perks/perk_ssu_mastery_firearm.nut`
+  - `scripts/skills/actives/ssu_take_aim.nut`
+  - `scripts/skills/effects/ssu_take_aim_effect.nut`
+  - `mod_sellswords/config/ssu_firearms.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_weapons.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+  - `mod_sellswords/hooks/ambitions/ranged_mastery_ambition.nut`
+  - `mod_sellswords/strings.nut`
+
+- Ballistics no longer gives Handgonnes +1 range, and Barrage now Shellshocks on headshots with every Firearm skill
+  - `mod_sellswords/hooks/skills/perks/perk_legend_ballistics.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_legend_barrage.nut`
+  - `mod_sellswords/strings.nut`
+
+- Reworked the vanilla Firearm ammo. The Powder Bag is now the Grapeshot Bag and the Large Powder Bag is the Dense Fragmentation Bag
+  - `mod_sellswords/hooks/items/ammo/powder_bag.nut`
+  - `mod_sellswords/hooks/items/ammo/large_powder_bag.nut`
+  - `mod_sellswords/hooks/items/weapons/weapon.nut`
+  - `scripts/items/ammo/ssu_lead_shot.nut`
+  - `scripts/items/ammo/ssu_tungsten_shot.nut`
+  - `mod_sellswords/config/ssu_firearms.nut`
+  - `mod_sellswords/strings.nut`
+
+- The Dense Fragmentation Bag recipe now costs 1250 crowns, and Tungsten Shot can be crafted with the same recipe
+  - `mod_sellswords/hooks/config/blueprints.nut`
+  - `mod_sellswords/config/ssu_z_blueprint_defs.nut`
+  - `scripts/crafting/blueprints/ssu_tungsten_shot_blueprint.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

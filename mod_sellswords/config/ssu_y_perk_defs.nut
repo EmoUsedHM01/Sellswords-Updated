@@ -358,5 +358,21 @@
 		Tooltip = this.Const.Strings.PerkDescription.SsuDryadNaturalRegrowth,
 		Icon = "ui/perks/ssu_dryad_natural_regrowth.png",
 		IconDisabled = "ui/perks/ssu_dryad_natural_regrowth_bw.png"
+	},
+	SsuTakeAim = {
+		ID = "perk.ssu_take_aim",
+		Script = "scripts/skills/perks/perk_ssu_take_aim",
+		Name = this.Const.Strings.PerkName.SsuTakeAim,
+		Tooltip = this.Const.Strings.PerkDescription.SsuTakeAim,
+		Icon = "ui/perks/ssu_take_aim.png",
+		IconDisabled = "ui/perks/ssu_take_aim_bw.png"
+	},
+	SsuMasteryFirearm = {
+		ID = "perk.ssu_mastery_firearm",
+		Script = "scripts/skills/perks/perk_ssu_mastery_firearm",
+		Name = this.Const.Strings.PerkName.SsuMasteryFirearm,
+		Tooltip = this.Const.Strings.PerkDescription.SsuMasteryFirearm,
+		Icon = "ui/perks/ssu_mastery_firearm.png",
+		IconDisabled = "ui/perks/ssu_mastery_firearm_bw.png"
 	}
 });
