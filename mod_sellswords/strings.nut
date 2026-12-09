@@ -4520,9 +4520,9 @@ Unleash an arcing barrage of lightning!
 // scripts\items\weapons\special\ssu_legendary_axe.nut
 ::Mod_Sellswords.Strings.ssu_legendary_axe <- {
 	Name = "[color=#456ca0]Winter\'s Touch, the Ijirok\'s Remembrance[/color]",
-	Description = "One of the seven legendary weapons,\n[color=#456ca0]Winter\'s Touch[/color] is the embodiment of death\'s cold embrace.\nCreated from the frozen lake of the Hunting Grounds, the bitterly cold ice this blade has growing from it never seems to melt.",
+	Description = "The Axe of Legend,\n[color=#456ca0]Winter\'s Touch[/color] is the embodiment of death\'s cold embrace.\nCreated from the frozen lake of the Hunting Grounds, the bitterly cold ice this blade has growing from it never seems to melt.",
 	Categories = "Axe, Two-Handed",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Tooltip1 = "The Axe of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Inflicts the [color=%positive%]Chilled[/color] status effect on hit.",
 	Tooltip3 = "Inflicts the [color=%positive%]Staggered[/color] status effect on hit."
 };
@@ -4530,31 +4530,41 @@ Unleash an arcing barrage of lightning!
 // scripts\items\weapons\special\ssu_legendary_cleaver.nut
 ::Mod_Sellswords.Strings.ssu_legendary_cleaver <- {
 	Name = "[color=#456ca0]Bloodfang Twinblade[/color]",
-	Description = "One of the seven legendary weapons,\n[color=#456ca0]Bloodfang Twinblades[/color] gleam with a sinister light, their edges serrated like the fangs they were crafted from.\nIndividually, they are lifeless, but when united, they pulse with a thirst for blood, their true power unleashed in a symphony of blood, bone, and steel.\nThe blades can cut through the toughest armor, leaving behind wounds that never fully heal.",
+	Description = "The Cleaver of Legend,\n[color=#456ca0]Bloodfang Twinblades[/color] gleam with a sinister light, their edges serrated like the fangs they were crafted from.\nIndividually, they are lifeless, but when united, they pulse with a thirst for blood, their true power unleashed in a symphony of blood, bone, and steel.\nThe blades can cut through the toughest armor, leaving behind wounds that never fully heal.",
 	Categories = "Cleaver, One-Handed",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Tooltip1 = "The Cleaver of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "When [color=%negative%]Bloodied[/color], grants the user [color=%positive%]20%[/color] additional damage dealt and recieved.",
 	Tooltip3 = "When attacking enemies that bleed, heals the player equal to the damage inflicted.",
 	Tooltip4 = "Bleeds inflicted with this weapon are permanent.",
-	Tooltip5 = "Lifeless on its own. Hold one of the two blades in each hand to unite them, which replaces their skills with [color=%positive%]Rend Flesh[/color], [color=%positive%]Mince[/color] and [color=%positive%]Swing[/color] and grants:"
+	Tooltip5 = "Lifeless on its own. Hold one of the two blades in each hand to unite them, which replaces their skills with [color=%positive%]Rend Flesh[/color], [color=%positive%]Mince[/color], and [color=%positive%]Swing[/color] and grants:"
 };
 
 // scripts\items\weapons\special\ssu_legendary_dagger.nut
 ::Mod_Sellswords.Strings.ssu_legendary_dagger <- {
 	Name = "[color=#456ca0]Obsidian Dagger[/color]",
-	Description = "One of the seven legendary weapons,\nthe [color=#456ca0]Obsidian Dagger[/color] was given to you by a witch after tempering it with your blood.\nReflections in its glass seem to move on their own, but this is clearly a trick of the eye.\nVery curiously, however, blood never seems to dry if it rests upon the obsidian.",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Description = "The Dagger of Legend,\nthe [color=#456ca0]Obsidian Dagger[/color] was given to you by a witch after tempering it with your blood.\nReflections in its glass seem to move on their own, but this is clearly a trick of the eye.\nVery curiously, however, blood never seems to dry if it rests upon the obsidian.",
+	Tooltip1 = "The Dagger of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Inflicts the [color=%positive%]Withered[/color] status effect on hit.",
 	Tooltip3 = "When attacking enemies that bleed, heals the player equal to the damage inflicted.",
 	Tooltip4 = "Resurrects any human killed with it as a Wiederganger fighting for you."
 };
 
+// scripts\items\weapons\special\ssu_legendary_flail.nut
+::Mod_Sellswords.Strings.ssu_legendary_flail <- {
+	Name = "[color=#456ca0]Censer of the Diviner[/color]",
+	Description = "The Flail of Legend,\nthe [color=#456ca0]Censer of the Diviner[/color] is a heavy censer, repurposed into a vicious flail-head on a long handle.\nYou know not what incense the Grand Diviner used to fuel his mad visions, but it burns like poison and the weapon produces it from some unknown, inexorable source.",
+	Categories = "Flail, Two-Handed",
+	Tooltip1 = "The Flail of [color=#456ca0]Legend[/color].",
+	Tooltip2 = "Leaves a cloud of [color=%positive%]Miasma[/color] on the tiles it strikes.",
+	Tooltip3 = "The wielder is [color=%positive%]healed[/color] by Miasma instead of being harmed by it."
+};
+
 // scripts\items\weapons\special\ssu_legendary_hammer.nut
 ::Mod_Sellswords.Strings.ssu_legendary_hammer <- {
 	Name = "[color=#679d5e]Nature\'s Judgement[/color]",
-	Description = "One of the seven legendary weapons,\n[color=#679d5e]Nature\'s Judgement[/color] is forged from the heartwood of the oldest living tree in the forest and imbued with the essence of nature itself.\nIts construction is entwined with living roots and mystical runes that glow with green light. The sheer force its blows can bring will shatter flesh and steel alike.",
+	Description = "The Hammer of Legend,\n[color=#679d5e]Nature\'s Judgement[/color] is forged from the heartwood of the oldest living tree in the forest and imbued with the essence of nature itself.\nIts construction is entwined with living roots and mystical runes that glow with green light. The sheer force its blows can bring will shatter flesh and steel alike.",
 	Categories = "Hammer, Two-Handed",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Tooltip1 = "The Hammer of [color=#679d5e]Legend[/color].",
 	Tooltip2 = "When swung, this weapon unleashes a powerful shockwave to all enemies in adjacent tiles to the target.",
 	Tooltip3 = "Inflicts the [color=%positive%]Rooted[/color] status effect on hit.",
 	Tooltip4 = "Slowly repairs [color=%positive%]+10[/color] durability per turn."
@@ -4563,18 +4573,18 @@ Unleash an arcing barrage of lightning!
 // scripts\items\weapons\special\ssu_legendary_spear.nut
 ::Mod_Sellswords.Strings.ssu_legendary_spear <- {
 	Name = "[color=#456ca0]Specter\'s Requiem[/color]",
-	Description = "One of the seven legendary weapons,\n[color=#456ca0]Specter\'s Requiem[/color] emits a low, mournful wail that echoes through the air when swung, freezing the blood of any nearby foes. Said to be wielded by a forgotten warrior cursed to eternal unrest, this weapon can phase through armor and shields, leaving only ghostly wounds that fester in the soul of those unfortunate enough to face against the wielder.",
+	Description = "The Spear of Legend,\n[color=#456ca0]Specter\'s Requiem[/color] emits a low, mournful wail that echoes through the air when swung, freezing the blood of any nearby foes. Said to be wielded by a forgotten warrior cursed to eternal unrest, this weapon can phase through armor and shields, leaving only ghostly wounds that fester in the soul of those unfortunate enough to face against the wielder.",
 	Categories = "Spear, Polearm, Two-Handed",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Tooltip1 = "The Spear of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Attacks from this weapon [color=%negative%]ignore[/color] armor."
 };
 
 // scripts\items\weapons\special\ssu_legendary_sword.nut
 ::Mod_Sellswords.Strings.ssu_legendary_sword <- {
 	Name = "[color=#456ca0]Reproach of the Old Gods[/color]",
-	Description = "One of the seven legendary weapons,\n[color=#456ca0]Reproach of the Old Gods[/color] bends purples and oranges until it seemingly carries twilight itself in its fuller.\nHeld to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel\'s true charge.",
+	Description = "The Sword of Legend,\n[color=#456ca0]Reproach of the Old Gods[/color] bends purples and oranges until it seemingly carries twilight itself in its fuller.\nHeld to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel\'s true charge.",
 	Categories = "Sword, Two-Handed",
-	Tooltip1 = "One of the seven [color=#456ca0]Legendary[/color] weapons.",
+	Tooltip1 = "The Sword of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Inflicts an additional [color=%positive%]15%[/color] damage that ignores armor, and chains, on up to three targets."
 };
 

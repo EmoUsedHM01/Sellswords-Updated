@@ -116,3 +116,26 @@
 			_entity.getSkills().add(this.new("scripts/skills/effects/legend_sanctified_effect"));
 	}
 };
+
+local onApplyMiasma = ::Const.Tactical.Common.onApplyMiasma;
+::Const.Tactical.Common.onApplyMiasma = function( _tile, _entity, _killer = null )
+{
+	local weapon = _entity.getMainhandItem();
+
+	if (weapon == null || weapon.getID() != "weapon.ssu_legendary_flail")
+	{
+		onApplyMiasma(_tile, _entity, _killer);
+		return;
+	}
+
+	local healed = this.Math.min(_entity.getHitpointsMax() - _entity.getHitpoints(), this.Math.rand(5, 10));
+
+	if (healed <= 0)
+		return;
+
+	_entity.setHitpoints(_entity.getHitpoints() + healed);
+	_entity.setDirty(true);
+
+	if (!_entity.isHiddenToPlayer())
+		this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + " breathes in the miasma and heals for " + healed + " points");
+};

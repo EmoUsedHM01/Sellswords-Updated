@@ -10,6 +10,16 @@
   - `mod_sellswords/config/ssu_weapon_pivot.nut`
   - `mod_sellswords/hooks/entity/tactical/actor.nut`
 
+- The legendary weapons are no longer called one of the seven legendary weapons, each is now the weapon of legend for its type, e.g. Winter's Touch is the Axe of Legend
+  - `mod_sellswords/strings.nut`
+
+- Added the Censer of the Diviner as the Flail of Legend. It replaces the vanilla Miasma Flail as the reward for defeating the Grand Diviner, and its wielder is healed by miasma instead of being harmed by it. The vanilla events about the flail fire for it too
+  - `scripts/items/weapons/special/ssu_legendary_flail.nut`
+  - `mod_sellswords/hooks/events/events/location/artifact_reliquary_enter_event.nut`
+  - `mod_sellswords/hooks/events/events/miasma_flail_events.nut`
+  - `mod_sellswords/hooks/config/tactical_entity_common.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
