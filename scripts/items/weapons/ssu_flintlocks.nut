@@ -56,13 +56,10 @@ this.ssu_flintlocks <- this.inherit("scripts/items/weapons/weapon", {
 		return this.m.Ammo >= this.m.AmmoMax;
 	}
 
-	// one pistol is fired or reloaded at a time
-	function setLoaded( _l )
+	// no setLoaded on purpose, Legends unloads every bag item that has one when a battle starts
+	function loadPistol()
 	{
-		if (_l)
-			this.setAmmo(this.Math.min(this.m.AmmoMax, this.m.Ammo + 1));
-		else
-			this.consumeAmmo();
+		this.setAmmo(this.Math.min(this.m.AmmoMax, this.m.Ammo + 1));
 	}
 
 	function setAmmo( _a )

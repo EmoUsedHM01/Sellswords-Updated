@@ -1605,6 +1605,21 @@ Master the art of black powder, be it shot, shrapnel or shell.
 • [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a firearm.
 ";
 
+::Const.Strings.PerkDescription.LegendSpecialistInventor = @"
+Using your wits and tools, you've managed to create aids, which help you use unwieldy mechanical weapons with skill and dexterity.
+
+[color=%passive%][u]Specialist Weapon Perk:[/u][/color]
+• Gain [color=%positive%]+12[/color] chance to hit while using a Firearm.
+
+• Reduce AP cost for firearm [color=%skill%]Reload[/color] by [color=%negative%]1[/color] and [color=%positive%]10%[/color] bonus damage when taking [color=%perk%]Firearm Mastery[/color].
+
+• Gain [color=%positive%]+12[/color] chance to hit while using a Firelance.
+
+• When taking [color=%perk%]Spear Mastery[/color] you will also gain [color=%positive%]10%[/color] bonus damage.
+
+• For other weapons classified as Firearms, you can get a scaling percentage of these bonuses, starting from 25% and increasing gradually to 100% by 5% for each level with the maximum bonus gained at level 15.
+";
+
 ::Const.Strings.PerkDescription.LegendBallistics = @"
 Be it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.
 
@@ -2255,7 +2270,8 @@ Unleash an arcing barrage of lightning!
 	SsuTakeAim = true,
 	SsuMasteryFirearm = true,
 	LegendBallistics = true,
-	LegendBarrage = true
+	LegendBarrage = true,
+	LegendSpecialistInventor = true
 };
 
 // ---------------------------------------------------------------------------

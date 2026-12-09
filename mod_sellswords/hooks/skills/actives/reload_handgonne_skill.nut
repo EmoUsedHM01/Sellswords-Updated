@@ -32,7 +32,17 @@
 			return true;
 
 		local actor = this.getContainer().getActor();
-		return this.skill.isUsable() && this.getAmmo() > 0 && !this.getItem().isFullyLoaded() && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
+		return this.skill.isUsable() && ::Mod_Sellswords.Firearms.getAmmo(actor) > 0 && !this.getItem().isFullyLoaded() && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
+	}
+
+	q.onUse = @(__original) function( _user, _targetTile )
+	{
+		if (!this.isSsuFlintlocks())
+			return __original(_user, _targetTile);
+
+		this.consumeAmmo();
+		this.getItem().loadPistol();
+		return true;
 	}
 
 	q.onUpdate = @(__original) function( _properties )

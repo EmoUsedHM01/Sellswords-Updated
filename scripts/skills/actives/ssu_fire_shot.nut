@@ -160,7 +160,11 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 		if (aimed)
 			::Mod_Sellswords.Firearms.consumeTakeAim(_user);
 
-		this.getItem().setLoaded(false);
+		if (::Mod_Sellswords.Firearms.isFlintlocks(this.getItem()))
+			this.getItem().consumeAmmo();
+		else
+			this.getItem().setLoaded(false);
+
 		return ret;
 	}
 
