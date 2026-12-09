@@ -6,6 +6,10 @@
   - `mod_sellswords/config/ssu_dual_wield.nut`
   - `mod_sellswords/hooks/entity/tactical/actor.nut`
 
+- Weapons that are lowered by Reach Advantage now look normal
+  - `mod_sellswords/config/ssu_weapon_pivot.nut`
+  - `mod_sellswords/hooks/entity/tactical/actor.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
