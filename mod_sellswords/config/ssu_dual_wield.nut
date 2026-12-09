@@ -4,8 +4,10 @@
 	Down = 0,				// pixels both weapons are moved down
 	Tilt = 25,				// degrees both weapons are tilted downward, they turn around the middle of the unit
 
-	PortraitDistance = 24,	// pixels the off hand weapon sits behind the main hand weapon
-	PortraitDown = 14,		// pixels the off hand weapon sits below the main hand weapon
+	// portraits can not show the tilt, so the weapons are upright there, with the main hand one on the left
+	PortraitDistance = 44,	// pixels between the main hand and the off hand weapon
+	PortraitForward = 0,	// pixels both weapons are moved towards where the unit is facing
+	PortraitDown = 0,		// pixels both weapons are moved down
 
 	Paired = [
 		"weapons/barbarians/crude_axe",
@@ -23,7 +25,7 @@
 	return main != null && off != null && main.getID() == "weapon.ssu_legendary_cleaver" && off.getID() == "weapon.ssu_legendary_cleaver";
 }
 
-// when both weapons have the skill that was just used, the other hand follows up with that skill instead of its cheapest attack
+// when both weapons have the skill that was just used, the other hand follows up with that skill instead of its basic attack
 // e.g. two Qatal Daggers both use Deathblow, rather than Deathblow and then Stab
 ::Mod_Sellswords.DualWield.MatchSkillID <- null;
 

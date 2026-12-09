@@ -2,7 +2,9 @@
 
 ## 9.0.7
 
-- 
+- Dual wielded weapons are now held side by side in the inventory portrait like they are in battle
+  - `mod_sellswords/config/ssu_dual_wield.nut`
+  - `mod_sellswords/hooks/entity/tactical/actor.nut`
 
 
 -----------------------------------------------------------------------------------------------------

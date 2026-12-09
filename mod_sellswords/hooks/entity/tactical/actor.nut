@@ -269,19 +269,19 @@
 		this.m.IsSsuDualWieldPosed = true;
 
 		// outside of battles only the portrait is seen, and a portrait shows where a sprite was moved to but not its tilt
-		// so there the off hand weapon just sits a little behind and below the main hand one
+		// so there the weapons are held out side by side like in battle, just upright
 		if (!this.m.IsSsuDualWieldInBattle || !this.isPlacedOnMap())
 		{
 			this.removeSsuDualWieldTilt();
 			offhand.Rotation = 0;
-			this.setSpriteOffset("shield_icon", this.createVec(-facing * pose.PortraitDistance, -pose.PortraitDown));
-			this.setSpriteOffset("arms_icon", this.createVec(0, 0));
+			this.setSpriteOffset("shield_icon", this.createVec(facing * pose.PortraitForward, -pose.PortraitDown));
+			this.setSpriteOffset("arms_icon", this.createVec(facing * (pose.PortraitForward - pose.PortraitDistance), -pose.PortraitDown));
 			return;
 		}
 
 		offhand.Rotation = -pose.Tilt;
-		this.setSpriteOffset("shield_icon", this.createVec(facing * (pose.Forward - pose.Distance), -pose.Down));
-		this.setSpriteOffset("arms_icon", this.createVec(facing * pose.Forward, -pose.Down));
+		this.setSpriteOffset("shield_icon", this.createVec(facing * pose.Forward, -pose.Down));
+		this.setSpriteOffset("arms_icon", this.createVec(facing * (pose.Forward - pose.Distance), -pose.Down));
 
 		this.addSsuDualWieldTilt(pose.Tilt);
 	}
