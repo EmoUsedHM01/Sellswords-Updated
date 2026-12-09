@@ -7,6 +7,10 @@
   - `scripts/entity/tactical/ssu_necro_ghost_player.nut`
   - `scripts/entity/tactical/ssu_necro_boss_undead_player.nut`
 
+- Fixed the Kriegsgeist legendary location fight not loading
+  - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss.nut`
+  - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss_fragment.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -287,7 +287,6 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		b.IsAffectedByInjuries = false;
 		b.IsAffectedByRain = false;
 		b.IsResistantToPhysicalStatuses = true;
-		b.IsResistantToMiasma = true;
 
 		this.m.ActionPoints = b.ActionPoints;
 		this.m.Hitpoints = b.Hitpoints;
