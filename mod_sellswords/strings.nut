@@ -1616,6 +1616,8 @@ Master crossbows, and learn where to aim best.
 • Skills build up [color=%negative%]25%[/color] less Fatigue.
 
 • An additional [color=%positive%]10%[/color] of damage inflicted with crossbows ignores armor.
+
+• [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a crossbow.
 ";
 
 ::Const.Strings.PerkDescription.LegendSpecialistInventor = @"
@@ -1648,7 +1650,7 @@ Make them fight in the shade.
 [color=%passive%][u]Passive:[/u][/color]
 • [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.
 
-• Every firearm skill will apply [color=%status%]Shellshocked[/color] on headshots.
+• [color=%skill%]Fire Shot[/color], [color=%skill%]Rapid Shots[/color], [color=%skill%]Fire Handgonne[/color], [color=%skill%]Fire Shell[/color] and [color=%skill%]Line Them Up[/color] will apply [color=%status%]Shellshocked[/color] on headshots.
 
 • [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.
 
