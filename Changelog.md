@@ -2,7 +2,29 @@
 
 ## 9.0.10
 
-- 
+- Adjusted the Firearm spawnlists
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_oriental_building.nut`
+
+- Added the Rifleman, a noble ranged unit armed with a Matchlock
+  - `scripts/entity/tactical/humans/ssu_rifleman.nut`
+  - `gfx/ui/orientation/ssu_rifleman_orientation.png`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_rifleman.png`
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+  - `scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut`
+  - `gfx/ui/items/helmets/ssu_inventory_riflemans_cap.png`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_riflemans_cap.png`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_riflemans_cap_damaged.png`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_riflemans_cap_dead.png`
+  - `unpacked_brushes/ssu_equipment/metadata.xml`
+  - `mod_sellswords/hooks/entity/tactical/humans/gunner.nut`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_faction_sellswords.nut`
+  - `mod_sellswords/config/ssu_spawnlist_nobles.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut`
+  - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

@@ -65,6 +65,17 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Noble, [
 	{
+		Weight = 6,
+		MinR = 150,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuRifleman,
+				Cost = 30,
+				MaxCount = 3
+			}
+		]
+	},
+	{
 		Weight = 20,
 		MinR = 450,
 		Types = [

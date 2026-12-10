@@ -1525,3 +1525,23 @@
 	],
 	DamageTotalMult = 1.2
 };
+
+::Const.Tactical.Actor.SsuRifleman <- {
+	XP = 275,
+	ActionPoints = 9,
+	Hitpoints = 65,
+	Bravery = 65,
+	Stamina = 110,
+	MeleeSkill = 55,
+	RangedSkill = 65,
+	MeleeDefense = 5,
+	RangedDefense = 10,
+	Initiative = 105,
+	FatigueEffectMult = 1.0,
+	MoraleEffectMult = 1.0,
+	Armor = [
+		0,
+		0
+	],
+	FatigueRecoveryRate = 15
+};

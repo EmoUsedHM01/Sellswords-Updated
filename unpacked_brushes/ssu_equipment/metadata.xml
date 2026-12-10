@@ -18,6 +18,9 @@
 	<sprite id="ssu_bust_southern_wrap_vanity" offsetY="35" ic="FF1D2B47" width="140" height="248" img="entity\helmets\bust_southern_wrap_vanity.png" left="-38" right="40" top="-48" bottom="86" />
 	<sprite id="ssu_bust_southern_wrap_vanity_damaged" offsetY="35" ic="FF1C2944" width="140" height="248" img="entity\helmets\bust_southern_wrap_vanity_damaged.png" left="-38" right="40" top="-48" bottom="86" />
 	<sprite id="ssu_bust_southern_wrap_vanity_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF1D2B45" width="191" height="185" img="entity\helmets\bust_southern_wrap_vanity_dead.png" left="-65" right="51" top="-85" bottom="23" />
+	<sprite id="ssu_bust_riflemans_cap" offsetY="35" f="64F0" ic="FF2B2828" img="entity\helmets\bust_riflemans_cap.png" left="-46" right="54" top="15" bottom="61" />
+	<sprite id="ssu_bust_riflemans_cap_damaged" offsetY="35" f="64F0" ic="FF272324" img="entity\helmets\bust_riflemans_cap_damaged.png" left="-46" right="54" top="15" bottom="61" />
+	<sprite id="ssu_bust_riflemans_cap_dead" offsetX="-21" offsetY="-82" f="64F0" ic="FF272324" img="entity\helmets\bust_riflemans_cap_dead.png" left="-27" right="32" top="4" bottom="105" />
 	<sprite id="ssu_bust_named_conic_helmet" offsetY="35" ic="FF374052" width="140" height="248" img="entity\helmets\bust_named_conic_helmet.png" left="-47" right="51" top="-27" bottom="103" />
 	<sprite id="ssu_bust_named_conic_helmet_damaged" offsetY="35" ic="FF353D4F" width="140" height="248" img="entity\helmets\bust_named_conic_helmet_damaged.png" left="-47" right="51" top="-27" bottom="103" />
 	<sprite id="ssu_bust_named_conic_helmet_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF363F51" width="191" height="185" img="entity\helmets\bust_named_conic_helmet_dead.png" left="-84" right="28" top="-80" bottom="26" />

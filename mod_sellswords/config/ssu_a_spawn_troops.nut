@@ -1326,3 +1326,15 @@
 		""
 	]
 }
+
+::Const.World.Spawn.Troops.SsuRifleman <-
+{
+	ID = this.Const.EntityType.SsuRifleman,
+	Variant = 1,
+	Strength = 25,
+	Cost = 25,
+	Row = 1,
+	Script = "scripts/entity/tactical/humans/ssu_rifleman",
+	NameList = this.Const.Strings.CharacterNames,
+	TitleList = null
+}

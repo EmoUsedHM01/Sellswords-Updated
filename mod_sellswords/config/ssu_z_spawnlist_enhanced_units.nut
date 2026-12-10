@@ -61,6 +61,17 @@ if (!("Spawn" in ::Const.World))
 	],	
 	Troops = [
 		{
+			Weight = 8,
+			MinR = 200,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Cost = 30,
+					MaxCount = 2
+				}
+			]
+		},
+		{
 			Weight = 45,
 			MaxR = 400,	
 			Types = [
@@ -273,6 +284,28 @@ if (!("Spawn" in ::Const.World))
 	],	
 	Troops = [
 		{
+			Weight = 6,
+			MinR = 200,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.Gunner,
+					Cost = 30,
+					MaxCount = 2
+				}
+			]
+		},
+		{
+			Weight = 6,
+			MinR = 200,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Cost = 30,
+					MaxCount = 2
+				}
+			]
+		},
+		{
 			Weight = 45,
 			MaxR = 400,	
 			Types = [
@@ -439,6 +472,28 @@ if (!("Spawn" in ::Const.World))
 	],	
 	Troops = [
 		{
+			Weight = 6,
+			MinR = 200,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.Gunner,
+					Cost = 30,
+					MaxCount = 2
+				}
+			]
+		},
+		{
+			Weight = 6,
+			MinR = 200,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Cost = 30,
+					MaxCount = 2
+				}
+			]
+		},
+		{
 			Weight = 45,
 			MaxR = 750,	
 			Types = [
@@ -570,6 +625,28 @@ if (!("Spawn" in ::Const.World))
 ]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Mercenaries, [
+	{
+		Weight = 6,
+		MinR = 200,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.Gunner,
+				Cost = 30,
+				MaxCount = 2
+			}
+		]
+	},
+	{
+		Weight = 6,
+		MinR = 200,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuRifleman,
+				Cost = 30,
+				MaxCount = 2
+			}
+		]
+	},
 	{
 		Weight = 45,
 		MaxR = 650,
@@ -737,6 +814,17 @@ if (!("Spawn" in ::Const.World))
 		}
 	],	
 	Troops = [
+		{
+			Weight = 6,
+			MinR = 150,
+			Types = [
+				{
+					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Cost = 30,
+					MaxCount = 3
+				}
+			]
+		},
 		{
 			Weight = 50,
 			Types = [

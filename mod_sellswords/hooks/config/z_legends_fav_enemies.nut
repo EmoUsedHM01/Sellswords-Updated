@@ -24,6 +24,7 @@
 	::Const.EntityType.SsuFootmanGuest,
 	::Const.EntityType.SsuBillmanGuest,
 	::Const.EntityType.SsuArbalesterGuest,
+	::Const.EntityType.SsuRifleman,
 	::Const.EntityType.SsuZweihanderGuest,
 	::Const.EntityType.SsuSergeantGuest,
 	::Const.EntityType.SsuPaladinGuest,
@@ -128,5 +129,6 @@
 	::Const.EntityType.MercenaryRanged,
 	::Const.EntityType.NobleSureshot,
 	::Const.EntityType.SsuSellswordRanger,
-	::Const.EntityType.SsuConscript
+	::Const.EntityType.SsuConscript,
+	::Const.EntityType.SsuRifleman
 ];

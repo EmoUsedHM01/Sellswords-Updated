@@ -43,26 +43,6 @@
 		this.m.Items.equip(this.new("scripts/items/weapons/oriental/handgonne"));
 		this.m.Items.equip(this.new("scripts/items/ammo/powder_bag"));
 
-		if (this.Math.rand(1, 2) == 1)
-		{
-			local item = this.m.Items.getItemAtSlot(this.Const.ItemSlot.Mainhand);
-
-			if (item != null)
-				this.m.Items.unequip(item);
-
-			this.m.Items.equip(this.new("scripts/items/weapons/ssu_matchlock"));
-		}
-
-		if (this.Math.rand(1, 2) == 1)
-		{
-			local item = this.m.Items.getItemAtSlot(this.Const.ItemSlot.Ammo);
-
-			if (item != null)
-				this.m.Items.unequip(item);
-
-			this.m.Items.equip(this.new("scripts/items/ammo/ssu_lead_shot"));
-		}
-		
 		if (dc <= 60)
 		{
 			this.m.Items.equip(::Legends.Items.pickArmor([
