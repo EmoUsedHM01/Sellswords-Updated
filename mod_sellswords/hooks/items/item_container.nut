@@ -5,9 +5,14 @@
 		return __original(::Mod_Sellswords.AllLootDrops ? null : _killer);
 	}
 
-	q.canDualWield = @(__original) function( _actor, _item )
+});
+
+::mods_hookNewObject("items/item_container", function ( o ) {
+
+	local canDualWield = o.canDualWield;
+	o.canDualWield = function( _actor, _item )
 	{
-		return ::Mod_Sellswords.Firearms.isPistol(_item) || __original(_actor, _item);
+		return ::Mod_Sellswords.Firearms.isPistol(_item) || canDualWield(_actor, _item);
 	}
 
 });
