@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.10
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.9
 
 - Fixed Take Aim being lost before the next turn when used after waiting by the last character of the round
