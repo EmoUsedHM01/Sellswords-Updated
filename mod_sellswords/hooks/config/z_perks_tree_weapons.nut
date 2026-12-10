@@ -39,3 +39,11 @@ if (index != null)
 
 ::Const.Perks.WeaponTrees.Tree.push(::Const.Perks.FirearmTree);
 ::Const.Perks.RangedWeaponTrees.Tree.push(::Const.Perks.FirearmTree);
+
+foreach (background in ["LegendConscript", "LegendConscriptRanged", "LegendInventor", "LegendAlchemist", "Manhunter"])
+{
+	local weapons = ::Legends.BackgroundPerkTrees[background].Weapon;
+
+	if (weapons.find(::Const.Perks.FirearmTree) == null)
+		weapons.push(::Const.Perks.FirearmTree);
+}

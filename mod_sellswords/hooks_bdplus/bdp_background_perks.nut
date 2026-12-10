@@ -7,3 +7,12 @@
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/priest_background", ["scripts/skills/perks/perk_legend_holy_flame"], [{def = ::Legends.Perk.LegendHolyFlame, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/treasure_hunter_background", ["scripts/skills/perks/perk_legend_nightvision"], [{def = ::Legends.Perk.LegendNightvision, level = 0, optional = false}]);
+
+if ("Crownling" in ::Legends.BackgroundPerkTrees)
+{
+	local trees = ::Legends.BackgroundPerkTrees.Crownling;
+	trees.Weapon = clone trees.Weapon;
+
+	if (trees.Weapon.find(::Const.Perks.FirearmTree) == null)
+		trees.Weapon.push(::Const.Perks.FirearmTree);
+}

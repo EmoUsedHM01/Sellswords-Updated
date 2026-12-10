@@ -66,7 +66,7 @@
   - `mod_sellswords/config/ssu_firearms.nut`
   - `mod_sellswords/config/ssu_y_perk_defs.nut`
   - `mod_sellswords/hooks/config/z_perks_tree_weapons.nut`
-  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+  - `mod_sellswords/hooks_bdplus/bdp_background_perks.nut`
   - `mod_sellswords/hooks/ambitions/ranged_mastery_ambition.nut`
   - `mod_sellswords/strings.nut`
 

@@ -231,29 +231,6 @@
 			}
 		}
 	}
-
-	// backgrounds that know a ranged weapon have a chance to also know firearms
-	q.buildPerkTree = @(__original) function()
-	{
-		local tree = this.m.PerkTreeDynamic;
-
-		if (this.m.PerkTree == null && this.m.CustomPerkTree == null && tree != null && ("Weapon" in tree) && tree.Weapon.find(::Const.Perks.FirearmTree) == null && ::Math.rand(1, 100) <= 25)
-		{
-			foreach (ranged in ::Const.Perks.RangedWeaponTrees.Tree)
-			{
-				if (tree.Weapon.find(ranged) == null)
-					continue;
-
-				tree = clone tree;
-				tree.Weapon = clone tree.Weapon;
-				tree.Weapon.push(::Const.Perks.FirearmTree);
-				this.m.PerkTreeDynamic = tree;
-				break;
-			}
-		}
-
-		return __original();
-	}
 });
 
 ::Mod_Sellswords.HooksMod.hookTree("scripts/skills/backgrounds/character_background", function ( q ) {
