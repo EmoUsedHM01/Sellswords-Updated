@@ -9,6 +9,13 @@
   - `mod_sellswords/hooks/events/events/location/abandoned_village_enter_event.nut`
   - `mod_sellswords/strings.nut`
 
+- Fixed Prong, Batter, Crumble, Demolish Armor, and Knock Over only getting their Action Point reduction from Polearm Mastery instead of the mastery of the weapon
+  - `mod_sellswords/hooks/skills/actives/batter_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/crumble_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/demolish_armor_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/knock_over_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/prong_skill.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
