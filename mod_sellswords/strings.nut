@@ -1106,6 +1106,8 @@ Unleash the full potential of your axe with a series of devastating enhancements
 • [color=%skill%]Strike[/color] gains a follow up attack that deals [color=%negative%]25%[/color] of base damage. This additional attack cannot hit the head.
 
 • [color=%skill%]Chop[/color] deals [color=%positive%]+50%[/color] more damage to Hitpoints when hitting the head.
+
+• [color=%skill%]Cull[/color] refunds [color=%positive%]half[/color] of its Action Point and Fatigue cost when it kills a [color=%status%]Wavering[/color] enemy, and [color=%positive%]all[/color] of it when it kills a [color=%status%]Fleeing[/color] one.
 ";
 
 ::Const.Strings.PerkName.SsuFob <- "Flurry of Blows";
@@ -5751,6 +5753,11 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.perk_ssu_discipline <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Defense",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Ranged Defense"
+};
+
+// scripts\skills\perks\perk_ssu_hack_spm.nut
+::Mod_Sellswords.Strings.perk_ssu_hack_spm <- {
+	Log = "{1} culls the weak and regains {2} Action Points and {3} Fatigue"
 };
 
 // scripts\skills\perks\perk_ssu_hitpoints.nut

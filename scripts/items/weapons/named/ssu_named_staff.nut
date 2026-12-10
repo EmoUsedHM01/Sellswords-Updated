@@ -47,6 +47,7 @@ this.ssu_named_staff <- this.inherit("scripts/items/weapons/named/named_weapon",
 			_skill.m.IsStaffKnockOut = true;
 		}.bindenv(this));
 		this.addSkill(this.new("scripts/skills/actives/ssu_staff_sweep"));
+		::Legends.Actives.grant(this, ::Legends.Active.Riposte);
 	}
 
 });

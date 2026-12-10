@@ -39,6 +39,15 @@ this.ssu_polehammer <- this.inherit("scripts/items/weapons/weapon", {
 		this.addSkill(skill);
 		local skill = this.new("scripts/skills/actives/demolish_armor_skill");
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendPryArmor, function ( _skill ) {
+			_skill.m.IsPolearm = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Impale, function ( _skill ) {
+			_skill.m.Icon = "skills/legend_halberd_impale.png";
+			_skill.m.IconDisabled = "skills/legend_halberd_impale_bw.png";
+			_skill.m.Overlay = "legend_halberd_impale";
+			_skill.m.IsIgnoredAsAOO = true;
+		});
 	}
 
 });

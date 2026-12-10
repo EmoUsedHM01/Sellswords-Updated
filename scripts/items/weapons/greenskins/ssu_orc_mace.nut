@@ -39,6 +39,7 @@ this.ssu_orc_mace <- this.inherit("scripts/items/weapons/weapon", {
 		bash.m.Overlay = "active_76";
 		this.addSkill(bash);
 		this.addSkill(this.new("scripts/skills/actives/knock_out"));
+		::Legends.Actives.grant(this, ::Legends.Active.ReturnFavor);
 	}
 
 });

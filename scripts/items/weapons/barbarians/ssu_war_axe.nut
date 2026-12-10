@@ -41,6 +41,8 @@ this.ssu_war_axe <- this.inherit("scripts/items/weapons/weapon", {
 		skill = this.new("scripts/skills/actives/split_shield");
 		skill.setApplyAxeMastery(true);
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendCull);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupAxe);
 	}
 
 });

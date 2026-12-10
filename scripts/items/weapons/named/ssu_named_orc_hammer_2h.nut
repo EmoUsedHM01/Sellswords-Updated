@@ -41,6 +41,7 @@ this.ssu_named_orc_hammer_2h <- this.inherit("scripts/items/weapons/named/named_
 		this.addSkill(skillToAdd);
 		skillToAdd = this.new("scripts/skills/actives/split_shield");
 		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendObliterate);
 	}
 
 });

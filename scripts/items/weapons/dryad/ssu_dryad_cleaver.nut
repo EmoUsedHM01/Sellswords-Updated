@@ -54,6 +54,7 @@ this.ssu_dryad_cleaver <- this.inherit("scripts/items/weapons/weapon", {
 		this.addSkill(skill);
 		local skill = this.new("scripts/skills/actives/disarm_skill");
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendDebilitate);
 	}
 	
 	function onTurnStart()

@@ -45,6 +45,13 @@ this.ssu_kriegsmesser <- this.inherit("scripts/items/weapons/weapon", {
 		skill.m.DirectDamageMult = this.m.DirectDamageMult;
 		this.addSkill(skill);
 		this.addSkill(this.new("scripts/skills/actives/split"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
+			_skill.m.IsGreatHalfsword = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
+			_skill.m.IsMordhau = true;
+			_skill.m.IsGreatMordhau = true;
+		});
 	}
 
 });

@@ -51,6 +51,8 @@ this.ssu_named_orc_axe_infantry <- this.inherit("scripts/items/weapons/named/nam
 		skill.m.ActionPointCost = 6;		
 		skill.setApplyAxeMastery(true);
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendCull);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupAxe);
 	}
 	
 	function onUpdateProperties( _properties )

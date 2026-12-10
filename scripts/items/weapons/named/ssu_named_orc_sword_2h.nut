@@ -50,7 +50,14 @@ this.ssu_named_orc_sword_2h <- this.inherit("scripts/items/weapons/named/named_w
 		skillToAdd.m.DirectDamageMult = this.m.DirectDamageMult;		
 		this.addSkill(skillToAdd);
 		skillToAdd = this.new("scripts/skills/actives/split_shield");
-		this.addSkill(skillToAdd);		
+		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
+			_skill.m.IsGreatHalfsword = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
+			_skill.m.IsMordhau = true;
+			_skill.m.IsGreatMordhau = true;
+		});
 	}
 
 });

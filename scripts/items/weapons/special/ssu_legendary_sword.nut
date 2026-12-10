@@ -69,6 +69,13 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 		local skillToAdd = this.new("scripts/skills/actives/split_shield");
 		skillToAdd.setFatigueCost(skillToAdd.getFatigueCostRaw() + 5);
 		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
+			_skill.m.IsGreatHalfsword = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
+			_skill.m.IsMordhau = true;
+			_skill.m.IsGreatMordhau = true;
+		});
 	}
 
 	function onUpdateProperties( _properties )

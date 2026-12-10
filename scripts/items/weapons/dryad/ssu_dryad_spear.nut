@@ -45,6 +45,8 @@ this.ssu_dryad_spear <- this.inherit("scripts/items/weapons/weapon", {
 			_skill.m.IsGreatSlash = true;
 		}.bindenv(this));
 		this.addSkill(this.new("scripts/skills/actives/spearwall"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHeartseeker);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupSpear);
 	}
 
 	function onUpdateProperties( _properties )

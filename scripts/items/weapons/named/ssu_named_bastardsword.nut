@@ -46,6 +46,10 @@ this.ssu_named_bastardsword <- this.inherit("scripts/items/weapons/named/named_w
 		this.addSkill(slash);
 		this.addSkill(this.new("scripts/skills/actives/swing"));
 		this.addSkill(this.new("scripts/skills/actives/riposte"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword);
+		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
+			_skill.m.IsMordhau = true;
+		});
 	}
 
 });

@@ -52,6 +52,8 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 		this.addSkill(this.new("scripts/skills/actives/thrust"));
 		this.addSkill(this.new("scripts/skills/actives/ssu_jab"));
 		this.addSkill(this.new("scripts/skills/actives/ignite_firelance_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHeartseeker);
+		::Legends.Actives.grant(this, ::Legends.Active.Spearwall);
 	}
 
 	function setAmmo( _a )

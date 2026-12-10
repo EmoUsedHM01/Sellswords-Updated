@@ -31,6 +31,8 @@ this.ssu_orc_spear <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.onEquip();
 		this.addSkill(this.new("scripts/skills/actives/thrust"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHeartseeker);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupSpear);
 	}
 
 	function onUpdateProperties( _properties )

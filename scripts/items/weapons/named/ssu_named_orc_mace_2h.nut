@@ -43,6 +43,7 @@ this.ssu_named_orc_mace_2h <- this.inherit("scripts/items/weapons/named/named_we
 		skill = this.new("scripts/skills/actives/split_shield");
 		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHaftstrike);
 	}
 
 });

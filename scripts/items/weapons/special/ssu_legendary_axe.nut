@@ -77,6 +77,7 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		skill.setApplyAxeMastery(true);
 		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.LegendHaftstrike);
 	}
 
 	function onUpdateProperties( _properties )

@@ -71,6 +71,7 @@ this.ssu_named_katar <- this.inherit("scripts/items/weapons/named/named_weapon",
 		s.m.Overlay = "active_198";
 		this.addSkill(s);
 		this.addSkill(this.new("scripts/skills/actives/deathblow_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendGut);
 	}
 
 });

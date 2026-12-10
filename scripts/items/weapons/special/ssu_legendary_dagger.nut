@@ -64,6 +64,7 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 		this.addSkill(this.new("scripts/skills/actives/stab"));
 		this.addSkill(this.new("scripts/skills/actives/puncture"));
 		this.addSkill(this.new("scripts/skills/actives/deathblow_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.LegendGut);
 	}
 
 	function onUnequip()

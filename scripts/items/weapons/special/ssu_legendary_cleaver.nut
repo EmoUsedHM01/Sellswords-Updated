@@ -84,6 +84,7 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		{
 			this.addSkill(this.new("scripts/skills/actives/cleave"));
 			this.addSkill(this.new("scripts/skills/actives/decapitate"));
+			::Legends.Actives.grant(this, ::Legends.Active.LegendDebilitate);
 			return;
 		}
 

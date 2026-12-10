@@ -2,7 +2,37 @@
 
 ## 9.0.8
 
-- 
+- SSU weapons now have the extra skills Legends gives to their weapon type
+  - `scripts/items/weapons/barbarians/ssu_war_axe.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_axe_infantry.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_mace.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_cleaver.nut`
+  - `scripts/items/weapons/special/ssu_legendary_cleaver.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_mace_2h.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_hammer_2h.nut`
+  - `scripts/items/weapons/special/ssu_legendary_hammer.nut`
+  - `scripts/items/weapons/special/ssu_legendary_axe.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_sword.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_sword_2h.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sword.nut`
+  - `scripts/items/weapons/ssu_kriegsmesser.nut`
+  - `scripts/items/weapons/named/ssu_named_bastardsword.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_sword_1h.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_spear.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_spear.nut`
+  - `scripts/items/weapons/named/ssu_named_katar.nut`
+  - `scripts/items/weapons/special/ssu_legendary_dagger.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_bow.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_staff.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_staff.nut`
+  - `scripts/items/weapons/named/ssu_named_staff.nut`
+  - `scripts/items/weapons/ssu_polehammer.nut`
+  - `scripts/items/weapons/ssu_swordlance.nut`
+  - `scripts/items/weapons/ssu_advancedfirelance.nut`
+
+- Skullsplitter now also improves Cull
+  - `scripts/skills/perks/perk_ssu_hack_spm.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

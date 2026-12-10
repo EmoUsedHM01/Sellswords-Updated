@@ -48,6 +48,7 @@ this.ssu_orc_staff <- this.inherit("scripts/items/weapons/weapon", {
 		local skill = this.new("scripts/skills/actives/split_shield");
 		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
 		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Riposte);
 	}
 
 });

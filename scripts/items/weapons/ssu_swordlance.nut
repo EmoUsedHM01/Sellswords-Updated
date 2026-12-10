@@ -44,6 +44,12 @@ this.ssu_swordlance <- this.inherit("scripts/items/weapons/weapon", {
 		reap.m.IconDisabled = "skills/active_201_sw.png";
 		reap.m.Overlay = "active_201";
 		this.addSkill(reap);
+		::Legends.Actives.grant(this, ::Legends.Active.Decapitate, function ( _skill ) {
+			_skill.m.IsScytheDecapitate = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.LegendExsanguinate, function ( _skill ) {
+			_skill.m.IsScytheExsanguinate = true;
+		});
 	}
 
 });
