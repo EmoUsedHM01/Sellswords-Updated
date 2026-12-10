@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.12
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.11
 
 - The Rifleman is now called the Arquebusier, the Rifleman's Cap the Arquebusier's Cap and the Matchlock the Arquebus
