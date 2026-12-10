@@ -89,6 +89,9 @@
   - `mod_sellswords/config/ssu_z_blueprint_defs.nut`
   - `scripts/crafting/blueprints/ssu_tungsten_shot_blueprint.nut`
 
+- The named staff from Magic Concepts now follows the SSU staff changes, with 25-35 damage, 90% armor ignore and Staff Sweep
+  - `mod_sellswords/hooks/items/weapons/named/nggh_mod_named_staff.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
