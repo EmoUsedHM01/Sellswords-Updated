@@ -1596,6 +1596,8 @@ Master the art of black powder, be it shot, shrapnel or shell.
 [color=%passive%][u]Passive:[/u][/color]
 • Skills build up [color=%positive%]25%[/color] less Fatigue.
 
+• View range and maximum firing range with firearms is increased by [color=%positive%]+1[/color].
+
 • [color=%skill%]Reload[/color] costs [color=%positive%]3[/color] fewer Action Points with firearms.
 
 • [color=%skill%]Line Them Up[/color] hits one more tile.
@@ -1603,6 +1605,17 @@ Master the art of black powder, be it shot, shrapnel or shell.
 • A shell from [color=%skill%]Fire Shell[/color] lands when your turn resumes after waiting instead of at the start of your next turn.
 
 • [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a firearm.
+";
+
+::Const.Strings.PerkName.SpecCrossbow = "Crossbow Mastery";
+
+::Const.Strings.PerkDescription.SpecCrossbow = @"
+Master crossbows, and learn where to aim best.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Skills build up [color=%negative%]25%[/color] less Fatigue.
+
+• An additional [color=%positive%]10%[/color] of damage inflicted with crossbows ignores armor.
 ";
 
 ::Const.Strings.PerkDescription.LegendSpecialistInventor = @"
@@ -2271,7 +2284,8 @@ Unleash an arcing barrage of lightning!
 	SsuMasteryFirearm = true,
 	LegendBallistics = true,
 	LegendBarrage = true,
-	LegendSpecialistInventor = true
+	LegendSpecialistInventor = true,
+	SpecCrossbow = true
 };
 
 // ---------------------------------------------------------------------------

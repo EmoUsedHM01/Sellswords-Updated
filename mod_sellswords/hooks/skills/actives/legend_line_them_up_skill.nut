@@ -62,7 +62,7 @@
 
 		// the scatter falls 2 tiles short of a single shot
 		if (this.getItem() != null)
-			this.m.MaxRange = ::Math.max(2, this.getItem().getRangeMax() - 2);
+			this.m.MaxRange = ::Math.max(2, this.getItem().getRangeMax() - 2) + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	q.getAffectedTiles = @(__original) function( _targetTile )

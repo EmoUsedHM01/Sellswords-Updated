@@ -101,3 +101,8 @@ foreach (s in poleWeaponStrings)
 
 ::Const.Strings.PerkDescription.Nimble = ::MSU.String.replace(::Const.Strings.PerkDescription.Nimble, "from body and head armor above 15.", "from body and head armor above 15, and is gone at 20.");
 ::Const.Perks.PerkDefObjects[::Legends.Perk.Nimble].Tooltip = ::Const.Strings.PerkDescription.Nimble;
+
+foreach (s in ["LegendBallistics", "LegendBarrage", "LegendSpecialistInventor", "SpecCrossbow"])
+	::Const.Perks.PerkDefObjects[::Legends.Perk[s]].Tooltip = ::Const.Strings.PerkDescription[s];
+
+::Const.Perks.PerkDefObjects[::Legends.Perk.SpecCrossbow].Name = ::Const.Strings.PerkName.SpecCrossbow;

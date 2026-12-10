@@ -15,6 +15,7 @@ this.perk_ssu_mastery_firearm <- this.inherit("scripts/skills/skill", {
 
 	function onUpdate( _properties )
 	{
+		_properties.Vision += 1;
 		_properties.IsSpecializedInFirearms = true;
 	}
 

@@ -47,6 +47,9 @@
 		__original(_properties);
 		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? ::Const.Combat.WeaponSpecFatigueMult : 1.0;
 
+		if (::Mod_Sellswords.Firearms.isSpecialized(_properties))
+			this.m.MaxRange += 1;
+
 		if (::Mod_Sellswords.Firearms.hasTakeAim(this.getContainer().getActor()))
 			this.m.MaxRange += 1;
 	}

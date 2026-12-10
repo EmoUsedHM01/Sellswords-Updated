@@ -143,6 +143,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		this.m.AdditionalAccuracy = this.m.Item.getAdditionalAccuracy();
+		this.m.MaxRange = this.m.Item.getRangeMax() + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	function onUse( _user, _targetTile )

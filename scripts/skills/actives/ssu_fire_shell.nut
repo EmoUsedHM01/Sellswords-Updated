@@ -123,6 +123,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		// the AI does not back off to make room, so it may lob a shell one tile closer
 		this.m.MinRange = this.getContainer().getActor().isPlayerControlled() ? 3 : 2;
+		this.m.MaxRange = 8 + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	// read by the AI, a shell is worth less against someone free to walk out of it
