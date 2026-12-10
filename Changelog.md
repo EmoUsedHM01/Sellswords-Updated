@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.8
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.7
 
 - Dual wielded weapons are now held side by side in the inventory portrait like they are in battle
