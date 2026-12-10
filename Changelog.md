@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.9
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.8
 
 - SSU weapons now have the extra skills Legends gives to their weapon type
