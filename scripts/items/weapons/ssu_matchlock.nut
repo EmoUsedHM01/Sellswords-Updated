@@ -20,8 +20,8 @@ this.ssu_matchlock <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_matchlock.Description;
 		this.m.Categories = ::Mod_Sellswords.Strings.ssu_matchlock.Categories;
 		this.m.WeaponType = this.Const.Items.WeaponType.Firearm;
-		this.m.IconLarge = "weapons/ranged/ssu_matchlock.png";
-		this.m.Icon = "weapons/ranged/ssu_matchlock_70x70.png";
+		this.m.IconLarge = "weapons/ranged/ssu_arquebus.png";
+		this.m.Icon = "weapons/ranged/ssu_arquebus_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.ItemType = this.Const.Items.ItemType.Weapon | this.Const.Items.ItemType.RangedWeapon | this.Const.Items.ItemType.Defensive | this.Const.Items.ItemType.TwoHanded;
@@ -29,7 +29,7 @@ this.ssu_matchlock <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.AddGenericSkill = true;
 		this.m.ShowQuiver = true;
 		this.m.ShowArmamentIcon = true;
-		this.m.ArmamentIcon = "ssu_icon_matchlock";
+		this.m.ArmamentIcon = "ssu_icon_arquebus";
 		this.m.Value = 3250;
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 8;

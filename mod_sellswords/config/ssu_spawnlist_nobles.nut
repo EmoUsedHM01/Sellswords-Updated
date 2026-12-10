@@ -69,7 +69,7 @@
 		MinR = 150,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuRifleman,
+				Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 				Cost = 30,
 				MaxCount = 3
 			}

@@ -229,5 +229,5 @@
 	::Const.EntityType.addNew("ssu_dryad_tamer_orientation", ::Mod_Sellswords.Strings.Entity.SsuDryadTamer[0], ::Mod_Sellswords.Strings.Entity.SsuDryadTamer[1]);
 ::Const.EntityType.SsuDryadBoss <-
 	::Const.EntityType.addNew("ssu_dryad_boss_orientation", ::Mod_Sellswords.Strings.Entity.SsuDryadBoss[0], ::Mod_Sellswords.Strings.Entity.SsuDryadBoss[1]);
-::Const.EntityType.SsuRifleman <-
-	::Const.EntityType.addNew("ssu_rifleman_orientation", ::Mod_Sellswords.Strings.Entity.SsuRifleman[0], ::Mod_Sellswords.Strings.Entity.SsuRifleman[1]);
+::Const.EntityType.SsuArquebusier <-
+	::Const.EntityType.addNew("ssu_arquebusier_orientation", ::Mod_Sellswords.Strings.Entity.SsuArquebusier[0], ::Mod_Sellswords.Strings.Entity.SsuArquebusier[1]);

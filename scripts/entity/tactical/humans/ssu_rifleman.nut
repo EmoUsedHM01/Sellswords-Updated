@@ -2,9 +2,9 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 	m = {},
 	function create()
 	{
-		this.m.Type = this.Const.EntityType.SsuRifleman;
+		this.m.Type = this.Const.EntityType.SsuArquebusier;
 		this.m.BloodType = this.Const.BloodType.Red;
-		this.m.XP = this.Const.Tactical.Actor.SsuRifleman.XP;
+		this.m.XP = this.Const.Tactical.Actor.SsuArquebusier.XP;
 		this.human.create();
 		this.m.Faces = this.Const.Faces.AllMale;
 		this.m.Hairs = this.Const.Hair.CommonMale;
@@ -18,7 +18,7 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 	{
 		this.human.onInit();
 		local b = this.m.BaseProperties;
-		b.setValues(this.Const.Tactical.Actor.SsuRifleman);
+		b.setValues(this.Const.Tactical.Actor.SsuArquebusier);
 		b.TargetAttractionMult = 1.1;
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getEconomicDifficulty() == this.Const.Difficulty.Legendary)
@@ -58,7 +58,7 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 		local mn = this.World.Statistics.getFlags().getAsInt("ArenaRegularFightsWon");
 		dc = this.Math.max(dc, mn * 3);
 
-		// only riflemen of a noble house wear its colours, hired ones do not
+		// only arquebusiers of a noble house wear its colours, hired ones do not
 		if (!this.Tactical.State.isScenarioMode())
 		{
 			local faction = this.World.FactionManager.getFaction(this.getFaction());
@@ -123,7 +123,7 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 		}
 	}
 
-	// every rifleman wears the cap on top of whatever helmet he was issued
+	// every arquebusier wears the cap on top of whatever helmet he was issued
 	function equipHelmet( _helmets )
 	{
 		local helmet = ::Legends.Items.pickHelmet(_helmets);

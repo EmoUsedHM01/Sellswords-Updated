@@ -1526,7 +1526,7 @@
 	DamageTotalMult = 1.2
 };
 
-::Const.Tactical.Actor.SsuRifleman <- {
+::Const.Tactical.Actor.SsuArquebusier <- {
 	XP = 275,
 	ActionPoints = 9,
 	Hitpoints = 65,

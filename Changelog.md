@@ -2,7 +2,36 @@
 
 ## 9.0.11
 
-- 
+- The Rifleman is now called the Arquebusier, the Rifleman's Cap the Arquebusier's Cap and the Matchlock the Arquebus
+  - `mod_sellswords/strings.nut`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_faction_sellswords.nut`
+  - `mod_sellswords/config/ssu_spawnlist_nobles.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut`
+  - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
+  - `scripts/entity/tactical/humans/ssu_rifleman.nut`
+  - `scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut`
+  - `scripts/items/weapons/ssu_matchlock.nut`
+  - `scripts/items/weapons/named/ssu_named_matchlock.nut`
+  - `gfx/ui/orientation/ssu_arquebusier_orientation.png`
+  - `gfx/ui/items/helmets/ssu_inventory_arquebusiers_cap.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus_70x70.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus_named_01.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus_named_01_70x70.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus_named_02.png`
+  - `gfx/ui/items/weapons/ranged/ssu_arquebus_named_02_70x70.png`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_arquebusier.png`
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_arquebusiers_cap.png`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_arquebusiers_cap_damaged.png`
+  - `unpacked_brushes/ssu_equipment/entity/helmets/bust_arquebusiers_cap_dead.png`
+  - `unpacked_brushes/ssu_equipment/metadata.xml`
+  - `unpacked_brushes/ssu_weapons/weapon/icon_arquebus.png`
+  - `unpacked_brushes/ssu_weapons/weapon/icon_arquebus_named_01.png`
+  - `unpacked_brushes/ssu_weapons/weapon/icon_arquebus_named_02.png`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
 
 
 -----------------------------------------------------------------------------------------------------

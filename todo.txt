@@ -19,3 +19,18 @@ clean up their references in:
   */mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut
   */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
   */mod_sellswords/strings.nut
+
+Matchlock is now called Arquebus in game, the scripts still carry the old name (renaming them breaks saves, so it needs a save patch or a version break):
+rename */scripts/items/weapons/ssu_matchlock.nut -> ssu_arquebus.nut (and its ID "weapon.ssu_matchlock")
+rename */scripts/items/weapons/named/ssu_named_matchlock.nut -> ssu_named_arquebus.nut
+rename the string tables ssu_matchlock / ssu_named_matchlock and the MatchlockIDs, isMatchlock, addMatchlockSkills helpers
+update their references in:
+  */mod_sellswords/config/ssu_firearms.nut
+  */mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut
+  */mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut
+  */mod_sellswords/strings.nut
+  */scripts/entity/tactical/humans/ssu_arquebusier.nut
+
+The Rifleman is now called Arquebusier in game, two scripts still carry the old name because 9.0.10 shipped with them (renaming breaks saves):
+rename */scripts/entity/tactical/humans/ssu_rifleman.nut -> ssu_arquebusier.nut (its Script path in */mod_sellswords/config/ssu_a_spawn_troops.nut)
+rename */scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut -> ssu_arquebusiers_cap.nut (and its ID "armor.head.ssu_riflemans_cap", used in ssu_rifleman.nut)

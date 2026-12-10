@@ -47,9 +47,9 @@ this.ssu_named_matchlock <- this.inherit("scripts/items/weapons/named/named_weap
 
 	function updateVariant()
 	{
-		this.m.IconLarge = "weapons/ranged/ssu_matchlock_named_0" + this.m.Variant + ".png";
-		this.m.Icon = "weapons/ranged/ssu_matchlock_named_0" + this.m.Variant + "_70x70.png";
-		this.m.ArmamentIcon = "ssu_icon_matchlock_named_0" + this.m.Variant;
+		this.m.IconLarge = "weapons/ranged/ssu_arquebus_named_0" + this.m.Variant + ".png";
+		this.m.Icon = "weapons/ranged/ssu_arquebus_named_0" + this.m.Variant + "_70x70.png";
+		this.m.ArmamentIcon = "ssu_icon_arquebus_named_0" + this.m.Variant;
 	}
 
 	function getAmmoID()

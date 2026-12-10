@@ -65,7 +65,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 200,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
 					MaxCount = 2
 				}
@@ -299,7 +299,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 200,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
 					MaxCount = 2
 				}
@@ -487,7 +487,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 200,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
 					MaxCount = 2
 				}
@@ -641,7 +641,7 @@ if (!("Spawn" in ::Const.World))
 		MinR = 200,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuRifleman,
+				Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 				Cost = 30,
 				MaxCount = 2
 			}
@@ -819,7 +819,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 150,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuRifleman,
+					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
 					MaxCount = 3
 				}

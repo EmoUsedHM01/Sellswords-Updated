@@ -24,7 +24,7 @@
 	::Const.EntityType.SsuFootmanGuest,
 	::Const.EntityType.SsuBillmanGuest,
 	::Const.EntityType.SsuArbalesterGuest,
-	::Const.EntityType.SsuRifleman,
+	::Const.EntityType.SsuArquebusier,
 	::Const.EntityType.SsuZweihanderGuest,
 	::Const.EntityType.SsuSergeantGuest,
 	::Const.EntityType.SsuPaladinGuest,
@@ -130,5 +130,5 @@
 	::Const.EntityType.NobleSureshot,
 	::Const.EntityType.SsuSellswordRanger,
 	::Const.EntityType.SsuConscript,
-	::Const.EntityType.SsuRifleman
+	::Const.EntityType.SsuArquebusier
 ];

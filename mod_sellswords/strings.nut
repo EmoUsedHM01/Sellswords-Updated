@@ -108,7 +108,7 @@
 	SsuFootmanGuest = ["Footman", "Footmen"],
 	SsuBillmanGuest = ["Billman", "Billmen"],
 	SsuArbalesterGuest = ["Arbalester", "Arbalesters"],
-	SsuRifleman = ["Rifleman", "Riflemen"],
+	SsuArquebusier = ["Arquebusier", "Arquebusiers"],
 	SsuZweihanderGuest = ["Greatsword", "Greatswords"],
 	SsuSergeantGuest = ["Sergeant", "Sergeants"],
 	SsuBanditFootman = ["Footman", "Footmen"],
@@ -4271,10 +4271,10 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\vanity\ssu_death_knight_vanity.nut
-::Mod_Sellswords.Strings.ssu_riflemans_cap <- {
-	Name = "Rifleman's Cap",
-	Description = "The wide brimmed hat of a rifleman, worn low to shade the eyes while taking aim. Its feathers and rose bristle with confidence, but also make it an easy target for others.",
-	ArmorDescription = "Includes the wide brimmed hat of a rifleman.",
+::Mod_Sellswords.Strings.ssu_arquebusiers_cap <- {
+	Name = "Arquebusier's Cap",
+	Description = "The wide brimmed hat of an arquebusier, worn low to shade the eyes while taking aim. Its feathers and rose bristle with confidence, but also make it an easy target for others.",
+	ArmorDescription = "Includes the wide brimmed hat of an arquebusier.",
 	Tooltip = "Makes enemies much more likely to attack you"
 };
 
@@ -5960,7 +5960,7 @@ Unleash an arcing barrage of lightning!
 	Name = "Dense Fragmentation Bag",
 	Description = "A heavy bag of black powder packed tight with jagged scrap, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltips = [
-		"Handgonnes use [color=%skill%]Fire Handgonne[/color] and Matchlocks use [color=%skill%]Line Them Up[/color] while this is equipped",
+		"Handgonnes use [color=%skill%]Fire Handgonne[/color] and Arquebuses use [color=%skill%]Line Them Up[/color] while this is equipped",
 		"Firearm skills hit a second time, but each hit deals only [color=%negative%]75%[/color] damage",
 		"Each attack costs the firearm [color=%negative%]3[/color] times the usual durability"
 	]
@@ -5970,7 +5970,7 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.powder_bag <- {
 	Name = "Grapeshot Bag",
 	Description = "A bag of black powder and loose grapeshot, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
-	Tooltip1 = "Handgonnes use [color=%skill%]Fire Handgonne[/color] and Matchlocks use [color=%skill%]Line Them Up[/color] while this is equipped"
+	Tooltip1 = "Handgonnes use [color=%skill%]Fire Handgonne[/color] and Arquebuses use [color=%skill%]Line Them Up[/color] while this is equipped"
 };
 
 // scripts\items\ammo\ssu_lead_shot.nut
@@ -5979,7 +5979,7 @@ Unleash an arcing barrage of lightning!
 	Description = "A bag of lead shot and measured powder charges, used for blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains shot for [color=%positive%]{1}[/color] uses",
 	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
-	Tooltip3 = "Matchlocks use [color=%skill%]Fire Shot[/color] and Handgonnes use [color=%skill%]Fire Shell[/color] while this is equipped"
+	Tooltip3 = "Arquebuses use [color=%skill%]Fire Shot[/color] and Handgonnes use [color=%skill%]Fire Shell[/color] while this is equipped"
 };
 
 // scripts\items\ammo\ssu_tungsten_shot.nut
@@ -6015,7 +6015,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\items\weapons\ssu_matchlock.nut
 ::Mod_Sellswords.Strings.ssu_matchlock <- {
-	Name = "Matchlock Arquebus",
+	Name = "Arquebus",
 	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. Loaded from a Grapeshot Bag it scatters shrapnel in a line instead. Requires almost a full turn to reload.",
 	Categories = "Firearm, Two-Handed"
 };

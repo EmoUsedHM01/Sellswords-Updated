@@ -1327,9 +1327,9 @@
 	]
 }
 
-::Const.World.Spawn.Troops.SsuRifleman <-
+::Const.World.Spawn.Troops.SsuArquebusier <-
 {
-	ID = this.Const.EntityType.SsuRifleman,
+	ID = this.Const.EntityType.SsuArquebusier,
 	Variant = 1,
 	Strength = 25,
 	Cost = 25,
