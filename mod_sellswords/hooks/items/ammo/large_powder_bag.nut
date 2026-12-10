@@ -31,9 +31,7 @@
 	q.onUpdateProperties = @(__original) function( _properties )
 	{
 		__original(_properties);
-		local item = this.getContainer().getActor().getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
-
-		if (::Mod_Sellswords.Firearms.isFirearm(item))
+		if (::Mod_Sellswords.Firearms.hasFirearm(this.getContainer().getActor()))
 			_properties.RangedDamageMult *= 0.75;
 	}
 

@@ -2,7 +2,8 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 	m = {
 		AdditionalAccuracy = 0,
 		AdditionalHitChance = 0,
-		IsAimed = false
+		IsAimed = false,
+		FiringGun = null
 	},
 	function onItemSet()
 	{
@@ -95,14 +96,29 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
 		});
 
-		if (::Mod_Sellswords.Firearms.isFlintlocks(this.getItem()))
+		if (::Mod_Sellswords.Firearms.isLoadedByShot(this.getItem()))
 		{
+			local shots = 0;
+
+			foreach (gun in this.getLoadedGuns())
+				shots += gun.getAmmo();
+
 			ret.push({
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.PistolsLeft, this.getItem().getAmmo())
+				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.PistolsLeft, shots)
 			});
+
+			if (this.getLoadedGuns().len() > 1)
+			{
+				ret.push({
+					id = 9,
+					type = "text",
+					icon = "ui/icons/special.png",
+					text = ::Mod_Sellswords.Strings.ssu_fire_shot.BothPistols
+				});
+			}
 		}
 		else
 		{
@@ -129,9 +145,22 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 		];
 	}
 
+	function getLoadedGuns()
+	{
+		local item = this.getItem();
+		local guns = ::Mod_Sellswords.Firearms.isPistol(item) ? ::Mod_Sellswords.Firearms.getPistols(this.getContainer().getActor()) : [item];
+		return guns.filter(@(_idx, _gun) _gun.isLoaded());
+	}
+
+	function getPreviewGun()
+	{
+		local guns = this.getLoadedGuns();
+		return guns.len() != 0 ? guns[0] : this.getItem();
+	}
+
 	function isUsable()
 	{
-		return this.skill.isUsable() && this.getItem().isLoaded() && this.isAvailable();
+		return this.skill.isUsable() && this.getLoadedGuns().len() != 0 && this.isAvailable();
 	}
 
 	function onUpdate( _properties )
@@ -151,20 +180,30 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 		local aimed = ::Mod_Sellswords.Firearms.hasTakeAim(_user);
 		this.m.IsAimed = aimed;
 		local target = _targetTile.getEntity();
-		local ret = this.attackEntity(_user, target, !aimed);
+		local hits = ::Mod_Sellswords.Firearms.getHits(_user);
+		local ret = false;
 
-		if (::Mod_Sellswords.Firearms.getHits(_user) > 1 && !::Legends.S.isEntityNullOrDead(target, _user))
-			ret = this.attackEntity(_user, target, !aimed) || ret;
+		foreach (gun in this.getLoadedGuns())
+		{
+			this.m.FiringGun = gun;
 
+			for (local i = 0; i < hits; ++i)
+			{
+				if (!::Legends.S.isEntityNullOrDead(target, _user))
+					ret = this.attackEntity(_user, target, !aimed) || ret;
+			}
+
+			if (::Mod_Sellswords.Firearms.isLoadedByShot(gun))
+				gun.consumeAmmo();
+			else
+				gun.setLoaded(false);
+		}
+
+		this.m.FiringGun = null;
 		this.m.IsAimed = false;
 
 		if (aimed)
 			::Mod_Sellswords.Firearms.consumeTakeAim(_user);
-
-		if (::Mod_Sellswords.Firearms.isFlintlocks(this.getItem()))
-			this.getItem().consumeAmmo();
-		else
-			this.getItem().setLoaded(false);
 
 		return ret;
 	}
@@ -175,6 +214,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 			return;
 
 		_properties.RangedSkill += 15 + this.m.AdditionalAccuracy;
+		::Mod_Sellswords.Firearms.applyOffhandDamage(_properties, this.getContainer().getActor(), this.m.FiringGun != null ? this.m.FiringGun : this.getPreviewGun());
 
 		if (!this.isAimed())
 		{

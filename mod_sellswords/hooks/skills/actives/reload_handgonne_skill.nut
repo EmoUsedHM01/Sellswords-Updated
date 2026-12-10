@@ -2,7 +2,12 @@
 
 	q.isSsuFlintlocks <- function()
 	{
-		return ::Mod_Sellswords.Firearms.isFlintlocks(this.getItem());
+		return ::Mod_Sellswords.Firearms.isLoadedByShot(this.getItem());
+	}
+
+	q.getSsuReloadTarget <- function()
+	{
+		return ::Mod_Sellswords.Firearms.getReloadTarget(this.getContainer().getActor(), this.getItem());
 	}
 
 	q.onAfterUpdate = @(__original) function( _properties )
@@ -32,7 +37,7 @@
 			return true;
 
 		local actor = this.getContainer().getActor();
-		return this.skill.isUsable() && ::Mod_Sellswords.Firearms.getAmmo(actor) > 0 && !this.getItem().isFullyLoaded() && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
+		return this.skill.isUsable() && ::Mod_Sellswords.Firearms.getAmmo(actor) > 0 && this.getSsuReloadTarget() != null && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
 	}
 
 	q.onUse = @(__original) function( _user, _targetTile )
@@ -40,8 +45,13 @@
 		if (!this.isSsuFlintlocks())
 			return __original(_user, _targetTile);
 
+		local gun = this.getSsuReloadTarget();
+
+		if (gun == null)
+			return false;
+
 		this.consumeAmmo();
-		this.getItem().loadPistol();
+		gun.loadPistol();
 		return true;
 	}
 
@@ -50,7 +60,7 @@
 		__original(_properties);
 
 		if (this.isSsuFlintlocks())
-			this.m.IsHidden = this.getItem().isFullyLoaded();
+			this.m.IsHidden = this.getSsuReloadTarget() == null;
 	}
 
 });

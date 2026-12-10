@@ -34,6 +34,22 @@
   - `scripts/skills/perks/perk_ssu_hack_spm.nut`
   - `mod_sellswords/strings.nut`
 
+- Added a Flintlock Pistol (non-brace version)
+  - `scripts/items/weapons/ssu_flintlock.nut`
+  - `scripts/skills/actives/ssu_fire_shot.nut`
+  - `scripts/skills/actives/ssu_take_aim.nut`
+  - `scripts/items/ammo/ssu_tungsten_shot.nut`
+  - `mod_sellswords/config/ssu_firearms.nut`
+  - `mod_sellswords/hooks/skills/actives/reload_handgonne_skill.nut`
+  - `mod_sellswords/hooks/items/ammo/large_powder_bag.nut`
+  - `mod_sellswords/hooks/items/item_container.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_double_swing_skill.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_oriental_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

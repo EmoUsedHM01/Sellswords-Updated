@@ -18,6 +18,11 @@
 				S = "weapons/ssu_flintlocks"
 			},
 			{
+				R = 50,
+				P = 1.0,
+				S = "weapons/ssu_flintlock"
+			},
+			{
 				R = 30,
 				P = 1.0,
 				S = "ammo/ssu_lead_shot"

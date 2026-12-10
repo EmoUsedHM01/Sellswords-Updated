@@ -6,6 +6,7 @@
 		"weapon.ssu_named_matchlock"
 	],
 	FlintlockID = "weapon.ssu_flintlocks",
+	PistolID = "weapon.ssu_flintlock",
 	TakeAimID = "effects.ssu_take_aim",
 
 	function isMatchlock( _item )
@@ -16,6 +17,72 @@
 	function isFlintlocks( _item )
 	{
 		return _item != null && _item.getID() == this.FlintlockID;
+	}
+
+	function isPistol( _item )
+	{
+		return _item != null && _item.getID() == this.PistolID;
+	}
+
+	function isLoadedByShot( _item )
+	{
+		return this.isFlintlocks(_item) || this.isPistol(_item);
+	}
+
+	function getPistols( _actor )
+	{
+		local ret = [];
+
+		foreach (slot in [::Const.ItemSlot.Mainhand, ::Const.ItemSlot.Offhand])
+		{
+			local item = _actor.getItems().getItemAtSlot(slot);
+
+			if (this.isPistol(item))
+				ret.push(item);
+		}
+
+		return ret;
+	}
+
+	function getReloadTarget( _actor, _item )
+	{
+		local guns = this.isPistol(_item) ? this.getPistols(_actor) : [_item];
+
+		foreach (gun in guns)
+		{
+			if (!gun.isFullyLoaded())
+				return gun;
+		}
+
+		return null;
+	}
+
+	function hasFirearm( _actor )
+	{
+		return this.isFirearm(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand)) || this.isFirearm(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Offhand));
+	}
+
+	function applyOffhandDamage( _properties, _actor, _gun )
+	{
+		if (_gun == null || _gun.getCurrentSlotType() != ::Const.ItemSlot.Offhand)
+			return;
+
+		local main = _actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
+
+		if (main != null && main.isItemType(::Const.Items.ItemType.Weapon))
+		{
+			_properties.DamageRegularMin -= main.m.RegularDamage;
+			_properties.DamageRegularMax -= main.m.RegularDamageMax;
+			_properties.DamageDirectAdd -= main.m.DirectDamageAdd;
+
+			if (main.m.ArmorDamageMult != 0)
+				_properties.DamageArmorMult /= main.m.ArmorDamageMult;
+		}
+
+		_properties.DamageRegularMin += _gun.m.RegularDamage;
+		_properties.DamageRegularMax += _gun.m.RegularDamageMax;
+		_properties.DamageDirectAdd += _gun.m.DirectDamageAdd;
+		_properties.DamageArmorMult *= _gun.m.ArmorDamageMult;
 	}
 
 	function isFirearm( _item )

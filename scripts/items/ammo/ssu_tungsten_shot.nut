@@ -30,9 +30,7 @@ this.ssu_tungsten_shot <- this.inherit("scripts/items/ammo/ssu_lead_shot", {
 	function onUpdateProperties( _properties )
 	{
 		this.ammo.onUpdateProperties(_properties);
-		local item = this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
-
-		if (!::Mod_Sellswords.Firearms.isFirearm(item))
+		if (!::Mod_Sellswords.Firearms.hasFirearm(this.getContainer().getActor()))
 			return;
 
 		_properties.RangedDamageMult *= 1.5;

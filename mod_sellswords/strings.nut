@@ -5984,6 +5984,14 @@ Unleash an arcing barrage of lightning!
 	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. This model in particular was made with precision and care which befits a true master craftsman. Requires almost a full turn to reload."
 };
 
+// scripts\items\weapons\ssu_flintlock.nut
+::Mod_Sellswords.Strings.ssu_flintlock <- {
+	Name1 = "Flintlock Pistol",
+	Name2 = "Flintlock Pistol (Spent)",
+	Description = "A single light pistol that can be held in either hand. Able to propel a bullet over short distances and is effective even against heavily armored targets. With a pistol in each hand both are fired together. A spent pistol can be reloaded from a bag of grapeshot or shot, the main hand first, and is refilled after each battle if you have enough ammunition.",
+	Categories = "Firearm, One-Handed"
+};
+
 // scripts\items\weapons\ssu_flintlocks.nut
 ::Mod_Sellswords.Strings.ssu_flintlocks <- {
 	Name1 = "Brace of Flintlocks",
@@ -6014,6 +6022,7 @@ Unleash an arcing barrage of lightning!
 // scripts\skills\actives\ssu_fire_shot.nut
 ::Mod_Sellswords.Strings.ssu_fire_shot <- {
 	Name = "Fire Shot",
+	BothPistols = "Fires the pistol in each hand at the same target",
 	Description = "A quick pull of the trigger to fire a single precise shot. Must be reloaded after each shot to be able to fire again.",
 	TakeAim = "ignores hit chance penalties from distance and blocked lines of fire, and can not go astray"
 };

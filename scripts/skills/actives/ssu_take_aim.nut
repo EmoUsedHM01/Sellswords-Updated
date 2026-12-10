@@ -28,7 +28,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 
 	function hasFirearm()
 	{
-		return ::Mod_Sellswords.Firearms.isFirearm(this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand));
+		return ::Mod_Sellswords.Firearms.hasFirearm(this.getContainer().getActor());
 	}
 
 	function getTooltip()
@@ -80,7 +80,9 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 		local actor = this.getContainer().getActor();
 		local agent = actor.getAIAgent();
 
-		if (agent == null || actor.getActionPoints() > 4 || !actor.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand).isLoaded())
+		local main = actor.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
+
+		if (agent == null || actor.getActionPoints() > 4 || !::Mod_Sellswords.Firearms.isFirearm(main) || !main.isLoaded())
 			return false;
 
 		local range = 0;
