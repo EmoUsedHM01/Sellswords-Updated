@@ -2,7 +2,12 @@
 
 ## 9.0.9
 
-- 
+- Fixed Take Aim being lost before the next turn when used after waiting by the last character of the round
+  - `scripts/skills/effects/ssu_take_aim_effect.nut`
+
+- The Abandoned Village now rewards a Quiver of Phantom Arrows instead of Bloodletter's Reach (we have bleed arrows at home)
+  - `mod_sellswords/hooks/events/events/location/abandoned_village_enter_event.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

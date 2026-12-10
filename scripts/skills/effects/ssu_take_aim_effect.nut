@@ -44,13 +44,15 @@ this.ssu_take_aim_effect <- this.inherit("scripts/skills/skill", {
 		return ret;
 	}
 
+	function onTurnStart()
+	{
+		this.m.IsSkippingTurnEnd = false;
+	}
+
 	function onTurnEnd()
 	{
 		if (this.m.IsSkippingTurnEnd)
-		{
-			this.m.IsSkippingTurnEnd = false;
 			return;
-		}
 
 		this.removeSelf();
 	}

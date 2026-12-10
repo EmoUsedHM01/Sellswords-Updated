@@ -2436,6 +2436,11 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "You gain {1}{2}"
 };
 
+// mod_sellswords\hooks\events\events\location\abandoned_village_enter_event.nut
+::Mod_Sellswords.Strings.abandoned_village_enter_event <- {
+	Tooltip = "You gain {1}"
+};
+
 // mod_sellswords\hooks\events\events\dlc4\location\tundra_elk_destroyed_event.nut
 ::Mod_Sellswords.Strings.tundra_elk_destroyed_event <- {
 	Tooltip4 = "You gain [color=#456ca0]Winter\'s Touch[/color]"
