@@ -231,3 +231,7 @@
 	::Const.EntityType.addNew("ssu_dryad_boss_orientation", ::Mod_Sellswords.Strings.Entity.SsuDryadBoss[0], ::Mod_Sellswords.Strings.Entity.SsuDryadBoss[1]);
 ::Const.EntityType.SsuArquebusier <-
 	::Const.EntityType.addNew("ssu_arquebusier_orientation", ::Mod_Sellswords.Strings.Entity.SsuArquebusier[0], ::Mod_Sellswords.Strings.Entity.SsuArquebusier[1]);
+::Const.EntityType.SsuBrigand <-
+	::Const.EntityType.addNew("bandit_raider_orientation", ::Mod_Sellswords.Strings.Entity.SsuBrigand[0], ::Mod_Sellswords.Strings.Entity.SsuBrigand[1]);
+::Const.EntityType.SsuBrigandVeteran <-
+	::Const.EntityType.addNew("bandit_marauder_orientation", ::Mod_Sellswords.Strings.Entity.SsuBrigandVeteran[0], ::Mod_Sellswords.Strings.Entity.SsuBrigandVeteran[1]);

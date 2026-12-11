@@ -2,7 +2,18 @@
 
 ## 9.0.12
 
-- 
+- Added the Brigand and Veteran Brigand
+  - `scripts/entity/tactical/enemies/ssu_brigand.nut`
+  - `scripts/entity/tactical/enemies/ssu_brigand_veteran.nut`
+  - `scripts/ai/tactical/agents/ssu_brigand_agent.nut`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_faction_sellswords.nut`
+  - `mod_sellswords/config/ssu_armors_extra.nut`
+  - `mod_sellswords/config/ssu_helmets_extra.nut`
+  - `mod_sellswords/config/ssu_spawnlist_bandits.nut`
+  - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

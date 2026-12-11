@@ -1423,7 +1423,47 @@
 				]
 			}
 		]
-}]);
-
-
-		
+},
+	{
+		ID = "ssu_brigand_helmet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[2, "hood/legend_helmet_cloth_bandana", 6],    // 15, 0
+					[2, "hood/legend_helmet_leather_cap", 3],    // 35, -1
+					[1, "hood/legend_helmet_leather_hood", 1],    // 45, -2
+				],
+				Helms = [],
+				Tops = [],
+				Vanity = [
+					[2, ""],
+					[1, "vanity/legend_helmet_straw_hat", 3],				// 5, 0
+					[1, "vanity/legend_helmet_southern_turban_light", 3],	// 5, 0
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_brigand_veteran_helmet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_cloth_bandana", 6],    // 15, 0
+					[2, "hood/legend_helmet_leather_cap", 3],    // 35, -1
+					[2, "hood/legend_helmet_leather_hood", 1],    // 45, -2
+				],
+				Helms = [
+					[1, "helm/legend_helmet_sallet"],    // 50, -2
+				],
+				Tops = [],
+				Vanity = [
+					[1, ""],
+					[1, "vanity/legend_helmet_straw_hat", 3],				// 5, 0
+					[1, "vanity/legend_helmet_southern_turban_light", 3],	// 5, 0
+				]
+			}
+		]
+	}
+]);

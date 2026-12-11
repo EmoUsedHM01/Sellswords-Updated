@@ -1545,3 +1545,43 @@
 	],
 	FatigueRecoveryRate = 15
 };
+
+::Const.Tactical.Actor.SsuBrigand <- {
+	XP = 275,
+	ActionPoints = 9,
+	Hitpoints = 70,
+	Bravery = 55,
+	Stamina = 125,
+	MeleeSkill = 65,
+	RangedSkill = 60,
+	MeleeDefense = 10,
+	RangedDefense = 10,
+	Initiative = 120,
+	FatigueEffectMult = 1.0,
+	MoraleEffectMult = 1.0,
+	Armor = [
+		0,
+		0
+	],
+	FatigueRecoveryRate = 20
+};
+
+::Const.Tactical.Actor.SsuBrigandVeteran <- {
+	XP = 350,
+	ActionPoints = 9,
+	Hitpoints = 100,
+	Bravery = 70,
+	Stamina = 130,
+	MeleeSkill = 75,
+	RangedSkill = 70,
+	MeleeDefense = 15,
+	RangedDefense = 12,
+	Initiative = 125,
+	FatigueEffectMult = 1.0,
+	MoraleEffectMult = 1.0,
+	Armor = [
+		0,
+		0
+	],
+	FatigueRecoveryRate = 20
+};

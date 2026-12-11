@@ -109,6 +109,8 @@
 	SsuBillmanGuest = ["Billman", "Billmen"],
 	SsuArbalesterGuest = ["Arbalester", "Arbalesters"],
 	SsuArquebusier = ["Arquebusier", "Arquebusiers"],
+	SsuBrigand = ["Brigand", "Brigands"],
+	SsuBrigandVeteran = ["Veteran Brigand", "Veteran Brigands"],
 	SsuZweihanderGuest = ["Greatsword", "Greatswords"],
 	SsuSergeantGuest = ["Sergeant", "Sergeants"],
 	SsuBanditFootman = ["Footman", "Footmen"],

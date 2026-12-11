@@ -103,6 +103,21 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditRaiders, [
 	{
+		Weight = 8,
+		MinR = 225,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuBrigand,
+				Cost = 22
+			},
+			{
+				MinR = 400,
+				Type = this.Const.World.Spawn.Troops.SsuBrigandVeteran,
+				Cost = 32
+			}
+		]
+	},
+	{
 		Weight = 10,
 		MinR = 225,
 		Types = [
@@ -210,6 +225,21 @@
 ]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditDefenders, [
+	{
+		Weight = 8,
+		MinR = 225,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuBrigand,
+				Cost = 22
+			},
+			{
+				MinR = 400,
+				Type = this.Const.World.Spawn.Troops.SsuBrigandVeteran,
+				Cost = 32
+			}
+		]
+	},
 	{
 		Weight = 10,
 		MinR = 225,
@@ -343,6 +373,21 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditBoss, [
 	{
+		Weight = 8,
+		MinR = 225,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuBrigand,
+				Cost = 22
+			},
+			{
+				MinR = 400,
+				Type = this.Const.World.Spawn.Troops.SsuBrigandVeteran,
+				Cost = 32
+			}
+		]
+	},
+	{
 		Weight = 10,
 		MinR = 225,
 		Types = [
@@ -415,6 +460,21 @@
 ]);
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditArmy, [
+	{
+		Weight = 8,
+		MinR = 225,
+		Types = [
+			{
+				Type = this.Const.World.Spawn.Troops.SsuBrigand,
+				Cost = 22
+			},
+			{
+				MinR = 400,
+				Type = this.Const.World.Spawn.Troops.SsuBrigandVeteran,
+				Cost = 32
+			}
+		]
+	},
 	{
 		Weight = 10,
 		MinR = 225,

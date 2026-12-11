@@ -1338,3 +1338,25 @@
 	NameList = this.Const.Strings.CharacterNames,
 	TitleList = null
 }
+
+::Const.World.Spawn.Troops.SsuBrigand <-
+{
+	ID = this.Const.EntityType.SsuBrigand,
+	Variant = 0,
+	Strength = 22,
+	Cost = 22,
+	Row = 0,
+	Script = "scripts/entity/tactical/enemies/ssu_brigand",
+	TitleList = null
+}
+
+::Const.World.Spawn.Troops.SsuBrigandVeteran <-
+{
+	ID = this.Const.EntityType.SsuBrigandVeteran,
+	Variant = 0,
+	Strength = 32,
+	Cost = 32,
+	Row = 0,
+	Script = "scripts/entity/tactical/enemies/ssu_brigand_veteran",
+	TitleList = null
+}

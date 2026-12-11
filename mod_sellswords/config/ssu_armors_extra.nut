@@ -822,5 +822,63 @@
 			]
 		}
 	]
+},
+{
+	ID = "ssu_brigand_armor",   // 60-135, -6--13
+	Script = "",
+	Sets = [
+		{
+			Cloth = [
+				[1, "cloth/legend_armor_tunic", 1],						// 20, -1
+				[1, "cloth/legend_armor_tunic_wrap", 6],				// 20, -1
+			],
+			Chain = [],
+			Plate = [
+				[2, "plate/legend_armor_leather_padded", 4],    // 40, -5
+				[2, "plate/legend_armor_leather_lamellar", 3],    // 50, -6
+				[1, "plate/legend_armor_leather_brigandine", 4],    // 65, -8
+				[1, "plate/legend_armor_leather_scale", 1],    // 70, -9
+			],
+			Cloak = [
+				[2, ""],
+				[1, "cloak/legend_armor_tabbed_hood", 4],				// 10, -1
+				[1, "cloak/legend_armor_shoulder_cloth", 9],			// 5, 0
+			],
+			Tabard = [],
+			Attachments = [
+				[3, ""],
+				[1, "armor_upgrades/legend_leather_shoulderguards_upgrade", 1],	// 30, -2
+			]
+		}
+	]
+},
+{
+	ID = "ssu_brigand_veteran_armor",   // 85-170, -9--19
+	Script = "",
+	Sets = [
+		{
+			Cloth = [
+				[1, "cloth/legend_armor_tunic", 1],						// 20, -1
+				[1, "cloth/legend_armor_tunic_wrap", 6],				// 20, -1
+			],
+			Chain = [],
+			Plate = [
+				[1, "plate/legend_armor_leather_brigandine", 4],    // 65, -8
+				[2, "plate/legend_armor_leather_scale", 1],    // 70, -9
+				[2, "plate/legend_armor_leather_riveted_light", 7],    // 80, -11
+				[2, "plate/legend_armor_leather_brigandine_hardened", 2],    // 110, -15
+			],
+			Cloak = [
+				[1, ""],
+				[1, "cloak/legend_armor_tabbed_hood", 4],				// 10, -1
+				[1, "cloak/legend_armor_shoulder_cloth", 9],			// 5, 0
+			],
+			Tabard = [],
+			Attachments = [
+				[1, ""],
+				[1, "armor_upgrades/legend_leather_shoulderguards_upgrade", 1],	// 30, -2
+			]
+		}
+	]
 }
 ]);
