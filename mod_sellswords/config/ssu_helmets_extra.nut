@@ -1465,5 +1465,23 @@
 				]
 			}
 		]
+	},
+	{
+		ID = "ssu_brigand_captain_helmet",   // 75, -2, all black
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_cloth_bandana", 6],    // 15, 0
+				],
+				Helms = [
+					[1, "helm/legend_helmet_sallet", 2],    // 50, -2
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/ssu_captains_tricorn", 1],    // 10, 0
+				]
+			}
+		]
 	}
 ]);

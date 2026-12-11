@@ -21,6 +21,24 @@
 - Fixed Puncture getting the Double Grip damage bonus
   - `mod_sellswords/hooks/skills/actives/puncture.nut`
 
+- Added the Captain's Tricorn vanity helmet layer
+  - `scripts/items/legend_helmets/vanity/ssu_captains_tricorn.nut`
+  - `unpacked_brushes/ssu_equipment/metadata.xml`
+  - `mod_sellswords/strings.nut`
+
+- Added the Brigand Captain
+  - `scripts/entity/tactical/enemies/ssu_brigand_captain.nut`
+  - `scripts/ai/tactical/agents/ssu_brigand_captain_agent.nut`
+  - `scripts/entity/tactical/enemies/ssu_brigand.nut`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_faction_sellswords.nut`
+  - `mod_sellswords/config/ssu_armors_extra.nut`
+  - `mod_sellswords/config/ssu_helmets_extra.nut`
+  - `mod_sellswords/config/ssu_spawnlist_bandits.nut`
+  - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

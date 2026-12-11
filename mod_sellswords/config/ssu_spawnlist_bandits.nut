@@ -559,3 +559,39 @@
 		Cost = 20
 	}
 ]);
+
+foreach (party in [::Const.World.Spawn.BanditRaiders, ::Const.World.Spawn.BanditDefenders])
+{
+	::Mod_Sellswords.HookHelper.addFixed(party, [
+		{
+			Weight = 2,
+			Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
+			MinR = 500,
+			Cost = 40,
+			MinCount = 1,
+			MaxCount = 3
+		}
+	]);
+}
+
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
+	{
+		Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
+		Weight = 1,
+		Cost = 25,
+		Roll = true,
+		MinCount = 1,
+		MaxCount = 3
+	}
+]);
+
+::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
+	{
+		Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
+		Weight = 20,
+		Cost = 1,
+		MinCount = 2,
+		MaxCount = 4,
+		Roll = true
+	}
+]);

@@ -1360,3 +1360,15 @@
 	Script = "scripts/entity/tactical/enemies/ssu_brigand_veteran",
 	TitleList = null
 }
+
+::Const.World.Spawn.Troops.SsuBrigandCaptain <-
+{
+	ID = this.Const.EntityType.SsuBrigandCaptain,
+	Variant = 1,
+	Strength = 40,
+	Cost = 40,
+	Row = 1,
+	Script = "scripts/entity/tactical/enemies/ssu_brigand_captain",
+	NameList = this.Const.Strings.BanditLeaderNames,
+	TitleList = null
+}

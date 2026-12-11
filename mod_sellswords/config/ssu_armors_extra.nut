@@ -880,5 +880,27 @@
 			]
 		}
 	]
+},
+{
+	ID = "ssu_brigand_captain_armor",   // 170, -13
+	Script = "",
+	Sets = [
+		{
+			Cloth = [
+				[1, "cloth/legend_armor_tunic_noble"],					// 30, -1
+			],
+			Chain = [
+				[1, "chain/legend_armor_southern_padded_chest"],		// 45, -4
+			],
+			Plate = [
+				[1, "plate/legend_armor_noble_padded"],					// 70, -6
+			],
+			Cloak = [
+				[1, "cloak/legend_unhold_fur_cloak"],					// 25, -2
+			],
+			Tabard = [],
+			Attachments = []
+		}
+	]
 }
 ]);

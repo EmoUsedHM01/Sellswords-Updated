@@ -86,6 +86,7 @@
 	::Const.EntityType.SsuBanditSergeant,
 	::Const.EntityType.SsuBrigand,
 	::Const.EntityType.SsuBrigandVeteran,
+	::Const.EntityType.SsuBrigandCaptain,
 	::Const.EntityType.SsuBarbarianFootman,
 	::Const.EntityType.SsuBarbarianBillman,
 	::Const.EntityType.SsuBarbarianArbalester,

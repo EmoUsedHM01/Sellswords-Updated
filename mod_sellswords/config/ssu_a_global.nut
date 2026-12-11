@@ -235,3 +235,5 @@
 	::Const.EntityType.addNew("bandit_raider_orientation", ::Mod_Sellswords.Strings.Entity.SsuBrigand[0], ::Mod_Sellswords.Strings.Entity.SsuBrigand[1]);
 ::Const.EntityType.SsuBrigandVeteran <-
 	::Const.EntityType.addNew("bandit_marauder_orientation", ::Mod_Sellswords.Strings.Entity.SsuBrigandVeteran[0], ::Mod_Sellswords.Strings.Entity.SsuBrigandVeteran[1]);
+::Const.EntityType.SsuBrigandCaptain <-
+	::Const.EntityType.addNew("ssu_brigand_captain_orientation", ::Mod_Sellswords.Strings.Entity.SsuBrigandCaptain[0], ::Mod_Sellswords.Strings.Entity.SsuBrigandCaptain[1]);

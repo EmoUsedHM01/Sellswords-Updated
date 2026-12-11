@@ -7,9 +7,14 @@ this.ssu_brigand <- this.inherit("scripts/entity/tactical/human", {
 		return this.m.IsVeteran ? this.Const.Tactical.Actor.SsuBrigandVeteran : this.Const.Tactical.Actor.SsuBrigand;
 	}
 
+	function getEntityType()
+	{
+		return this.m.IsVeteran ? this.Const.EntityType.SsuBrigandVeteran : this.Const.EntityType.SsuBrigand;
+	}
+
 	function create()
 	{
-		this.m.Type = this.m.IsVeteran ? this.Const.EntityType.SsuBrigandVeteran : this.Const.EntityType.SsuBrigand;
+		this.m.Type = this.getEntityType();
 		this.m.BloodType = this.Const.BloodType.Red;
 		this.m.XP = this.getActorValues().XP;
 		this.human.create();

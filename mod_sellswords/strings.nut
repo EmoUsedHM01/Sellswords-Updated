@@ -111,6 +111,7 @@
 	SsuArquebusier = ["Arquebusier", "Arquebusiers"],
 	SsuBrigand = ["Brigand", "Brigands"],
 	SsuBrigandVeteran = ["Veteran Brigand", "Veteran Brigands"],
+	SsuBrigandCaptain = ["Brigand Captain", "Brigand Captains"],
 	SsuZweihanderGuest = ["Greatsword", "Greatswords"],
 	SsuSergeantGuest = ["Sergeant", "Sergeants"],
 	SsuBanditFootman = ["Footman", "Footmen"],
@@ -4278,6 +4279,12 @@ Unleash an arcing barrage of lightning!
 	Description = "The wide brimmed hat of an arquebusier, worn low to shade the eyes while taking aim. Its feathers and rose bristle with confidence, but also make it an easy target for others.",
 	ArmorDescription = "Includes the wide brimmed hat of an arquebusier.",
 	Tooltip = "Makes enemies much more likely to attack you"
+};
+
+::Mod_Sellswords.Strings.ssu_captains_tricorn <- {
+	Name = "Captain's Tricorn",
+	Description = "A three cornered hat of stiff felt, its brim pinned up on all sides. Favoured by captains who want to be found in a crowd.",
+	ArmorDescription = "Includes a three cornered captain's hat."
 };
 
 ::Mod_Sellswords.Strings.ssu_death_knight_vanity <- {

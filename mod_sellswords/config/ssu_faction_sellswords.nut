@@ -1585,3 +1585,23 @@
 	],
 	FatigueRecoveryRate = 20
 };
+
+::Const.Tactical.Actor.SsuBrigandCaptain <- {
+	XP = 400,
+	ActionPoints = 9,
+	Hitpoints = 100,
+	Bravery = 80,
+	Stamina = 115,
+	MeleeSkill = 85,
+	RangedSkill = 55,
+	MeleeDefense = 10,
+	RangedDefense = 15,
+	Initiative = 145,
+	FatigueEffectMult = 1.0,
+	MoraleEffectMult = 1.0,
+	Armor = [
+		0,
+		0
+	],
+	FatigueRecoveryRate = 25
+};
