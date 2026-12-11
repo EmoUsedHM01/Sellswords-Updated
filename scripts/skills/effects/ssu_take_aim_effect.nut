@@ -7,7 +7,7 @@ this.ssu_take_aim_effect <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "effects.ssu_take_aim";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_take_aim_effect.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_take_aim_effect.Description;
-		this.m.Icon = "skills/ssu_take_aim.png";
+		this.m.Icon = "ui/perks/ssu_take_aim.png";
 		this.m.IconMini = "ssu_take_aim_mini";
 		this.m.Overlay = "ssu_take_aim";
 		this.m.Type = this.Const.SkillType.StatusEffect;

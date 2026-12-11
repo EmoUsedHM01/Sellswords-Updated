@@ -39,6 +39,18 @@
   - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
   - `mod_sellswords/strings.nut`
 
+- Doubled how often the new units show up in parties
+  - `mod_sellswords/config/ssu_spawnlist_nobles.nut`
+  - `mod_sellswords/config/ssu_spawnlist_bandits.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut`
+
+- Arquebusier gear adjusted
+  - `scripts/entity/tactical/humans/ssu_rifleman.nut`
+
+- Take Aim effect now uses the perk icon and has its own mini icon
+  - `scripts/skills/effects/ssu_take_aim_effect.nut`
+  - `unpacked_brushes/ssu_orientation/mini_skills/ssu_take_aim_mini.png`
+
 
 -----------------------------------------------------------------------------------------------------
 

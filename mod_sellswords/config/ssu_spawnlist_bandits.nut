@@ -103,7 +103,7 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditRaiders, [
 	{
-		Weight = 8,
+		Weight = 16,
 		MinR = 225,
 		Types = [
 			{
@@ -226,7 +226,7 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditDefenders, [
 	{
-		Weight = 8,
+		Weight = 16,
 		MinR = 225,
 		Types = [
 			{
@@ -373,7 +373,7 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditBoss, [
 	{
-		Weight = 8,
+		Weight = 16,
 		MinR = 225,
 		Types = [
 			{
@@ -461,7 +461,7 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditArmy, [
 	{
-		Weight = 8,
+		Weight = 16,
 		MinR = 225,
 		Types = [
 			{

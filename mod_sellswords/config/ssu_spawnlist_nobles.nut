@@ -65,13 +65,13 @@
 
 ::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Noble, [
 	{
-		Weight = 6,
+		Weight = 12,
 		MinR = 150,
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 				Cost = 30,
-				MaxCount = 3
+				MaxCount = 6
 			}
 		]
 	},

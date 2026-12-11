@@ -54,18 +54,15 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 
 	function assignRandomEquipment()
 	{
-		local dc = this.World.getTime().Days;
-		local mn = this.World.Statistics.getFlags().getAsInt("ArenaRegularFightsWon");
-		dc = this.Math.max(dc, mn * 3);
+		local banner = null;
 
-		// only arquebusiers of a noble house wear its colours, hired ones do not
 		if (!this.Tactical.State.isScenarioMode())
 		{
 			local faction = this.World.FactionManager.getFaction(this.getFaction());
 
 			if (faction != null && faction.getType() == this.Const.FactionType.NobleHouse)
 			{
-				local banner = faction.getBanner();
+				banner = faction.getBanner();
 				this.m.Surcoat = banner;
 				this.getSprite("surcoat").setBrush("surcoat_" + (banner < 10 ? "0" + banner : banner));
 			}
@@ -80,61 +77,33 @@ this.ssu_rifleman <- this.inherit("scripts/entity/tactical/human", {
 		];
 		this.m.Items.addToBag(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-		if (dc <= 80)
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "padded_surcoat"],
-				[1, "gambeson"]
-			]));
-			this.equipHelmet([
-				[2, "mail_coif"],
-				[1, "aketon_cap"],
-				[1, "open_leather_cap"],
-				[1, "headscarf"]
-			]);
-		}
-		else if (dc <= 130)
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "ssu_arbalester_armor_early"]
-			]));
-			this.equipHelmet([
-				[1, "ssu_billman_helmet_low"]
-			]);
-		}
-		else if (dc <= 180)
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "ssu_arbalester_armor_mid"]
-			]));
-			this.equipHelmet([
-				[1, "ssu_billman_helmet_early"]
-			]);
-		}
-		else
-		{
-			this.m.Items.equip(::Legends.Items.pickArmor([
-				[1, "ssu_arbalester_armor_late"]
-			]));
-			this.equipHelmet([
-				[1, "ssu_billman_helmet_mid_chain"],
-				[1, "ssu_billman_helmet_mid"]
-			]);
-		}
-	}
+		local outfit = ::Legends.Items.pickOutfit(this.Const.RandomizedCharacterInfo[this.Const.EntityType.NobleSureshot].Outfits);
+		local armor = outfit[0];
+		local helmet = outfit[1];
 
-	// every arquebusier wears the cap on top of whatever helmet he was issued
-	function equipHelmet( _helmets )
-	{
-		local helmet = ::Legends.Items.pickHelmet(_helmets);
+		if (armor != null)
+		{
+			local tabard = armor.getUpgrade(this.Const.Items.ArmorUpgrades.Tabard);
 
-		if (helmet == null)
-			return;
+			if (banner != null && tabard != null)
+				tabard.setVariant(banner);
 
-		if ("setUpgrade" in helmet)
+			this.m.Items.equip(armor);
+		}
+
+		if (helmet != null)
+		{
+			local helm = helmet.getUpgrade(this.Const.Items.HelmetUpgrades.Helm);
+
+			if (banner != null && helm != null && helm.getID() == "armor.head.legend_helmet_sallet")
+				helm.setVariant(this.Const.FacColors.EliteSallet[banner]);
+
+			helmet.removeUpgrade(this.Const.Items.HelmetUpgrades.Vanity, true);
 			helmet.setUpgrade(this.new("scripts/items/legend_helmets/vanity/ssu_riflemans_cap"));
+			this.m.Items.equip(helmet);
+		}
 
-		this.m.Items.equip(helmet);
+		this.m.Items.updateAppearance();
 	}
 
 	function makeMiniboss()

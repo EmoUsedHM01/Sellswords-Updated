@@ -61,13 +61,13 @@ if (!("Spawn" in ::Const.World))
 	],	
 	Troops = [
 		{
-			Weight = 8,
+			Weight = 16,
 			MinR = 200,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
-					MaxCount = 2
+					MaxCount = 4
 				}
 			]
 		},
@@ -295,13 +295,13 @@ if (!("Spawn" in ::Const.World))
 			]
 		},
 		{
-			Weight = 6,
+			Weight = 12,
 			MinR = 200,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
-					MaxCount = 2
+					MaxCount = 4
 				}
 			]
 		},
@@ -483,13 +483,13 @@ if (!("Spawn" in ::Const.World))
 			]
 		},
 		{
-			Weight = 6,
+			Weight = 12,
 			MinR = 200,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
-					MaxCount = 2
+					MaxCount = 4
 				}
 			]
 		},
@@ -637,13 +637,13 @@ if (!("Spawn" in ::Const.World))
 		]
 	},
 	{
-		Weight = 6,
+		Weight = 12,
 		MinR = 200,
 		Types = [
 			{
 				Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 				Cost = 30,
-				MaxCount = 2
+				MaxCount = 4
 			}
 		]
 	},
@@ -815,13 +815,13 @@ if (!("Spawn" in ::Const.World))
 	],	
 	Troops = [
 		{
-			Weight = 6,
+			Weight = 12,
 			MinR = 150,
 			Types = [
 				{
 					Type = this.Const.World.Spawn.Troops.SsuArquebusier,
 					Cost = 30,
-					MaxCount = 3
+					MaxCount = 6
 				}
 			]
 		},
