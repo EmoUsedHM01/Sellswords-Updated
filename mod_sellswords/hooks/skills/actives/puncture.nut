@@ -82,14 +82,10 @@
 
 			if (this.canDoubleGrip())
 			{
+				_properties.DamageTotalMult /= this.Const.Combat.DoubleGripDamageMult;
+
 				if (::Legends.Perks.has(this, ::Legends.Perk.SsuGrandslam))
-				{
 					_properties.DamageTotalMult /= 1.25;
-				}
-				else
-				{
-					_properties.DamageTotalMult /= 1.0;
-				}
 			}
 		}
 	};

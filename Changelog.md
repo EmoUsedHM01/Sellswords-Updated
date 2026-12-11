@@ -18,6 +18,9 @@
 - Changed the background skill for Sellswords
   - `mod_sellswords\config\ssu_z_background_perks.nut`
 
+- Fixed Puncture getting the Double Grip damage bonus
+  - `mod_sellswords/hooks/skills/actives/puncture.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

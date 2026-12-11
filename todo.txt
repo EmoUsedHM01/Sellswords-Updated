@@ -34,3 +34,5 @@ update their references in:
 The Rifleman is now called Arquebusier in game, two scripts still carry the old name because 9.0.10 shipped with them (renaming breaks saves):
 rename */scripts/entity/tactical/humans/ssu_rifleman.nut -> ssu_arquebusier.nut (its Script path in */mod_sellswords/config/ssu_a_spawn_troops.nut)
 rename */scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut -> ssu_arquebusiers_cap.nut (and its ID "armor.head.ssu_riflemans_cap", used in ssu_rifleman.nut)
+
+Change all ::Mod_Sellswords to ::SSU
