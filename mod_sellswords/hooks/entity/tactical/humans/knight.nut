@@ -18,7 +18,7 @@
 		else if(dc > 140 && blk >= 55)
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blocknormal"));
 
-		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 80)
+		if (!(this.Tactical.State != null && this.Tactical.State.isScenarioMode()) && this.World.getTime().Days >= 80)
 		{
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_true_believer"));
 			this.m.BaseProperties.Stamina += 5;

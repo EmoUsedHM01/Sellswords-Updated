@@ -11,6 +11,7 @@
 	<sprite id="ssu_sellsword_veteran_orientation" ic="FF22200A" img="enemy_icons\ss_sellsword_veteran.png" />
 	<sprite id="ssu_squire_orientation" ic="FF22200A" img="enemy_icons\ss_squire.png" />
 	<sprite id="ssu_arquebusier_orientation" ic="FF22200A" img="enemy_icons\ss_arquebusier.png" />
+	<sprite id="ssu_brigand_captain_orientation" ic="FF22200A" img="enemy_icons\ss_brigand_captain.png" />
 	<sprite id="ssu_zombie_swordmaster_orientation" ic="FF22200A" img="enemy_icons\ss_zombie_swordmaster.png" />
 	<sprite id="ssu_outlander_orientation" ic="FF22200A" img="enemy_icons\ss_outlander.png" />
 

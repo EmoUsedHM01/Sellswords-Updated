@@ -5,6 +5,16 @@
 - Fixed an error when Charge hits a target while the charger has no melee attack
   - `scripts/skills/actives/ssu_charge.nut`
 
+- Fixed Rapid Shots erroring on its follow-up shots and leaving the shooter stuck busy
+  - `scripts/skills/actives/ssu_rapid_shots.nut`
+
+- Fixed an error when a Knight is created outside of combat, like for the Decisive Battle contract
+  - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+
+- Fixed the Brigand Captain having no orientation icon
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_brigand_captain.png`
+
 
 -----------------------------------------------------------------------------------------------------
 

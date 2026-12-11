@@ -174,16 +174,26 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 			{
 				this.Time.scheduleEvent(this.TimeUnit.Virtual, 200 * i, function ( _data )
 				{
-					_data.Skill.fire(_user, target, aimed);
+					if (::Legends.S.isEntityNullOrDead(_user))
+						return;
+
+					local skill = _data.Skill;
+
+					if (::Legends.S.isNull(skill.getContainer()))
+						skill = _user.getSkills().getSkillByID(_data.ID);
+
+					if (skill != null)
+						skill.fire(_user, target, aimed);
 
 					if (_data.IsLast)
 					{
-						_data.Skill.m.IsDoingAttackMove = true;
+						if (skill != null)
+							skill.m.IsDoingAttackMove = true;
 
-						if (!::Legends.S.isNull(_data.Skill.getContainer()))
-							_data.Skill.getContainer().setBusy(false);
+						_user.getSkills().setBusy(false);
 					}
 				}.bindenv(this), {
+					ID = this.getID(),
 					Skill = this,
 					IsLast = i == shots - 1
 				});
