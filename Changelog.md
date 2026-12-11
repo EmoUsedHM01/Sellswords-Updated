@@ -15,6 +15,9 @@
   - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
   - `mod_sellswords/strings.nut`
 
+- Changed the background skill for Sellswords
+  - `mod_sellswords\config\ssu_z_background_perks.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

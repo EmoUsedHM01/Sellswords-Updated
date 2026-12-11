@@ -265,7 +265,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/retired_soldier_background", ["scripts/skills/perks/perk_legend_back_to_basics"], [{def = ::Legends.Perk.LegendBackToBasics, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/sellsword_background", ["scripts/skills/perks/perk_ssu_blockskilled"], [{def = ::Legends.Perk.SsuBlockskilled, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/sellsword_background", ["scripts/skills/perks/perk_ssu_blocknormal"], [{def = ::Legends.Perk.SsuBlockskilled, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/ssu_dryad_archer_background", ["scripts/skills/perks/perk_legend_ballistics"], [{def = ::Legends.Perk.LegendBallistics, level = 0, optional = false}]);
 
