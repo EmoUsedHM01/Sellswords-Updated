@@ -66,6 +66,50 @@ this.ssu_brigand_captain <- this.inherit("scripts/entity/tactical/enemies/ssu_br
 
 		if (helmet != null)
 			this.m.Items.equip(helmet);
+
+		if (this.m.IsMiniboss)
+			this.assignChampionEquipment();
+	}
+
+	function assignChampionEquipment()
+	{
+		local r = this.Math.rand(1, 3);
+		local armor = this.m.Items.getItemAtSlot(this.Const.ItemSlot.Body);
+		local helmet = this.m.Items.getItemAtSlot(this.Const.ItemSlot.Head);
+
+		if (r == 2 && armor != null)
+		{
+			armor.removeUpgrade(this.Const.Items.ArmorUpgrades.Plate, true);
+			armor.setUpgrade(this.new("scripts/items/legend_armor/plate/legend_armor_leather_brigandine_named"));
+			return;
+		}
+
+		if (r == 3 && helmet != null)
+		{
+			helmet.removeUpgrade(this.Const.Items.HelmetUpgrades.Helm, true);
+			helmet.setUpgrade(this.new("scripts/items/legend_helmets/helm/legend_helmet_sallet_named"));
+			return;
+		}
+
+		local swords = [
+			"weapons/named/named_sword",
+			"weapons/named/named_shamshir"
+		];
+		local blades = this.m.Items.getAllItemsAtSlot(this.Const.ItemSlot.Bag);
+
+		if (blades.len() != 0)
+			this.m.Items.removeFromBag(blades[0]);
+
+		this.m.Items.addToBag(this.new("scripts/items/" + swords[this.Math.rand(0, swords.len() - 1)]));
+	}
+
+	function makeMiniboss()
+	{
+		if (!this.actor.makeMiniboss())
+			return false;
+
+		this.getSprite("miniboss").setBrush("bust_miniboss");
+		return true;
 	}
 
 });
