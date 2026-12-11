@@ -11,11 +11,12 @@ this.ssu_barbarian_madman_frozen <- this.inherit("scripts/entity/tactical/humans
 	{
 		this.barbarian_madman.onInit();
 		local b = this.m.BaseProperties;
-		b.Hitpoints += 90;
+		b.ActionPoints += 3;
+		b.Hitpoints += 250;
 		b.MeleeSkill += 20;
-		b.MeleeDefense += 20;
-		b.RangedDefense += 20;
-		b.Initiative += 15;
+		b.MeleeDefense += 30;
+		b.RangedDefense += 30;
+		b.Initiative += 45;
 		b.IsImmuneToDisarm = true;
 		b.IsImmuneToRoot = true;
 		b.IsAffectedByInjuries = true;
@@ -29,9 +30,7 @@ this.ssu_barbarian_madman_frozen <- this.inherit("scripts/entity/tactical/humans
 
 	function assignRandomEquipment()
 	{
-		local axe = this.new("scripts/items/weapons/special/ssu_legendary_axe");
-		axe.m.IsDroppedAsLoot = false;
-		this.m.Items.equip(axe);
+		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_axe"));
 		this.barbarian_madman.assignRandomEquipment();
 	}
 

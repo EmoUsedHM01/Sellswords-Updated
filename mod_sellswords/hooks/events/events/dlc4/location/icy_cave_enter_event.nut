@@ -1,19 +1,36 @@
 ::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc4/location/icy_cave_enter_event", function ( q ) {
 
-	q.ssuHasPiece <- function( _item, _id )
+	// every id on the item, the item itself and each of its layers
+	q.ssuGetIDs <- function( _item )
 	{
+		local ret = [];
+
 		if (_item == null)
-			return false;
+			return ret;
 
-		if (_item.getID() == _id)
-			return true;
+		ret.push(_item.getID());
 
-		if (!("Upgrades" in _item.m))
-			return false;
-
-		foreach (upgrade in _item.m.Upgrades)
+		// layered Legends armour and helmets, read through their own functions
+		if (::isKindOf(_item, "legend_armor") || ::isKindOf(_item, "legend_helmet"))
 		{
-			if (upgrade != null && upgrade.getID() == _id)
+			foreach (i, state in _item.getUpgrades())
+			{
+				local upgrade = state > 0 ? _item.getUpgrade(i) : null;
+
+				if (upgrade != null)
+					ret.push(upgrade.getID());
+			}
+		}
+
+		return ret;
+	}
+
+	// matches the Legends layers as well as the vanilla Ijirok pieces
+	q.ssuHasPiece <- function( _item, _prefix )
+	{
+		foreach (id in this.ssuGetIDs(_item))
+		{
+			if (id.find(_prefix) == 0 && id.find("ijirok") != null)
 				return true;
 		}
 
@@ -27,8 +44,10 @@
 		foreach (bro in this.World.getPlayerRoster().getAll())
 		{
 			local items = bro.getItems();
+			local body = items.getItemAtSlot(this.Const.ItemSlot.Body);
+			local head = items.getItemAtSlot(this.Const.ItemSlot.Head);
 
-			if (!this.ssuHasPiece(items.getItemAtSlot(this.Const.ItemSlot.Body), "armor.body.legend_ijirok_armor") || !this.ssuHasPiece(items.getItemAtSlot(this.Const.ItemSlot.Head), "armor.head.legend_ijirok_helmet"))
+			if (!this.ssuHasPiece(body, "armor.body.") || !this.ssuHasPiece(head, "armor.head."))
 				continue;
 
 			if (!bro.isInReserves())
@@ -112,6 +131,8 @@
 								}
 							}
 						};
+						// the duel is to the death, see the player hook
+						this.World.Flags.set("SsuIceCaveDuel", true);
 						_event.registerToShowAfterCombat("SsuVictory", "SsuDefeat");
 						this.World.State.startScriptedCombat(properties, false, false, false);
 						return 0;
@@ -151,19 +172,13 @@
 			{
 				_event.m.Title = strings.TitleAfter;
 				this.World.Flags.set("SsuIceCaveAxe", true);
+				this.World.Flags.remove("SsuIceCaveDuel");
 
 				if (this.World.State.getLastLocation() != null)
 					this.World.State.getLastLocation().setVisited(true);
 
+				// the axe drops from the madman as loot
 				this.Characters.push(_event.m.Champion.getImagePath());
-				this.World.Assets.getStash().makeEmptySlots(1);
-				local item = this.new("scripts/items/weapons/special/ssu_legendary_axe");
-				this.World.Assets.getStash().add(item);
-				this.List.push({
-					id = 10,
-					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(strings.Gain, item.getName())
-				});
 			}
 
 		});
@@ -186,6 +201,7 @@
 			function start( _event )
 			{
 				_event.m.Title = strings.TitleAfter;
+				this.World.Flags.remove("SsuIceCaveDuel");
 
 				if (this.World.State.getLastLocation() != null)
 					this.World.State.getLastLocation().setVisited(false);
@@ -219,6 +235,8 @@
 
 	q.onDetermineStartScreen = @(__original) function()
 	{
+		this.World.Flags.remove("SsuIceCaveDuel");
+
 		if (!this.World.Flags.get("SsuIceCaveReturn") || this.World.Flags.get("SsuIceCaveAxe"))
 			return __original();
 

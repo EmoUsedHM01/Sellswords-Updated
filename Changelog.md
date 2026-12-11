@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.14
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.13
 
 - Rapid Shots no longer has a hit chance bonus and now costs 1.5 AP for each loaded shot, rounded up
@@ -14,6 +21,7 @@
 
 - Winter's Touch is no longer given for killing the Ijirok. Return to the Icy Cave with a brother wearing both Ijirok pieces to duel a stronger madman for it
   - `mod_sellswords/hooks/events/events/dlc4/location/icy_cave_enter_event.nut`
+  - `mod_sellswords/hooks/entity/tactical/player.nut`
   - `mod_sellswords/hooks/events/events/dlc4/location/tundra_elk_destroyed_event.nut`
   - `scripts/entity/tactical/humans/ssu_barbarian_madman_frozen.nut`
   - `mod_sellswords/strings.nut`

@@ -123,4 +123,19 @@
 		}
 	}
 
+	// Legends may copy a one-handed main hand weapon into the off hand, a legendary weapon must stay unique
+	q.setupEntity = @(__original) function( _e, _t )
+	{
+		__original(_e, _t);
+		local items = _e.getItems();
+		local mh = items.getItemAtSlot(::Const.ItemSlot.Mainhand);
+		local oh = items.getItemAtSlot(::Const.ItemSlot.Offhand);
+
+		if (mh == null || oh == null || !oh.isItemType(::Const.Items.ItemType.Legendary) || oh.getID() != mh.getID())
+			return;
+
+		items.unequip(oh);
+		items.updateDualWield();
+	}
+
 });

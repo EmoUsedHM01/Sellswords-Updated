@@ -84,4 +84,13 @@
 		return ret;
 	}
 
+	// whoever loses the Icy Cave duel to the Frostbound Madman does not walk away from it
+	q.isReallyKilled = @(__original) function( _fatalityType )
+	{
+		if (!this.Tactical.State.isScenarioMode() && this.World.Flags.get("SsuIceCaveDuel"))
+			return true;
+
+		return __original(_fatalityType);
+	}
+
 });
