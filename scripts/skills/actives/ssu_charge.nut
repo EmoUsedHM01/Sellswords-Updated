@@ -250,10 +250,14 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 		{
 			local victim = potentialVictims[this.Math.rand(0, potentialVictims.len() - 1)];	
 
-			_tag.Skill.m.IsCharging = true;
-			// Make the attack happen before causing the Stun
-			_entity.getSkills().getAttackOfOpportunity().useForFree(victim.getTile());
-			_tag.Skill.m.IsCharging = false;	
+			local attack = _entity.getSkills().getAttackOfOpportunity();
+
+			if (attack != null)
+			{
+				_tag.Skill.m.IsCharging = true;
+				attack.useForFree(victim.getTile());
+				_tag.Skill.m.IsCharging = false;
+			}
 
 			if (!victim.isAlive() || victim.isDying())
 			{

@@ -2,7 +2,8 @@
 
 ## 9.0.14
 
-- 
+- Fixed an error when Charge hits a target while the charger has no melee attack
+  - `scripts/skills/actives/ssu_charge.nut`
 
 
 -----------------------------------------------------------------------------------------------------
