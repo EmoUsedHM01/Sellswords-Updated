@@ -35,13 +35,12 @@ this.ssu_named_orc_sword_1h <- this.inherit("scripts/items/weapons/named/named_w
 	{
 		this.named_weapon.onEquip();
 		local skill;
-		skill = this.new("scripts/skills/actives/slash");
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/decapitate");
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.setApplyAxeMastery(true);
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Slash);
+		::Legends.Actives.grant(this, ::Legends.Active.Decapitate);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.setApplyAxeMastery(true);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword);
 		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
 			_skill.m.IsMordhau = true;

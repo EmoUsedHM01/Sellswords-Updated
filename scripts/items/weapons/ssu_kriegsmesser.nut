@@ -33,18 +33,20 @@ this.ssu_kriegsmesser <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local skillToAdd = this.new("scripts/skills/actives/overhead_strike");
-		skillToAdd.setStunChance(this.m.StunChance);
-		this.addSkill(skillToAdd);
-		local skill = this.new("scripts/skills/actives/slash");
-		skill.m.isBunt = true;
-		skill.m.Name = ::Mod_Sellswords.Strings.ssu_kriegsmesser.Name2;
-		skill.m.Icon = "skills/ssu_active_bunt.png";
-		skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";
-		skill.m.FatigueCost = 13;
-		skill.m.DirectDamageMult = this.m.DirectDamageMult;
-		this.addSkill(skill);
-		this.addSkill(this.new("scripts/skills/actives/split"));
+		::Legends.Actives.grant(this, ::Legends.Active.OverheadStrike, function ( _skill )
+		{
+			_skill.setStunChance(this.m.StunChance);
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
+		{
+			_skill.m.isBunt = true;
+			_skill.m.Name = ::Mod_Sellswords.Strings.ssu_kriegsmesser.Name2;
+			_skill.m.Icon = "skills/ssu_active_bunt.png";
+			_skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";
+			_skill.m.FatigueCost = 13;
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.Split);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
 			_skill.m.IsGreatHalfsword = true;
 		});

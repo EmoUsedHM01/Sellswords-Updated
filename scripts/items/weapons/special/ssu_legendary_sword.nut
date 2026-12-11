@@ -23,8 +23,8 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.IsDroppedAsLoot = true;
 		this.m.ArmamentIcon = "ssu_lightning_sword";
 		this.m.Value = 15000;
-		this.m.Condition = 100;
-		this.m.ConditionMax = 100;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
 		this.m.StaminaModifier = -12;
 		this.m.ShieldDamage = 24;
 		this.m.RegularDamage = 90;
@@ -58,17 +58,19 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_lightning_sword_effect"));
 
 		this.weapon.onEquip();
-		local skillToAdd = this.new("scripts/skills/actives/overhead_strike");
-		skillToAdd.setStunChance(this.m.StunChance);
-		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.OverheadStrike, function ( _skill )
+		{
+			_skill.setStunChance(this.m.StunChance);
+		}.bindenv(this));
 
-		this.addSkill(this.new("scripts/skills/actives/split"));
+		::Legends.Actives.grant(this, ::Legends.Active.Split);
 
-		this.addSkill(this.new("scripts/skills/actives/swing"));
+		::Legends.Actives.grant(this, ::Legends.Active.Swing);
 
-		local skillToAdd = this.new("scripts/skills/actives/split_shield");
-		skillToAdd.setFatigueCost(skillToAdd.getFatigueCostRaw() + 5);
-		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.setFatigueCost(_skill.getFatigueCostRaw() + 5);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
 			_skill.m.IsGreatHalfsword = true;
 		});

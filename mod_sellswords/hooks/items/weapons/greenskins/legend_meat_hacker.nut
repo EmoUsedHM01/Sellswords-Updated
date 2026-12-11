@@ -33,10 +33,11 @@
 			_skill.setApplyAxeMastery(true);
 		});
 
-		local skill = this.new("scripts/skills/actives/chop");
-		skill.m.DirectDamageMult = this.m.DirectDamageMult;	
-		skill.m.infantry = true;			
-		skill.m.IsOrcWeapon = true;
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Chop, function ( _skill )
+		{
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;	
+			_skill.m.infantry = true;			
+			_skill.m.IsOrcWeapon = true;
+		}.bindenv(this));
 	}
 });

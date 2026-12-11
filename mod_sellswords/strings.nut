@@ -112,6 +112,7 @@
 	SsuBrigand = ["Brigand", "Brigands"],
 	SsuBrigandVeteran = ["Veteran Brigand", "Veteran Brigands"],
 	SsuBrigandCaptain = ["Brigand Captain", "Brigand Captains"],
+	SsuFrozenMadman = "Frostbound Madman",
 	SsuZweihanderGuest = ["Greatsword", "Greatswords"],
 	SsuSergeantGuest = ["Sergeant", "Sergeants"],
 	SsuBanditFootman = ["Footman", "Footmen"],
@@ -2447,7 +2448,22 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\events\events\dlc4\location\tundra_elk_destroyed_event.nut
 ::Mod_Sellswords.Strings.tundra_elk_destroyed_event <- {
-	Tooltip4 = "You gain [color=#456ca0]Winter\'s Touch[/color]"
+	Hint = "\n\nAs the company gathers the remains, a cold wind picks up from the direction of the icy cave. Whoever puts on what the beast left behind hears it clearest. Something there is not finished."
+};
+
+// mod_sellswords\hooks\events\events\dlc4\location\icy_cave_enter_event.nut
+::Mod_Sellswords.Strings.icy_cave_enter_event <- {
+	Title = "As you approach...",
+	TitleAfter = "After the battle...",
+	Silent = "[img]gfx/ui/events/event_144.png[/img]{The cave is as you left it, save for the icicles, which have grown back thicker than before. Behind them something shifts and breathes, slow and patient. It does not come out. It is waiting, though not for any of you as you are now.\n\nThe men mutter that it wants what was taken from the Ijirok. Perhaps it would answer to one who wears both the beast\'s skull and its hide.}",
+	Return = "[img]gfx/ui/events/event_144.png[/img]{The icicles crack and fall away before %chosen% has even reached them. Cold pours out of the cave mouth, and with it a voice the whole company has heard before. The madman stands inside, whole again, frost climbing his limbs like ivy. In his hands is a great axe of black ice that smokes in the air.\n\nHe does not look at you, or at anyone else. He looks only at the one wearing the Ijirok\'s remains, and he raises the axe in greeting.}",
+	Fight = "End this, %chosen%!",
+	Leave = "We should leave this place.",
+	Victory = "[img]gfx/ui/events/event_144.png[/img]{The madman falls to his knees and, for the first time, stays there. The frost leaves him all at once, running off his skin as plain water, and what is left is only an old man, thin and very tired. He laughs once, quietly, and is gone.\n\nThe axe lies where he dropped it. It does not melt. %chosen% picks it up and the cold of it bites through the gloves, yet the grip sits in the hand as if it had been made for it.}",
+	VictoryOption = "It is over.",
+	Defeat = "[img]gfx/ui/events/event_144.png[/img]{Through the cave mouth you watch the black axe rise and fall until %chosen% no longer moves. The madman drags the body to the entrance and strips it of the Ijirok\'s skull and hide with something close to care. He throws both out into the snow at your feet, and the icicles close behind him like teeth.\n\nThe invitation, it seems, still stands.}",
+	DefeatOption = "Another will have to wear them.",
+	Gain = "You gain {1}"
 };
 
 // mod_sellswords\hooks\events\events\dlc8\lindwurm_slayer_event.nut
@@ -4644,7 +4660,7 @@ Unleash an arcing barrage of lightning!
 ::Mod_Sellswords.Strings.ssu_legendary_axe <- {
 	Name = "[color=#456ca0]Winter\'s Touch, the Ijirok\'s Remembrance[/color]",
 	Description = "The Axe of Legend,\n[color=#456ca0]Winter\'s Touch[/color] is the embodiment of death\'s cold embrace.\nCreated from the frozen lake of the Hunting Grounds, the bitterly cold ice this blade has growing from it never seems to melt.",
-	Categories = "Axe, Two-Handed",
+	Categories = "Axe, One-Handed",
 	Tooltip1 = "The Axe of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Inflicts the [color=%positive%]Chilled[/color] status effect on hit.",
 	Tooltip3 = "Inflicts the [color=%positive%]Staggered[/color] status effect on hit."
@@ -4689,8 +4705,7 @@ Unleash an arcing barrage of lightning!
 	Categories = "Hammer, Two-Handed",
 	Tooltip1 = "The Hammer of [color=#679d5e]Legend[/color].",
 	Tooltip2 = "When swung, this weapon unleashes a powerful shockwave to all enemies in adjacent tiles to the target.",
-	Tooltip3 = "Inflicts the [color=%positive%]Rooted[/color] status effect on hit.",
-	Tooltip4 = "Slowly repairs [color=%positive%]+10[/color] durability per turn."
+	Tooltip3 = "Inflicts the [color=%positive%]Rooted[/color] status effect on hit."
 };
 
 // scripts\items\weapons\special\ssu_legendary_spear.nut
@@ -5940,6 +5955,7 @@ Unleash an arcing barrage of lightning!
 	PistolsLeft = "Has [color=%positive%]{1}[/color] loaded pistols left",
 	Range = "Has a range of [color=%positive%]{1}[/color] tiles on even ground, more if shooting downhill",
 	HitChance = "Has [color={1}]{2}%[/color] chance to hit, and [color=%negative%]{3}%[/color] per tile of distance",
+	HitChancePerTile = "Has [color=%negative%]{1}%[/color] chance to hit per tile of distance",
 	TakeAim = "[color=%positive%]Taking aim:[/color] {1}",
 	Barrage = "Has a [color=%negative%]100%[/color] chance to Shellshock a target on a hit to the head"
 };

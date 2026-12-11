@@ -23,8 +23,8 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 2;
 		this.m.RangeIdeal = 2;
-		this.m.Condition = 100;
-		this.m.ConditionMax = 100;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
 		this.m.StaminaModifier = 0;
 		this.m.RegularDamage = 75;
 		this.m.RegularDamageMax = 90;
@@ -65,12 +65,13 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 		skill.m.DirectDamageMult = this.m.DirectDamageMult;
 		this.addSkill(skill);
 
-		local skill = this.new("scripts/skills/actives/reap_skill");
-		skill.m.Icon = "skills/ssu_ghost_spear_reap.png";
-		skill.m.IconDisabled = "skills/ssu_ghost_spear_reap_sw.png";
-		skill.m.Overlay = "ssu_ghost_spear_reap";
-		skill.m.DirectDamageMult = this.m.DirectDamageMult;
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Reap, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_ghost_spear_reap.png";
+			_skill.m.IconDisabled = "skills/ssu_ghost_spear_reap_sw.png";
+			_skill.m.Overlay = "ssu_ghost_spear_reap";
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;
+		}.bindenv(this));
 	}
 
 	function onUpdateProperties( _properties )

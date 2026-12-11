@@ -34,17 +34,19 @@ this.ssu_longaxe <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local strike_skill = this.new("scripts/skills/actives/strike_skill");
-		strike_skill.setApplyAxeMastery(true);
-		this.addSkill(strike_skill);
-		local split_shield = this.new("scripts/skills/actives/split_shield");
-		split_shield.setApplyAxeMastery(true);
-		split_shield.m.MaxRange = 2;
-		split_shield.m.FatigueCost += 10;
-		split_shield.m.Icon = "skills/active_67.png";
-		split_shield.m.IconDisabled = "skills/active_67_sw.png";
-		split_shield.m.Overlay = "active_67";
-		this.addSkill(split_shield);
+		::Legends.Actives.grant(this, ::Legends.Active.Strike, function ( _skill )
+		{
+			_skill.setApplyAxeMastery(true);
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.setApplyAxeMastery(true);
+			_skill.m.MaxRange = 2;
+			_skill.m.FatigueCost += 10;
+			_skill.m.Icon = "skills/active_67.png";
+			_skill.m.IconDisabled = "skills/active_67_sw.png";
+			_skill.m.Overlay = "active_67";
+		});
 	}
 
 });

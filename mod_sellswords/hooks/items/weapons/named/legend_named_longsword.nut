@@ -29,7 +29,7 @@
 
 		::Mod_Sellswords.HookHelper.removeItemSkill.call(this, "actives.riposte");
 
-		this.addSkill(this.new("scripts/skills/actives/split"));
+		::Legends.Actives.grant(this, ::Legends.Active.Split);
 	}
 
 });

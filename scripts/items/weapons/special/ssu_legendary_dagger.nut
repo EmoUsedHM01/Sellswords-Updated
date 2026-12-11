@@ -16,6 +16,7 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.ShowQuiver = false;
 		this.m.ShowArmamentIcon = true;
 		this.m.ArmamentIcon = "icon_obsidian_dagger";
+		this.m.IsIndestructible = true;
 		this.m.Condition = 1.0;
 		this.m.ConditionMax = 1.0;
 		this.m.Value = 15000;
@@ -61,9 +62,9 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_obsidian_dagger_effect"));
 
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/stab"));
-		this.addSkill(this.new("scripts/skills/actives/puncture"));
-		this.addSkill(this.new("scripts/skills/actives/deathblow_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.Stab);
+		::Legends.Actives.grant(this, ::Legends.Active.Puncture);
+		::Legends.Actives.grant(this, ::Legends.Active.Deathblow);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendGut);
 	}
 

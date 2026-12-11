@@ -31,17 +31,19 @@ this.ssu_heavy_mining_pick <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local hammer = this.new("scripts/skills/actives/smite_skill");
-		hammer.m.Icon = "skills/active_60.png";
-		hammer.m.IconDisabled = "skills/active_60_sw.png";
-		hammer.m.Overlay = "active_60";
-		this.addSkill(hammer);
-		local crush = this.new("scripts/skills/actives/crush_armor");
-		crush.m.Icon = "skills/active_59.png";
-		crush.m.IconDisabled = "skills/active_59_sw.png";
-		crush.m.ActionPointCost = 6;
-		crush.m.Overlay = "active_59";
-		this.addSkill(crush);
+		::Legends.Actives.grant(this, ::Legends.Active.Smite, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_60.png";
+			_skill.m.IconDisabled = "skills/active_60_sw.png";
+			_skill.m.Overlay = "active_60";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.CrushArmor, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_59.png";
+			_skill.m.IconDisabled = "skills/active_59_sw.png";
+			_skill.m.ActionPointCost = 6;
+			_skill.m.Overlay = "active_59";
+		});
 	}
 
 });

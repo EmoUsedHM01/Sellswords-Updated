@@ -37,20 +37,21 @@ this.ssu_named_orc_sword_2h <- this.inherit("scripts/items/weapons/named/named_w
 	function onEquip()
 	{
 		this.named_weapon.onEquip();
-		local skillToAdd = this.new("scripts/skills/actives/overhead_strike");
-		skillToAdd.setStunChance(this.m.StunChance);
-		this.addSkill(skillToAdd);		
-		skillToAdd = this.new("scripts/skills/actives/slash");
-		skillToAdd.m.isBunt = true;			
-		skillToAdd.m.Name = ::Mod_Sellswords.Strings.ssu_named_orc_sword_2h.Name;		
-		skillToAdd.m.Icon = "skills/ssu_active_bunt.png";
-		skillToAdd.m.IconDisabled = "skills/ssu_active_bunt_sw.png";		
-		skillToAdd.m.Overlay = "ssu_bunt";
-		skillToAdd.m.FatigueCost = 13;	
-		skillToAdd.m.DirectDamageMult = this.m.DirectDamageMult;		
-		this.addSkill(skillToAdd);
-		skillToAdd = this.new("scripts/skills/actives/split_shield");
-		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.OverheadStrike, function ( _skill )
+		{
+			_skill.setStunChance(this.m.StunChance);
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
+		{
+			_skill.m.isBunt = true;			
+			_skill.m.Name = ::Mod_Sellswords.Strings.ssu_named_orc_sword_2h.Name;		
+			_skill.m.Icon = "skills/ssu_active_bunt.png";
+			_skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";		
+			_skill.m.Overlay = "ssu_bunt";
+			_skill.m.FatigueCost = 13;	
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;		
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword, function ( _skill ) {
 			_skill.m.IsGreatHalfsword = true;
 		});

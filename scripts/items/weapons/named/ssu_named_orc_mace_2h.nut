@@ -36,13 +36,12 @@ this.ssu_named_orc_mace_2h <- this.inherit("scripts/items/weapons/named/named_we
 	{
 		this.named_weapon.onEquip();
 		local skill;
-		skill = this.new("scripts/skills/actives/cudgel_skill");
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/strike_down_skill");
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Cudgel);
+		::Legends.Actives.grant(this, ::Legends.Active.StrikeDown);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.setFatigueCost(_skill.getFatigueCostRaw() + 5);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHaftstrike);
 	}
 

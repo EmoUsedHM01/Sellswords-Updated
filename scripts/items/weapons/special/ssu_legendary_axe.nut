@@ -9,11 +9,10 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.IconLarge = "weapons/melee/ssu_ice_axe.png"; 
 		this.m.Icon = "weapons/melee/ssu_ice_axe_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
-		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_axe.Categories;
-		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.TwoHanded | ::Const.Items.ItemType.Legendary;
+		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.OneHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAgainstShields = true;
-		this.m.IsAoE = true;
+		this.m.IsDoubleGrippable = true;
 		this.m.AddGenericSkill = true;
 		this.m.ShowQuiver = false;
 		this.m.ShowArmamentIcon = true;
@@ -21,13 +20,13 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.IsDroppedAsLoot = true;
 		this.m.ArmamentIcon = "ssu_ice_axe";
 		this.m.Value = 15000;
-		this.m.Condition = 115;
-		this.m.ConditionMax = 115;
-		this.m.StaminaModifier = -18;
-		this.m.ShieldDamage = 42;
-		this.m.RegularDamage = 90;
-		this.m.RegularDamageMax = 120;
-		this.m.ArmorDamageMult = 1.6;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
+		this.m.StaminaModifier = -12;
+		this.m.ShieldDamage = 24;
+		this.m.RegularDamage = 55;
+		this.m.RegularDamageMax = 75;
+		this.m.ArmorDamageMult = 1.5;
 		this.m.DirectDamageMult = 0.4;
 		this.m.ChanceToHitHead = 15;
 	}
@@ -62,22 +61,20 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_ice_axe_effect"));
 
 		this.weapon.onEquip();
-		local skill;
-		skill = this.new("scripts/skills/actives/split_man");
-		skill.m.Icon = "skills/ssu_ice_split_man.png";
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Chop, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_ice_chop.png";
+		});
 
-		skill = this.new("scripts/skills/actives/round_swing");
-		skill.m.Icon = "skills/ssu_ice_round_swing.png";
-		skill.m.IconDisabled = "skills/ssu_ice_round_swing_bw.png";
-		this.addSkill(skill);
-
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.m.Icon = "skills/ssu_ice_split_shield.png";
-		skill.setApplyAxeMastery(true);
-		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
-		this.addSkill(skill);
-		::Legends.Actives.grant(this, ::Legends.Active.LegendHaftstrike);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_ice_split_shield.png";
+			_skill.setApplyAxeMastery(true);
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.LegendCull, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_ice_cull.png";
+		});
 	}
 
 	function onUpdateProperties( _properties )

@@ -74,34 +74,38 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 		return ret;
 	}
 
-	// the AI only takes aim with a loaded gun, nobody in reach and most of its turn spent
 	function isWorthItForAI()
 	{
 		local actor = this.getContainer().getActor();
-		local agent = actor.getAIAgent();
-
 		local main = actor.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
 
-		if (agent == null || actor.getActionPoints() > 4 || !::Mod_Sellswords.Firearms.isFirearm(main) || !main.isLoaded())
+		if (actor.getAIAgent() == null || !::Mod_Sellswords.Firearms.isFirearm(main) || !actor.isPlacedOnMap())
 			return false;
 
-		local range = 0;
+		if (actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions()))
+			return false;
+
+		local fire = 0;
 
 		foreach (skill in actor.getSkills().getAllSkillsOfType(this.Const.SkillType.Active))
 		{
-			if (::Mod_Sellswords.Firearms.isSkill(skill))
-				range = this.Math.max(range, skill.getMaxRange());
+			if (::Mod_Sellswords.Firearms.isSkill(skill) && !skill.isHidden() && (fire == 0 || skill.getActionPointCost() < fire))
+				fire = skill.getActionPointCost();
 		}
 
-		local myTile = actor.getTile();
+		if (fire == 0)
+			return false;
 
-		foreach (opponent in agent.getKnownOpponents())
-		{
-			if (!::Legends.S.isEntityNullOrDead(opponent.Actor) && opponent.Actor.getTile().getDistanceTo(myTile) <= range)
-				return false;
-		}
+		if (main.isLoaded())
+			return actor.getActionPoints() < fire;
 
-		return true;
+		local reload = actor.getSkills().getSkillByID("actives.reload_handgonne");
+
+		if (reload == null)
+			return false;
+
+		local cost = reload.getActionPointCost();
+		return actor.getActionPoints() < cost && cost + fire <= actor.getActionPointsMax();
 	}
 
 	function isUsable()
@@ -123,7 +127,6 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 	{
 		local canWait = _user.isPlayerControlled() && this.Tactical.TurnSequenceBar.canEntityWait(_user);
 		local effect = this.new("scripts/skills/effects/ssu_take_aim_effect");
-		// the turn ends right away when waiting is no longer possible, the aim has to outlast that
 		effect.m.IsSkippingTurnEnd = !canWait;
 		this.getContainer().add(effect);
 

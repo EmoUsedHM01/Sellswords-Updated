@@ -33,14 +33,16 @@ this.ssu_war_axe <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local skill = this.new("scripts/skills/actives/chop");
-		skill.m.Icon = "skills/active_185.png";
-		skill.m.IconDisabled = "skills/active_185_sw.png";
-		skill.m.Overlay = "active_185";
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.setApplyAxeMastery(true);
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Chop, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_185.png";
+			_skill.m.IconDisabled = "skills/active_185_sw.png";
+			_skill.m.Overlay = "active_185";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.setApplyAxeMastery(true);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendCull);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupAxe);
 	}

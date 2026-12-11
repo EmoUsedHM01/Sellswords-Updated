@@ -25,8 +25,8 @@
 	<sprite id="ssu_icon_advanced_firelance_01_empty" offsetY="35" f2="-50" ic="FF354153" width="200" height="142" img="weapon\icon_advanced_firelance_01_empty.png" left="-48" right="116" top="-47" bottom="1" />
 	<sprite id="ssu_icon_advanced_firelance_01_loaded" offsetY="35" f2="-50" ic="FF354253" width="200" height="142" img="weapon\icon_advanced_firelance_01_loaded.png" left="-48" right="116" top="-47" bottom="1" />
 
-	<sprite id="ssu_ice_axe" offsetY="35" f2="-50" ic="FF5D5F67" width="104" height="142" img="weapon\icon_ice_axe.png" left="-51" right="29" top="-53" bottom="41" />
-	<sprite id="ssu_ice_axe_bloodied" offsetY="35" f2="-50" ic="FF484B5D" width="104" height="142" img="weapon\icon_ice_axe_bloodied.png" left="-51" right="29" top="-53" bottom="41" />
+	<sprite id="ssu_ice_axe" offsetY="35" ic="FF5D5F67" width="104" height="142" img="weapon\icon_ice_axe.png" left="-12" right="68" top="-64" bottom="30" />
+	<sprite id="ssu_ice_axe_bloodied" offsetY="35" ic="FF484B5D" width="104" height="142" img="weapon\icon_ice_axe_bloodied.png" left="-12" right="68" top="-64" bottom="30" />
 	<sprite id="ssu_lightning_sword" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_lightning_sword.png" left="-64" right="32" top="-61" bottom="49" />
 	<sprite id="ssu_lightning_sword_bloodied" offsetY="35" f2="-50" ic="FF4E4E54" width="130" height="142" img="weapon\icon_lightning_sword_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
 	<sprite id="ssu_earth_hammer" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_earth_hammer.png" left="-64" right="32" top="-61" bottom="49" />

@@ -36,21 +36,24 @@ this.ssu_named_orc_axe_infantry <- this.inherit("scripts/items/weapons/named/nam
 	{
 		this.named_weapon.onEquip();
 		local skill;
-		skill = this.new("scripts/skills/actives/split_man");
-		skill.m.DirectDamageMult = this.m.DirectDamageMult;		
-		skill.m.ActionPointCost = 5;
-		skill.m.IsOrcWeapon = true;
-		skill.m.infantry = 1;
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/chop");
-		skill.m.DirectDamageMult = this.m.DirectDamageMult;	
-		skill.m.infantry = true;			
-		skill.m.IsOrcWeapon = true;
-		this.addSkill(skill);		
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.m.ActionPointCost = 6;		
-		skill.setApplyAxeMastery(true);
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitMan, function ( _skill )
+		{
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;		
+			_skill.m.ActionPointCost = 5;
+			_skill.m.IsOrcWeapon = true;
+			_skill.m.infantry = 1;
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.Chop, function ( _skill )
+		{
+			_skill.m.DirectDamageMult = this.m.DirectDamageMult;	
+			_skill.m.infantry = true;			
+			_skill.m.IsOrcWeapon = true;
+		}.bindenv(this));
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.m.ActionPointCost = 6;		
+			_skill.setApplyAxeMastery(true);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendCull);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupAxe);
 	}

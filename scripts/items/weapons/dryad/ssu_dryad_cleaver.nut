@@ -42,18 +42,19 @@ this.ssu_dryad_cleaver <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local cleave = this.new("scripts/skills/actives/cleave");
-		cleave.m.Icon = "skills/active_177.png";
-		cleave.m.IconDisabled = "skills/active_177_sw.png";
-		cleave.m.Overlay = "active_177";
-		this.addSkill(cleave);
-		local skill = this.new("scripts/skills/actives/whip_skill");
-		skill.m.Icon = "skills/active_161.png";
-		skill.m.IconDisabled = "skills/active_161_sw.png";
-		skill.m.Overlay = "active_161";
-		this.addSkill(skill);
-		local skill = this.new("scripts/skills/actives/disarm_skill");
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Cleave, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_177.png";
+			_skill.m.IconDisabled = "skills/active_177_sw.png";
+			_skill.m.Overlay = "active_177";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Whip, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_161.png";
+			_skill.m.IconDisabled = "skills/active_161_sw.png";
+			_skill.m.Overlay = "active_161";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Disarm);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendDebilitate);
 	}
 	

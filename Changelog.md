@@ -2,7 +2,77 @@
 
 ## 9.0.13
 
-- 
+- Rapid Shots no longer has a hit chance bonus and now costs 1.5 AP for each loaded shot, rounded up
+  - `scripts/skills/actives/ssu_rapid_shots.nut`
+  - `mod_sellswords/strings.nut`
+
+- Fixed the AI almost never using Take Aim, it now takes aim with the AP it can no longer shoot or reload with
+  - `scripts/skills/actives/ssu_take_aim.nut`
+
+- Fixed gunners walking to another tile before firing when they already had a target in range
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_engage_ranged.nut`
+
+- Winter's Touch is no longer given for killing the Ijirok. Return to the Icy Cave with a brother wearing both Ijirok pieces to duel a stronger madman for it
+  - `mod_sellswords/hooks/events/events/dlc4/location/icy_cave_enter_event.nut`
+  - `mod_sellswords/hooks/events/events/dlc4/location/tundra_elk_destroyed_event.nut`
+  - `scripts/entity/tactical/humans/ssu_barbarian_madman_frozen.nut`
+  - `mod_sellswords/strings.nut`
+
+- Winter's Touch is now a one-handed axe with one-handed axe skills
+  - `scripts/items/weapons/special/ssu_legendary_axe.nut`
+  - `mod_sellswords/strings.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+
+- SSU legendary weapons no longer have durability
+  - `scripts/items/weapons/special/ssu_legendary_axe.nut`
+  - `scripts/items/weapons/special/ssu_legendary_cleaver.nut`
+  - `scripts/items/weapons/special/ssu_legendary_dagger.nut`
+  - `scripts/items/weapons/special/ssu_legendary_flail.nut`
+  - `scripts/items/weapons/special/ssu_legendary_hammer.nut`
+  - `scripts/items/weapons/special/ssu_legendary_spear.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sword.nut`
+  - `mod_sellswords/strings.nut`
+
+- Flintlock and Brace of Flintlocks now have durability
+  - `scripts/items/weapons/ssu_flintlock.nut`
+  - `scripts/items/weapons/ssu_flintlocks.nut`
+
+- SSU weapons now add their vanilla and Legends skills through ::Legends.Actives.grant
+  - `mod_sellswords/hooks/items/weapons/goedendag.nut`
+  - `mod_sellswords/hooks/items/weapons/greenskins/legend_man_mangler.nut`
+  - `mod_sellswords/hooks/items/weapons/greenskins/legend_meat_hacker.nut`
+  - `mod_sellswords/hooks/items/weapons/legend_swordstaff.nut`
+  - `mod_sellswords/hooks/items/weapons/named/legend_named_longsword.nut`
+  - `mod_sellswords/hooks/items/weapons/named/legend_named_swordstaff.nut`
+  - `scripts/items/weapons/barbarians/ssu_war_axe.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_bow.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_cleaver.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_flail.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_spear.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_mace.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_spear.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_staff.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_sword.nut`
+  - `scripts/items/weapons/named/ssu_named_bastardsword.nut`
+  - `scripts/items/weapons/named/ssu_named_katar.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_axe_infantry.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_hammer_2h.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_mace_2h.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_sword_1h.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_sword_2h.nut`
+  - `scripts/items/weapons/special/ssu_legendary_axe.nut`
+  - `scripts/items/weapons/special/ssu_legendary_cleaver.nut`
+  - `scripts/items/weapons/special/ssu_legendary_dagger.nut`
+  - `scripts/items/weapons/special/ssu_legendary_hammer.nut`
+  - `scripts/items/weapons/special/ssu_legendary_spear.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sword.nut`
+  - `scripts/items/weapons/ssu_advancedfirelance.nut`
+  - `scripts/items/weapons/ssu_heavy_mining_pick.nut`
+  - `scripts/items/weapons/ssu_kriegsmesser.nut`
+  - `scripts/items/weapons/ssu_longaxe.nut`
+  - `scripts/items/weapons/ssu_polehammer.nut`
+  - `scripts/items/weapons/ssu_polemace.nut`
+  - `scripts/items/weapons/ssu_swordlance.nut`
 
 
 -----------------------------------------------------------------------------------------------------

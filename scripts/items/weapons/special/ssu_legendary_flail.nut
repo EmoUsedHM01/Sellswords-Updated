@@ -22,8 +22,8 @@ this.ssu_legendary_flail <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ArmamentIcon = "icon_miasma_flail_01";
 		this.m.Value = 15000;
 		this.m.ShieldDamage = 0;
-		this.m.Condition = 120.0;
-		this.m.ConditionMax = 120.0;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
 		this.m.StaminaModifier = -16;
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 2;

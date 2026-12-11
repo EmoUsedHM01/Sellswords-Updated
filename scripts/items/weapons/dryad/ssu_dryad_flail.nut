@@ -46,16 +46,18 @@ this.ssu_dryad_flail <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.onEquip();
 		local skill;
-		skill = this.new("scripts/skills/actives/pound");
-		skill.m.Icon = "skills/active_129.png";
-		skill.m.IconDisabled = "skills/active_129_sw.png";
-		skill.m.Overlay = "active_129";
-		this.addSkill(skill);
-		skill = this.new("scripts/skills/actives/thresh");
-		skill.m.Icon = "skills/active_130.png";
-		skill.m.IconDisabled = "skills/active_130_sw.png";
-		skill.m.Overlay = "active_130";
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Pound, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_129.png";
+			_skill.m.IconDisabled = "skills/active_129_sw.png";
+			_skill.m.Overlay = "active_129";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Thresh, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_130.png";
+			_skill.m.IconDisabled = "skills/active_130_sw.png";
+			_skill.m.Overlay = "active_130";
+		});
 	}
 
 	function onUpdateProperties( _properties )

@@ -55,8 +55,8 @@ this.ssu_dryad_bow <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/quick_shot"));
-		this.addSkill(this.new("scripts/skills/actives/aimed_shot"));
+		::Legends.Actives.grant(this, ::Legends.Active.QuickShot);
+		::Legends.Actives.grant(this, ::Legends.Active.AimedShot);
 		this.addSkill(this.new("scripts/skills/actives/legend_volley_skill"));
 		::Legends.Actives.grant(this, ::Legends.Active.LegendFullDraw);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendMarkTarget);

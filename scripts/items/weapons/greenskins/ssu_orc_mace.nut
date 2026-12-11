@@ -33,12 +33,13 @@ this.ssu_orc_mace <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local bash = this.new("scripts/skills/actives/bash");
-		bash.m.Icon = "skills/active_76.png";
-		bash.m.IconDisabled = "skills/active_76_sw.png";
-		bash.m.Overlay = "active_76";
-		this.addSkill(bash);
-		this.addSkill(this.new("scripts/skills/actives/knock_out"));
+		::Legends.Actives.grant(this, ::Legends.Active.Bash, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_76.png";
+			_skill.m.IconDisabled = "skills/active_76_sw.png";
+			_skill.m.Overlay = "active_76";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.KnockOut);
 		::Legends.Actives.grant(this, ::Legends.Active.ReturnFavor);
 	}
 

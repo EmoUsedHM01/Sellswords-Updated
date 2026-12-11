@@ -34,16 +34,18 @@ this.ssu_swordlance <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local strike = this.new("scripts/skills/actives/strike_skill");
-		strike.m.Icon = "skills/active_200.png";
-		strike.m.IconDisabled = "skills/active_200_sw.png";
-		strike.m.Overlay = "active_200";
-		this.addSkill(strike);
-		local reap = this.new("scripts/skills/actives/reap_skill");
-		reap.m.Icon = "skills/active_201.png";
-		reap.m.IconDisabled = "skills/active_201_sw.png";
-		reap.m.Overlay = "active_201";
-		this.addSkill(reap);
+		::Legends.Actives.grant(this, ::Legends.Active.Strike, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_200.png";
+			_skill.m.IconDisabled = "skills/active_200_sw.png";
+			_skill.m.Overlay = "active_200";
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Reap, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_201.png";
+			_skill.m.IconDisabled = "skills/active_201_sw.png";
+			_skill.m.Overlay = "active_201";
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.Decapitate, function ( _skill ) {
 			_skill.m.IsScytheDecapitate = true;
 		});

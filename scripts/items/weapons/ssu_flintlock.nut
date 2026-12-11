@@ -24,6 +24,8 @@ this.ssu_flintlock <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.RangeMax = 5;
 		this.m.RangeIdeal = 5;
 		this.m.StaminaModifier = -4;
+		this.m.Condition = 40.0;
+		this.m.ConditionMax = 40.0;
 		this.m.RegularDamage = 35;
 		this.m.RegularDamageMax = 55;
 		this.m.ArmorDamageMult = 0.2;
@@ -72,6 +74,15 @@ this.ssu_flintlock <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.onEquip();
 		this.addSkill(this.new("scripts/skills/actives/ssu_fire_shot"));
 		::Legends.Actives.grant(this, ::Legends.Active.ReloadHandgonne);
+	}
+
+	function onDeserialize( _in )
+	{
+		this.weapon.onDeserialize(_in);
+
+		// saves from before these had durability hold 1
+		if (this.m.Condition <= 1.0)
+			this.m.Condition = this.m.ConditionMax;
 	}
 
 });

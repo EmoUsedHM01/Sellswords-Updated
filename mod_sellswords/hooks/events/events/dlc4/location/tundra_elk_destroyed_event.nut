@@ -8,18 +8,21 @@
 		{
 			if (screen.ID != "A") continue;
 
+			screen.Text += ::Mod_Sellswords.Strings.tundra_elk_destroyed_event.Hint;
 			local start = screen.start;
 			screen.start = function( _event )
 			{
 				start(_event);
-				this.World.Assets.getStash().makeEmptySlots(1);
-				local item = this.new("scripts/items/weapons/special/ssu_legendary_axe");
-				this.World.Assets.getStash().add(item);
-				this.List.push({
-					id = 10,
-					icon = "ui/items/weapons/melee/ssu_ice_axe_70x70.png",
-					text = ::Mod_Sellswords.Strings.tundra_elk_destroyed_event.Tooltip4
-				});
+				this.World.Flags.set("SsuIceCaveReturn", true);
+
+				foreach (location in this.World.EntityManager.getLocations())
+				{
+					if (location.getTypeID() == "location.icy_cave_location")
+					{
+						location.setVisited(false);
+						break;
+					}
+				}
 			}
 		}
 	}

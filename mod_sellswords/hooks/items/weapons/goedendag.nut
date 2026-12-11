@@ -16,12 +16,13 @@
 			_skill.m.DirectDamageMult = this.m.DirectDamageMult;
 		});
 		
-		local bash = this.new("scripts/skills/actives/bash");
-		bash.m.Icon = "skills/active_02.png";
-		bash.m.IconDisabled = "skills/active_02_sw.png";
-		bash.m.Overlay = "active_02";
-		bash.setFatigueCost(15);
-		bash.m.ActionPointCost = 6;
-		this.addSkill(bash);		
+		::Legends.Actives.grant(this, ::Legends.Active.Bash, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_02.png";
+			_skill.m.IconDisabled = "skills/active_02_sw.png";
+			_skill.m.Overlay = "active_02";
+			_skill.setFatigueCost(15);
+			_skill.m.ActionPointCost = 6;
+		});
 	}
 });

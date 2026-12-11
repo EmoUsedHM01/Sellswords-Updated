@@ -20,8 +20,8 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.IsDroppedAsLoot = true;
 		this.m.ArmamentIcon = "ssu_bone_cleaver";
 		this.m.Value = 7500;
-		this.m.Condition = 100.0;
-		this.m.ConditionMax = 100.0;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
 		this.m.StaminaModifier = -8;
 		this.m.RegularDamage = 75;
 		this.m.RegularDamageMax = 100;
@@ -82,8 +82,8 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		// a single blade is a normal cleaver
 		if (!this.isUnited())
 		{
-			this.addSkill(this.new("scripts/skills/actives/cleave"));
-			this.addSkill(this.new("scripts/skills/actives/decapitate"));
+			::Legends.Actives.grant(this, ::Legends.Active.Cleave);
+			::Legends.Actives.grant(this, ::Legends.Active.Decapitate);
 			::Legends.Actives.grant(this, ::Legends.Active.LegendDebilitate);
 			return;
 		}

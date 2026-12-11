@@ -15,20 +15,21 @@
 	q.onEquip = @(__original) function()
 	{
 		this.weapon.onEquip();			
-		local prong = this.new("scripts/skills/actives/prong_skill");
-		this.addSkill(prong);
-		local overheadStrike = this.new("scripts/skills/actives/overhead_strike");
-		overheadStrike.m.IsIgnoredAsAOO = true;
-		this.addSkill(overheadStrike);
-		local spearwall = this.new("scripts/skills/actives/spearwall");
-		spearwall.m.Icon = "skills/active_124.png";
-		spearwall.m.IconDisabled = "skills/active_124_sw.png";
-		spearwall.m.Overlay = "active_124";
-		spearwall.m.BaseAttackName = prong.getName();
-		spearwall.setFatigueCost(spearwall.getFatigueCostRaw() + 5);
-		spearwall.m.ActionPointCost = 6;
-		this.addSkill(spearwall);
+		local prong = ::Legends.Actives.grant(this, ::Legends.Active.Prong);
+		::Legends.Actives.grant(this, ::Legends.Active.OverheadStrike, function ( _skill )
+		{
+			_skill.m.IsIgnoredAsAOO = true;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Spearwall, function ( _skill )
+		{
+			_skill.m.Icon = "skills/active_124.png";
+			_skill.m.IconDisabled = "skills/active_124_sw.png";
+			_skill.m.Overlay = "active_124";
+			_skill.m.BaseAttackName = prong.getName();
+			_skill.setFatigueCost(_skill.getFatigueCostRaw() + 5);
+			_skill.m.ActionPointCost = 6;
+		});
 		
-		this.addSkill(this.new("scripts/skills/actives/repel"));	
+		::Legends.Actives.grant(this, ::Legends.Active.Repel);
 	}		
 });

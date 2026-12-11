@@ -35,10 +35,8 @@ this.ssu_polehammer <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.onEquip();
 		local skill;
-		local skill = this.new("scripts/skills/actives/batter_skill");
-		this.addSkill(skill);
-		local skill = this.new("scripts/skills/actives/demolish_armor_skill");
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Batter);
+		::Legends.Actives.grant(this, ::Legends.Active.DemolishArmor);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendPryArmor, function ( _skill ) {
 			_skill.m.IsPolearm = true;
 		});

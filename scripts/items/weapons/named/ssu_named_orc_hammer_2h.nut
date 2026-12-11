@@ -35,12 +35,9 @@ this.ssu_named_orc_hammer_2h <- this.inherit("scripts/items/weapons/named/named_
 	function onEquip()
 	{
 		this.named_weapon.onEquip();
-		local skillToAdd = this.new("scripts/skills/actives/smite_skill");
-		this.addSkill(skillToAdd);
-		skillToAdd = this.new("scripts/skills/actives/shatter_skill");
-		this.addSkill(skillToAdd);
-		skillToAdd = this.new("scripts/skills/actives/split_shield");
-		this.addSkill(skillToAdd);
+		::Legends.Actives.grant(this, ::Legends.Active.Smite);
+		::Legends.Actives.grant(this, ::Legends.Active.Shatter);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendObliterate);
 	}
 

@@ -49,9 +49,9 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/thrust"));
+		::Legends.Actives.grant(this, ::Legends.Active.Thrust);
 		this.addSkill(this.new("scripts/skills/actives/ssu_jab"));
-		this.addSkill(this.new("scripts/skills/actives/ignite_firelance_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.IgniteFirelance);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHeartseeker);
 		::Legends.Actives.grant(this, ::Legends.Active.Spearwall);
 	}

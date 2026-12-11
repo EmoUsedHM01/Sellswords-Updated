@@ -41,11 +41,12 @@ this.ssu_named_bastardsword <- this.inherit("scripts/items/weapons/named/named_w
 	function onEquip()
 	{
 		this.named_weapon.onEquip();
-		local slash = this.new("scripts/skills/actives/slash");
-		slash.m.FatigueCost = 13;
-		this.addSkill(slash);
-		this.addSkill(this.new("scripts/skills/actives/swing"));
-		this.addSkill(this.new("scripts/skills/actives/riposte"));
+		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
+		{
+			_skill.m.FatigueCost = 13;
+		});
+		::Legends.Actives.grant(this, ::Legends.Active.Swing);
+		::Legends.Actives.grant(this, ::Legends.Active.Riposte);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendHalfsword);
 		::Legends.Actives.grant(this, ::Legends.Active.Hammer, function ( _skill ) {
 			_skill.m.IsMordhau = true;

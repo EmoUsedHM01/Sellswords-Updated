@@ -22,8 +22,8 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ArmamentIcon = "ssu_earth_hammer";
 		this.m.Value = 15000;
 		this.m.ShieldDamage = 32;
-		this.m.Condition = 120.0;
-		this.m.ConditionMax = 120.0;
+		this.m.Condition = 1.0;
+		this.m.ConditionMax = 1.0;
 		this.m.StaminaModifier = -18;
 		this.m.RegularDamage = 85;
 		this.m.RegularDamageMax = 110;
@@ -53,12 +53,6 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 			icon = "ui/icons/special.png",
 			text = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Tooltip3
 		});
-		result.push({
-			id = 9,
-			type = "text",
-			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Tooltip4
-		});
 
 		return result;
 	}
@@ -73,22 +67,19 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 		skill = this.new("scripts/skills/actives/ssu_earth_hammer_smite_skill");
 		this.addSkill(skill);
 
-		skill = this.new("scripts/skills/actives/shatter_skill");
-		skill.m.Icon = "skills/ssu_earth_shatter.png";
-		skill.m.IconDisabled = "skills/ssu_earth_shatter_bw.png";
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.Shatter, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_earth_shatter.png";
+			_skill.m.IconDisabled = "skills/ssu_earth_shatter_bw.png";
+		});
 
-		skill = this.new("scripts/skills/actives/split_shield");
-		skill.m.Icon = "skills/ssu_earth_split_shield.png";
-		skill.setApplyAxeMastery(true);
-		skill.setFatigueCost(skill.getFatigueCostRaw() + 5);
-		this.addSkill(skill);
+		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
+		{
+			_skill.m.Icon = "skills/ssu_earth_split_shield.png";
+			_skill.setApplyAxeMastery(true);
+			_skill.setFatigueCost(_skill.getFatigueCostRaw() + 5);
+		});
 		::Legends.Actives.grant(this, ::Legends.Active.LegendObliterate);
-	}
-
-	function onTurnStart()
-	{
-		this.m.Condition = this.Math.minf(this.m.ConditionMax, this.m.Condition + 10.0);
 	}
 
 	function onUpdateProperties( _properties )

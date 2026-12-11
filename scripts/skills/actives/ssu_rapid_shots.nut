@@ -63,7 +63,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 	function getTooltip()
 	{
 		local ret = this.getDefaultTooltip();
-		local accuracy = 15 + this.m.AdditionalAccuracy;
+		local accuracy = this.m.AdditionalAccuracy;
 		local shots = this.getItem().getAmmo();
 		ret.push({
 			id = 6,
@@ -75,7 +75,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
+			text = accuracy == 0 ? ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChancePerTile, -3 + this.m.AdditionalHitChance) : ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
 		});
 
 		if (shots > 0)
@@ -115,6 +115,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		this.m.AdditionalAccuracy = this.m.Item.getAdditionalAccuracy();
+		this.m.ActionPointCost = (this.Math.max(1, this.m.Item.getAmmo()) * 3 + 1) / 2;
 		this.m.MaxRange = this.m.Item.getRangeMax() + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
@@ -202,7 +203,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 		if (_skill != this)
 			return;
 
-		_properties.RangedSkill += 15 + this.m.AdditionalAccuracy;
+		_properties.RangedSkill += this.m.AdditionalAccuracy;
 		_properties.HitChanceAdditionalWithEachTile += -3 + this.m.AdditionalHitChance;
 
 		if (this.m.IsPiercing)
