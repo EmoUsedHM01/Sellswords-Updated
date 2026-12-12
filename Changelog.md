@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.15
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.14
 
 - Fixed an error when Charge hits a target while the charger has no melee attack
