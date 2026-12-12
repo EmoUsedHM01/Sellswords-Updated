@@ -84,6 +84,8 @@
 
 ::Const.Perks.PerkDefObjects[::Legends.Perk.LegendHoldTheLine].Tooltip = ::Const.Strings.PerkDescription.LegendHoldTheLine;
 
+::Const.Strings.PerkDescription.SpecMace = ::MSU.String.replace(::Const.Strings.PerkDescription.SpecMace, "now has [color=%positive%]75%[/color] to apply", "now has [color=%positive%]35%[/color] chance to apply");
+
 local poleWeaponStrings = [
 	"SpecAxe",
 	"SpecHammer",

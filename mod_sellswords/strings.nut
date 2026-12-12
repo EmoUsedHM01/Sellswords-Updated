@@ -1125,8 +1125,6 @@ Learn to target vitals with your piercing attacks!
 • Every attack that deals at least [color=%positive%]10[/color] damage to Hitpoints, applies a stacking debuff that lowers the target's threshold to receive injury and their Resolve by [color=%positive%]7%[/color].
 
 • If this attack does at least [color=%negative%]30[/color] damage, apply an addtional stack, then inflict a stackable [color=%status%]Bleed[/color] on your target. This effect deals [color=%positive%]10[/color] damage each turn, for two turns, and can stack up to [color=%positive%]5[/color] times.
-
-• Additionally, Piercing attacks can now inflict injuries to Undead.
 ";
 
 ::Const.Strings.PerkName.SsuTotalcover <- "Total Cover";
@@ -3020,8 +3018,8 @@ Unleash an arcing barrage of lightning!
 	Log2 = "{1} has dazed {2} for one turn",
 	Log3 = "{1} has staggered {2} for one turn",
 	Tooltip1 = "Any opponent missing with a melee attack may get debuffed with [color=%effect%]Stunned[/color], [color=%effect%]Dazed[/color] or [color=%effect%]Staggered[/color]",
-	Tooltip2 = "Has a [color=%positive%]10%[/color] chance to apply [color=%effect%]Stunned[/color], a [color=%positive%]40%[/color] chance to apply [color=%effect%]Dazed[/color] and a [color=%positive%]25%[/color] chance to apply [color=%effect%]Staggered[/color]",
-	Hover = "[color=%positive%]10%[/color] to apply [color=%effect%]Stunned[/color], [color=%positive%]40%[/color] [color=%effect%]Dazed[/color], [color=%positive%]25%[/color] [color=%effect%]Staggered[/color] to an opponent missing a melee attack"
+	Tooltip2 = "Has a [color=%positive%]{1}%[/color] chance to apply [color=%effect%]Stunned[/color], a [color=%positive%]40%[/color] chance to apply [color=%effect%]Dazed[/color] and a [color=%positive%]25%[/color] chance to apply [color=%effect%]Staggered[/color]",
+	Hover = "[color=%positive%]{1}%[/color] to apply [color=%effect%]Stunned[/color], [color=%positive%]40%[/color] [color=%effect%]Dazed[/color], [color=%positive%]25%[/color] [color=%effect%]Staggered[/color] to an opponent missing a melee attack"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_safeguarding_effect.nut

@@ -9,7 +9,7 @@
 				entry.text = ::Mod_Sellswords.Strings.legend_return_favor_effect.Tooltip1;
 			else if (entry.id == 7)
 			{
-				entry.text = ::Mod_Sellswords.Strings.legend_return_favor_effect.Tooltip2;
+				entry.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_return_favor_effect.Tooltip2, ::Mod_Sellswords.getReturnFavorStunChance(this.getContainer().getActor()));
 				if ("param" in entry) delete entry.param;
 			}
 		}

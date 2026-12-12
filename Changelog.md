@@ -2,7 +2,14 @@
 
 ## 9.0.15
 
-- 
+- Retaliation now has a 35% chance to apply Stunned with Mace Mastery
+  - `mod_sellswords/hooks/skills/effects/legend_return_favor_effect.nut`
+  - `mod_sellswords/hooks/skills/actives/return_favor.nut`
+  - `mod_sellswords/hooks/config/strings.nut`
+  - `mod_sellswords/strings.nut`
+
+- Removed the outdated line about injuring Undead from the Flurry of Blows tooltip
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------
