@@ -14,6 +14,10 @@
 - The noble soldiers sent to help in the Rebellion contract now fight beside you as AI allies instead of joining your Roster
   - `scripts/contracts/contracts/ssu_destroy_rebellions_contract.nut`
 
+- Fixed the Kriegsgeist and its fragments taking no damage
+  - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss.nut`
+  - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss_fragment.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

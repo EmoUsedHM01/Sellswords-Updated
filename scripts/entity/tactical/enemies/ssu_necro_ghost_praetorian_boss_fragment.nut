@@ -238,7 +238,6 @@ this.ssu_necro_ghost_praetorian_boss_fragment <- ::inherit("scripts/entity/tacti
 
 		this.m.Skills.add(::new("scripts/skills/perks/perk_fast_adaption"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_legend_flux"));
-		this.m.Skills.add(::new("scripts/skills/perks/perk_anticipation"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_fearsome"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_footwork"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_underdog"));

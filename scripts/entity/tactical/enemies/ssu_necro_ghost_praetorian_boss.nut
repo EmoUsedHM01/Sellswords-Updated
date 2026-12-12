@@ -331,7 +331,6 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		this.m.Skills.add(::new("scripts/skills/perks/perk_mastery_polearm"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_fast_adaption"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_steel_brow"));
-		this.m.Skills.add(::new("scripts/skills/perks/perk_anticipation"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_fearsome"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_footwork"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_ssu_furinkazan"));
