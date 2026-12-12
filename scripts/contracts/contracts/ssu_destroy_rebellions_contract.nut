@@ -194,6 +194,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 			{
 				this.Contract.m.Home.getSprite("selection").Visible = true;
 				this.World.FactionManager.getFaction(this.Contract.getFaction()).setActive(false);
+				this.Contract.setSsuCombatCallbacks(this.onCombatWithRebels.bindenv(this));
 			}
 
 			function update()
@@ -271,6 +272,13 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 				}
 			}
 
+			function onCombatWithRebels( _dest, _isPlayerAttacking = true )
+			{
+				local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
+				this.Contract.addSsuAllies(p);
+				this.World.Contracts.startScriptedCombat(p, _isPlayerAttacking, true, true);
+			}
+
 			function onRetreatedFromCombat( _combatID )
 			{
 				this.Flags.set("HadCombat", true);
@@ -292,6 +300,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 				];
 				this.Contract.m.Home.getSprite("selection").Visible = true;
 				this.World.FactionManager.getFaction(this.Contract.getFaction()).setActive(true);
+				this.Contract.setSsuCombatCallbacks(null);
 
 				if (this.Contract.m.Kidnapper != null && !this.Contract.m.Kidnapper.isNull())
 					this.Contract.m.Kidnapper.getSprite("selection").Visible = false;
@@ -420,214 +429,34 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text12,
 					function getResult()
 					{
-						for( local i = 0; i != 9; i = ++i )
-						{
-							local militia;
-
-							if (i == 0)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_knight_guest");
-							}
-							else if (i == 1)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_squire_guest");							
-							}
-							else if (i == 2)   //sergeant
-							{
-								if (this.Flags.get("IsHard"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_sergeant_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_footman_guest");
-								}								
-							}
-							else if (i == 3)	//standard bearer
-							{
-								if (this.Flags.get("IsEasy"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_billman_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_standard_bearer_guest");
-								}								
-							}
-							else if (i <= 5)	//2 footmen
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_footman_guest");								
-							}
-							else if (i <= 7)	//2 billmen
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_billman_guest");								
-							}
-							else if (i == 8)	//1 arbalester
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_arbalester_guest");								
-							}							
-							militia.setFaction(this.Contract.getFaction());	
-							militia.setPlaceInFormation(18 + i);							
-							militia.assignRandomEquipment();
-							militia.setFaction(1);								
-						}
-
+						this.Flags.set("SsuAllies", 1);
 						return 0;
 					}
-
 				},
 				{
 					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text13,
 					function getResult()
 					{
-						for( local i = 0; i != 7; i = ++i )
-						{
-							local militia;
-
-							if (i == 0)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_knight_guest");
-							}
-							else if (i == 1)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_squire_guest");							
-							}
-							else if (i == 2)   //sergeant
-							{
-								if (this.Flags.get("IsHard"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_sergeant_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_footman_guest");
-								}								
-							}
-							else if (i == 3)	//standard bearer
-							{
-								if (this.Flags.get("IsEasy"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_billman_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_standard_bearer_guest");
-								}								
-							}
-							else if (i <= 6)	//3 arbalesters
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_arbalester_guest");								
-							}							
-							militia.setFaction(this.Contract.getFaction());	
-							militia.setPlaceInFormation(20 + i);							
-							militia.assignRandomEquipment();
-							militia.setFaction(1);								
-						}
-
+						this.Flags.set("SsuAllies", 2);
 						return 0;
 					}
-
 				},
 				{
 					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text14,
 					function getResult()
 					{
-						for( local i = 0; i != 6; i = ++i )
-						{
-							local militia;
-
-							if (i == 0)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_knight_guest");
-							}
-							else if (i == 1)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_squire_guest");							
-							}
-							else if (i == 2)   //sergeant
-							{
-								if (this.Flags.get("IsHard"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_sergeant_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_footman_guest");
-								}								
-							}
-							else if (i == 3)	//standard bearer
-							{
-								if (this.Flags.get("IsEasy"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_billman_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_standard_bearer_guest");
-								}								
-							}
-							else if (i <= 5)	//2 zweihanders
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_zweihander_guest");								
-							}							
-							militia.setFaction(this.Contract.getFaction());	
-							militia.setPlaceInFormation(21 + i);							
-							militia.assignRandomEquipment();
-							militia.setFaction(1);								
-						}
-
+						this.Flags.set("SsuAllies", 3);
 						return 0;
 					}
-
 				},
 				{
 					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text15,
 					function getResult()
 					{
-						for( local i = 0; i != 5; i = ++i )
-						{
-							local militia;
-
-							if (i == 0)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_knight_guest");
-							}
-							else if (i <= 2)
-							{
-								militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_squire_guest");							
-							}
-							else if (i == 3)   //sergeant
-							{
-								if (this.Flags.get("IsHard"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_sergeant_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_footman_guest");
-								}								
-							}
-							else if (i == 4)	//standard bearer
-							{
-								if (this.Flags.get("IsEasy"))
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_billman_guest");
-								}
-								else
-								{
-									militia = this.World.getGuestRoster().create("scripts/entity/tactical/humans/ssu_standard_bearer_guest");
-								}								
-							}							
-							militia.setFaction(this.Contract.getFaction());	
-							militia.setPlaceInFormation(22 + i);							
-							militia.assignRandomEquipment();
-							militia.setFaction(1);								
-						}
-
+						this.Flags.set("SsuAllies", 4);
 						return 0;
 					}
-
-				}				
+				}
 			]
 		});
 		this.m.Screens.push({
@@ -734,10 +563,66 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		]);
 	}
 
+	function setSsuCombatCallbacks( _callback )
+	{
+		foreach( id in this.m.UnitsSpawned )
+		{
+			local e = this.World.getEntityByID(id);
+			if (e != null && e.isAlive())
+				e.setOnCombatWithPlayerCallback(_callback);
+		}
+	}
+
+	function getSsuAllyTroops()
+	{
+		local T = ::Const.World.Spawn.Troops;
+		local ret = [T.SsuKnight, T.SsuSquire, this.m.Flags.get("IsHard") ? T.Sergeant : T.Footman, this.m.Flags.get("IsEasy") ? T.Billman : T.StandardBearer];
+
+		switch (this.m.Flags.get("SsuAllies"))
+		{
+			case 1:
+				ret.extend([T.Footman, T.Footman, T.Billman, T.Billman, T.Arbalester]);
+				break;
+			case 2:
+				ret.extend([T.Arbalester, T.Arbalester, T.Arbalester]);
+				break;
+			case 3:
+				ret.extend([T.Greatsword, T.Greatsword]);
+				break;
+			case 4:
+				ret.push(T.SsuSquire);
+				break;
+			default:
+				return [];
+		}
+
+		return ret;
+	}
+
+	function addSsuAllies( _properties )
+	{
+		local troops = this.getSsuAllyTroops();
+		if (troops.len() == 0)
+			return;
+
+		local faction = this.getFaction();
+		foreach( t in troops )
+		{
+			local unit = clone t;
+			unit.Faction <- faction;
+			unit.Name <- "";
+			unit.Variant = 0;
+			_properties.Entities.push(unit);
+		}
+
+		_properties.AllyBanners.push(this.World.FactionManager.getFaction(faction).getPartyBanner());
+	}
+
 	function onClear()
 	{
 		if (this.m.IsActive)
 		{
+			this.setSsuCombatCallbacks(null);
 			this.World.FactionManager.getFaction(this.getFaction()).setActive(true);
 			if (this.m.Home == null)
 			{

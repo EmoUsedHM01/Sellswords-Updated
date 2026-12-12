@@ -11,6 +11,9 @@
 - Removed the outdated line about injuring Undead from the Flurry of Blows tooltip
   - `mod_sellswords/strings.nut`
 
+- The noble soldiers sent to help in the Rebellion contract now fight beside you as AI allies instead of joining your Roster
+  - `scripts/contracts/contracts/ssu_destroy_rebellions_contract.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
