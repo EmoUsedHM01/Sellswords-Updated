@@ -19,6 +19,9 @@
   - `scripts/skills/actives/ssu_fire_shot.nut`
   - `mod_sellswords/config/ssu_firearms.nut`
 
+- Brigand Pirates are now actually called Pirates
+  - `mod_sellswords\strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
