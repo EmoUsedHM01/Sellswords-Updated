@@ -62,29 +62,6 @@
 		return this.isFirearm(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand)) || this.isFirearm(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Offhand));
 	}
 
-	function applyOffhandDamage( _properties, _actor, _gun )
-	{
-		if (_gun == null || _gun.getCurrentSlotType() != ::Const.ItemSlot.Offhand)
-			return;
-
-		local main = _actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
-
-		if (main != null && main.isItemType(::Const.Items.ItemType.Weapon))
-		{
-			_properties.DamageRegularMin -= main.m.RegularDamage;
-			_properties.DamageRegularMax -= main.m.RegularDamageMax;
-			_properties.DamageDirectAdd -= main.m.DirectDamageAdd;
-
-			if (main.m.ArmorDamageMult != 0)
-				_properties.DamageArmorMult /= main.m.ArmorDamageMult;
-		}
-
-		_properties.DamageRegularMin += _gun.m.RegularDamage;
-		_properties.DamageRegularMax += _gun.m.RegularDamageMax;
-		_properties.DamageDirectAdd += _gun.m.DirectDamageAdd;
-		_properties.DamageArmorMult *= _gun.m.ArmorDamageMult;
-	}
-
 	function isFirearm( _item )
 	{
 		return _item != null && _item.isItemType(::Const.Items.ItemType.RangedWeapon) && _item.isWeaponType(::Const.Items.WeaponType.Firearm);

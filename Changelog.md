@@ -15,6 +15,10 @@
   - `unpacked_brushes/ssu_orientation/metadata.xml`
   - `unpacked_brushes/ssu_orientation/enemy_icons/ss_brigand_captain.png`
 
+- Fixed a flintlock held in the off hand doing far too little damage if a melee weapon was in the mainhand
+  - `scripts/skills/actives/ssu_fire_shot.nut`
+  - `mod_sellswords/config/ssu_firearms.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

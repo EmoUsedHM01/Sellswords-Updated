@@ -214,7 +214,6 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 			return;
 
 		_properties.RangedSkill += 15 + this.m.AdditionalAccuracy;
-		::Mod_Sellswords.Firearms.applyOffhandDamage(_properties, this.getContainer().getActor(), this.m.FiringGun != null ? this.m.FiringGun : this.getPreviewGun());
 
 		if (!this.isAimed())
 		{
