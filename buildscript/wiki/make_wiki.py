@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-usage: python buildscript/wiki/make_wiki.py [--out build/wiki] [--branch main]
+usage: python buildscript/wiki/make_wiki.py [--out build/wiki] [--branch main] [--legends ../Legends-public] [--game ../uncompiled_data]
 The hand written pages are in buildscript/wiki/pages, {{NAME}} in them is filled in from the mod.
 """
 
@@ -8,17 +8,21 @@ import argparse
 import os
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from squirrel import Ref, Call, Unknown, read_assignments, function_body, member_values, strip_comments, block_end, tokenize, parse_value_at
+from squirrel import Ref, Call, Unknown, read_assignments, function_body, member_values, strip_comments, block_end, tokenize, parse_value_at, unquote
 from text import to_markdown, humanize, anchor, number, snake
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGES_DIR = Path(__file__).resolve().parent / "pages"
+IMAGES_DIR = Path(__file__).resolve().parent / "images"
 REPO = "EmoUsedHM01/Sellswords-Updated"
+LEGENDS_REPO = "Battle-Brothers-Legends/Legends-public"
+LEGENDS_BRANCH = "development"
 
 
 def read(path):
@@ -36,11 +40,15 @@ def nut_files(*dirs):
 
 
 class Mod:
-	def __init__(self, branch, legends=None):
+	def __init__(self, branch, legends=None, game=None):
 		self.branch = branch
-		# perk names and scripts from a Legends checkout, when there is one, so Legends perks get their in game names
+		self.game = Path(game) if game and Path(game, "gfx").exists() else None
+		self.copied = []
 		self.legends_perks = {}
 		self.legends_scripts = {}
+		self.legends_icons = {}
+		self.legends_gfx = self.read_legends_gfx(legends)
+		self.missing = set()
 		defs = Path(legends) / "mod_legends/!!config/perks_defs.nut" if legends else None
 		if defs and defs.exists():
 			for const, d in (read_assignments(read(defs), "Legends.Perk").get("Legends.Perk") or {}).items():
@@ -49,6 +57,8 @@ class Mod:
 				self.legends_perks[const] = name if isinstance(name, str) else humanize(const)
 				script = d.get("Script") if isinstance(d.get("Script"), str) else "perk_" + snake(const)
 				self.legends_scripts[script.rsplit("/", 1)[-1]] = const
+				icon = d.get("Icon") if isinstance(d.get("Icon"), str) else "ui/perks/" + snake(const) + ".png"
+				self.legends_icons[const] = icon
 		self.values = {}
 		for path in [ROOT / "mod_sellswords/strings.nut", ROOT / "mod_sellswords/hooks/config/strings.nut"]:
 			self.values.update(read_assignments(read(path)))
@@ -98,14 +108,47 @@ class Mod:
 	def strings(self, key):
 		return self.lookup("Mod_Sellswords.Strings." + key) or {}
 
+	@staticmethod
+	def read_legends_gfx(legends):
+		if not legends or not Path(legends).exists():
+			return set()
+		base = Path(legends)
+		if (base / "gfx/ui").exists():
+			return {p.relative_to(base).as_posix() for p in (base / "gfx/ui").rglob("*.png")}
+		try:
+			listing = subprocess.run(["git", "-C", str(base), "ls-tree", "-r", "--name-only", "HEAD", "--", "gfx/ui"],
+									 capture_output=True, text=True, check=True).stdout
+			return set(listing.split())
+		except (OSError, subprocess.CalledProcessError):
+			return set()
+
+	def pull(self, rel):
+		if self.game is None or not (self.game / rel).exists():
+			return False
+		target = IMAGES_DIR / rel
+		target.parent.mkdir(parents=True, exist_ok=True)
+		shutil.copy2(self.game / rel, target)
+		self.copied.append(rel)
+		return True
+
+	def has_image(self, gfx_path):
+		rel = "gfx/" + gfx_path.lstrip("/")
+		return (ROOT / rel).exists() or (IMAGES_DIR / rel).exists() or rel in self.legends_gfx or self.pull(rel)
+
 	def image(self, gfx_path, size=None):
-		"""markdown for a picture in the repository's gfx folder, empty when the picture is not in SSU"""
-		if not gfx_path:
+		"""markdown for a picture in SSU's gfx folder, or in Legends' when SSU uses one of theirs; empty when neither has it"""
+		if not gfx_path or not isinstance(gfx_path, str):
 			return ""
 		rel = "gfx/" + gfx_path.lstrip("/")
-		if not (ROOT / rel).exists():
+		if (ROOT / rel).exists():
+			url = f"https://raw.githubusercontent.com/{REPO}/{self.branch}/{rel}"
+		elif rel in self.legends_gfx:
+			url = f"https://raw.githubusercontent.com/{LEGENDS_REPO}/{LEGENDS_BRANCH}/{rel}"
+		elif (IMAGES_DIR / rel).exists() or self.pull(rel):
+			url = f"https://raw.githubusercontent.com/{REPO}/{self.branch}/buildscript/wiki/images/{rel}"
+		else:
+			self.missing.add(rel)
 			return ""
-		url = f"https://raw.githubusercontent.com/{REPO}/{self.branch}/{rel}"
 		width = f' width="{size}"' if size else ""
 		return f'<img src="{url}"{width}/>'
 
@@ -156,6 +199,11 @@ class Perks:
 		if isinstance(name, str):
 			return name
 		return self.mod.legends_perks.get(const) or humanize(const)
+
+	def icon(self, const, size):
+		"""the perk's picture, from SSU's definition or the Legends one"""
+		path = self.mod.resolve(self.defs[const].get("Icon")) if const in self.defs else self.mod.legends_icons.get(const)
+		return self.mod.image(path, size) if isinstance(path, str) else ""
 
 	def name_from_script(self, script):
 		script = script.rsplit("/", 1)[-1]
@@ -290,7 +338,7 @@ class Perks:
 
 	def entry(self, const):
 		d = self.defs[const]
-		icon = self.mod.image("ui/" + str(self.mod.resolve(d.get("Icon")) or "").replace("ui/", "", 1), 48)
+		icon = self.icon(const, 48)
 		out = [f"### {self.name(const)}", ""]
 		if icon:
 			out += [icon, ""]
@@ -315,7 +363,11 @@ class Perks:
 			desc = self.mod.lookup("Const.Strings.PerkDescription." + const)
 			if not isinstance(desc, str):
 				continue
-			out += [f"### {self.name(const)}", "", to_markdown(desc), ""]
+			out += [f"### {self.name(const)}", ""]
+			icon = self.icon(const, 48)
+			if icon:
+				out += [icon, ""]
+			out += [to_markdown(desc), ""]
 			places = self.trees.get(const, [])
 			if places:
 				out += ["**Also found in:** " + "; ".join(dict.fromkeys(places)), ""]
@@ -333,8 +385,8 @@ class Perks:
 					out += [img, ""]
 			out += ["| Tier | Perks |", "| --- | --- |"]
 			for tier, row in enumerate(tree.get("Tree", [])):
-				names = [self.name(p.last) for p in row if isinstance(p, Ref)] if isinstance(row, list) else []
-				out.append(f"| {tier + 1} | {', '.join(names) or '-'} |")
+				names = [(self.icon(p.last, 24) + " " + self.name(p.last)).strip() for p in row if isinstance(p, Ref)] if isinstance(row, list) else []
+				out.append(f"| {tier + 1} | {'<br>'.join(names) or '-'} |")
 			out.append("")
 		return "\n".join(out)
 
@@ -485,11 +537,42 @@ class Items:
 		for m in re.finditer(r"::Legends\.Actives\.grant\(\s*this\s*,\s*::Legends\.Active\.(\w+)|skills/actives/(\w+)\"", src):
 			values["_skills"].append(humanize(m.group(1) or m.group(2).replace("_skill", "")))
 		values["_stem"] = path.stem
+		values["_icon"] = self.find_icon(src, ("IconLarge", "Icon"))
 		return values
+
+	def find_icon(self, src, fields):
+		"""the item's picture under gfx/ui/items. Icons built from the variant, such as "x_0" + this.m.Variant + ".png",
+		are tried with the usual variant numbers until one exists"""
+		for field in fields:
+			for m in re.finditer(r"this\.m\." + field + r"\s*=\s*([^;\n]+)", src):
+				pieces = []
+				for tok in tokenize(m.group(1)):
+					if tok.kind in ("string", "verbatim"):
+						pieces.append(unquote(tok))
+					elif tok.text != "+" and (not pieces or pieces[-1] is not None):
+						pieces.append(None)
+				if not any(isinstance(p, str) and p.endswith(".png") for p in pieces):
+					continue
+				first = None
+				for filler in ("", "01", "1", "00", "0", "02"):
+					path = "ui/items/" + "".join(p if p is not None else filler for p in pieces)
+					if filler == "1" or None not in pieces:
+						first = first or path
+					if self.mod.has_image(path):
+						return path
+				return first
+		return None
 
 	def name_of(self, values, path):
 		name = values.get("Name")
-		return to_markdown(name, True) if isinstance(name, str) else humanize(path.stem)
+		if isinstance(name, str):
+			return to_markdown(name, True).replace("**", "")
+		# named items roll their names, show them as the named version of the item they are based on
+		if "_named_" in path.stem:
+			base = self.mod.strings(path.stem.replace("_named_", "_")).get("Name")
+			if isinstance(base, str):
+				return "Named " + to_markdown(base, True)
+		return humanize(path.stem)
 
 	def weapons_page(self):
 		out = ["Every weapon Sellswords Updated adds. Named weapons roll better stats than listed here, "
@@ -516,7 +599,7 @@ class Items:
 
 	def weapon_entry(self, name, v):
 		out = [f"### {name}", ""]
-		img = self.mod.image("ui/items/" + v["IconLarge"]) if isinstance(v.get("IconLarge"), str) else ""
+		img = self.mod.image(v["_icon"])
 		if img:
 			out += [img, ""]
 		if isinstance(v.get("Description"), str):
@@ -576,10 +659,10 @@ class Items:
 				rows.append(v | {"_name": to_markdown(v["Name"], True), "_part": path.parent.name})
 			if not rows:
 				continue
-			out += [f"## {title}", "", "| Name | Slot | Durability | Weight | Vision | Value |", "| --- | --- | --- | --- | --- | --- |"]
+			out += [f"## {title}", "", "| | Name | Slot | Durability | Weight | Vision | Value |", "| --- | --- | --- | --- | --- | --- | --- |"]
 			for v in sorted(rows, key=lambda r: (r["_part"], r["_name"])):
-				out.append("| {} | {} | {} | {} | {} | {} |".format(
-					v["_name"], humanize(v["_part"]).replace("Armor", "Armour"),
+				out.append("| {} | {} | {} | {} | {} | {} | {} |".format(
+					self.mod.image(v["_icon"], 48), v["_name"], humanize(v["_part"]).replace("Armor", "Armour"),
 					number(v.get("ConditionMax", "-")) if isinstance(v.get("ConditionMax"), (int, float)) else "-",
 					number(v.get("StaminaModifier", "-")) if isinstance(v.get("StaminaModifier"), (int, float)) else "-",
 					number(v["Vision"]) if isinstance(v.get("Vision"), (int, float)) else "-",
@@ -684,7 +767,9 @@ class Sequences:
 			if isinstance(seq, str) and seq:
 				name = self.mod.resolve(v.get("Name"))
 				strain = name.split("Strain - ", 1)[-1].strip() if isinstance(name, str) and "Strain - " in name else humanize(path.stem.replace("_sequence_item", ""))
+				icon = v.get("Icon")
 				self.potions.setdefault(seq, []).append({
+					"icon": "ui/items/" + icon if isinstance(icon, str) and icon else None,
 					"stem": path.stem,
 					"name": strain,
 					"strong": v.get("IsStrong") is True,
@@ -739,7 +824,10 @@ class Sequences:
 					out.append("")
 			potions = sorted(self.potions.get(key, []), key=lambda p: p["strong"])
 			if potions:
-				out += ["**Strains:** " + ", ".join(p["name"] + (" (stronger)" if p["strong"] else "") for p in potions), ""]
+				out += ["**Strains:**", ""]
+				for p in potions:
+					out.append(f"- {self.mod.image(p['icon'], 32)} {p['name']}{' (stronger)' if p['strong'] else ''}".replace("-  ", "- "))
+				out.append("")
 
 		out += ["## Where to find strains", "",
 				"The chance is per kill and is multiplied by the number of Anatomists in the company (doubled again for the Anatomists origin).", "",
@@ -749,7 +837,7 @@ class Sequences:
 				drops = self.sources.get(p["stem"], [])
 				dropped = "<br>".join(f"{enemy}" for enemy, _ in drops) or "-"
 				chances = "<br>".join(f"{number(chance)}%" for _, chance in drops) or "-"
-				out.append(f"| {names[key].replace('Sequence: ', '')} - {p['name']} | {dropped} | {chances} | {'Yes' if p['stem'] in self.shop else 'No'} |")
+				out.append(f"| {self.mod.image(p['icon'], 32)} {names[key].replace('Sequence: ', '')} - {p['name']} | {dropped} | {chances} | {'Yes' if p['stem'] in self.shop else 'No'} |")
 		out.append("")
 		return "\n".join(out)
 
@@ -840,8 +928,8 @@ def fill(mod, text):
 	return re.sub(r"\{\{(\w+)\}\}", lambda m: values.get(m.group(1), m.group(0)), text)
 
 
-def build(out_dir, branch, legends):
-	mod = Mod(branch, legends)
+def build(out_dir, branch, legends, game):
+	mod = Mod(branch, legends, game)
 	perks = Perks(mod)
 	enemies = Enemies(mod, perks)
 	perks.enemy_users = enemies.perk_users
@@ -871,6 +959,13 @@ def build(out_dir, branch, legends):
 		(out_dir / f"{page}.md").write_text(text.rstrip() + "\n", encoding="utf-8")
 		print(f"Wrote {page}.md")
 
+	if mod.copied:
+		print(f"Copied {len(mod.copied)} base game pictures into buildscript/wiki/images, commit them so the published wiki shows them")
+	if mod.missing:
+		print("Pictures that are neither in SSU nor Legends, put copies in buildscript/wiki/images to show them:")
+		for rel in sorted(mod.missing):
+			print("  " + rel)
+
 	sidebar = ["**[Home](Home)**", ""] + [f"- [{page.replace('-', ' ')}]({page})" for page, _ in PAGES[1:]]
 	(out_dir / "_Sidebar.md").write_text("\n".join(sidebar) + "\n", encoding="utf-8")
 
@@ -880,8 +975,9 @@ def main():
 	parser.add_argument("--out", default=str(ROOT / "build" / "wiki"), help="where the pages are written (default: build/wiki)")
 	parser.add_argument("--branch", default=os.environ.get("GITHUB_REF_NAME", "main"), help="branch the pictures are linked from")
 	parser.add_argument("--legends", default=str(ROOT.parent / "Legends-public"), help="a Legends checkout, for the names of Legends perks (optional)")
+	parser.add_argument("--game", default=str(ROOT.parent / "uncompiled_data"), help="an unpacked copy of the game, to copy the base game pictures from (optional)")
 	args = parser.parse_args()
-	build(Path(args.out), args.branch, args.legends)
+	build(Path(args.out), args.branch, args.legends, args.game)
 
 
 if __name__ == "__main__":

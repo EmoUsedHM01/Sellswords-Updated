@@ -24,12 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      # only the perk definitions, for the in game names of Legends perks
       - uses: actions/checkout@v4
         with:
           repository: Battle-Brothers-Legends/Legends-public
           path: legends
+          filter: blob:none
           sparse-checkout: |
             mod_legends/!!config/perks_defs.nut
           sparse-checkout-cone-mode: false
