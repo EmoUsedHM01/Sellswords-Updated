@@ -14,6 +14,10 @@
   - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
   - `mod_sellswords/strings.nut`
 
+- Fixed Glorious Venom
+  - `scripts/skills/traits/ssu_gladiator_scorpion_trait.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

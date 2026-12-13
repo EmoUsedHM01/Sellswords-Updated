@@ -33,7 +33,7 @@ this.ssu_gladiator_scorpion_trait <- this.inherit("scripts/skills/traits/charact
 				id = 12,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_gladiator_scorpion_trait.Tooltip2
+				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_gladiator_scorpion_trait.Tooltip2, ::Const.Combat.PoisonEffectMinDamage)
 			},
 			{
 				id = 13,
@@ -53,7 +53,7 @@ this.ssu_gladiator_scorpion_trait <- this.inherit("scripts/skills/traits/charact
 
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
 	{
-		if (!_skill.isAttack() || !_targetEntity.isAlive() || _targetEntity.isDying() || _targetEntity.getCurrentProperties().IsImmuneToPoison)
+		if (!_skill.isAttack() || !_targetEntity.isAlive() || _targetEntity.isDying() || _targetEntity.getCurrentProperties().IsImmuneToPoison || _damageInflictedHitpoints < ::Const.Combat.PoisonEffectMinDamage || _targetEntity.getHitpoints() <= 0)
 			return;
 
 		if (!_targetEntity.isHiddenToPlayer())
