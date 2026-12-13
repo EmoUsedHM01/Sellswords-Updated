@@ -16,7 +16,11 @@
 
 - Fixed Glorious Venom
   - `scripts/skills/traits/ssu_gladiator_scorpion_trait.nut`
-  - `mod_sellswords/strings.nut`
+
+- Removed the SSU version of Reach Advantage, perk trees and bros that had it now get the Legends Reach Advantage instead
+  - `mod_sellswords/hooks/config/z_perks_tree_weapons.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+  - `scripts/skills/perks/perk_ssu_reachadvantage.nut`
 
 
 -----------------------------------------------------------------------------------------------------

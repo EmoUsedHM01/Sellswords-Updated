@@ -17,6 +17,17 @@ this.perk_ssu_reachadvantage <- this.inherit("scripts/skills/skill", {
 		this.m.IsHidden = false;
 	}
 
+	// being removed, bros that took it get the Legends Reach Advantage instead
+	function onAdded()
+	{
+		local actor = this.getContainer().getActor();
+		if (actor == null || !::MSU.isKindOf(actor, "player"))
+			return;
+
+		::Legends.Perks.grant(actor, ::Legends.Perk.ReachAdvantage);
+		this.removeSelf();
+	}
+
 	function isHidden()
 	{
 		local weapon = this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);	

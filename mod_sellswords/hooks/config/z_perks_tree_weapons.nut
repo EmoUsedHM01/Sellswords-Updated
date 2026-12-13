@@ -4,9 +4,8 @@
 // Dagger tree
 ::Const.Perks.DaggerTree.Tree[4].push(::Const.Perks.PerkDefs.SsuFob);
 
-// Polearm tree, the SSU Reach Advantage takes the place of the vanilla one
+// Polearm tree
 ::Const.Perks.PolearmTree.Tree[0].push(::Const.Perks.PerkDefs.SsuRetrofithooks);
-::Mod_Sellswords.HookHelper.replacePerkInTree(::Const.Perks.PolearmTree, ::Const.Perks.PerkDefs.ReachAdvantage, ::Const.Perks.PerkDefs.SsuReachadvantage);
 // Assistance in row 7 takes the place of Push the Advantage in row 5
 local row = ::Const.Perks.PolearmTree.Tree[4];
 local index = row.find(::Const.Perks.PerkDefs.LegendPushTheAdvantage);

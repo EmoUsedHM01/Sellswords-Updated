@@ -184,13 +184,42 @@
 					case this.m.CustomPerkTree[i][j] == ::Legends.Perk.LegendClarity:
 						this.m.CustomPerkTree[1].push(::Legends.Perk.SsuClarity);
 						continue;
-					// replace perks here
-					case this.m.CustomPerkTree[i][j] == ::Legends.Perk.ReachAdvantage:
-						this.m.CustomPerkTree[i][j] = ::Legends.Perk.SsuReachadvantage;
-						continue;
 				}
 			}
 		}
+	}
+
+	// the SSU Reach Advantage removal converter (can delete next version)
+	q.buildPerkTree = @(__original) function()
+	{
+		if (this.m.PerkTree == null && this.m.CustomPerkTree != null)
+		{
+			local hasLegendsPerk = false;
+			foreach (row in this.m.CustomPerkTree)
+			{
+				if (row.find(::Legends.Perk.ReachAdvantage) != null)
+					hasLegendsPerk = true;
+			}
+
+			foreach (row in this.m.CustomPerkTree)
+			{
+				local idx = row.find(::Legends.Perk.SsuReachadvantage);
+				if (idx == null)
+					continue;
+
+				if (hasLegendsPerk)
+				{
+					row.remove(idx);
+				}
+				else
+				{
+					row[idx] = ::Legends.Perk.ReachAdvantage;
+					hasLegendsPerk = true;
+				}
+			}
+		}
+
+		return __original();
 	}
 
 	q.m.Modifiers <- null;
