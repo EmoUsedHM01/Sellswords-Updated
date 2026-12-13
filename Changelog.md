@@ -18,6 +18,18 @@
   - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss.nut`
   - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss_fragment.nut`
 
+- Oathtakers now get the Light, Medium, and Heavy Armour perk trees
+  - `mod_sellswords/config/ssu_z_paladin_perk_trees.nut`
+
+- Moved Throw Sand for new recruits from the Gladiators origin to the Nomad Tribe origin
+  - `mod_sellswords/hooks/scenarios/world/gladiators_scenario.nut`
+  - `mod_sellswords/hooks/scenarios/world/legends_nomad_scenario.nut`
+  - `mod_sellswords/strings.nut`
+
+- Fire Shell longer ends your resumed (after waiting) turn with Firearm Mastery
+  - `scripts/skills/actives/ssu_fire_shell.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

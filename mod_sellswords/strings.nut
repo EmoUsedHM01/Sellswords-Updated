@@ -2687,7 +2687,14 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\scenarios\world\gladiators_scenario.nut
 ::Mod_Sellswords.Strings.gladiators_scenario <- {
-	Description = "[p=c][img]gfx/ui/events/event_155.png[/img][/p][p]You\'ve fought in the arenas of the south for years. First for your freedom, then for crowns, and finally to become immortal. What else does fate have in stock for you?\n\n[color=#bcad8c]Gladiators:[/color] Start with three experienced gladiators with good equipment.\n[color=#bcad8c]Legends of the Arena:[/color] Every gladiator, including any you hire, has one of seven unique traits and demands 50% higher wages.\n[color=#bcad8c]Dirty Fighters:[/color] New recruits gain the Throw Sand skill.\n[color=#bcad8c]Glorious Few:[/color] You can never have more than 16 fighters in your roster, and if fewer than two gladiators remain, your campaign ends.[/p]"
+	Description = "[p=c][img]gfx/ui/events/event_155.png[/img][/p][p]You\'ve fought in the arenas of the south for years. First for your freedom, then for crowns, and finally to become immortal. What else does fate have in stock for you?\n\n[color=#bcad8c]Gladiators:[/color] Start with three experienced gladiators with good equipment.\n[color=#bcad8c]Legends of the Arena:[/color] Every gladiator, including any you hire, has one of seven unique traits and demands 50% higher wages.\n[color=#bcad8c]Glorious Few:[/color] You can never have more than 16 fighters in your roster, and if fewer than two gladiators remain, your campaign ends.[/p]"
+};
+
+// mod_sellswords\hooks\scenarios\world\legends_nomad_scenario.nut
+::Mod_Sellswords.Strings.legends_nomad_scenario <- {
+	InterloperOld = "Nomads and Muladis gain the \'Wind Reader\' perk when recruited.",
+	InterloperNew = "Nomads gain the \'Wind Reader\' and \'Fast Adaptation\' perks when recruited, Muladis gain \'Wind Reader\'.",
+	DirtyFighters = "[color=#bcad8c]Dirty Fighters:[/color] All other recruits gain the \'Throw Sand\' perk."
 };
 
 // mod_sellswords\hooks\scenarios\world\legends_noble_scenario.nut
@@ -6049,7 +6056,7 @@ Unleash an arcing barrage of lightning!
 	Description = "Point the barrel to the sky and lob a shell at the enemy. It takes its time to come down, but nothing it lands on will be able to dodge it.",
 	Tooltip1 = "Hits the target tile and every tile around it, always hits and leaves those struck [color=%status%]Shellshocked[/color]",
 	Tooltip2 = "Ends your turn, the shell lands at the start of your next turn",
-	Tooltip3 = "Makes you wait, the shell lands when your turn resumes and ends it",
+	Tooltip3 = "Makes you wait, the shell lands when your turn resumes",
 	TakeAim = "hits only the target tile for [color=%positive%]twice[/color] the damage and shellshocks everyone next to it",
 	Log1 = "{1} fires a shell high in the air",
 	Log2 = "A shell impacts on the battlefield"

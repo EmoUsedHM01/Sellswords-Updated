@@ -118,6 +118,12 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 			this.Tactical.getHighlighter().addOverlayIcon(this.Const.Tactical.Settings.AreaOfEffectIcon, tile, tile.Pos.X, tile.Pos.Y);
 	}
 
+	function onAnySkillUsed( _skill, _targetEntity, _properties )
+	{
+		if (_skill == this)
+			_properties.DamageTotalMult *= 0.5;
+	}
+
 	function onAfterUpdate( _properties )
 	{
 		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
@@ -284,16 +290,6 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 			return;
 
 		this.onImpact();
-
-		if (actor.isPlayerControlled())
-		{
-			actor.m.IsTurnDone = true;
-			this.Tactical.State.updateCurrentEntity();
-		}
-		else
-		{
-			actor.setActionPoints(0);
-		}
 	}
 
 	function onUpdate( _properties )
