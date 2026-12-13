@@ -2,7 +2,17 @@
 
 ## 9.0.16
 
-- 
+- Merged Escape Artist's effects into Freedom of Movement. Beast Slayers and the Sellswords origin setting now use Freedom of Movement instead
+  - `mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
+  - `mod_sellswords/hooks/skills/actives/throw_net.nut`
+  - `scripts/skills/actives/ssu_throw_net_free.nut`
+  - `scripts/skills/perks/perk_ssu_armor_mastery_cloth.nut`
+  - `mod_sellswords/hooks/scenarios/world/beast_hunters_scenario.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_class.nut`
+  - `scripts/!mods_preload/mod_sellswords.nut`
+  - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

@@ -36,3 +36,18 @@ rename */scripts/entity/tactical/humans/ssu_rifleman.nut -> ssu_arquebusier.nut 
 rename */scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut -> ssu_arquebusiers_cap.nut (and its ID "armor.head.ssu_riflemans_cap", used in ssu_rifleman.nut)
 
 Change all ::Mod_Sellswords to ::SSU
+
+Escape Artist is merged into Freedom of Movement, delete the perk from SSU:
+move ::Mod_Sellswords.autoBreakFree from */mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut into */mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut, then delete the Escape Artist hook file
+swap perk_legend_escape_artist for perk_legend_freedom_of_movement on the enemies that still have it:
+  */scripts/entity/tactical/humans/ssu_hashshashin.nut
+  */scripts/entity/tactical/humans/ssu_hashshashin_high.nut
+  */scripts/entity/tactical/humans/ssu_lindwurm_slayer.nut
+  */scripts/entity/tactical/humans/ssu_sellsword_elite.nut
+drop the perk.legend_escape_artist checks in:
+  */mod_sellswords/hooks/skills/actives/throw_net.nut
+  */scripts/skills/actives/ssu_throw_net_free.nut
+  */scripts/skills/perks/perk_ssu_armor_mastery_cloth.nut
+remove the Escape Artist strings:
+  */mod_sellswords/strings.nut (PerkDescription.LegendEscapeArtist, LegendEscapeArtist in PerkDescriptions, rename the perk_legend_escape_artist log table)
+  */mod_sellswords/hooks/config/strings.nut (LegendEscapeArtist tooltip line)

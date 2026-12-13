@@ -208,11 +208,11 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 			case "Dodge":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.Dodge);
 				return;
-			case "Escape Artist":
-				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendEscapeArtist);
-				return;
 			case "Fortified Mind":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.FortifiedMind);
+				return;
+			case "Freedom of Movement":
+				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendFreedomOfMovement);
 				return;
 			case "Mind Over Body":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendMindOverBody);

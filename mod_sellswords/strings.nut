@@ -1197,7 +1197,7 @@ Without anything weighing you down, you can jump around the battlefield unimpair
 
 • This dash costs [color=%positive%]4[/color] AP, with each other Cloth Armor Tree perk reducing the cost by [color=%negative%]1[/color] to a minimum of [color=%positive%]1[/color] AP.
 
-• Does not trigger if you are rooted unless you have the [color=%skill%]Escape Artist[/color] perk.
+• Does not trigger if you are rooted unless you have the [color=%skill%]Freedom of Movement[/color] perk.
 ";
 
 ::Const.Strings.PerkName.SsuArmorMasteryLight <- "Light Armor Mastery";
@@ -2102,6 +2102,25 @@ Others see it as magic, but your deft hands know better.
 • Reduces the Action Point cost of breaking yourself and your allies free by [color=%negative%]1[/color] and the Fatigue cost by [color=%negative%]70%[/color].
 ";
 
+::Const.Strings.PerkDescription.LegendFreedomOfMovement = @"
+Stand your ground, but be ready to leave if necessary.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Reduces Fatigue cost of [color=%skill%]Climb[/color], [color=%skill%]Lunge[/color], [color=%skill%]Footwork[/color], [color=%skill%]Rotation[/color], [color=%skill%]Leap[/color], [color=%skill%]Quick Step[/color], [color=%skill%]Evasion[/color] by [color=%negative%]50%[/color].
+
+• The Action Point cost of [color=%skill%]Climb[/color], [color=%skill%]Footwork[/color] and [color=%skill%]Rotation[/color] is reduced by [color=%negative%]1[/color], [color=%skill%]Leap[/color] by [color=%negative%]3[/color] and [color=%skill%]Evasion[/color] by [color=%negative%]2[/color].
+
+• Picking this perk will also add [color=%perk%]Tactical Maneuvers[/color] to your perk tree.
+
+• Grants a chance to dodge nets with Ranged Defense.
+
+• At the start of your turn, perform a free [color=%skill%]Break Free[/color] action.
+
+• When freeing yourself or allies gain a baseline [color=%positive%]99%[/color] chance to succeed in removing rooting effects, such as nets, vines, webs, and ensnarement by some beasts.
+
+• Reduces Fatigue cost of freeing yourself or allies by [color=%negative%]66%[/color] and AP cost by [color=%negative%]1[/color].
+";
+
 ::Const.Strings.PerkDescription.LegendDogHandling = @"
 You have mastered the art of training dogs. In the heat of battle your hounds will respond and react to your commands.
 
@@ -2278,6 +2297,7 @@ Unleash an arcing barrage of lightning!
 	LegendNetCasting = true,
 	LegendMasteryNets = true,
 	LegendEscapeArtist = true,
+	LegendFreedomOfMovement = true,
 	LegendDogHandling = true,
 	LegendDogWhisperer = true,
 	LegendThrowSand = true,
@@ -2673,7 +2693,7 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\scenarios\world\beast_hunters_scenario.nut
 ::Mod_Sellswords.Strings.beast_hunters_scenario <- {
-	Description = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]You and your kind make your living by hunting down the many beasts that beset villages on the fringes of civilization. It is dangerous work, but it pays well enough and there is always a bigger beast to slay and more crowns to earn.\n\n[color=#bcad8c]Beast Slayers:[/color] Start with three Beast Slayers and decent equipment, as well as some beast trophies. Beast Slayers gain a unique trait when fighting beasts. Chance to find others that support your cause.\n[color=#bcad8c]Expert Skulkers:[/color] See tracks from further away. Recruits gain Escape Artist.\n[color=#bcad8c]Expert Skinners:[/color] Each beast you slay has a 50% chance to drop an additional trophy.\n[color=#bcad8c]Prejudice:[/color] Most people do not trust your kind, get 10% worse prices.[/p]"
+	Description = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]You and your kind make your living by hunting down the many beasts that beset villages on the fringes of civilization. It is dangerous work, but it pays well enough and there is always a bigger beast to slay and more crowns to earn.\n\n[color=#bcad8c]Beast Slayers:[/color] Start with three Beast Slayers and decent equipment, as well as some beast trophies. Beast Slayers gain a unique trait when fighting beasts. Chance to find others that support your cause.\n[color=#bcad8c]Expert Skulkers:[/color] See tracks from further away. Recruits gain Freedom of Movement.\n[color=#bcad8c]Expert Skinners:[/color] Each beast you slay has a 50% chance to drop an additional trophy.\n[color=#bcad8c]Prejudice:[/color] Most people do not trust your kind, get 10% worse prices.[/p]"
 };
 
 // mod_sellswords\hooks\scenarios\world\cultists_scenario.nut

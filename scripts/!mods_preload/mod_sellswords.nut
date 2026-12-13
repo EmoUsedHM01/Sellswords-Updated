@@ -52,7 +52,7 @@
 	local settingSellswordsPerk = page.addEnumSetting(
 		"SellswordsPerk",
 		"Student",
-		["Back to Basics", "Backstabber", "Berserker", "Dodge", "Escape Artist", "Fortified Mind", "Mind Over Body", "Nine Lives", "Pathfinder", "Quick Hands", "Steel Brow", "Student", "Tactical Maneuvers", "Thrives in Chaos", "Underdog"],
+		["Back to Basics", "Backstabber", "Berserker", "Dodge", "Fortified Mind", "Freedom of Movement", "Mind Over Body", "Nine Lives", "Pathfinder", "Quick Hands", "Steel Brow", "Student", "Tactical Maneuvers", "Thrives in Chaos", "Underdog"],
 		::Mod_Sellswords.Strings.mod_sellswords.SellswordsPerk.Name,
 		::Mod_Sellswords.Strings.mod_sellswords.SellswordsPerk.Description
 	);

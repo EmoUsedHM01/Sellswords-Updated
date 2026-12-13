@@ -223,7 +223,7 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 		if (this.enemyCheck() == false || actor == null || actor.getCurrentProperties().IsStunned)
 			return;
 
-		if (actor.getCurrentProperties().IsRooted && !actor.getSkills().getSkillByID("perk.legend_escape_artist"))
+		if (actor.getCurrentProperties().IsRooted && !actor.getSkills().hasSkill("perk.legend_escape_artist") && !actor.getSkills().hasSkill("perk.legend_freedom_of_movement"))
 			return;
 
 		local currentTile = actor.getTile();
