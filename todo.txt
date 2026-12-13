@@ -62,6 +62,7 @@ remove its strings in */mod_sellswords/strings.nut (PerkName/PerkDescription.Ssu
 
 The knight faction helmet items (now layered sets in ssu_helmets.nut) and the orc helmets are no longer given out:
 delete */scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_*.nut (15 files)
+delete */scripts/items/legend_helmets/helmets/ssu_femaleknight_helmet.nut (now the ssu_faction_femaleknight_helmet set)
 delete */scripts/items/helmets/ssu_helmet_orc_*.nut (5 files)
 delete */scripts/items/legend_helmets/helm/ssu_helmet_orc_*.nut (5 files)
 remove their string tables in */mod_sellswords/strings.nut (ssu_knight_faction_helm_*, ssu_helmet_orc_*)

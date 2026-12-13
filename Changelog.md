@@ -25,6 +25,7 @@
 - Knight faction helmets are now built as layered helmet sets instead of their own items
   - `mod_sellswords/config/ssu_helmets.nut`
   - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+  - `scripts/entity/tactical/humans/ssu_honoraryknight.nut`
   - `scripts/entity/tactical/humans/ssu_knight.nut`
   - `scripts/entity/tactical/humans/ssu_knightcommander.nut`
   - `scripts/entity/tactical/humans/ssu_knight_guest.nut`
@@ -40,6 +41,9 @@
   - `gfx/ui/items/legend_armor/ssu_dryad_*.png`
   - `gfx/ui/items/legend_helmets/ssu_dryad_icon_helmet_*.png`
   - `unpacked_brushes/ssu_dryad_entities`
+
+- Fixed the Sellsword background putting Skilled Blocker in its perk tree instead of Block Training, the perk it starts with
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
 
 
 -----------------------------------------------------------------------------------------------------

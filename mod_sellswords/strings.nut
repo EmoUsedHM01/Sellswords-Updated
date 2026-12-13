@@ -3877,6 +3877,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\items\legend_armor\chain\ssu_armor_hauberk_sleevless_named.nut
 ::Mod_Sellswords.Strings.ssu_armor_hauberk_sleevless_named <- {
+	Name = "Sleeveless Hauberk",
 	Description = "Truly fit for a knight, this sleevless mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments."
 };
 

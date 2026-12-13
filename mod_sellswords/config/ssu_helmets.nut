@@ -927,14 +927,23 @@
 		]
 	},
 	{
-		ID = "ssu_femaleknight_helmet",			 //230,-11
-		Script = "scripts/items/legend_helmets/helmets/ssu_femaleknight_helmet",
+		ID = "ssu_faction_femaleknight_helmet",			 //230,-11
+		Script = "",
 		Sets = [
 			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_flat_top_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_flat"],
+					[1, "top/legend_helmet_faceplate_snub_slit"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
 			}
 		]
 	},

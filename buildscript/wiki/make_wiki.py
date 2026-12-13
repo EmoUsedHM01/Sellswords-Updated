@@ -48,6 +48,8 @@ class Mod:
 		self.legends_scripts = {}
 		self.legends_icons = {}
 		self.legends_gfx = self.read_legends_gfx(legends)
+		self.legends = Path(legends) if legends and Path(legends).exists() else None
+		self.brushes = None
 		self.missing = set()
 		defs = Path(legends) / "mod_legends/!!config/perks_defs.nut" if legends else None
 		if defs and defs.exists():
@@ -130,6 +132,47 @@ class Mod:
 		shutil.copy2(self.game / rel, target)
 		self.copied.append(rel)
 		return True
+
+	def read_brushes(self):
+		"""sprite id -> (where, file) for every unpacked brush: SSU's own, Legends' and the base game's"""
+		found = {}
+		roots = [("game", self.game / "unpacked_brushes" if self.game else None),
+				 ("legends", self.legends / "unpacked" if self.legends else None),
+				 ("ssu", ROOT / "unpacked_brushes")]
+		for where, base in roots:
+			if base is None or not base.exists():
+				continue
+			for meta in base.glob("*/metadata.xml"):
+				for m in re.finditer(r'<sprite\s[^>]*\bid="([^"]+)"[^>]*\bimg="([^"]+)"', read(meta)):
+					found[m.group(1)] = (where, meta.parent / m.group(2).replace("\\", "/"))
+		return found
+
+	def brush_image(self, sprite, size=None):
+		"""markdown for a brush sprite, such as the one a location shows on the world map"""
+		if not sprite:
+			return ""
+		if self.brushes is None:
+			self.brushes = self.read_brushes()
+		width = f' width="{size}"' if size else ""
+		copy = IMAGES_DIR / "brushes" / (sprite + ".png")
+		where, file = self.brushes.get(sprite, (None, None))
+		if where == "ssu" and file.exists():
+			rel = file.relative_to(ROOT).as_posix()
+			return f'<img src="https://raw.githubusercontent.com/{REPO}/{self.branch}/{rel}"{width}/>'
+		if file is not None and file.exists() and not copy.exists():
+			copy.parent.mkdir(parents=True, exist_ok=True)
+			shutil.copy2(file, copy)
+			self.copied.append("brushes/" + copy.name)
+		if copy.exists():
+			return f'<img src="https://raw.githubusercontent.com/{REPO}/{self.branch}/buildscript/wiki/images/brushes/{copy.name}"{width}/>'
+		self.missing.add("brush " + sprite)
+		return ""
+
+	def text_images(self, text, size=None):
+		"""the [img] pictures in a game text, such as the event picture at the top of an origin's description"""
+		pics = [self.image(m.group(1).strip().removeprefix("gfx/"), size)
+				for m in re.finditer(r"\[img\](.*?)\[/img\]", text or "", re.DOTALL)]
+		return [pic for pic in pics if pic]
 
 	def has_image(self, gfx_path):
 		rel = "gfx/" + gfx_path.lstrip("/")
@@ -376,6 +419,9 @@ class Perks:
 	def trees_page(self):
 		out = ["The perk trees Sellswords Updated adds. SSU perks placed into Legends trees are listed on the [Perks](Perks) page.", ""]
 		for key, tree in sorted(self.own_trees().items()):
+			# SpecialTrees and UndeadTrees hold other trees, the special perks get their own section below
+			if key.endswith("Trees"):
+				continue
 			title = self.tree_title(key, tree)
 			out += [f"## {title}", ""]
 			icon = tree.get("Icon")
@@ -388,7 +434,37 @@ class Perks:
 				names = [(self.icon(p.last, 24) + " " + self.name(p.last)).strip() for p in row if isinstance(p, Ref)] if isinstance(row, list) else []
 				out.append(f"| {tier + 1} | {'<br>'.join(names) or '-'} |")
 			out.append("")
+		out.extend(self.specials())
 		return "\n".join(out)
+
+	def specials(self):
+		"""the perks ::Const.Perks.SpecialTrees.addSpecialPerk can roll for a recruit"""
+		rows = []
+		for path in nut_files("mod_sellswords"):
+			src = read(path)
+			if "addSpecialPerk(" not in src or "function addSpecialPerk" in src and src.count("addSpecialPerk(") == 1:
+				continue
+			tokens = tokenize(strip_comments(src))
+			for idx, tok in enumerate(tokens):
+				if tok.text != "addSpecialPerk" or tokens[idx + 1].text != "(" or tokens[idx - 1].text == "function":
+					continue
+				call = parse_value_at(tokens, idx)
+				if not isinstance(call, Call) or len(call.args) < 4 or not isinstance(call.args[1], Ref):
+					continue
+				chance, perk, tier, desc = call.args[:4]
+				rows.append((perk.last, tier, chance, desc))
+		if not rows:
+			return []
+		out = ["## Special perks", "",
+			   "Special perks are not part of a normal perk tree. A new recruit has a small chance to roll one, "
+			   "most of them only for recruits with the matching talent or background, and it is added to a special tree of their own.", "",
+			   "| Perk | Tier | Chance | |", "| --- | --- | --- | --- |"]
+		for const, tier, chance, desc in sorted(rows, key=lambda r: self.name(r[0])):
+			out.append("| {} | {} | {} | {} |".format((self.icon(const, 24) + " " + self.name(const)).strip(),
+				tier if isinstance(tier, int) else "?", f"{chance}%" if isinstance(chance, (int, float)) else "?",
+				f"*{to_markdown(desc, True)}*" if isinstance(desc, str) else ""))
+		out.append("")
+		return out
 
 
 # --- enemies
@@ -543,6 +619,7 @@ class Items:
 			values["_skills"].append(humanize(m.group(1) or m.group(2).replace("_skill", "")))
 		values["_stem"] = path.stem
 		values["_icon"] = self.find_icon(src, ("IconLarge", "Icon"))
+		values["_potential"] = self.potential(src)
 		return values
 
 	def find_icon(self, src, fields):
@@ -572,14 +649,42 @@ class Items:
 
 	def name_of(self, values, path):
 		name = values.get("Name")
-		if isinstance(name, str):
+		if isinstance(name, str) and name:
 			return to_markdown(name, True).replace("**", "")
 		# named items roll their names, show them as the named version of the item they are based on
+		own = self.mod.strings(path.stem).get("Name")
+		if isinstance(own, str) and own:
+			return "Named " + to_markdown(own, True)
 		if "_named_" in path.stem:
 			base = self.mod.strings(path.stem.replace("_named_", "_")).get("Name")
 			if isinstance(base, str):
 				return "Named " + to_markdown(base, True)
+		if values.get("NameList") is not None or "named" in path.stem:
+			parts = [part for part in path.stem.split("_") if part not in ("ssu", "named")]
+			return "Named " + humanize("_".join(parts))
 		return humanize(path.stem)
+
+	@staticmethod
+	def potential(src):
+		"""the stat ranges a named item rolls, from its m.Potential table"""
+		tokens = tokenize(src)
+		for idx, tok in enumerate(tokens):
+			if tok.text == "Potential" and idx + 2 < len(tokens) and tokens[idx + 1].text == "=" and tokens[idx + 2].text == "{":
+				table = parse_value_at(tokens, idx + 2)
+				return table if isinstance(table, dict) else {}
+		return {}
+
+	@staticmethod
+	def stat(values, key, negative=False):
+		"""a stat, or for named items the range it rolls in"""
+		rolled = values.get("_potential", {}).get(key)
+		if isinstance(rolled, dict) and isinstance(rolled.get("min"), (int, float)) and isinstance(rolled.get("max"), (int, float)):
+			low, high = sorted((rolled["min"], rolled["max"]))
+			if negative:
+				low, high = -high, -low
+			return number(low) if low == high else f"{number(low)} to {number(high)}"
+		value = values.get(key)
+		return number(value) if isinstance(value, (int, float)) else "-"
 
 	def weapons_page(self):
 		out = ["Every weapon Sellswords Updated adds. Named weapons roll better stats than listed here, "
@@ -665,18 +770,18 @@ class Items:
 				if not self.is_used(path):
 					continue
 				v = self.item(path)
-				if not isinstance(v.get("Name"), str):
+				if not isinstance(v.get("Name"), str) and v.get("NameList") is None:
 					continue
-				rows.append(v | {"_name": to_markdown(v["Name"], True), "_part": path.parent.name})
+				rows.append(v | {"_name": self.name_of(v, path), "_part": path.parent.name})
 			if not rows:
 				continue
 			out += [f"## {title}", "", "| | Name | Slot | Durability | Weight | Vision | Value |", "| --- | --- | --- | --- | --- | --- | --- |"]
 			for v in sorted(rows, key=lambda r: (r["_part"], r["_name"])):
 				out.append("| {} | {} | {} | {} | {} | {} | {} |".format(
 					self.mod.image(v["_icon"], 48), v["_name"], humanize(v["_part"]).replace("Armor", "Armour"),
-					number(v.get("ConditionMax", "-")) if isinstance(v.get("ConditionMax"), (int, float)) else "-",
-					number(v.get("StaminaModifier", "-")) if isinstance(v.get("StaminaModifier"), (int, float)) else "-",
-					number(v["Vision"]) if isinstance(v.get("Vision"), (int, float)) else "-",
+					self.stat(v, "ConditionMax") if "Condition" not in v["_potential"] else self.stat(v, "Condition"),
+					self.stat(v, "StaminaModifier", negative="StaminaModifier" in v["_potential"]),
+					self.stat(v, "Vision", negative="Vision" in v["_potential"]),
 					number(v.get("Value", "-")) if isinstance(v.get("Value"), (int, float)) else "-"))
 			out.append("")
 		return "\n".join(out)
@@ -747,6 +852,10 @@ class Locations:
 		name = s.get("Name") if isinstance(s.get("Name"), str) else humanize(path.stem.replace("_location", ""))
 		name = re.sub(r"\{\d+\}", "Rival Company", name)
 		out = [f"{level} {to_markdown(name, True)}", ""]
+		brush = re.search(r'addSprite\(\s*"body"\s*\)[\s\S]*?setBrush\(\s*"(\w+)"', src)
+		art = self.mod.brush_image(brush.group(1)) if brush else ""
+		if art:
+			out += [art, ""]
 		desc = s.get("Text") or s.get("Description")
 		if isinstance(desc, str):
 			out += [f"*{to_markdown(desc, True)}*", ""]
@@ -869,6 +978,7 @@ def origins_page(mod):
 			if isinstance(created, Call) and created.args and isinstance(created.args[0], str):
 				desc = created.args[0].replace("%s", "the perk picked in [Mod Settings](Mod-Settings)").replace("%%", "%")
 		if isinstance(desc, str):
+			out += [pic + "\n" for pic in mod.text_images(desc)]
 			out += [to_markdown(desc), ""]
 	hooked = []
 	for path in nut_files("mod_sellswords/hooks/scenarios/world"):
@@ -882,6 +992,7 @@ def origins_page(mod):
 			desc = s.get("Description")
 			out += [f"### {name}", ""]
 			if isinstance(desc, str):
+				out += [pic + "\n" for pic in mod.text_images(desc)]
 				out += [to_markdown(desc), ""]
 			else:
 				out += ["See the origin's description in game.", ""]

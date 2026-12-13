@@ -188,7 +188,7 @@ this.ssu_honoraryknight <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Items.equip(::Legends.Items.pickHelmet([
 				[
 					1,
-					"ssu_femaleknight_helmet",
+					"ssu_faction_femaleknight_helmet",
 					banner
 				]
 			]));
