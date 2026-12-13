@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.16
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.15
 
 - Retaliation now has a 35% chance to apply Stunned with Mace Mastery
