@@ -22,6 +22,25 @@
   - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
   - `scripts/skills/perks/perk_ssu_reachadvantage.nut`
 
+- Knight faction helmets are now built as layered helmet sets instead of their own items
+  - `mod_sellswords/config/ssu_helmets.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knightcommander.nut`
+  - `scripts/entity/tactical/humans/ssu_knight_guest.nut`
+
+- Removed the unused Orc helmets SSU was creating
+  - `scripts/entity/tactical/enemies/ssu_orc_grunt.nut`
+  - `scripts/entity/tactical/enemies/ssu_orc_packleader.nut`
+  - `mod_sellswords/config/ssu_helmets.nut`
+
+- Each Dryad armour and helmet piece now has its own icons and sprites instead of being a numbered variant of a shared one
+  - `scripts/items/legend_armor/*/ssu_dryad_*.nut`
+  - `scripts/items/legend_helmets/*/ssu_dryad_*.nut`
+  - `gfx/ui/items/legend_armor/ssu_dryad_*.png`
+  - `gfx/ui/items/legend_helmets/ssu_dryad_icon_helmet_*.png`
+  - `unpacked_brushes/ssu_dryad_entities`
+
 
 -----------------------------------------------------------------------------------------------------
 

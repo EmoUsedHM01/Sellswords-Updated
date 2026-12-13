@@ -528,6 +528,11 @@ class Items:
 	def __init__(self, mod, drops):
 		self.mod = mod
 		self.drops = drops
+		self.references = "\n".join(read(p) for p in nut_files("mod_sellswords", "scripts")
+									if "scripts/items/" not in p.as_posix() and p.name != "strings.nut")
+
+	def is_used(self, path):
+		return re.search(r"\b" + re.escape(path.stem) + r"\b", self.references) is not None
 
 	def item(self, path):
 		src = read(path)
@@ -554,7 +559,9 @@ class Items:
 				if not any(isinstance(p, str) and p.endswith(".png") for p in pieces):
 					continue
 				first = None
-				for filler in ("", "01", "1", "00", "0", "02"):
+				# variants picked from a list of names, such as ["archer", "warrior"][this.m.Variant], are tried first
+				named = [unquote(t) for t in tokenize(" ".join(re.findall(r"local\s+variant\s*=\s*\[([^\]]*)\]", src))) if t.kind == "string"]
+				for filler in named + ["", "01", "1", "00", "0", "02"]:
 					path = "ui/items/" + "".join(p if p is not None else filler for p in pieces)
 					if filler == "1" or None not in pieces:
 						first = first or path
@@ -591,6 +598,8 @@ class Items:
 			out += [f"## {group}", ""]
 			rows = []
 			for path in paths:
+				if not self.is_used(path):
+					continue
 				v = self.item(path)
 				rows.append((self.name_of(v, path), v, path))
 			for name, v, path in sorted(rows, key=lambda r: r[0]):
@@ -653,6 +662,8 @@ class Items:
 				continue
 			rows = []
 			for path in nut_files(*dirs):
+				if not self.is_used(path):
+					continue
 				v = self.item(path)
 				if not isinstance(v.get("Name"), str):
 					continue

@@ -205,11 +205,11 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 				[2, "ssu_knight_helmet_mid_bread"],			//350,-23						350,10/16
 				[2, "ssu_knight_helmet_mid_decorative"],		 //335,-22
 				[1, "ssu_knight_helmet_mid_unadorned"],			//325 -21
-				[5, "ssu_knight_faction_helm_enclave_armet",banner],  //355,-24 
+				[5, "ssu_faction_knight_helm_enclave_armet",banner],  //355,-24 
 				[1, "ssu_enclave_armet"],			   //355,-24  	
-				[1, "ssu_knight_faction_helm_great_helm_faceplate_01",banner],			//340,-24 
-				[3, "ssu_knight_faction_helm_great_helm_armet_heavy",banner],	 		//345,-23 
-				[1, "ssu_knight_faction_helm_great_helm_frogmouth",banner],	   		//340,-22  															
+				[1, "ssu_faction_knight_helm_great_helm_faceplate_01",banner],			//340,-24 
+				[3, "ssu_faction_knight_helm_great_helm_armet_heavy",banner],	 		//345,-23 
+				[1, "ssu_faction_knight_helm_great_helm_frogmouth",banner],	   		//340,-22  															
 			]));
 		}	
 		else if (dc <= 110)
@@ -221,12 +221,12 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 			]));
 			this.m.Items.equip(::Legends.Items.pickHelmet([				
 				[1, "ssu_knight_helmet_mid_bread"],			//350,-23			   370,8/12				 				
-				[2, "ssu_knight_faction_helm_enclave_armet",banner],  //355,-24 
+				[2, "ssu_faction_knight_helm_enclave_armet",banner],  //355,-24 
 				[1, "ssu_enclave_armet"],			   //355,-24  	
 				[2, "ssu_knight_helmet_mid_bascinet_faceplate"],			   //385,-26
-				[2, "ssu_knight_faction_helm_great_helm_faceplate_02",banner],			//365,-23					
-				[2, "ssu_knight_faction_helm_great_helm_frogmouth_heavy",banner],  		//380,-26 
-				[2, "ssu_knight_faction_helm_great_helm_faceplate_heavy_01",banner],	  //385,-30 					
+				[2, "ssu_faction_knight_helm_great_helm_faceplate_02",banner],			//365,-23					
+				[2, "ssu_faction_knight_helm_great_helm_frogmouth_heavy",banner],  		//380,-26 
+				[2, "ssu_faction_knight_helm_great_helm_faceplate_heavy_01",banner],	  //385,-30 					
 			]));
 		}	
 		else if (dc <= 140)
@@ -236,12 +236,12 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 				[1, "ssu_plate_full_heavy"],	   //380,-49					
 			]));
 			this.m.Items.equip(::Legends.Items.pickHelmet([	   					 	
-				[3, "ssu_knight_faction_helm_enclave_great_bascinet",banner],  //415,-29		  410,6/10
+				[3, "ssu_faction_knight_helm_enclave_great_bascinet",banner],  //415,-29		  410,6/10
 				[1, "ssu_enclave_great_bascinet"],			   //415,-29	
 				[1, "ssu_enclave_armet_late"],			   //400,-28
 				[1, "ssu_knight_helmet_late_mixed"],				//410, min 400	
 				[1, "ssu_knight_helmet_late_mixed_patched"],		//405, min 390 
-				[3, "ssu_knight_faction_helm_great_helm_faceplate_heavy_02",banner],	  //410,-32 					
+				[3, "ssu_faction_knight_helm_great_helm_faceplate_heavy_02",banner],	  //410,-32 					
 			]));
 		}	
 		else if (dc <= 170)
@@ -253,14 +253,14 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 			]));
 			this.m.Items.equip(::Legends.Items.pickHelmet([					
 				[2, "ssu_enclave_great_bascinet_late"],			   //465,-32			 		  440,9/18
-				[5, "ssu_knight_faction_helm_enclave_venitian_bascinet",banner],   //460,-33
+				[5, "ssu_faction_knight_helm_enclave_venitian_bascinet",banner],   //460,-33
 				[3, "ssu_enclave_venitian_bascinet"],			   //460,-33	
-				[1, "ssu_knight_faction_helm_enclave_great_bascinet",banner],  //415,-29	   
+				[1, "ssu_faction_knight_helm_enclave_great_bascinet",banner],  //415,-29	   
 				[1, "ssu_enclave_great_bascinet"],			   //415,-29	
 				[1, "ssu_knight_helmet_late_mixed"],				//410, min 400	
 				[1, "ssu_knight_helmet_late_mixed_patched"],		//405, min 390					
 				[1, "ssu_knight_helmet_late_enclave_ichi"],			   //420
-				[3, "ssu_knight_faction_helm_frogmouth_faceplate",banner],  //440,-30					
+				[3, "ssu_faction_knight_helm_frogmouth_faceplate",banner],  //440,-30					
 			]));
 		}
 		else if (dc <= 200)
@@ -271,7 +271,7 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 				[1, "ssu_plate_full_knight"]		 //430,-56						
 			]));
 			this.m.Items.equip(::Legends.Items.pickHelmet([												
-				[4, "ssu_knight_faction_helm_enclave_great_helm",banner],	//475,-36	   480,4/8
+				[4, "ssu_faction_knight_helm_enclave_great_helm",banner],	//475,-36	   480,4/8
 				[1, "ssu_enclave_great_helm"],				//475,-36						
 				[1, "ssu_enclave_great_bascinet_late"],			  //465,-32
 				[1, "ssu_knight_helmet_late_enclave_ni"],			   //460
@@ -286,7 +286,7 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 			]));
 			this.m.Items.equip(::Legends.Items.pickHelmet([						
 				[1, "ssu_enclave_venitian_bascinet_late"],			   //490,-31				   500,4/8			
-				[4, "ssu_knight_faction_helm_enclave_great_helm_late",banner],	//515
+				[4, "ssu_faction_knight_helm_enclave_great_helm_late",banner],	//515
 				[1, "ssu_enclave_great_helm"],				//475,-36	
 				[2, "ssu_enclave_great_helm_late"],			   //515										
 			]));

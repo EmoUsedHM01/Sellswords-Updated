@@ -59,3 +59,10 @@ remove the SsuReachadvantage swap from buildPerkTree in */mod_sellswords/hooks/s
 remove SsuReachadvantage from */mod_sellswords/config/ssu_y_perk_defs.nut
 remove the perk.ssu_reachadvantage checks in */mod_sellswords/hooks/entity/tactical/actor.nut
 remove its strings in */mod_sellswords/strings.nut (PerkName/PerkDescription.SsuReachadvantage, SsuReachadvantage in PerkDescriptions, ssu_reachadvantage_effect and perk_ssu_reachadvantage tables)
+
+The knight faction helmet items (now layered sets in ssu_helmets.nut) and the orc helmets are no longer given out:
+delete */scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_*.nut (15 files)
+delete */scripts/items/helmets/ssu_helmet_orc_*.nut (5 files)
+delete */scripts/items/legend_helmets/helm/ssu_helmet_orc_*.nut (5 files)
+remove their string tables in */mod_sellswords/strings.nut (ssu_knight_faction_helm_*, ssu_helmet_orc_*)
+remove the ssu_bust_orc_* helmet sprites from the brushes if nothing else uses them

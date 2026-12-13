@@ -23,14 +23,13 @@ this.ssu_dryad_cloak_warrior <- this.inherit("scripts/items/legend_armor/legend_
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
-		this.m.SpriteBack = "ssu_bust_dryad_cloak" + "_" + variant;
-		this.m.SpriteDamagedBack = "ssu_bust_dryad_cloak" + "_" + variant + "_damaged";
-		this.m.SpriteCorpseBack = "ssu_bust_dryad_cloak" + "_" + variant + "_dead";
-		this.m.Icon = "legend_armor/ssu_dryad_icon_cloak" + "_" + variant + ".png";
+		this.m.SpriteBack = "ssu_bust_dryad_cloak_warrior";
+		this.m.SpriteDamagedBack = "ssu_bust_dryad_cloak_warrior_damaged";
+		this.m.SpriteCorpseBack = "ssu_bust_dryad_cloak_warrior_dead";
+		this.m.Icon = "legend_armor/ssu_dryad_icon_cloak_warrior.png";
 		this.m.IconLarge = this.m.Icon;
-		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_cloak" + "_" + variant + ".png";
-		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_cloak" + "_" + variant + ".png";
+		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_cloak_warrior.png";
+		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_cloak_warrior.png";
 	}
 
 	function getTooltip()

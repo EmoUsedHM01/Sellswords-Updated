@@ -26,11 +26,10 @@ this.ssu_dryad_helm_warrior <- this.inherit("scripts/items/legend_helmets/legend
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
-		this.m.Sprite = "ssu_bust_dryad_helmet" + "_" + variant;
-		this.m.SpriteDamaged = "ssu_bust_dryad_helmet" + "_" + variant + "_damaged";
-		this.m.SpriteCorpse = "ssu_bust_dryad_helmet" + "_" + variant + "_dead";
-		this.m.Icon = "legend_helmets/ssu_dryad_icon_helmet" + "_" + variant + ".png";
+		this.m.Sprite = "ssu_bust_dryad_helmet_warrior";
+		this.m.SpriteDamaged = "ssu_bust_dryad_helmet_warrior_damaged";
+		this.m.SpriteCorpse = "ssu_bust_dryad_helmet_warrior_dead";
+		this.m.Icon = "legend_helmets/ssu_dryad_icon_helmet_warrior.png";
 		this.m.IconLarge = this.m.Icon;
 		this.m.OverlayIcon = this.m.Icon;
 		this.m.OverlayIconLarge = this.m.OverlayIcon;

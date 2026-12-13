@@ -24,14 +24,13 @@ this.ssu_dryad_pauldrons_archer <- this.inherit("scripts/items/legend_armor/lege
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
-		this.m.SpriteBack = "ssu_bust_dryad_pauldrons" + "_" + variant;
-		this.m.SpriteDamagedBack = "ssu_bust_dryad_pauldrons" + "_" + variant + "_damaged";
-		this.m.SpriteCorpseBack = "ssu_bust_dryad_pauldrons" + "_" + variant + "_dead";
-		this.m.Icon = "legend_armor/ssu_dryad_icon_pauldrons" + "_" + variant + ".png";
+		this.m.SpriteBack = "ssu_bust_dryad_pauldrons_archer";
+		this.m.SpriteDamagedBack = "ssu_bust_dryad_pauldrons_archer_damaged";
+		this.m.SpriteCorpseBack = "ssu_bust_dryad_pauldrons_archer_dead";
+		this.m.Icon = "legend_armor/ssu_dryad_icon_pauldrons_archer.png";
 		this.m.IconLarge = this.m.Icon;
-		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_pauldrons" + "_" + variant + ".png";
-		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_pauldrons" + "_" + variant + ".png";
+		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_pauldrons_archer.png";
+		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_pauldrons_archer.png";
 	}
 
 	function getTooltip()

@@ -379,12 +379,10 @@ this.ssu_orc_grunt <- this.inherit("scripts/entity/tactical/actor", {
 		this.m.Items.equip(item);				
 		if (this.m.Items.getItemAtSlot(this.Const.ItemSlot.Head) == null)
 		{
-			local helmet = [
-				"helmets/ssu_helmet_orc_bear_head_helm",
-				"helmets/ssu_helmet_orc_bone_helm",
-				"helmets/ssu_helmet_orc_faceplate_helm"
-			];
-			this.m.Items.equip(this.new("scripts/items/" + helmet[this.Math.rand(0, helmet.len() - 1)]));
+			this.m.Items.equip(::Legends.Items.pickHelmet([
+				[1, ::Legends.Helmet.Greenskin.orc_young_heavy_helmet],
+				[1, ::Legends.Helmet.Greenskin.orc_warrior_light_helmet]
+			]));
 		}
 
 		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);

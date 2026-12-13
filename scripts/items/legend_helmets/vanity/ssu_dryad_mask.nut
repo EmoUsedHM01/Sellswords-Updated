@@ -32,7 +32,8 @@ this.ssu_dryad_mask <- this.inherit("scripts/items/legend_helmets/legend_helmet_
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
+		// the mask can look like any of the dryad helmets
+		local variant = ["archer", "warrior", "shaman", "mask_01", "tamer", "mask_02"][this.m.Variant];
 		this.m.Sprite = "ssu_bust_dryad_helmet" + "_" + variant;
 		this.m.SpriteDamaged = "ssu_bust_dryad_helmet" + "_" + variant + "_damaged";
 		this.m.SpriteCorpse = "ssu_bust_dryad_helmet" + "_" + variant + "_dead";

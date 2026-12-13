@@ -388,11 +388,10 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 		
 		if (this.m.Items.getItemAtSlot(this.Const.ItemSlot.Head) == null)
 		{
-			local helmet = [
-				"helmets/ssu_helmet_orc_packleader_medium_helm",
-				"helmets/ssu_helmet_orc_packleader_heavy_helm",
-			];
-			this.m.Items.equip(this.new("scripts/items/" + helmet[this.Math.rand(0, helmet.len() - 1)]));
+			this.m.Items.equip(::Legends.Items.pickHelmet([
+				[1, ::Legends.Helmet.Greenskin.orc_elite_heavy_helmet],
+				[1, ::Legends.Helmet.Greenskin.orc_warrior_heavy_helmet]
+			]));
 		}
 
 		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);

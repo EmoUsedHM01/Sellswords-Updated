@@ -927,66 +927,6 @@
 		]
 	},
 	{
-		ID = "ssu_knight_faction_helm_enclave_great_bascinet",  //355,26 - 435,30  
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_bascinet",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_enclave_armet",   //270,19 - 350,23	 
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_armet",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},
-	{
-		ID = "ssu_knight_faction_helm_enclave_great_helm",   //395,34 - 485,38
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_helm",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_enclave_great_helm_late",   //395,34 - 485,38
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_helm_late",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},		
-	{
-		ID = "ssu_knight_faction_helm_enclave_venitian_bascinet",			  //365,26 - 445,30
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_venitian_bascinet",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
 		ID = "ssu_femaleknight_helmet",			 //230,-11
 		Script = "scripts/items/legend_helmets/helmets/ssu_femaleknight_helmet",
 		Sets = [
@@ -998,126 +938,6 @@
 			}
 		]
 	},
-	{
-		ID = "ssu_knight_faction_helm_great_helm_heavy",			 //305,-20	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_heavy",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},		
-	{
-		ID = "ssu_knight_faction_helm_great_helm_armet",			 //305,-19	 -	
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_armet",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},
-	{
-		ID = "ssu_knight_faction_helm_great_helm_faceplate_01",			 //340,-24	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_01",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},			
-	{
-		ID = "ssu_knight_faction_helm_great_helm_armet_heavy",			 //345,-23	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_armet_heavy",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_great_helm_frogmouth",			 //340,-22	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_frogmouth",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},
-	{
-		ID = "ssu_knight_faction_helm_great_helm_faceplate_02",			 //365,-23	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_02",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_great_helm_frogmouth_heavy",			 //380,-26	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_frogmouth_heavy",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_great_helm_faceplate_heavy_01",			 //385,-30	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_heavy_01",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_great_helm_faceplate_heavy_02",			 //410,-32	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_heavy_02",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
-	{
-		ID = "ssu_knight_faction_helm_frogmouth_faceplate",			 //440,-30	 -
-		Script = "scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_frogmouth_faceplate",
-		Sets = [
-			{
-				Hoods = [],
-				Helms = [],
-				Tops = [],
-				Vanity = []
-			}
-		]
-	},	
 	{
 		ID = "ssu_knight_helmet_early_decorative",		//310,-20   280,-17
 		Script = "",
@@ -5179,46 +4999,6 @@
 		]
 	},
 	{
-		ID = "ssu_orc_packleader_helmet",  //~380
-		Script = "",
-		Sets = [
-			{							
-				Hoods = [
-					[1, "hood/legend_helmet_open_chain_hood"],// 65,-3,225			
-				],
-				Helms = [
-					[1, "helm/ssu_helmet_orc_packleader_medium_helm"],//300,-33,2000,-3	
-					[1, "helm/ssu_helmet_orc_packleader_heavy_helm"],//320,-36,2500,-3					
-				],
-				Tops = [],
-				Vanity = [
-					[3, ""],//10,0,100
-					[2, "vanity/legend_helmet_knotted_tail"],//10,0,100
-					[1, "vanity/legend_helmet_impaled_head"],//10,0,100					
-				]
-			}			
-		]
-	},	
-	{
-		ID = "ssu_orc_grunt_helmet",  //~150-250
-		Script = "",
-		Sets = [
-			{							
-				Hoods = [
-					[3, "hood/legend_helmet_leather_cap"],// 35,-1,75				
-					[1, "hood/legend_helmet_open_chain_hood"],// 65,-3,225					
-				],
-				Helms = [
-					[1, "helm/ssu_helmet_orc_bear_head_helm"],//115,-12,400,-1
-					[1, "helm/ssu_helmet_orc_bone_helm"],//150,-16,600,-1	
-					[1, "helm/ssu_helmet_orc_faceplate_helm"],//185,-20,800,-2					
-				],
-				Tops = [],
-				Vanity = []
-			}			
-		]
-	},	
-	{
 		ID = "ssu_hashshashin_helmet_low",   
 		Script = "",
 		Sets = [
@@ -5417,6 +5197,311 @@
 				Tops = [
 				],
 				Vanity = [
+				]
+			}
+		]
+	},
+	// knight helmets with the faction flair, the knights pass their banner as the variant
+	{
+		ID = "ssu_faction_knight_helm_enclave_armet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_enclave_armet", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_enclave_armet_visor"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_enclave_great_bascinet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_enclave_peaked_bascinet", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_enclave_peaked_bascinet_visor"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_enclave_great_helm",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_enclave_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_enclave_great_jaw"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_enclave_great_helm_late",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_enclave_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_enclave_great_jaw"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_enclave_venitian_bascinet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_enclave_great_bascinet", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_enclave_great_bascinet_visor"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_frogmouth_faceplate",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_frogmouth", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_winged"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_armet",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_armet", 1]
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_armet_heavy",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_armet", 1]
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_faceplate_01",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_curved"],
+					[1, "top/legend_helmet_faceplate_full_breaths"],
+					[1, "top/legend_helmet_faceplate_snub_slit"],
+					[1, "top/legend_helmet_faceplate_long"],
+					[1, "top/legend_helmet_faceplate_snub_nose"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_faceplate_02",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_winged"],
+					[1, "top/legend_helmet_faceplate_pointed"],
+					[1, "top/legend_helmet_faceplate_pointed_slit"],
+					[1, "top/legend_helmet_faceplate_full"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_faceplate_heavy_01",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_curved"],
+					[1, "top/legend_helmet_faceplate_full_breaths"],
+					[1, "top/legend_helmet_faceplate_snub_slit"],
+					[1, "top/legend_helmet_faceplate_long"],
+					[1, "top/legend_helmet_faceplate_snub_nose"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_faceplate_heavy_02",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_great_helm", 1]
+				],
+				Tops = [
+					[1, "top/legend_helmet_faceplate_winged"],
+					[1, "top/legend_helmet_faceplate_pointed"],
+					[1, "top/legend_helmet_faceplate_pointed_slit"],
+					[1, "top/legend_helmet_faceplate_full"]
+				],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_frogmouth",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_chain_hood"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_frogmouth", 1]
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_frogmouth_heavy",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_frogmouth", 1]
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
+				]
+			}
+		]
+	},
+	{
+		ID = "ssu_faction_knight_helm_great_helm_heavy",
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_enclave_bevor"]
+				],
+				Helms = [
+					[1, "helm/legend_helmet_great_helm", 1]
+				],
+				Tops = [],
+				Vanity = [
+					[1, "vanity/legend_helmet_faction_helmet"]
 				]
 			}
 		]

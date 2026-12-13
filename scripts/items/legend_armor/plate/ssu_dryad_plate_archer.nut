@@ -24,14 +24,13 @@ this.ssu_dryad_plate_archer <- this.inherit("scripts/items/legend_armor/legend_a
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
-		this.m.SpriteBack = "ssu_bust_dryad_plate" + "_" + variant;
-		this.m.SpriteDamagedBack = "ssu_bust_dryad_plate" + "_" + variant + "_damaged";
-		this.m.SpriteCorpseBack = "ssu_bust_dryad_plate" + "_" + variant + "_dead";
-		this.m.Icon = "legend_armor/ssu_dryad_icon_plate" + "_" + variant + ".png";
+		this.m.SpriteBack = "ssu_bust_dryad_plate_archer";
+		this.m.SpriteDamagedBack = "ssu_bust_dryad_plate_archer_damaged";
+		this.m.SpriteCorpseBack = "ssu_bust_dryad_plate_archer_dead";
+		this.m.Icon = "legend_armor/ssu_dryad_icon_plate_archer.png";
 		this.m.IconLarge = this.m.Icon;
-		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_plate" + "_" + variant + ".png";
-		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_plate" + "_" + variant + ".png";
+		this.m.OverlayIcon = "legend_armor/ssu_dryad_icon_plate_archer.png";
+		this.m.OverlayIconLarge = "legend_armor/ssu_dryad_inventory_plate_archer.png";
 	}
 
 	function getTooltip()

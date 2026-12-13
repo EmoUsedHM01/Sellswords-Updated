@@ -43,90 +43,90 @@
 	<sprite id="ssu_bust_dryad_body_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bust_dryad_body_dead.png" left="-65" right="66" top="-57" bottom="53" />
 	<sprite id="ssu_bust_dryad_head_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\bust_dryad_head_dead.png" left="-44" right="16" top="-58" bottom="0" />
 
-	<sprite id="ssu_bust_dryad_chain_00" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_00.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_01" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_01.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_02" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_02.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_03" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_03.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_04" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_04.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_00_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_00_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_01_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_01_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_02_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_02_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_03_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_03_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_04_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_04_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_chain_00_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_00_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_chain_01_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_01_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_chain_02_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_02_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_chain_03_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_03_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_chain_04_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_04_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloak_00" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_00.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_01" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_01.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_02" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_02.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_03" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_03.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_04" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_04.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_00_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_00_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_01_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_01_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_02_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_02_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_03_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_03_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_04_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_04_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloak_00_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_00_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloak_01_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_01_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloak_02_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_02_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloak_03_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_03_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloak_04_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_04_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloth_00" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloth_00.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloth_00_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloth_00_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_cloth_00_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloth_00_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_pauldrons_00" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_00.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_01" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_01.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_02" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_02.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_03" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_03.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_04" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_04.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_00_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_00_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_01_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_01_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_02_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_02_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_03_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_03_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_04_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_04_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_pauldrons_00_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_00_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_pauldrons_01_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_01_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_pauldrons_02_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_02_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_pauldrons_03_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_03_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_pauldrons_04_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_04_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_plate_00" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_00.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_01" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_01.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_02" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_02.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_03" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_03.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_04" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_04.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_00_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_00_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_01_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_01_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_02_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_02_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_03_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_03_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_04_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_04_damaged.png" left="-46" right="50" top="-52" bottom="28" />
-	<sprite id="ssu_bust_dryad_plate_00_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_00_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_plate_01_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_01_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_plate_02_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_02_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_plate_03_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_03_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_plate_04_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_04_dead.png" left="-65" right="66" top="-57" bottom="53" />
-	<sprite id="ssu_bust_dryad_cloth_00_dead_arrows" offsetX="6" offsetY="10" f="64FB" ic="FF495054" width="131" height="114" img="entity\bodies\dead_arrows.png" left="-13" right="25" top="-16" bottom="44" />
-	<sprite id="ssu_bust_dryad_cloth_00_dead_javelin" offsetX="6" offsetY="10" f="64FB" ic="FF12182B" width="131" height="134" img="entity\bodies\dead_javelin.png" left="-26" right="6" top="-27" bottom="67" />
+	<sprite id="ssu_bust_dryad_chain_archer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_archer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_shaman" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_shaman.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_warrior" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_warrior.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_grunt" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_grunt.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_tamer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_tamer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_archer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_archer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_shaman_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_shaman_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_warrior_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_warrior_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_grunt_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_grunt_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_tamer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_chain_tamer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_chain_archer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_archer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_chain_shaman_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_shaman_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_chain_warrior_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_warrior_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_chain_grunt_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_grunt_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_chain_tamer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_chain_tamer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloak_archer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_archer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_shaman" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_shaman.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_warrior" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_warrior.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_grunt" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_grunt.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_tamer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_tamer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_archer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_archer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_shaman_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_shaman_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_warrior_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_warrior_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_grunt_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_grunt_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_tamer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloak_tamer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloak_archer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_archer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloak_shaman_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_shaman_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloak_warrior_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_warrior_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloak_grunt_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_grunt_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloak_tamer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloak_tamer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloth" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloth.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloth_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_cloth_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_cloth_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_cloth_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_pauldrons_archer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_archer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_shaman" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_shaman.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_warrior" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_warrior.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_grunt" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_grunt.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_tamer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_tamer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_archer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_archer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_shaman_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_shaman_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_warrior_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_warrior_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_grunt_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_grunt_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_tamer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_pauldrons_tamer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_pauldrons_archer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_archer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_pauldrons_shaman_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_shaman_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_pauldrons_warrior_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_warrior_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_pauldrons_grunt_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_grunt_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_pauldrons_tamer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_pauldrons_tamer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_plate_archer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_archer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_shaman" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_shaman.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_warrior" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_warrior.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_grunt" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_grunt.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_tamer" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_tamer.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_archer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_archer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_shaman_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_shaman_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_warrior_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_warrior_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_grunt_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_grunt_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_tamer_damaged" offsetY="35" ic="FF192231" width="104" height="142" img="entity\bodies\bust_dryad_plate_tamer_damaged.png" left="-46" right="50" top="-52" bottom="28" />
+	<sprite id="ssu_bust_dryad_plate_archer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_archer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_plate_shaman_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_shaman_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_plate_warrior_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_warrior_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_plate_grunt_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_grunt_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_plate_tamer_dead" offsetX="6" offsetY="10" ic="FF374D76" width="131" height="114" img="entity\bodies\bust_dryad_plate_tamer_dead.png" left="-65" right="66" top="-57" bottom="53" />
+	<sprite id="ssu_bust_dryad_cloth_dead_arrows" offsetX="6" offsetY="10" f="64FB" ic="FF495054" width="131" height="114" img="entity\bodies\dead_arrows.png" left="-13" right="25" top="-16" bottom="44" />
+	<sprite id="ssu_bust_dryad_cloth_dead_javelin" offsetX="6" offsetY="10" f="64FB" ic="FF12182B" width="131" height="134" img="entity\bodies\dead_javelin.png" left="-26" right="6" top="-27" bottom="67" />
 
-	<sprite id="ssu_bust_dryad_helmet_00" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_00.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_01" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_01.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_02" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_02.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_03" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_03.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_04" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_04.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_05" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_05.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_00_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_00_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_01_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_01_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_02_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_02_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_03_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_03_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_04_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_04_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_05_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_05_damaged.png" left="-44" right="42" top="-28" bottom="73" />
-	<sprite id="ssu_bust_dryad_helmet_00_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_00_dead.png" left="-44" right="16" top="-58" bottom="0" />
-	<sprite id="ssu_bust_dryad_helmet_01_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_01_dead.png" left="-44" right="16" top="-58" bottom="0" />
-	<sprite id="ssu_bust_dryad_helmet_02_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_02_dead.png" left="-44" right="16" top="-58" bottom="0" />
-	<sprite id="ssu_bust_dryad_helmet_03_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_03_dead.png" left="-44" right="16" top="-58" bottom="0" />
-	<sprite id="ssu_bust_dryad_helmet_04_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_04_dead.png" left="-44" right="16" top="-58" bottom="0" />
-	<sprite id="ssu_bust_dryad_helmet_05_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_05_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_archer" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_archer.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_warrior" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_warrior.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_shaman" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_shaman.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_mask_01" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_mask_01.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_tamer" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_tamer.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_mask_02" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_mask_02.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_archer_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_archer_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_warrior_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_warrior_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_shaman_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_shaman_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_mask_01_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_mask_01_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_tamer_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_tamer_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_mask_02_damaged" offsetY="35" ic="FF2A568B" width="86" height="102" img="entity\helmets\bust_dryad_helmet_mask_02_damaged.png" left="-44" right="42" top="-28" bottom="73" />
+	<sprite id="ssu_bust_dryad_helmet_archer_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_archer_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_warrior_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_warrior_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_shaman_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_shaman_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_mask_01_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_mask_01_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_tamer_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_tamer_dead.png" left="-44" right="16" top="-58" bottom="0" />
+	<sprite id="ssu_bust_dryad_helmet_mask_02_dead" offsetX="6" offsetY="10" f="64F6" f1="-15" f2="-15" ic="FF4F6B9B" width="131" height="125" img="entity\helmets\bust_dryad_helmet_mask_02_dead.png" left="-44" right="16" top="-58" bottom="0" />
 
 	<sprite id="ssu_bust_dryad_horns_00" offsetY="35" f="64F0" ic="FF4E5053" width="184" height="222" img="entity\helmets\bust_dryad_horns_00.png" left="-67" right="68" top="-40" bottom="108" />
 	<sprite id="ssu_bust_dryad_horns_01" offsetY="35" f="64F0" ic="FF4E5053" width="184" height="222" img="entity\helmets\bust_dryad_horns_01.png" left="-67" right="68" top="-40" bottom="108" />

@@ -24,12 +24,11 @@ this.ssu_dryad_cloth <- this.inherit("scripts/items/legend_armor/legend_armor", 
 
 	function updateVariant()
 	{
-		local variant = this.m.Variant > 9 ? this.m.Variant : "0" + this.m.Variant;
-		this.m.Sprite = "ssu_bust_dryad_cloth" + "_" + variant;
-		this.m.SpriteDamaged = "ssu_bust_dryad_cloth" + "_" + variant + "_damaged";
-		this.m.SpriteCorpse = "ssu_bust_dryad_cloth" + "_" + variant + "_dead";
-		this.m.IconLarge = "legend_armor/ssu_dryad_inventory_cloth" + "_" + variant + ".png";
-		this.m.Icon = "legend_armor/ssu_dryad_icon_cloth" + "_" + variant + ".png";
+		this.m.Sprite = "ssu_bust_dryad_cloth";
+		this.m.SpriteDamaged = "ssu_bust_dryad_cloth_damaged";
+		this.m.SpriteCorpse = "ssu_bust_dryad_cloth_dead";
+		this.m.IconLarge = "legend_armor/ssu_dryad_inventory_cloth.png";
+		this.m.Icon = "legend_armor/ssu_dryad_icon_cloth.png";
 	}
 
 	function getTooltip()
