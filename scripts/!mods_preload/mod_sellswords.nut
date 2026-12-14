@@ -117,3 +117,12 @@
 
 	::include("mod_sellswords/load.nut");
 }, ::Hooks.QueueBucket.Normal);
+
+::Mod_Sellswords.HooksMod.queue(">mod_nggh_magic_concept", function()
+{
+	if (!::Is_MC_Exist)
+		return;
+
+	foreach (file in ::IO.enumerateFiles("mod_sellswords/hooks_mc"))
+		::include(file);
+}, ::Hooks.QueueBucket.AfterHooks);
