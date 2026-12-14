@@ -37,6 +37,9 @@
   - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
   - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss.nut`
 
+- Updated the origin group to the new Legends format
+  - `mod_sellswords/config/ssu_scenarios.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
