@@ -1,8 +1,15 @@
 # Sellswords Updated Changelog
 
+## 9.0.18
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.17
 
-- Added Magic Concepts compatibility so SSU's enemies can be charmed: humans use the charm settings of the closest vanilla or Legends enemy, dryads keep their own backgrounds, greenskins become their vanilla or Legends counterpart (undead are left out)
+- Added Magic Concepts compatibility so SSU's enemies can be charmed
   - `mod_sellswords/hooks_mc/charmed_units.nut`
   - `scripts/!mods_preload/mod_sellswords.nut`
 
