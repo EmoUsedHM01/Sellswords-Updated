@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.17
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.16
 
 - Merged Escape Artist's effects into Freedom of Movement. Beast Slayers and the Sellswords origin setting now use Freedom of Movement instead
