@@ -5,8 +5,12 @@
 - Cleaned up SSUs custom dual-wield positioning
   - `mod_sellswords\config\ssu_dual_wield.nut`
 
-- Furinkazan moved from row 4 to row 5 (4 is for Mastery)
+- Furinkazan moved from row 4 to row 5
   - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/strings.nut`
+
+- Audacious Charge adds Furinkazan to the perk tree again (row 5)
+  - `scripts/skills/perks/perk_ssu_audaciouscharge.nut`
   - `mod_sellswords/strings.nut`
 
 

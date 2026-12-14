@@ -1755,8 +1755,6 @@ A training a day keeps the exhaustion away.
 
 [color=%passive%][u]Passive:[/u][/color]
 • Reduce the Fatigue cost of all your skills and movement by a percentage equal to [color=%negative%]20%[/color] of your maximum usable Fatigue after gear weight is accounted for.
-
-• Picking the perk will also add [color=%perk%]Furinkazan[/color] to your perk map.
 ";
 
 ::Const.Strings.PerkDescription.LegendSmackdown = @"
@@ -1819,8 +1817,6 @@ Practice in physical movement with a partner has given the ability to take the l
 
 [color=%passive%][u]Passive:[/u][/color]
  • The [color=%skill%]Rotation[/color] skill can now target enemies as well as allies. If you don't have [color=%perk%]Rotation[/color], taking this perk will grant you it for as long as you have this perk.
-
-• Picking the perk will also add [color=%perk%]Furinkazan[/color] to your perk map, which reduces the cost of [color=%skill%]Rotation[/color].
 
 • Costs [color=%negative%]3[/color] AP and [color=%negative%]25[/color] Fatigue.
 ";
@@ -1990,8 +1986,6 @@ Work those feet!
 
 • The Fatigue Cost of the skill increases by [color=%positive%]1[/color] for every 1 point of total penalty to maximum Fatigue from head and body Armor above 15, up to a maximum Fatigue Cost of [color=%negative%]20[/color].
 
-• Picking the perk will also add [color=%perk%]Furinkazan[/color] to your perk map, which reduces the cost of [color=%skill%]Footwork[/color].
-
 • Costs [color=%negative%]3[/color] AP and [color=%negative%]10[/color] Fatigue.
 ";
 
@@ -2000,8 +1994,6 @@ Just like dancing with your nan when you were young.
 
 [color=%active%][u]Active:[/u][/color]
 • Unlocks the [color=%skill%]Rotation[/color] skill which allows two characters to switch places while ignoring Zone of Control, as long as neither character is [color=%status%]Stunned[/color], [color=%status%]Rooted[/color] or otherwise disabled.
-
-• Picking this perk will also add [color=%perk%]Furinkazan[/color] to your perk map, which reduces the cost of [color=%skill%]Rotation[/color]
 
 • Costs [color=%negative%]3[/color] AP and [color=%negative%]25[/color] Fatigue.
 ";
@@ -2013,8 +2005,6 @@ Just like dancing with your nan when you were young.
 • Unlocks the [color=%skill%]Evasion[/color] skill which enables this character to move swiftly and safely through any Zone of Control for the next whole turn without incurring any free attacks. The first attack against you will be an automatic miss.
 
 • Can only be used if your total armor weight is [color=%negative%]30[/color] or less.
-
-• Picking this perk will also add [color=%perk%]Furinkazan[/color] to your perk map, which reduces the cost of [color=%skill%]Evasion[/color]
 
 • Costs [color=%negative%]4[/color] AP and [color=%negative%]30[/color] Fatigue.
 ";
