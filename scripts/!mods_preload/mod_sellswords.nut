@@ -9,7 +9,8 @@
 	SellswordsPerk = "Student",
 	AllLootDrops = false,
 	DualWieldVisuals = true,
-	AutoLevel = false
+	AutoLevel = false,
+	FatigueRecoveryRework = true
 };
 
 ::Mod_Sellswords.HooksMod <- ::Hooks.register(::Mod_Sellswords.ID, ::Mod_Sellswords.Version, ::Mod_Sellswords.Name);
@@ -77,6 +78,13 @@
 		::Mod_Sellswords.Strings.mod_sellswords.AutoLevel.Name,
 		::Mod_Sellswords.Strings.mod_sellswords.AutoLevel.Description
 	);
+	page.addDivider("divider_fatigue");
+	local settingFatigueRecoveryRework = page.addBooleanSetting(
+		"FatigueRecoveryRework",
+		true,
+		::Mod_Sellswords.Strings.mod_sellswords.FatigueRecoveryRework.Name,
+		::Mod_Sellswords.Strings.mod_sellswords.FatigueRecoveryRework.Description
+	);
 
 	// Settings for that config 
 	settingSellswordsEnable.addCallback(function(_value) {
@@ -96,6 +104,7 @@
 	settingSellswordsPerk.addCallback(function(_value) { ::Mod_Sellswords.SellswordsPerk = _value; });
 	settingAllLootDrops.addCallback(function(_value) { ::Mod_Sellswords.AllLootDrops = _value; });
 	settingAutoLevel.addCallback(function(_value) { ::Mod_Sellswords.AutoLevel = _value; });
+	settingFatigueRecoveryRework.addCallback(function(_value) { ::Mod_Sellswords.FatigueRecoveryRework = _value; });
 	settingDualWieldVisuals.addCallback(function(_value) {
 		::Mod_Sellswords.DualWieldVisuals = _value;
 

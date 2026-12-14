@@ -3251,7 +3251,9 @@ Unleash an arcing barrage of lightning!
 	Tooltip4 = "The character\'s level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, main characters gain a perk every two levels, and supporting characters gain a perk every five levels.",
 	Tooltip5 = "This character is currently in the fighting line. Click to toggle character into reserves status. (Hotkey \'S\', \'A\' and \'D\' to cycle bros)",
 	Tooltip6 = "This character is currently in reserves. Click to toggle character into the fighting line. While in reserves, character will eat and drink more supplies, and only participate in combat if company is under attack. (Hotkey \'S\', \'A\' and \'D\' to cycle bros)",
-	Tooltip7 = "Reserves/Fighting Status"
+	Tooltip7 = "Reserves/Fighting Status",
+	FatigueRework = "Fatigue is gained for every action, like moving or using skills, and when being hit in combat or dodging in melee. Each turn it is reduced by the character\'s usual recovery rate minus [color=%negative%]5[/color], plus [color=%positive%]1[/color] for every [color=%positive%]10[/color] current Maximum Fatigue (normally [color=%positive%]10[/color] plus [color=%positive%]1[/color] per [color=%positive%]10[/color]), or as much as necessary for a character to start every turn with that much less than their Maximum Fatigue. If a character accumulates too much fatigue they may need to rest a turn (i.e. do nothing) before being able to use more specialized skills again.",
+	FatigueRecovery = "Recovers [color=%positive%]{1}[/color] Fatigue each turn"
 };
 
 // mod_sellswords\hooks_bdplus\ssu_arena_compositions.nut
@@ -6147,5 +6149,9 @@ Unleash an arcing barrage of lightning!
 	AutoLevel = {
 		Name = "Enable Auto Level",
 		Description = "When enabled, a brother who levels up gains every attribute instead of choosing three, each by a smaller amount than usual.\n\nEach level gives +2 to +3 Hitpoints, Fatigue, Initiative and Ranged Skill, +2 Melee Skill and +1 to +2 Resolve, Melee Defense and Ranged Defense. Each talent star has a 50% chance to add 1 more.\n\nDisabled by default."
+	},
+	FatigueRecoveryRework = {
+		Name = "Fatigue Recovery Rework",
+		Description = "When enabled, every character recovers 5 less Fatigue each turn than usual, plus 1 for every 10 points of their current Maximum Fatigue (after armor, weapons and other penalties). For a normal brother that is 10 plus 1 per 10 instead of a flat 15, while enemies with a higher recovery rate keep the difference. Traits, injuries, perks and effects that change Fatigue recovery still apply.\n\nEnabled by default."
 	}
 };

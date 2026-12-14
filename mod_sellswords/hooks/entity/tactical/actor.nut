@@ -7,6 +7,35 @@
 		this.getSkills().add(this.new("scripts/skills/effects/ssu_armor_fatigue_recovery_effect"));
 	}
 
+	q.getSsuFatigueRecovery <- function()
+	{
+		local p = this.getCurrentProperties();
+
+		if (!::Mod_Sellswords.FatigueRecoveryRework)
+			return p.FatigueRecoveryRate;
+
+		return p.FatigueRecoveryRate - 5 + this.Math.floor(this.getFatigueMax() / 10);
+	}
+
+	q.onTurnStart = @(__original) function()
+	{
+		if (!::Mod_Sellswords.FatigueRecoveryRework || !this.isAlive())
+			return __original();
+
+		local p = this.m.CurrentProperties;
+		local recovery = this.getSsuFatigueRecovery();
+		this.m.Fatigue = this.Math.max(0, this.Math.min(this.getFatigueMax() - recovery, this.m.Fatigue - this.Math.max(0, recovery) * p.FatigueRecoveryRateMult));
+
+		local rate = p.FatigueRecoveryRate;
+		p.FatigueRecoveryRate = 0;
+		local ret = __original();
+
+		if (this.m.CurrentProperties == p)
+			p.FatigueRecoveryRate = rate;
+
+		return ret;
+	}
+
 	q.onOtherActorDeath = @(__original) function ( _killer, _victim, _skill )
 	{
 		if (!this.m.IsAlive || this.m.IsDying)

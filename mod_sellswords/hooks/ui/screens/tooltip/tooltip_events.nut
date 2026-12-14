@@ -3,6 +3,33 @@
 	local general_queryUIElementTooltipData = o.general_queryUIElementTooltipData;
 	o.general_queryUIElementTooltipData = function (_entityId, _elementId, _elementOwner )
 	{
+		if (_elementId == "character-stats.Fatigue" && ::Mod_Sellswords.FatigueRecoveryRework)
+		{
+			local ret = general_queryUIElementTooltipData(_entityId, _elementId, _elementOwner);
+			if (ret == null)
+				return ret;
+
+			foreach (entry in ret)
+			{
+				if (entry.id == 2)
+					entry.text = ::Mod_Sellswords.Strings.tooltip_events.FatigueRework;
+			}
+
+			local entity = _entityId != null ? ::Tactical.getEntityByID(_entityId) : null;
+			if (entity != null && ::isKindOf(entity, "actor"))
+			{
+				local recovery = ::Math.floor(::Math.max(0, entity.getSsuFatigueRecovery()) * entity.getCurrentProperties().FatigueRecoveryRateMult);
+				ret.push({
+					id = 6,
+					type = "text",
+					icon = "ui/icons/fatigue.png",
+					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.tooltip_events.FatigueRecovery, recovery)
+				});
+			}
+
+			return ret;
+		}
+
 		switch(_elementId)
 		{
 		case "character-screen.left-panel-header-module.Experience":

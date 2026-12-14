@@ -16,6 +16,12 @@
 - Swapped all Pacifist entries for Peaceful (Pacifist is phased out)
   - `mod_sellswords/config/ssu_z_background_perks.nut`
 
+- Added a Fatigue Recovery Rework setting (enabled by default). It's calc'd as Fatigue recovery - 5, plus 1 for every 10 current Maximum Fatigue (10 + 1 per 10 for a normal brother). The Fatigue tooltip explains it and shows the recovery per turn if you are interested
+  - `scripts/!mods_preload/mod_sellswords.nut`
+  - `mod_sellswords/hooks/entity/tactical/actor.nut`
+  - `mod_sellswords/hooks/ui/screens/tooltip/tooltip_events.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
