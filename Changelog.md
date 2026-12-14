@@ -22,6 +22,14 @@
   - `mod_sellswords/hooks/ui/screens/tooltip/tooltip_events.nut`
   - `mod_sellswords/strings.nut`
 
+- Auto Level mod setting reworked
+  - `mod_sellswords/config/ssu_auto_level.nut`
+  - `mod_sellswords/strings.nut`
+
+- The Apotheosis Potion now grants a Veteran level up instead of its permanent +1 Hitpoints and Fatigue
+  - `mod_sellswords/hooks/items/misc/anatomist/apotheosis_potion_item.nut` (new)
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

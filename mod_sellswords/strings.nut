@@ -2673,6 +2673,11 @@ Unleash an arcing barrage of lightning!
 	Name = "Bunt"
 };
 
+// mod_sellswords\hooks\items\misc\anatomist\apotheosis_potion_item.nut
+::Mod_Sellswords.Strings.apotheosis_potion_item <- {
+	Tooltip = "Grants a [color=%positive%]Veteran level up[/color], raising the attributes picked by [color=%positive%]+1[/color]"
+};
+
 // mod_sellswords\hooks\scenarios\world\anatomists_scenario.nut
 ::Mod_Sellswords.Strings.anatomists_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_181.png[/img][/p][p]Fueled by an unquenchable thirst for knowledge, the Anatomists have spent years dissecting the exotic and the alien. With social mores dogging their research, however, they\'ve decided to form a mercenary company to acquire new source of fresh specimens.\n\n[color=#bcad8c]Advanced Researchers:[/color] Start with three elite Anatomists and high funds. Doubles the Anatomist drop chance for potions.\n[color=#bcad8c]Fresh Specimens:[/color] Characters come with the \'Resilient\' perk, which allows you to withstand mutations from up to two sequences.[/p]",
@@ -6148,7 +6153,7 @@ Unleash an arcing barrage of lightning!
 	},
 	AutoLevel = {
 		Name = "Enable Auto Level",
-		Description = "When enabled, a brother who levels up gains every attribute instead of choosing three, each by a smaller amount than usual.\n\nEach level gives +2 to +3 Hitpoints, Fatigue, Initiative and Ranged Skill, +2 Melee Skill and +1 to +2 Resolve, Melee Defense and Ranged Defense. Each talent star has a 50% chance to add 1 more.\n\nDisabled by default."
+		Description = "When enabled, a brother who levels up gains every attribute instead of choosing three.\n\nEach attribute is rolled as it normally would be on a level up, talent stars included, and then lowered by 1. For example, a 3 star Melee Skill that would roll +4 gives +3 instead.\n\nDisabled by default."
 	},
 	FatigueRecoveryRework = {
 		Name = "Fatigue Recovery Rework",
