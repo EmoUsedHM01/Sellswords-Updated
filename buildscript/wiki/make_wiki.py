@@ -217,7 +217,7 @@ class Mod:
 class Perks:
 	DEF_FILES = ["mod_sellswords/config/ssu_y_perk_defs.nut", "mod_sellswords/config/ssu_necro_perk_defs.nut"]
 	# perks still defined for old saves but no longer given out, see todo.txt
-	HIDDEN = {"SsuReachadvantage"}
+	HIDDEN = {"SsuReachadvantage", "SsuNavigator"}
 
 	def __init__(self, mod):
 		self.mod = mod

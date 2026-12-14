@@ -95,7 +95,7 @@ this.ssu_sellsword_tank <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_battleheart"));	
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_guardian"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));	
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_furinkazan"));
+		::Legends.Perks.grant(this, ::Legends.Perk.LegendFreedomOfMovement);
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_relentless"));
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)

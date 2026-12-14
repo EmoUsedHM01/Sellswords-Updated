@@ -87,7 +87,7 @@ this.ssu_sellswordveteran_tank <- this.inherit("scripts/entity/tactical/human", 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_battleheart"));	
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_guardian"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));	
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_furinkazan"));
+		::Legends.Perks.grant(this, ::Legends.Perk.LegendFreedomOfMovement);
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_steel_brow"));			
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_bullseye"));	

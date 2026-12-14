@@ -333,7 +333,7 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		this.m.Skills.add(::new("scripts/skills/perks/perk_steel_brow"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_fearsome"));
 		this.m.Skills.add(::new("scripts/skills/perks/perk_footwork"));
-		this.m.Skills.add(::new("scripts/skills/perks/perk_ssu_furinkazan"));
+		::Legends.Perks.grant(this, ::Legends.Perk.LegendFreedomOfMovement);
 		this.m.Skills.add(::new("scripts/skills/perks/perk_legend_battleheart"));
 		
 		if ("Assets" in ::World && ::World.Assets != null && ::World.Assets.getCombatDifficulty() == ::Const.Difficulty.Legendary)

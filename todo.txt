@@ -67,3 +67,10 @@ delete */scripts/items/helmets/ssu_helmet_orc_*.nut (5 files)
 delete */scripts/items/legend_helmets/helm/ssu_helmet_orc_*.nut (5 files)
 remove their string tables in */mod_sellswords/strings.nut (ssu_knight_faction_helm_*, ssu_helmet_orc_*)
 remove the ssu_bust_orc_* helmet sprites from the brushes if nothing else uses them
+
+Navigator is no longer in the Fast tree (Furinkazan took its place):
+delete */scripts/skills/perks/perk_ssu_navigator.nut
+delete */scripts/skills/effects/ssu_steps_guided_temp.nut
+delete */gfx/ui/perks/ssu_navigator.png and ssu_navigator_bw.png
+remove SsuNavigator from */mod_sellswords/config/ssu_y_perk_defs.nut
+remove its strings in */mod_sellswords/strings.nut (PerkName/PerkDescription.SsuNavigator, SsuNavigator in PerkDescriptions, ssu_steps_guided_temp table)

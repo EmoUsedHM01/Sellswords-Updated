@@ -293,10 +293,9 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 
 	function onAfterUpdate( _properties )
 	{
-		local frkz = this.getContainer().hasSkill("perk.ssu_furinkazan");
-		this.m.FatigueCostMult = _properties.IsFleetfooted || frkz ? 0.5 : 1.0;
+		this.m.FatigueCostMult = _properties.IsFleetfooted ? 0.5 : 1.0;
 
-		if (this.getContainer().getActor().getSkills().hasSkill("effects.goblin_grunt_potion") || frkz)
+		if (this.getContainer().getActor().getSkills().hasSkill("effects.goblin_grunt_potion"))
 			this.m.ActionPointCost = 3;
 	}
 

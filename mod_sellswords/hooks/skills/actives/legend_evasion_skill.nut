@@ -10,10 +10,9 @@
 
 	q.onAfterUpdate <- function ( _properties )
 	{
-		local frkz = this.getContainer().hasSkill("perk.ssu_furinkazan");
-		this.m.FatigueCostMult = _properties.IsFleetfooted || frkz ? 0.5 : 1.0;
+		this.m.FatigueCostMult = _properties.IsFleetfooted ? 0.5 : 1.0;
 
-		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || this.getContainer().hasSkill("effects.ssu_goblin_sequence") || frkz)
+		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || this.getContainer().hasSkill("effects.ssu_goblin_sequence"))
 		{
 			this.m.ActionPointCost = 3;
 		}

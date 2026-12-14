@@ -2,7 +2,40 @@
 
 ## 9.0.18
 
-- 
+- Freedom of Movement's Ranged Defense chance to dodge nets now also dodges roots and webs
+  - `mod_sellswords/hooks/skills/effects/rooted_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/web_effect.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut`
+  - `mod_sellswords/strings.nut`
+
+- Removed Freedom of Movement's free Break Free at the start of the turn
+  - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut` (deleted)
+
+- Furinkazan is now in the Fast tree (row 4) instead of being added by other perks, and replaces Navigator there
+  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_footwork.nut` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_athlete.nut` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_evasion.nut` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_rotation.nut` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_twirl.nut`
+  - `mod_sellswords/hooks/skills/actives/footwork.nut`
+  - `scripts/skills/perks/perk_ssu_audaciouscharge.nut`
+
+- Reworked Furinkazan to discount movement skills that end in an attack, Freedom of Movement discounts the regular movement skills
+  - `scripts/skills/perks/perk_ssu_furinkazan.nut`
+  - `scripts/skills/actives/ssu_charge.nut`
+  - `mod_sellswords/hooks/skills/actives/footwork.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_climb_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_evasion_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/rotation.nut`
+  - `mod_sellswords/hooks/skills/actives/lunge_skill.nut`
+  - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
+  - `mod_sellswords/strings.nut`
+
+- Changed some enemies to have Freedom of Movement instead of Furinkazan
+  - `scripts/entity/tactical/humans/ssu_sellsword_tank.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
+  - `scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss.nut`
 
 
 -----------------------------------------------------------------------------------------------------

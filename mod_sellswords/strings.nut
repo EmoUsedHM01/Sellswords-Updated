@@ -1157,7 +1157,7 @@ Protect your allies with your shield!
 Master the art of movement!
 
 [color=%passive%][u]Passive:[/u][/color]
-• Reduce the Action Point cost of [color=%skill%]Rotation[/color], [color=%skill%]Footwork[/color], [color=%skill%]Evasion[/color], [color=%skill%]Climb[/color], and [color=%skill%]Audacious Charge[/color] by [color=%negative%]1[/color] and reduce Fatigue costs by [color=%negative%]50%[/color]
+• Reduces the Action Point cost of movement skills that end in an attack, [color=%skill%]Lunge[/color], [color=%skill%]Great Lunge[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color], and [color=%skill%]Audacious Charge[/color], by [color=%negative%]1[/color] and their Fatigue cost by [color=%negative%]50%[/color].
 ";
 
 ::Const.Strings.PerkName.SsuGrandslam <- "Grand Slam";
@@ -2093,7 +2093,7 @@ You've learned advanced net throwing techniques.
 Others see it as magic, but your deft hands know better.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Grants a chance to dodge nets with Ranged Defense.
+• Grants a chance to dodge nets, roots and webs with Ranged Defense.
 
 • At the start of your turn, perform a free [color=%skill%]Break Free[/color] action.
 
@@ -2106,15 +2106,13 @@ Others see it as magic, but your deft hands know better.
 Stand your ground, but be ready to leave if necessary.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Reduces Fatigue cost of [color=%skill%]Climb[/color], [color=%skill%]Lunge[/color], [color=%skill%]Footwork[/color], [color=%skill%]Rotation[/color], [color=%skill%]Leap[/color], [color=%skill%]Quick Step[/color], [color=%skill%]Evasion[/color] by [color=%negative%]50%[/color].
+• Reduces Fatigue cost of [color=%skill%]Climb[/color], [color=%skill%]Footwork[/color], [color=%skill%]Rotation[/color], [color=%skill%]Leap[/color], [color=%skill%]Quick Step[/color], [color=%skill%]Evasion[/color] by [color=%negative%]50%[/color].
 
 • The Action Point cost of [color=%skill%]Climb[/color], [color=%skill%]Footwork[/color] and [color=%skill%]Rotation[/color] is reduced by [color=%negative%]1[/color], [color=%skill%]Leap[/color] by [color=%negative%]3[/color] and [color=%skill%]Evasion[/color] by [color=%negative%]2[/color].
 
 • Picking this perk will also add [color=%perk%]Tactical Maneuvers[/color] to your perk tree.
 
-• Grants a chance to dodge nets with Ranged Defense.
-
-• At the start of your turn, perform a free [color=%skill%]Break Free[/color] action.
+• Grants a chance to dodge nets, roots and webs with Ranged Defense.
 
 • When freeing yourself or allies gain a baseline [color=%positive%]99%[/color] chance to succeed in removing rooting effects, such as nets, vines, webs, and ensnarement by some beasts.
 
@@ -3127,7 +3125,8 @@ Unleash an arcing barrage of lightning!
 // mod_sellswords\hooks\skills\perks\perk_legend_escape_artist.nut
 ::Mod_Sellswords.Strings.perk_legend_escape_artist <- {
 	Log1 = "{1} breaks free (Chance: {2}, Rolled: {3})",
-	Log2 = "{1} fails to break free (Chance: {2}, Rolled: {3})"
+	Log2 = "{1} fails to break free (Chance: {2}, Rolled: {3})",
+	Log3 = "{1} slips free before being caught (Chance: {2}, Rolled: {3})"
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_in_the_zone.nut
