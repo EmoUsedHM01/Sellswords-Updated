@@ -70,7 +70,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/deserter_background", ["scripts/skills/perks/perk_legend_back_to_basics"], [{def = ::Legends.Perk.LegendBackToBasics, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/eunuch_background", ["scripts/skills/perks/perk_legend_pacifist"], [{def = ::Legends.Perk.LegendPacifist, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/eunuch_background", ["scripts/skills/perks/perk_legend_peaceful"], [{def = ::Legends.Perk.LegendPeaceful, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/executioner_background", ["scripts/skills/perks/perk_coup_de_grace"], [{def = ::Legends.Perk.CoupDeGrace, level = 0, optional = false}]);
 
@@ -130,7 +130,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_commander_noble_background", ["scripts/skills/perks/perk_legend_assured_conquest"], [{def = ::Legends.Perk.LegendAssuredConquest, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_commander_peddler_background", ["scripts/skills/perks/perk_legend_pacifist"], [{def = ::Legends.Perk.LegendPacifist, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_commander_peddler_background", ["scripts/skills/perks/perk_legend_peaceful"], [{def = ::Legends.Perk.LegendPeaceful, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_commander_ranger_background", ["scripts/skills/perks/perk_legend_keen_eyesight"], [{def = ::Legends.Perk.LegendKeenEyesight, level = 0, optional = false}]);
 
@@ -144,7 +144,7 @@
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_dervish_background", ["scripts/skills/perks/perk_battle_flow"], [{def = ::Legends.Perk.BattleFlow, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_donkey_background", ["scripts/skills/perks/perk_legend_pacifist"], [{def = ::Legends.Perk.LegendPacifist, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_donkey_background", ["scripts/skills/perks/perk_legend_peaceful"], [{def = ::Legends.Perk.LegendPeaceful, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/legend_druid_background", ["scripts/skills/perks/perk_pathfinder"], [{def = ::Legends.Perk.Pathfinder, level = 0, optional = false}]);
 
@@ -244,12 +244,12 @@
 // Greenskin Invasion Ranger
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/orc_slayer_background", ["scripts/skills/perks/perk_head_hunter"], [{def = ::Legends.Perk.HeadHunter, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/pacified_flagellant_background", ["scripts/skills/perks/perk_legend_pacifist"], [{def = ::Legends.Perk.LegendPacifist, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/pacified_flagellant_background", ["scripts/skills/perks/perk_legend_peaceful"], [{def = ::Legends.Perk.LegendPeaceful, level = 0, optional = false}]);
 
 // Oathtaker
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/paladin_background", ["scripts/skills/perks/perk_battle_forged"], [{def = ::Legends.Perk.BattleForged, level = 0, optional = false}]);
 
-::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/peddler_background", ["scripts/skills/perks/perk_legend_pacifist"], [{def = ::Legends.Perk.LegendPacifist, level = 0, optional = false}]);
+::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/peddler_background", ["scripts/skills/perks/perk_legend_peaceful"], [{def = ::Legends.Perk.LegendPeaceful, level = 0, optional = false}]);
 
 ::Mod_Sellswords.setupBackground("scripts/skills/backgrounds/pimp_background", ["scripts/skills/perks/perk_legend_manipulative"], [{def = ::Legends.Perk.LegendManipulative, level = 0, optional = false}]);
 

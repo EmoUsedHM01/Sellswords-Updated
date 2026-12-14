@@ -9,9 +9,12 @@
   - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
   - `mod_sellswords/strings.nut`
 
-- Audacious Charge adds Furinkazan to the perk tree again (row 5)
+- Audacious Charge adds Furinkazan to the perk tree again
   - `scripts/skills/perks/perk_ssu_audaciouscharge.nut`
   - `mod_sellswords/strings.nut`
+
+- Swapped all Pacifist entries for Peaceful (Pacifist is phased out)
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
 
 
 -----------------------------------------------------------------------------------------------------
