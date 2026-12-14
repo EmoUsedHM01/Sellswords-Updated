@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.19
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.18
 
 - Freedom of Movement's Ranged Defense chance to dodge nets now also dodges roots and webs
