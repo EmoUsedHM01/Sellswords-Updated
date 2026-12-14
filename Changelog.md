@@ -2,7 +2,8 @@
 
 ## 9.0.20
 
-- 
+- Fixed syntax
+ - `mod_sellswords\hooks\items\misc\anatomist\apotheosis_potion_item.nut`
 
 
 -----------------------------------------------------------------------------------------------------

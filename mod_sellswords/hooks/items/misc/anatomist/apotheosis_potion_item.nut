@@ -27,7 +27,7 @@
 		return ret;
 	}
 
-	q.onUse = function( _actor, _item = null )
+	q.onUse = @(__original) function( _actor, _item = null )
 	{
 		if (::isKindOf(_actor, "player"))
 		{
