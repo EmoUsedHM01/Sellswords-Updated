@@ -2773,7 +2773,8 @@ Unleash an arcing barrage of lightning!
 // mod_sellswords\hooks\skills\actives\chop.nut
 ::Mod_Sellswords.Strings.chop <- {
 	Tooltip1 = "Always hits the body.",
-	Tooltip2 = "Inflicts additional [color=%positive%]{1}%[/color] damage on a hit to the head"
+	Tooltip2 = "Inflicts additional [color=%positive%]{1}%[/color] damage on a hit to the head",
+	Tooltip3 = "Strikes [color=%positive%]twice[/color], each hit dealing [color=%negative%]-20%[/color] damage"
 };
 
 // mod_sellswords\hooks\skills\actives\ghastly_touch.nut

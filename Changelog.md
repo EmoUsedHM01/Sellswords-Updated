@@ -40,6 +40,10 @@
 - Updated the origin group to the new Legends format
   - `mod_sellswords/config/ssu_scenarios.nut`
 
+- Skullsplitter now gives Hack its extra attack
+  - `mod_sellswords/hooks/skills/actives/chop.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
