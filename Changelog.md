@@ -5,6 +5,10 @@
 - Cleaned up SSUs custom dual-wield positioning
   - `mod_sellswords\config\ssu_dual_wield.nut`
 
+- Furinkazan moved from row 4 to row 5 (4 is for Mastery)
+  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

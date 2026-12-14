@@ -7,7 +7,7 @@
 ::Const.Perks.CalmTree.Tree[1].push(::Const.Perks.PerkDefs.SsuClarity);
 
 // Fast tree
-::Const.Perks.FastTree.Tree[3].push(::Const.Perks.PerkDefs.SsuFurinkazan);
+::Const.Perks.FastTree.Tree[4].push(::Const.Perks.PerkDefs.SsuFurinkazan);
 
 // Fit tree, Patient Hunter is the Legends perk
 ::Const.Perks.FitTree.Tree[5].push(::Const.Perks.PerkDefs.LegendPatientHunter);

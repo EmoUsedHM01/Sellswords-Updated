@@ -1157,7 +1157,9 @@ Protect your allies with your shield!
 Master the art of movement!
 
 [color=%passive%][u]Passive:[/u][/color]
-• Reduces the Action Point cost of movement skills that end in an attack, [color=%skill%]Lunge[/color], [color=%skill%]Great Lunge[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color], and [color=%skill%]Audacious Charge[/color], by [color=%negative%]1[/color] and their Fatigue cost by [color=%negative%]50%[/color].
+• Reduces the Action Point cost of movement skills that end in an attack by [color=%negative%]1[/color] and their Fatigue cost by [color=%negative%]50%[/color]
+
+• Affects [color=%skill%]Lunge[/color], [color=%skill%]Great Lunge[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color], and [color=%skill%]Audacious Charge[/color].
 ";
 
 ::Const.Strings.PerkName.SsuGrandslam <- "Grand Slam";
