@@ -6,7 +6,7 @@
 
 	// portraits can not show the tilt, so the weapons are upright there, with the main hand one on the left
 	PortraitDistance = 44,	// pixels between the main hand and the off hand weapon
-	PortraitForward = 0,	// pixels both weapons are moved towards where the unit is facing
+	PortraitForward = 20,	// pixels both weapons are moved towards where the unit is facing
 	PortraitDown = 0,		// pixels both weapons are moved down
 
 	Paired = [

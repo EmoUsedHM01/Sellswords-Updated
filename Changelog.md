@@ -2,7 +2,8 @@
 
 ## 9.0.19
 
-- 
+- Cleaned up SSUs custom dual-wield positioning
+  - `mod_sellswords\config\ssu_dual_wield.nut`
 
 
 -----------------------------------------------------------------------------------------------------
