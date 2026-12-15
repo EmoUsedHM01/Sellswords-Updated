@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.22
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.21
 
 - Skullsplitter's Cull refund now gives back half the cost for killing a Breaking enemy too, the same as Wavering
