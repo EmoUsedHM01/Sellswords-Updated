@@ -2817,12 +2817,6 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} has stunned {2} for one turn"
 };
 
-// mod_sellswords\hooks\skills\actives\legend_chain_lightning_skill.nut
-::Mod_Sellswords.Strings.legend_chain_lightning_skill <- {
-	Description = "Unleash a powerful bolt of lightning that arcs between multiple enemies, dealing damage to each one in its path. Requires a Mystic Staff.",
-	Tooltip = "Inflicts [color=%damage%]15[/color] - [color=%damage%]30[/color] Armor ignoring damage and chains between up to three additional adjacent targets on hit"
-};
-
 // mod_sellswords\hooks\skills\actives\legend_cheer_on_skill.nut
 ::Mod_Sellswords.Strings.legend_cheer_on_skill <- {
 	Tooltip = "You have [color=%positive%]{1}[/color] medicine."

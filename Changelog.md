@@ -9,6 +9,10 @@
 - Fixed southern recruits crashing the roster from the new Legends southern name split
   - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
 
+- Removed SSU's Chain Lightning hooks
+  - `mod_sellswords/hooks/skills/actives/legend_chain_lightning_skill.nut` (deleted)
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
