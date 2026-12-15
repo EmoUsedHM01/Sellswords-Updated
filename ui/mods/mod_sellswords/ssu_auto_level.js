@@ -18,7 +18,8 @@ CharacterScreenLeftPanelHeaderModule.prototype.createLevelUpDialogSubHeader = fu
 	}
 	else
 	{
-		Constants.Game.MAX_STATS_INCREASE_COUNT = SsuAutoLevel.DefaultCount;
+		var picks = levelUp !== null && 'ssuLevelUpPicks' in levelUp ? Math.round(levelUp.ssuLevelUpPicks) : SsuAutoLevel.DefaultCount;
+		Constants.Game.MAX_STATS_INCREASE_COUNT = Math.max(1, Math.min(picks, Object.keys(this.mLevelUpLeftStatsRows).length + Object.keys(this.mLevelUpRightStatsRows).length));
 	}
 
 	return SsuAutoLevel.createSubHeader.call(this);
@@ -38,6 +39,13 @@ CharacterScreenLeftPanelHeaderModule.prototype.createLevelUpDialogContent = func
 				self.increaseLevelUpStatValue(_row.Button);
 			});
 		});
+
+		var label = this.mCurrentPopupDialog.findPopupDialogSubHeaderContainer().find('.label:first');
+		if (label.length > 0)
+		{
+			label.html('0 / ' + Constants.Game.MAX_STATS_INCREASE_COUNT);
+		}
+		this.setLevelUpDialogToFinish();
 
 		this.mDataSource.notifyBackendDiceThrow();
 	}

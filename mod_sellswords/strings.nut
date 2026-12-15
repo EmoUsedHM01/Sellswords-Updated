@@ -6145,6 +6145,10 @@ Unleash an arcing barrage of lightning!
 		Name = "Enable SSU Dual-Wield Visuals",
 		Description = "When enabled, characters wielding a weapon in each hand hold them side by side and tilted down in battle, instead of the crossed weapons Legends uses.\n\nEnabled by default."
 	},
+	LevelUpPicks = {
+		Name = "Level Up Picks",
+		Description = "How many attributes you can pick to raise on a level up, from 1 to 8. Has no effect while Auto Level is enabled, since that raises every attribute.\n\nDefault is 3."
+	},
 	AutoLevel = {
 		Name = "Enable Auto Level",
 		Description = "When enabled, a brother who levels up gains every attribute instead of choosing three.\n\nEach attribute is rolled as it normally would be on a level up, talent stars included, and then lowered by 1. For example, a 3 star Melee Skill that would roll +4 gives +3 instead.\n\nDisabled by default."

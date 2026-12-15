@@ -10,6 +10,7 @@
 	AllLootDrops = false,
 	DualWieldVisuals = true,
 	AutoLevel = false,
+	LevelUpPicks = 3,
 	FatigueRecoveryRework = true
 };
 
@@ -78,6 +79,12 @@
 		::Mod_Sellswords.Strings.mod_sellswords.AutoLevel.Name,
 		::Mod_Sellswords.Strings.mod_sellswords.AutoLevel.Description
 	);
+	local settingLevelUpPicks = page.addRangeSetting(
+		"LevelUpPicks",
+		3, 1, 8, 1.0,
+		::Mod_Sellswords.Strings.mod_sellswords.LevelUpPicks.Name,
+		::Mod_Sellswords.Strings.mod_sellswords.LevelUpPicks.Description
+	);
 	page.addDivider("divider_fatigue");
 	local settingFatigueRecoveryRework = page.addBooleanSetting(
 		"FatigueRecoveryRework",
@@ -104,6 +111,7 @@
 	settingSellswordsPerk.addCallback(function(_value) { ::Mod_Sellswords.SellswordsPerk = _value; });
 	settingAllLootDrops.addCallback(function(_value) { ::Mod_Sellswords.AllLootDrops = _value; });
 	settingAutoLevel.addCallback(function(_value) { ::Mod_Sellswords.AutoLevel = _value; });
+	settingLevelUpPicks.addCallback(function(_value) { ::Mod_Sellswords.LevelUpPicks = _value; });
 	settingFatigueRecoveryRework.addCallback(function(_value) { ::Mod_Sellswords.FatigueRecoveryRework = _value; });
 	settingDualWieldVisuals.addCallback(function(_value) {
 		::Mod_Sellswords.DualWieldVisuals = _value;

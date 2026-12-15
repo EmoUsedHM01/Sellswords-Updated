@@ -81,6 +81,7 @@
 
 		local ret = __original();
 		ret.ssuAutoLevel <- ::Mod_Sellswords.AutoLevelUp.isActive(this);
+		ret.ssuLevelUpPicks <- ::Mod_Sellswords.LevelUpPicks;
 		return ret;
 	}
 

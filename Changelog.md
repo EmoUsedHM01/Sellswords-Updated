@@ -13,6 +13,15 @@
   - `mod_sellswords/hooks/skills/actives/legend_chain_lightning_skill.nut` (deleted)
   - `mod_sellswords/strings.nut`
 
+- Fixed Auto Level not letting you confirm a level up when one of the rolls was +0
+  - `ui/mods/mod_sellswords/ssu_auto_level.js`
+
+- Added a Level Up Picks setting next to Auto Level
+  - `scripts/!mods_preload/mod_sellswords.nut`
+  - `mod_sellswords/hooks/entity/tactical/player.nut`
+  - `ui/mods/mod_sellswords/ssu_auto_level.js`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
