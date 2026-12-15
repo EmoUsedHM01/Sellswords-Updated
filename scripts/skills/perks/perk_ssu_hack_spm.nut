@@ -27,7 +27,7 @@ this.perk_ssu_hack_spm <- this.inherit("scripts/skills/skill", {
 			this.m.CullTargetMorale = _targetEntity.getMoraleState();
 	}
 
-	// Cull gives back half its cost for killing a wavering enemy and all of it for a fleeing one
+	// Cull gives back half its cost for killing a wavering or breaking enemy and all of it for a fleeing one
 	function onTargetKilled( _targetEntity, _skill )
 	{
 		if (!this.isCull(_skill))
@@ -37,7 +37,7 @@ this.perk_ssu_hack_spm <- this.inherit("scripts/skills/skill", {
 
 		if (this.m.CullTargetMorale == this.Const.MoraleState.Fleeing)
 			refund = 1.0;
-		else if (this.m.CullTargetMorale == this.Const.MoraleState.Wavering)
+		else if (this.m.CullTargetMorale == this.Const.MoraleState.Wavering || this.m.CullTargetMorale == this.Const.MoraleState.Breaking)
 			refund = 0.5;
 
 		this.m.CullTargetMorale = -1;

@@ -1112,7 +1112,7 @@ Unleash the full potential of your axe with a series of devastating enhancements
 
 • [color=%skill%]Chop[/color] deals [color=%positive%]+50%[/color] more damage to Hitpoints when hitting the head.
 
-• [color=%skill%]Cull[/color] refunds [color=%positive%]half[/color] of its Action Point and Fatigue cost when it kills a [color=%status%]Wavering[/color] enemy, and [color=%positive%]all[/color] of it when it kills a [color=%status%]Fleeing[/color] one.
+• [color=%skill%]Cull[/color] refunds [color=%positive%]half[/color] of its Action Point and Fatigue cost when it kills a [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color] enemy, and [color=%positive%]all[/color] of it when it kills a [color=%status%]Fleeing[/color] one.
 ";
 
 ::Const.Strings.PerkName.SsuFob <- "Flurry of Blows";

@@ -2,7 +2,9 @@
 
 ## 9.0.21
 
-- 
+- Skullsplitter's Cull refund now gives back half the cost for killing a Breaking enemy too, the same as Wavering
+  - `scripts/skills/perks/perk_ssu_hack_spm.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------
