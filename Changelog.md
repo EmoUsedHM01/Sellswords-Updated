@@ -6,6 +6,9 @@
   - `scripts/skills/perks/perk_ssu_hack_spm.nut`
   - `mod_sellswords/strings.nut`
 
+- Fixed southern recruits crashing the roster from the new Legends southern name split
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -53,11 +53,18 @@
 
 		this.m.IsNew = false;
 
-		if (this.m.LastNames.len() == 0 && this.m.Ethnicity == 1)
+		if (this.m.LastNames.len() == 0 && (this.m.Ethnicity == 1 || this.m.Ethnicity == 2))
 			this.m.LastNames = this.Const.Strings.SouthernNamesLast;
 
 		if (actor.getTitle() == "" && this.m.LastNames.len() != 0 && this.Math.rand(0, 1) == 1)
-			actor.setTitle(this.m.LastNames[this.Math.rand(0, this.m.LastNames.len() - 1)]);
+		{
+			local lastName = this.m.LastNames[this.Math.rand(0, this.m.LastNames.len() - 1)];
+
+			if (this.isBackgroundType(this.Const.BackgroundType.Female))
+				lastName = ::String.replace(lastName, "Ibn ", "Bint ");
+
+			actor.setTitle(lastName);
+		}
 
 		if (actor.getTitle() == "" && this.m.Titles.len() != 0 && this.Math.rand(0, 3) == 3)
 			actor.setTitle(this.m.Titles[this.Math.rand(0, this.m.Titles.len() - 1)]);
@@ -70,19 +77,15 @@
 			{
 				names = this.Const.Strings.CharacterNames;
 
-				if (this.m.Ethnicity == 1)
+				if (this.m.Ethnicity == 1 || this.m.Ethnicity == 2)
 					names = this.Const.Strings.SouthernNames;
-				else if (this.m.Ethnicity == 2)
-					names = this.Const.Strings.BarbarianNames;
 
 				if (this.isBackgroundType(this.Const.BackgroundType.Female))
 				{
 					names = this.Const.Strings.CharacterNamesFemale;
 
-					if (this.m.Ethnicity == 1)
-						names = this.Const.Strings.SouthernFemaleNames;
-					else if (this.m.Ethnicity == 2)
-						names = this.Const.Strings.CharacterNamesFemaleNorse;
+					if (this.m.Ethnicity == 1 || this.m.Ethnicity == 2)
+						names = this.Const.Strings.SouthernNamesFemale;
 				}
 			}
 
