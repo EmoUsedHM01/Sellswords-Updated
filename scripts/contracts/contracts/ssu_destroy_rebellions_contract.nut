@@ -23,12 +23,12 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		this.m.MakeAllSpawnsResetOrdersOnContractEnd = false;
 		this.m.MakeAllSpawnsAttackableByAIOnceDiscovered = true;
 		this.m.DescriptionTemplates = [
-			"Tensions rise in %s. A formidable rebel leader has emerged, spreading chaos and defiance in his wake.",
-			"From the heart of %s emerges a rebel leader, determined to overthrow the existing order and claim power.",
-			"Behold, the rise of a rebel leader in %s, his defiance unmatched, his cause unstoppable!",
-			"The streets of %s are ablaze with rebellion, led by a fierce leader whose resolve is unchallenged and strength unmatched!",
-			"The oppressed people of %s rally under the banner of their new leader, a rebel of unmatched determination.",
-			"A powerful rebel leader rises in %s, his rule marked by defiance and the promise of change."
+			"A rebel host is marching on %s. Its lords will pay well to see it broken.",
+			"A hedge knight has raised his banner against %s, and every cutthroat in the land has flocked to it.",
+			"Rebels mean to put %s to the torch. Crowns await the company that stops them.",
+			"The lords of %s have a rebellion on their hands and too few swords to put it down.",
+			"There is talk of open revolt around %s. Somebody will have to cut it short.",
+			"Outlaws and deserters have risen up against %s under the banner of a disgraced knight."
 		];
 	}
 
@@ -128,7 +128,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					if (this.Flags.get("IsBrigand"))
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Bandits);					
-						party = f.spawnEntity(nearest_bandits.getTile(), "Rebellions", false, this.Const.World.Spawn.SsuBanditMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
+						party = f.spawnEntity(nearest_bandits.getTile(), "Rebels", false, this.Const.World.Spawn.SsuBanditMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
 						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_player_02");
 						party.getSprite("banner").setBrush(nearest_bandits.getBanner());						
@@ -136,7 +136,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					else if (this.Flags.get("IsNomad"))
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.OrientalBandits);						
-						party = f.spawnEntity(nearest_nomads.getTile(), "Rebellions", false, this.Const.World.Spawn.SsuNomadMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
+						party = f.spawnEntity(nearest_nomads.getTile(), "Rebels", false, this.Const.World.Spawn.SsuNomadMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
 						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_player_14");	
 						party.getSprite("banner").setBrush(nearest_nomads.getBanner());						
@@ -144,7 +144,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					else if (this.Flags.get("IsBarbarian"))
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Barbarians);						
-						party = f.spawnEntity(nearest_barbarians.getTile(), "Rebellions", false, this.Const.World.Spawn.SsuBarbarianMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
+						party = f.spawnEntity(nearest_barbarians.getTile(), "Rebels", false, this.Const.World.Spawn.SsuBarbarianMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
 						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_wildman_02");
 						party.getSprite("banner").setBrush(nearest_barbarians.getBanner());						

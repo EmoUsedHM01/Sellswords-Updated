@@ -6,6 +6,20 @@
   - `scripts/skills/effects/ssu_flaming_arrows_effect.nut`
   - `mod_sellswords/strings.nut`
 
+- Rewrote the text for most of the SSU contracts and events
+  - `mod_sellswords/strings.nut`
+  - `scripts/contracts/contracts/ssu_destroy_rebellions_contract.nut`
+  - `scripts/contracts/contracts/ssu_explore_treasures_contract.nut`
+  - `scripts/contracts/contracts/ssu_purge_infection_contract.nut`
+
+- The stolen relic of Recover Lost Treasures now has a name, the contract text referred to it but none was ever set
+  - `scripts/contracts/contracts/ssu_explore_treasures_contract.nut`
+  - `mod_sellswords/strings.nut`
+
+- Retreating from the World Tree now shows a text instead of an empty event
+  - `scripts/events/events/ssu_dryad_tree_enter_event.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

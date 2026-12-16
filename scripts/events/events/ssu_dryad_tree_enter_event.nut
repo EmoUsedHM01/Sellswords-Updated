@@ -256,7 +256,7 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Defeat",
-			Text = "[img]gfx/ui/events/event_22.png[/img]",
+			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Defeat,
 			Image = "",
 			List = [],
 			Characters = [],

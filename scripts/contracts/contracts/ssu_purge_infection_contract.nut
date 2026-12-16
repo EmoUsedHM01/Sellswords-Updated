@@ -44,12 +44,12 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		this.m.Flags.set("NecroEscaped", 0);
 		this.m.Flags.set("IsDone", false);
 		this.m.DescriptionTemplates = [
-			"The dead rise in %s, spreading fear and chaos. Purge the undead and restore peace to the town.",
-			"From the town of %s emerges a threat of the undead. Cleanse the area and reclaim the town.",
-			"Behold, the rise of the undead in %s. Your mission: to eradicate this unholy menace and bring safety.",
-			"The streets of %s are overrun with the undead. A sellsword is needed to purge this blight and restore order.",
-			"The restless dead have emerged in %s, spreading terror. Rid the town of these horrors and bring peace.",
-			"An undead horde threatens %s. Your task: to eliminate the undead and ensure the safety of its people."
+			"A plague has taken hold at %s, and those it kills do not stay down.",
+			"Necromancers are breeding a horde out of the sick at %s. They must not be allowed to leave.",
+			"The dead walk at %s. A noble house wants the place burned clean, and the culprits with it.",
+			"Something worse than sickness is spreading from %s, and it is being spread on purpose.",
+			"The infected of %s must be put to the torch before the rot reaches the next town.",
+			"Necromancers have turned %s into a nursery for the dead. Purge it, and let none of them escape."
 		];
 	}
 

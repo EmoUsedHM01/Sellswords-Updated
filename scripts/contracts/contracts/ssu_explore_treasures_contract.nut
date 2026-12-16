@@ -19,12 +19,12 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Name;
 		this.m.TimeOut = this.Time.getVirtualTimeF() + this.World.getTime().SecondsPerDay * 7.0;
 		this.m.DescriptionTemplates = [
-			"An ancient idol, sacred to %s, has been stolen. Its recovery promises untold rewards, including a famed item!",
-			"From the depths of an enemy camp comes a quest to retrieve a lost idol, with the promise of a famed item as your reward.",
-			"Behold, the call to recover a revered idol from an enemy camp, with a famed item waiting for the hero who succeeds!",
-			"The people of %s seek a champion to reclaim their sacred idol, offering a famed item as a reward for its return.",
-			"A revered idol, lost to the ages, must be recovered from an enemy camp. The reward: a famed item of great renown.",
-			"An ancient idol has been taken from %s, and its recovery will be handsomely rewarded with a famed item."
+			"Barbarians have made off with a relic sacred to %s. A famed prize awaits whoever brings it home.",
+			"A sacred relic has been stolen from %s, and its people will pay to have it back.",
+			"The folk of %s have lost their holy relic to raiders, and their nerve along with it.",
+			"Raiders carried off the pride of %s in the night. There is talk of a famed trophy in their camp as well.",
+			"Without its relic, %s fears for the harvest. Crowns and plunder for the company that recovers it.",
+			"A relic stolen from %s sits in a barbarian camp, beside a prize worth a good deal more."
 		];
 	}
 
@@ -124,6 +124,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 
 		this.m.Destination = this.WeakTableRef(best);
 		this.m.Flags.set("DestinationName", this.m.Destination.getName());
+		this.m.Flags.set("ItemName", ::MSU.Array.rand(::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Relics));
 		this.m.Payment.Pool = 1200 * this.getPaymentMult() * this.Math.pow(this.getDifficultyMult(), this.Const.World.Assets.ContractRewardPOW) * this.getReputationToPaymentMult();
 
 		this.m.Payment.Completion = 0.2;
@@ -138,7 +139,8 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 			function start()
 			{
 				this.Contract.m.BulletpointsObjectives = [
-					"Go and explore %location%, you'll get a famed %prizetype% called %prizename% as a bonus"
+					"Recover %item% from %location%",
+					"The famed %prizetype% %prizename% is yours to keep"
 				];
 
 				if (this.Math.rand(1, 100) <= this.Const.Contracts.Settings.IntroChance)
@@ -369,7 +371,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		]);	
 		_vars.push([
 			"item",
-			this.m.Flags.get("ItemName")
+			this.m.Flags.has("ItemName") ? this.m.Flags.get("ItemName") : ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Relics[0] // contracts taken before the relic had a name
 		]);		
 		_vars.push([
 			"direction",
