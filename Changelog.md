@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.23
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.22
 
 - Fire Arrows and Fire Bolts now deal fire damage instead of piercing damage and ignite the tile they hit, rather than adding a second fire hit on top of the shot
