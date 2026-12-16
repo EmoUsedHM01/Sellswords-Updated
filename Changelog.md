@@ -2,7 +2,8 @@
 
 ## 9.0.23
 
-- 
+- Fixed SSU overwriting the skills for the Named Longsword
+  - `mod_sellswords\hooks\items\weapons\named\legend_named_longsword.nut`
 
 
 -----------------------------------------------------------------------------------------------------
