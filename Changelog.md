@@ -2,7 +2,9 @@
 
 ## 9.0.22
 
-- 
+- Fire Arrows and Fire Bolts now deal fire damage instead of piercing damage and ignite the tile they hit, rather than adding a second fire hit on top of the shot
+  - `scripts/skills/effects/ssu_flaming_arrows_effect.nut`
+  - `mod_sellswords/strings.nut`
 
 
 -----------------------------------------------------------------------------------------------------

@@ -1,8 +1,6 @@
 this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 	m = {
-		TargetTile = null,
-		DamageMin = 10,
-		DamageMax = 20
+		TargetTile = null
 	},
 	function create()
 	{
@@ -16,7 +14,7 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 		this.m.IsStacking = false;
 		this.m.IsHidden = true;
 	}
-	
+
 	function getTooltip()
 	{
 		local ret = this.getDefaultTooltip();
@@ -30,14 +28,37 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 		]);
 		return ret;
 	}
-	
+
+	function isShotWithFireAmmo( _skill )
+	{
+		if (_skill == null || !_skill.isAttack() || !_skill.isRanged())
+			return false;
+
+		local item = _skill.getItem();
+
+		if (item == null || !item.isItemType(::Const.Items.ItemType.Weapon) || item.getID() == "weapon.goblin_crossbow")
+			return false;
+
+		return item.isWeaponType(::Const.Items.WeaponType.Bow) || item.isWeaponType(::Const.Items.WeaponType.Crossbow);
+	}
+
 	function onBeforeTargetHit( _skill, _targetEntity, _hitInfo )
 	{
+		this.m.TargetTile = null;
+
+		if (!this.isShotWithFireAmmo(_skill))
+			return;
+
 		this.m.TargetTile = _targetEntity.getTile();
 
-		local mainhand = this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
-		this.m.DamageMin = this.Math.round(mainhand.getDamageMin() * 0.5);
-		this.m.DamageMax = this.Math.round(mainhand.getDamageMax() * 0.5);
+		if (_hitInfo.DamageType == ::Const.Damage.DamageType.Piercing)
+		{
+			_hitInfo.DamageType = ::Const.Damage.DamageType.Burning;
+			local injuries = ::Const.Damage.getApplicableInjuries(_hitInfo.DamageType, _hitInfo.BodyPart, _targetEntity);
+
+			if (injuries.len() > 0)
+				_hitInfo.Injuries = injuries;
+		}
 	}
 
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
@@ -47,9 +68,7 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 			this.Time.scheduleEvent(this.TimeUnit.Real, 50, this.onApply.bindenv(_skill), {
 				Skill = _skill,
 				User = this.getContainer().getActor(),
-				TargetTile = this.m.TargetTile,
-				DamageMin = this.m.DamageMin,
-				DamageMax = this.m.DamageMax
+				TargetTile = this.m.TargetTile
 			});
 		}
 		this.m.TargetTile = null;
@@ -57,14 +76,6 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 
 	function onApply( _data )
 	{
-		local item = this.getContainer().getActor().getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
-
-		if (!(item.isWeaponType(::Const.Items.WeaponType.Bow) || item.isWeaponType(::Const.Items.WeaponType.Crossbow)))
-			return;
-
-		if (item.getID() == "weapon.goblin_crossbow")
-			return;
-
 		local targets = [];
 		targets.push(_data.TargetTile);
 
@@ -108,9 +119,6 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 					tile.spawnDetail("impact_decal", this.Const.Tactical.DetailFlag.Scorchmark, false, true);
 				}
 			}
-
-			if (tile.IsOccupiedByActor) // Apply the damage
-				::Const.Tactical.Common.onApplyFire(tile, tile.getEntity());
 		}
 	}
 

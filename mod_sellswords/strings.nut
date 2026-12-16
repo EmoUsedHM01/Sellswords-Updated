@@ -3697,7 +3697,7 @@ Unleash an arcing barrage of lightning!
 // scripts\items\ammo\ssu_quiver_of_fire_arrows.nut
 ::Mod_Sellswords.Strings.ssu_quiver_of_fire_arrows <- {
 	Name = "Quiver of Fire Arrows",
-	Description = "A quiver of arrows with a oiled tip and a sparker on the rim.\nIt will inflict an additional 50% of damage as fire damage and ignite the ground the target stands on for 2 turns, does extra damage against undead and trees.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of arrows with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
 	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
 };
@@ -3705,7 +3705,7 @@ Unleash an arcing barrage of lightning!
 // scripts\items\ammo\ssu_quiver_of_fire_bolts.nut
 ::Mod_Sellswords.Strings.ssu_quiver_of_fire_bolts <- {
 	Name = "Quiver of Fire Bolts",
-	Description = "A quiver of bolts with a oiled tip and a sparker on the rim.\nIt will inflict an additional 50% of damage as fire damage and ignite the ground the target stands on for 2 turns, does extra damage against undead and trees.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of bolts with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
 	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
 };
@@ -5474,7 +5474,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\effects\ssu_flaming_arrows_effect.nut
 ::Mod_Sellswords.Strings.ssu_flaming_arrows_effect <- {
-	Tooltip = "Inflicts additional fire damage based on 50% weapon damage, ignites ground beneath the target"
+	Tooltip = "Deals fire damage instead of piercing damage and ignites the ground beneath the target on a hit"
 };
 
 // scripts\skills\effects\ssu_fob_effect.nut
