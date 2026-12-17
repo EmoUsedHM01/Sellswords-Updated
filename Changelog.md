@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.24
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.23
 
 - Fixed SSU overwriting the skills for the Named Longsword
