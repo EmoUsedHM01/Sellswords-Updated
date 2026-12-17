@@ -3,7 +3,10 @@
 	q.onAddEquipment = @(__original) function()
 	{
 		local items = this.getContainer().getActor().getItems();
-		items.equip(this.new("scripts/items/weapons/ssu_heavy_mining_pick"));
+		items.equip(::Legends.Items.pickItem([
+			[1, "weapons/pickaxe"],
+			[1, "weapons/ssu_heavy_mining_pick"]
+		], "scripts/items/"));
 		items.equip(::Legends.Items.pickArmor([
 			[
 				1,

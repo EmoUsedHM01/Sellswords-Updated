@@ -5,6 +5,9 @@
 - Fixed SSU overwriting the skills for the Named Longsword
   - `mod_sellswords\hooks\items\weapons\named\legend_named_longsword.nut`
 
+- Miners now have an equal chance to start with either a Pickaxe or a Heavy Mining Pick
+  - `mod_sellswords/hooks/skills/backgrounds/miner_background.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
