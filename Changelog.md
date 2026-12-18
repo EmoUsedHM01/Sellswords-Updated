@@ -2,7 +2,26 @@
 
 ## 9.0.24
 
-- 
+- Sequences and their upgraded effects now use the Legends anatomist potion icons instead
+  - `scripts/items/misc/anatomist/ssu_basilisk_sentry_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_basilisk_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_demon_alp_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_enraged_hyena_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_greenwood_schrat_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_redback_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_rock_unhold_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_skin_ghoul_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_stollwurm_sequence_item.nut`
+  - `scripts/items/misc/anatomist/ssu_white_direwolf_sequence_item.nut`
+  - `scripts/skills/effects/ssu_alp_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_basilisk_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_direwolf_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_ghoul_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_hyena_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_schrat_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_spider_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_unhold_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_wurm_sequence_effect.nut`
 
 
 -----------------------------------------------------------------------------------------------------

@@ -6,7 +6,7 @@ this.ssu_basilisk_sentry_sequence_item <- this.inherit("scripts/items/misc/anato
 		this.m.ID = "misc.ssu_basilisk_sentry_sequence";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_basilisk_sentry_sequence_item.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_basilisk_sentry_sequence_item.Description;
-		this.m.Icon = "consumables/ssu_potion_basilisk_sentry.png";
+		this.m.Icon = "consumables/legend_potion_basilisk_sentry.png";
 		this.m.IconLarge = "";
 		this.m.Value = 10000;
 		this.m.Sequence = "basilisk";

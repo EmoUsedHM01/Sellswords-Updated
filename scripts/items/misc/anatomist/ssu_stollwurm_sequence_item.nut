@@ -6,7 +6,7 @@ this.ssu_stollwurm_sequence_item <- this.inherit("scripts/items/misc/anatomist/s
 		this.m.ID = "misc.ssu_stollwurm_sequence";
 		this.m.Name = ::Mod_Sellswords.Strings.ssu_stollwurm_sequence_item.Name;
 		this.m.Description = ::Mod_Sellswords.Strings.ssu_stollwurm_sequence_item.Description;
-		this.m.Icon = "consumables/ssu_potion_stoll.png";
+		this.m.Icon = "consumables/legend_potion_stollwurm.png";
 		this.m.IconLarge = "";
 		this.m.Value = 15000;
 		this.m.Sequence = "wurm";
