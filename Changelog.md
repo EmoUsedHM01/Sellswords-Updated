@@ -23,6 +23,9 @@
   - `scripts/skills/effects/ssu_unhold_sequence_effect.nut`
   - `scripts/skills/effects/ssu_wurm_sequence_effect.nut`
 
+- Fixed Unarmed Mastery lowering the Action Point cost of Hand to Hand twice (to 2 instead of 3)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_mastery_unarmed.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
