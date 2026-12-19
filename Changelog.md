@@ -2,7 +2,12 @@
 
 ## 9.0.25
 
-- 
+- Changed the mechanics behind the roster for the hostile Sellsword company
+  - `mod_sellswords/hooks/entity/world/entity_manager.nut`
+
+- Changed the spawnlist for the Sellsword Tower location
+  - `mod_sellswords/hooks/entity/world/entity_manager.nut`
+  - `scripts/entity/world/locations/ssu_ss_camp_location.nut`
 
 
 -----------------------------------------------------------------------------------------------------

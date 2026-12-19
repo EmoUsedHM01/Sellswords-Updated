@@ -152,6 +152,34 @@ this.ssu_ss_camp_location <- this.inherit("scripts/entity/world/location", {
 		}		
 	}
 
+	function growWithTime()
+	{
+		local target = this.Math.min(10, this.World.getTime().Days / 20);
+		local joined = this.getFlags().has("SsuGrowth") ? this.getFlags().getAsInt("SsuGrowth") : 0;
+
+		if (joined >= target)
+			return;
+
+		local troops = this.Const.World.Spawn.Troops;
+		local veterans = [
+			troops.SsuSellswordveteran,
+			troops.SsuSellswordveteranPolearm,
+			troops.SsuSellswordveteranRanger,
+			troops.SsuSellswordveteranTank,
+			troops.SsuSellswordElite
+		];
+
+		for( ; joined < target; ++joined )
+		{
+			this.Const.World.Common.addTroop(this, {
+				Type = veterans[joined % veterans.len()]
+			}, false, 25);
+		}
+
+		this.getFlags().set("SsuGrowth", joined);
+		this.updateStrength();
+	}
+
 	function onDiscovered()
 	{
 		this.location.onDiscovered();

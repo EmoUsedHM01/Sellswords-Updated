@@ -205,20 +205,86 @@
 		}
 	}
 	
+	q.getSsuFreeCompanyResources <- function()
+	{
+		local days = this.World.getTime().Days;
+		local r = this.Math.min(500 + days, 200 + 2 * days);
+		return r * ::Mod_Sellswords.SellswordStrengthMultiplier * 0.01;
+	}
+
+	q.refreshSsuFreeCompany <- function( _party )
+	{
+		local days = this.World.getTime().Days;
+		local flags = _party.getFlags();
+
+		if (flags.has("SsuRefreshDay") && days < flags.getAsInt("SsuRefreshDay") + 7)
+			return;
+
+		if (_party.isInCombat() || _party.getTile().getDistanceTo(this.World.State.getPlayer().getTile()) <= 6)
+			return;
+
+		local isNearSettlement = false;
+
+		foreach( s in this.m.Settlements )
+		{
+			if (s.isAlive() && s.getTile().getDistanceTo(_party.getTile()) <= 1)
+			{
+				isNearSettlement = true;
+				break;
+			}
+		}
+
+		if (!isNearSettlement)
+			return;
+
+		flags.set("SsuRefreshDay", days);
+		local r = this.getSsuFreeCompanyResources();
+		local last = flags.has("SsuResources") ? flags.getAsInt("SsuResources") : 0;
+
+		if (r < last * 1.1)
+			return;
+
+		local resources = this.Math.max(last, this.Math.rand(r * 0.8, r * 1.2));
+		local body = _party.getSprite("body").getBrush().Name;
+		_party.clearTroops();
+		this.Const.World.Common.assignTroops(_party, this.Const.World.Spawn.SsuBountyHunterChasers, resources);
+		_party.getSprite("body").setBrush(body);
+		flags.set("SsuResources", resources);
+	}
+
+	q.growSsuSellswordCamp <- function()
+	{
+		local days = this.World.getTime().Days;
+
+		if (this.World.Flags.has("SsuCampGrowthDay") && this.World.Flags.getAsInt("SsuCampGrowthDay") == days)
+			return;
+
+		this.World.Flags.set("SsuCampGrowthDay", days);
+
+		foreach( loc in this.m.Locations )
+		{
+			if (loc == null || !loc.isAlive() || loc.getTypeID() != "location.crss_camp")
+				continue;
+
+			loc.growWithTime();
+			break;
+		}
+	}
+
 	q.manageAIFreeCompanies = @( __original ) function()
 	{
-		// in case it's off, original logic should be used
+		this.growSsuSellswordCamp();
+
 		if (!::Mod_Sellswords.EnableEnemySS) {
 			__original();
 			return;
 		}
-		// if location destroyed and it shouldn't spawn hostile mercenaries anymore, original logic should be used
+
 		if (!::Mod_Sellswords.KeepSpawningEnemySS && this.World.Flags.get("crss_camp_Defeated") == true) {
 			__original();
 			return;
 		}
 
-		// otherwise overwrite original logic
 
 		local garbage = [];
 
@@ -300,8 +366,11 @@
 			local dc = this.Math.floor(days/60);
 			local r = this.Math.min(500 + this.World.getTime().Days, 200 + 2 * this.World.getTime().Days);
 			r = r * ::Mod_Sellswords.SellswordStrengthMultiplier * 0.01;
+			local resources = this.Math.rand(r * 0.8, r * 1.2);
 
-			this.Const.World.Common.assignTroops(party, this.Const.World.Spawn.SsuBountyHunterChasers, this.Math.rand(r * 0.8, r * 1.2));
+			this.Const.World.Common.assignTroops(party, this.Const.World.Spawn.SsuBountyHunterChasers, resources);
+			party.getFlags().set("SsuResources", resources);
+			party.getFlags().set("SsuRefreshDay", days);
 
 			party.getLoot().Money = this.Math.rand(300, 600);
 			party.getLoot().ArmorParts = this.Math.rand(0, 25);
@@ -395,6 +464,7 @@
 		foreach( fc in this.m.FreeCompanies )
 		{
 			fc.updatePlayerRelation();
+			this.refreshSsuFreeCompany(fc);
 
 			if (!fc.getController().hasOrders())
 			{
