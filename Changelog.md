@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.0.25
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.0.24
 
 - Sequences and their upgraded effects now use the Legends anatomist potion icons instead
