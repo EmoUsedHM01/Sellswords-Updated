@@ -2602,46 +2602,6 @@ Unleash an arcing barrage of lightning!
 	Tooltip2 = "Current bonus: [color=%positive%]{1}[/color]"
 };
 
-// mod_sellswords\hooks\items\ammo\legend_armor_piercing_arrows.nut
-::Mod_Sellswords.Strings.legend_armor_piercing_arrows <- {
-	Description = "A quiver of arrows with thin piercing tips, designed for punching through thick armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+25%[/color] Armour Piercing but [color=%negative%]-5%[/color] Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_armor_piercing_bolts.nut
-::Mod_Sellswords.Strings.legend_armor_piercing_bolts <- {
-	Description = "A quiver of bolts with thin piercing tips, designed for punching through thick armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+25%[/color] Armour Piercing but [color=%negative%]-5%[/color] Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_broad_head_arrows.nut
-::Mod_Sellswords.Strings.legend_broad_head_arrows <- {
-	Description = "A quiver of arrows with broad tips, designed for tearing through flesh, but is easily stopped by armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+30%[/color] Damage to Hitpoints but [color=%negative%]-10%[/color] Armour Piercing and Armour Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_broad_head_bolts.nut
-::Mod_Sellswords.Strings.legend_broad_head_bolts <- {
-	Description = "A quiver of bolts with broad tips, designed for tearing through flesh, but is easily stopped by armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+30%[/color] Damage to Hitpoints but [color=%negative%]-10%[/color] Armour Piercing and Armour Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_large_armor_piercing_arrows.nut
-::Mod_Sellswords.Strings.legend_large_armor_piercing_arrows <- {
-	Description = "A large quiver of arrows thin piercing tips, designed for punching through thick armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+25%[/color] Armour Piercing but [color=%negative%]-5%[/color] Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_large_armor_piercing_bolts.nut
-::Mod_Sellswords.Strings.legend_large_armor_piercing_bolts <- {
-	Description = "A large quiver of bolts with thin piercing tips, designed for punching through thick armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+25%[/color] Armour Piercing but [color=%negative%]-5%[/color] Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_large_broad_head_arrows.nut
-::Mod_Sellswords.Strings.legend_large_broad_head_arrows <- {
-	Description = "A large quiver of arrows with broad tips, designed for tearing through flesh, but is easily stopped by armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+30%[/color] Damage to Hitpoints but [color=%negative%]-10%[/color] Armour Piercing and Armour Damage"
-};
-
-// mod_sellswords\hooks\items\ammo\legend_large_broad_head_bolts.nut
-::Mod_Sellswords.Strings.legend_large_broad_head_bolts <- {
-	Description = "A large quiver of bolts with broad tips, designed for tearing through flesh, but is easily stopped by armour.\nIs automatically refilled after each battle if you have enough ammunition.\nGrants [color=%positive%]+30%[/color] Damage to Hitpoints but [color=%negative%]-10%[/color] Armour Piercing and Armour Damage"
-};
-
 // mod_sellswords\hooks\items\tools\player_banner.nut
 ::Mod_Sellswords.Strings.player_banner <- {
 	Tooltip = "Allies at a range of 4 tiles or less receive [color=%positive%]10-15%[/color] of the Resolve of the character holding this standard as a bonus, varies from their resolve up to a maximum of the standard bearer\'s Resolve."

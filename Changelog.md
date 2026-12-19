@@ -19,6 +19,17 @@
   - `mod_sellswords/hooks/skills/actives/legend_coordinated_volleys_skill.nut`
   - `mod_sellswords/hooks/skills/legend_commander_abstract_effect.nut`
 
+- Removed the SSU changes to Armor Piercing and Broad Head arrows and bolts (I rebalanced Legends ones)
+  - `mod_sellswords/hooks/items/ammo/legend_armor_piercing_arrows.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_armor_piercing_bolts.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_broad_head_arrows.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_broad_head_bolts.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_large_armor_piercing_arrows.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_large_armor_piercing_bolts.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_large_broad_head_arrows.nut` (deleted)
+  - `mod_sellswords/hooks/items/ammo/legend_large_broad_head_bolts.nut` (deleted)
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
