@@ -545,3 +545,27 @@
 		return null;
 	}
 }
+
+::Mod_Sellswords.HookHelper.getAllies <- function( _actor )
+{
+	return ::Tactical.Entities.getAllInstancesAsArray().filter(@(_, _entity) _entity.getID() != _actor.getID() && _entity.isAlive() && !_entity.isDying() && _entity.isPlacedOnMap() && _entity.isAlliedWith(_actor));
+}
+
+::Mod_Sellswords.HookHelper.commandAllies <- function( _skill, _user, _effect, _range = 4 )
+{
+	local myTile = _user.getTile();
+	local setCommander = function( _e ) {
+		_e.setCommander(_user);
+	};
+
+	foreach (ally in ::Mod_Sellswords.HookHelper.getAllies(_user))
+	{
+		if (myTile.getDistanceTo(ally.getTile()) > _range || ally.getSkills().hasEffect(_effect))
+			continue;
+
+		::Legends.Effects.grant(ally, _effect, setCommander);
+	}
+
+	::Legends.Effects.grant(_skill, _effect, setCommander);
+	return true;
+}

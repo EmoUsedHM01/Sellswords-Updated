@@ -80,24 +80,11 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		local myTile = _user.getTile();
-		local actors = this.Tactical.Entities.getInstancesOfFaction(_user.getFaction());
 
-		foreach( a in actors )
+		foreach( a in ::Mod_Sellswords.HookHelper.getAllies(_user) )
 		{
-			if (a.getID() == _user.getID())
-			{
-				continue;
-			}
-
-			if (myTile.getDistanceTo(a.getTile()) > 8)
-			{
-				continue;
-			}
-
-			if (a.getFaction() == _user.getFaction())
-			{
+			if (myTile.getDistanceTo(a.getTile()) <= 8)
 				a.getSkills().add(this.new("scripts/skills/effects/ssu_valor_effect"));
-			}
 		}
 
 		this.getContainer().add(this.new("scripts/skills/effects/ssu_valor_effect"));
