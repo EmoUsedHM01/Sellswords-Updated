@@ -1,6 +1,6 @@
 # Sellswords Updated Changelog
 
-## 9.0.25
+## 9.1.0
 
 - Changed the mechanics behind the roster for the hostile Sellsword company
   - `mod_sellswords/hooks/entity/world/entity_manager.nut`
@@ -29,6 +29,20 @@
   - `mod_sellswords/hooks/items/ammo/legend_large_broad_head_arrows.nut` (deleted)
   - `mod_sellswords/hooks/items/ammo/legend_large_broad_head_bolts.nut` (deleted)
   - `mod_sellswords/strings.nut`
+
+- Updated the perk icons
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `scripts/skills/effects/ssu_meleeskill_effect.nut`
+  - `scripts/skills/perks/perk_ssu_blockmaster.nut`
+  - `scripts/skills/perks/perk_ssu_blocknormal.nut`
+  - `scripts/skills/perks/perk_ssu_blockskilled.nut`
+  - `scripts/skills/perks/perk_ssu_bravery.nut`
+  - `scripts/skills/perks/perk_ssu_hitpoints.nut`
+  - `scripts/skills/perks/perk_ssu_initiative.nut`
+  - `scripts/skills/perks/perk_ssu_meleeskill.nut`
+  - `scripts/skills/perks/perk_ssu_rangeddefense.nut`
+  - `scripts/skills/perks/perk_ssu_rangedskill.nut`
+  - `scripts/skills/perks/perk_ssu_stamina.nut`
 
 
 -----------------------------------------------------------------------------------------------------
