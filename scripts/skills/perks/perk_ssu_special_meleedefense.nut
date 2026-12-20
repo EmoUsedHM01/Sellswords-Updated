@@ -1,13 +1,21 @@
-this.perk_ssu_totalcover <- this.inherit("scripts/skills/skill", {
-	m = {},
+this.perk_ssu_special_meleedefense <- this.inherit("scripts/skills/skill", {
+	m = {
+		BlockFromDefense = 0.1
+	},
 	function create()
 	{
-		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuTotalcover);
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialMeleedefense);
 	}
 
 	function isInEffect()
 	{
 		return this.getContainer().getActor().isArmedWithShield();
+	}
+
+	function onAfterUpdate( _properties )
+	{
+		if (this.isInEffect())
+			_properties.Block += ::Math.max(0, ::Math.floor(_properties.getMeleeDefense() * this.m.BlockFromDefense));
 	}
 
 	function getSharedBlock()

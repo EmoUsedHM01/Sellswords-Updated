@@ -260,6 +260,29 @@
   - `scripts/skills/actives/ssu_stamina_skill.nut` (deleted)
   - `mod_sellswords/strings.nut`
 
+- Total Cover is now the Special Melee Defense perk
+  - `scripts/skills/perks/perk_ssu_totalcover.nut` -> `scripts/skills/perks/perk_ssu_special_meleedefense.nut`
+  - `gfx/ui/perks/ssu_totalcover.png` -> `gfx/ui/perks/ssu_special_meleedefense.png`
+  - `gfx/ui/perks/ssu_totalcover_bw.png` -> `gfx/ui/perks/ssu_special_meleedefense_bw.png`
+  - `mod_sellswords/config/ssu_z_perks_tree_special.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_defense.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_orc_elite.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/noble_footman.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/entity/tactical/enemies/ssu_deathknight.nut`
+  - `scripts/entity/tactical/enemies/ssu_fallenbetrayer.nut`
+  - `scripts/entity/tactical/humans/ssu_honoraryknight.nut`
+  - `scripts/entity/tactical/humans/ssu_infantry.nut`
+  - `scripts/entity/tactical/humans/ssu_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knight_guest.nut`
+  - `scripts/entity/tactical/humans/ssu_knightcommander.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_lieutenant.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_tank.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
+  - `scripts/skills/effects/ssu_bolstered_effect.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

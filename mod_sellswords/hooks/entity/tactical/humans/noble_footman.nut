@@ -23,7 +23,7 @@
 			}
 			if (dc >= 150)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));	
+				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));	
 			}	
 		}			
 	}

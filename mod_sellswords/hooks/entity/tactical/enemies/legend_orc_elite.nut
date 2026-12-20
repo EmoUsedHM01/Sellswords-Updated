@@ -19,7 +19,7 @@
 			if (dc >= 120)
 			{
 
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));
+				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));
 				if (dc >= 160)
 				{
 					this.m.BaseProperties.Armor[this.Const.BodyPart.Head] += 30;

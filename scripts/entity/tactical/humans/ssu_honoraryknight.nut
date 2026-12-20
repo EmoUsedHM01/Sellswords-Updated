@@ -93,7 +93,7 @@ this.ssu_honoraryknight <- this.inherit("scripts/entity/tactical/human", {
 					if (dc >= 180)
 					{
 
-						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));					
+						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));					
 						this.m.Skills.add(this.new("scripts/skills/perks/perk_colossus"));									
 						this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_last_stand"));				
 						b.MeleeSkill += 3;	

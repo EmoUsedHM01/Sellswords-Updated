@@ -172,7 +172,7 @@ this.ssu_deathknight <- this.inherit("scripts/entity/tactical/enemies/zombie", {
 				"shields/worn_kite_shield"
 			];
 			this.m.Items.equip(this.new("scripts/items/" + shields[this.Math.rand(0, shields.len() - 1)]));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));			
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));			
 		}
 
 		local aList = [

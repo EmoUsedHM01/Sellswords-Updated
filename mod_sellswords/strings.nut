@@ -1127,18 +1127,6 @@ Learn to target vitals with your piercing attacks!
 • If this attack does at least [color=%negative%]30[/color] damage, apply an addtional stack, then inflict a stackable [color=%status%]Bleed[/color] on your target. This effect deals [color=%positive%]10[/color] damage each turn, for two turns, and can stack up to [color=%positive%]5[/color] times.
 ";
 
-::Const.Strings.PerkName.SsuTotalcover <- "Total Cover";
-
-::Const.Strings.PerkDescription.SsuTotalcover <- @"
-[color=%negative%][u]Requires:[/u] Shield[/color]
-Master the art of holding your shield where it covers the ones beside you.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Adjacent allies gain [color=%positive%]50%[/color] of your Block.
-
-• If multiple users with this perk are present, only the highest bonus applies.
-";
-
 ::Const.Strings.PerkName.SsuGuardian <- "The Guardian";
 
 ::Const.Strings.PerkDescription.SsuGuardian <- @"
@@ -1317,6 +1305,20 @@ Confound your foes with deceptive strikes.
 
 [color=%passive%][u]Passive:[/u][/color]
 • When attacking a target, you follow-up with a quick attack that deals [color=%positive%]20%[/color] total damage of the initial attack.
+";
+
+::Const.Strings.PerkName.SsuSpecialMeleedefense <- "Total Cover";
+
+::Const.Strings.PerkDescription.SsuSpecialMeleedefense <- @"
+[color=%negative%][u]Requires:[/u] Shield[/color]
+Master the art of holding your shield where it covers the ones beside you.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Gain additional Block equal to [color=%positive%]10%[/color] of your Melee Defense.
+
+• Adjacent allies gain [color=%positive%]50%[/color] of your Block.
+
+• If multiple users with this perk are present, only the highest bonus applies.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialRangedskill <- "The Ace of Aces";
@@ -2150,7 +2152,7 @@ Unleash an arcing barrage of lightning!
 	SsuBackswing = true,
 	SsuHackSpm = true,
 	SsuFob = true,
-	SsuTotalcover = true,
+	SsuSpecialMeleedefense = true,
 	SsuGuardian = true,
 	SsuFurinkazan = true,
 	SsuGrandslam = true,

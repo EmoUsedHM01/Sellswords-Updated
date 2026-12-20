@@ -176,6 +176,19 @@ function getRandomPerk()
 	return _chance;
 });	
 
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialMeleedefense, 7, "Total Cover", function( _player, _chance ) {
+
+	local talents = _player.getTalents();
+	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.MeleeDefense];
+	if (tl == 0)
+	{
+		return 0;
+	}		
+	_chance *= ::Math.pow(2, tl);			
+
+	return _chance;
+});	
+
 ::Const.Perks.SpecialTrees.addSpecialPerk(30, ::Const.Perks.PerkDefs.SsuBruiser, 2, "Experience in street fighting made him very skilled in grappling.", function( _player, _chance ) {
 	if (!_player.getBackground().hasPerkGroup(::Const.Perks.MaceTree) && !_player.getBackground().hasPerkGroup(::Const.Perks.HammerTree) && !_player.getBackground().hasPerkGroup(::Const.Perks.FlailTree) && !_player.getBackground().hasPerkGroup(::Const.Perks.AxeTree))
 	{

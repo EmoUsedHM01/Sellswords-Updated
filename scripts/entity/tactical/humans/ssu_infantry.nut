@@ -53,7 +53,7 @@ this.ssu_infantry <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_anchor"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_return_favor"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_clarity"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_true_believer"));
 		}

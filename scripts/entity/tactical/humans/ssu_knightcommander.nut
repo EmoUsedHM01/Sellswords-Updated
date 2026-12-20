@@ -91,7 +91,7 @@ this.ssu_knightcommander <- this.inherit("scripts/entity/tactical/human", {
 					this.m.BaseProperties.RangedDefense += 2;
 					if (this.World.getTime().Days >= 180)
 					{
-						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));			
+						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));			
 						this.m.BaseProperties.MeleeSkill += 3;	
 						this.m.BaseProperties.Stamina += 5;							
 						if (this.World.getTime().Days >= 210)

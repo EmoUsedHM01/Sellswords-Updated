@@ -1,5 +1,4 @@
 // shield tree
-::Const.Perks.ShieldTree.Tree[5].push(::Const.Perks.PerkDefs.SsuTotalcover);
 ::Const.Perks.ShieldTree.Tree[6].push(::Const.Perks.PerkDefs.SsuGuardian);
 
 // heavy armor tree

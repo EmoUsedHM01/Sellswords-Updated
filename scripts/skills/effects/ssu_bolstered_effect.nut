@@ -11,7 +11,7 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "effects.ssu_bolstered";
 		this.m.Name = ::SSU.Strings.ssu_bolstered_effect.Name;
 		this.m.Description = ::SSU.Strings.ssu_bolstered_effect.Description;
-		this.m.Icon = "ui/perks/ssu_totalcover.png";
+		this.m.Icon = "ui/perks/ssu_special_meleedefense.png";
 		this.m.IconMini = "ssu_totalcover_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;
@@ -111,7 +111,7 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 				}
 
 				// Total Cover, only the highest one counts
-				local cover = ally.getSkills().getSkillByID("perk.ssu_totalcover");
+				local cover = ally.getSkills().getSkillByID("perk.ssu_special_meleedefense");
 				if (cover != null && cover.isInEffect())
 				{
 					allyBlock = this.Math.max(allyBlock, cover.getSharedBlock());

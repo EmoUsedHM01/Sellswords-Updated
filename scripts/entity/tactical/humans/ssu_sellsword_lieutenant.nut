@@ -59,7 +59,7 @@ this.ssu_sellsword_lieutenant <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));		
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_shield_expert"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{

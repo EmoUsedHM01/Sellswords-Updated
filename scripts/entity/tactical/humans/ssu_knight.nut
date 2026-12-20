@@ -98,7 +98,7 @@ this.ssu_knight <- this.inherit("scripts/entity/tactical/human", {
 					}.bindenv(this));
 					if (dc >= 180)
 					{
-						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_totalcover"));			
+						this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_meleedefense"));			
 						this.m.BaseProperties.MeleeSkill += 3;	
 						this.m.BaseProperties.Stamina += 5;							
 						if (dc >= 210)
