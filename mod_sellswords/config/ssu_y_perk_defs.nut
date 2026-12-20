@@ -199,14 +199,6 @@
 		Icon = "ui/perks/ssu_perseverance.png",
 		IconDisabled = "ui/perks/ssu_perseverance_bw.png"
 	},
-	SsuTic = {
-		ID = "perk.ssu_tic",
-		Script = "scripts/skills/perks/perk_ssu_tic",
-		Name = this.Const.Strings.PerkName.SsuTic,
-		Tooltip = this.Const.Strings.PerkDescription.SsuTic,
-		Icon = "ui/perks/ssu_tic.png",
-		IconDisabled = "ui/perks/ssu_tic_bw.png"
-	},
 	SsuIronsideweak = {
 		ID = "perk.ssu_ironsideweak",
 		Script = "scripts/skills/perks/perk_ssu_ironsideweak",

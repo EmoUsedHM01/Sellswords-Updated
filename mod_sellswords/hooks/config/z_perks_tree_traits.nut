@@ -19,9 +19,6 @@
 ::Const.Perks.LargeTree.Tree[2].push(::Const.Perks.PerkDefs.SsuAudaciouscharge);
 ::Const.Perks.LargeTree.Tree[6].push(::Const.Perks.PerkDefs.SsuGrandslam);
 
-// Martyr tree
-::Const.Perks.MartyrTree.Tree[1].push(::Const.Perks.PerkDefs.SsuTic);
-
 // Trained tree
 ::Const.Perks.TrainedTree.Tree[5].push(::Const.Perks.PerkDefs.SsuBattlerhaposdy);
 

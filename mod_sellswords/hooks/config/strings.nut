@@ -37,6 +37,8 @@
 
 ::Const.Perks.PerkDefObjects[::Legends.Perk.ReachAdvantage].Tooltip = ::Const.Strings.PerkDescription.ReachAdvantage;
 
+::Const.Perks.PerkDefObjects[::Legends.Perk.LegendNearDeathExperience].Tooltip = ::Const.Strings.PerkDescription.LegendNearDeathExperience;
+
 ::Const.Perks.PerkDefObjects[::Legends.Perk.Footwork].Tooltip = ::Const.Strings.PerkDescription.Footwork;
 
 ::Const.Perks.PerkDefObjects[::Legends.Perk.Rotation].Tooltip = ::Const.Strings.PerkDescription.Rotation;

@@ -113,6 +113,18 @@
 - Removed the unused melee skill effect
   - `scripts/skills/effects/ssu_meleeskill_effect.nut` (deleted)
 
+- Removed Thriving in Chaos, its bonuses are now part of Near Death Experience
+  - `scripts/skills/perks/perk_ssu_tic.nut` (deleted)
+  - `gfx/ui/perks/ssu_tic.png` (deleted)
+  - `gfx/ui/perks/ssu_tic_bw.png` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_near_death_experience.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/hooks/config/strings.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/!mods_preload/mod_sellswords.nut`
+  - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

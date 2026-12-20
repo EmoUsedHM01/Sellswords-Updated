@@ -1410,23 +1410,23 @@ Learn to persevere in the face of adversity.
 • Damage reduction calculation: For every [color=%positive%]5[/color] points of damage exceeding 25, gain one iteration that increments damage reduction by [color=%positive%]+0.5%[/color], capping at [color=%positive%]3.0%[/color]. Final damage reduction is equal to the sum percentage of all increments.
 ";
 
-::Const.Strings.PerkName.SsuTic <- "Thriving in Chaos";
-
-::Const.Strings.PerkDescription.SsuTic <- @"
-Learn to master the chaos of battle.
+::Const.Strings.PerkDescription.LegendNearDeathExperience = @"
+Once you experience near-death you simply know what to expect, and learn to master the chaos of battle.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Always set morale state to [color=%status%]Wavering[/color] at start of each turn.
+• Confers an experience point bonus based on Hitpoints lost and [color=%status%]Injuries[/color] gained during combat. Gain [color=%positive%]1[/color] XP per Hitpoint and [color=%positive%]10[/color] per [color=%status%]Injuries[/color]. Experience gain is reduced by [color=%negative%]90%[/color] at level 12 and above.
+
+• Hitpoint damage taken is reduced by [color=%negative%]5%[/color] and Resolve is increased by [color=%positive%]3[/color] for each [color=%status%]Injury[/color] you have up to a maximum of [color=%negative%]30%[/color] and [color=%positive%]15[/color] achieved at 6 [color=%status%]Injuries[/color]. Counts both regular and permanent [color=%status%]Injuries[/color].
+
+• Gain [color=%positive%]+5[/color] Melee Defense for every [color=%status%]Injury[/color] you have, including permanent ones.
 
 • Gain [color=%positive%]+5[/color] Melee Skill for each negative status effect you have, such as [color=%status%]Dazed[/color], [color=%status%]Staggered[/color], [color=%status%]Poisoned[/color], [color=%status%]Debilitated[/color] and [color=%status%]Bleeding[/color].
-
-• Gain [color=%positive%]+5[/color] Melee Defense for every Injury you have, including permament ones.
 
 • Gain [color=%positive%]+5[/color] Resolve for every [color=%negative%]33%[/color] of missing Hitpoints.
 
 • Gain [color=%positive%]+5[/color] Initiative for every [color=%negative%]33%[/color] of accumulated Fatigue.
 
-• If all the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
+• If all four of the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
 ";
 
 ::Const.Strings.PerkName.SsuIronsideweak <- "Iron-hide";
@@ -2212,7 +2212,7 @@ Unleash an arcing barrage of lightning!
 	SsuAudaciouscharge = true,
 	SsuBattlerhaposdy = true,
 	SsuPerseverance = true,
-	SsuTic = true,
+	LegendNearDeathExperience = true,
 	SsuIronsideweak = true,
 	SsuBruiser = true,
 	SsuTrumpcard = true,
@@ -5628,15 +5628,14 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "Your next attack will deal more Melee Damage and has a higher hitchance"
 };
 
-// scripts\skills\perks\perk_ssu_tic.nut
-::SSU.Strings.perk_ssu_tic <- {
+// mod_sellswords\hooks\skills\perks\perk_legend_near_death_experience.nut
+::SSU.Strings.perk_legend_near_death_experience <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Skill",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Melee Defense",
-	Tooltip3 = "[color=%positive%]+{1}[/color] Ranged Defense",
-	Tooltip4 = "[color=%positive%]+{1}[/color] Resolve",
-	Tooltip5 = "[color=%positive%]+{1}[/color] Initiative",
-	Tooltip6 = "[color=%positive%]+{1}%[/color] Damage",
-	Tooltip7 = "[color=%positive%]+{1}%[/color] Damage reduction"
+	Tooltip3 = "[color=%positive%]+{1}[/color] Resolve",
+	Tooltip4 = "[color=%positive%]+{1}[/color] Initiative",
+	Tooltip5 = "[color=%positive%]+{1}%[/color] Damage",
+	Tooltip6 = "[color=%positive%]+{1}%[/color] Damage reduction"
 };
 
 // scripts\skills\perks\perk_ssu_trumpcard.nut

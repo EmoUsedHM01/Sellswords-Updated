@@ -232,8 +232,8 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 			case "Student":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.Student);
 				return;
-			case "Thrives in Chaos":
-				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.SsuTic);
+			case "Near Death Experience":
+				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendNearDeathExperience);
 				return;
 			case "Tactical Maneuvers":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendTacticalManeuvers);
