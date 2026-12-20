@@ -11,8 +11,7 @@ this.perk_ssu_special_resolve <- this.inherit("scripts/skills/skill", {
 	{
 		local actor = this.getContainer().getActor();
 
-		// 35% chance to climb one morale stage
-		if (actor.getMoraleState() >= ::Const.MoraleState.Confident || ::Math.rand(1, 100) < 65)
+		if (actor.getMoraleState() >= ::Const.MoraleState.Confident || ::Math.rand(1, 100) > actor.getCurrentProperties().getBravery() / 2)
 			return;
 
 		if (!actor.isHiddenToPlayer() && actor.getTile().IsVisibleForPlayer)

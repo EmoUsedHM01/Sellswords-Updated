@@ -1267,7 +1267,7 @@ Learn to take advantage of your weapon's momentum!
 ::Const.Strings.PerkName.SsuSpecialResolve <- "Once More Into the Breach";
 
 ::Const.Strings.PerkDescription.SsuSpecialResolve <- @"
-Summon unwavering courage in the face of adversity, enhancing your combat prowess as your morale wavers or breaks.
+Summon unwavering courage in the face of adversity.
 
 [color=%passive%][u]Passive:[/u][/color]
 • When Morale state is [color=%status%]Wavering[/color] increase Resolve, Ranged Skill, Melee Skill, Melee Defense, and Ranged Defense by [color=%positive%]22%[/color].
@@ -1276,7 +1276,7 @@ Summon unwavering courage in the face of adversity, enhancing your combat prowes
 
 • When Morale state is [color=%status%]Fleeing[/color] increase Resolve, Ranged Skill, Melee Skill, Melee Defense, and Ranged Defense by [color=%positive%]57%[/color].
 
-• Gain a [color=%positive%]35%[/color] chance to increase your Morale by one stage at the end of each turn.
+• At the end of each turn, gain a chance equal to [color=%positive%]50%[/color] of your Resolve to increase your Morale by one stage.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialInitiative <- "In Delay, There Lies No Plenty";
