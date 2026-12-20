@@ -2243,11 +2243,6 @@ Unleash an arcing barrage of lightning!
 // ---------------------------------------------------------------------------
 // Texts of each script and hook, one table per file
 // ---------------------------------------------------------------------------
-// mod_sellswords\hooks\config\z_perks_tree_class.nut
-::SSU.Strings.z_perks_tree_class <- {
-	Name = "Veteran"
-};
-
 // mod_sellswords\hooks\config\z_perks_tree_magic.nut
 ::SSU.Strings.z_perks_tree_magic <- {
 	Name1 = "Dryad Shaman",

@@ -20,6 +20,7 @@
 ::Const.Perks.LargeTree.Tree[6].push(::Const.Perks.PerkDefs.SsuGrandslam);
 
 // Trained tree
+::Const.Perks.TrainedTree.Tree[4].push(::Const.Perks.PerkDefs.SsuBlock);
 ::Const.Perks.TrainedTree.Tree[5].push(::Const.Perks.PerkDefs.SsuBattlerhaposdy);
 
 // Making all the trees appear in alphabetical order because it's nice
