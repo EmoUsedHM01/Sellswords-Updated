@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/attached_location/gatherers_hut_location", function(q)
+::SSU.HooksMod.hook("scripts/entity/world/attached_location/gatherers_hut_location", function(q)
 {
 	q.onUpdateShopList = @(__original) function( _id, _list )
 	{

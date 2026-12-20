@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/accessory/legend_heartwood_sap_flask_item", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/accessory/legend_heartwood_sap_flask_item", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -14,7 +14,7 @@
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.legend_heartwood_sap_flask_item.Tooltip
+			text = ::SSU.Strings.legend_heartwood_sap_flask_item.Tooltip
 		});
 		return result;
 	}

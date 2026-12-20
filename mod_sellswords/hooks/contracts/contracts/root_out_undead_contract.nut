@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/root_out_undead_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/root_out_undead_contract", function(q)
 {
 	q.createScreens = @( __original ) function()
 	{
@@ -8,7 +8,7 @@
 		{
 			if (screen.ID != "Necromancers") continue;
 
-			::Mod_Sellswords.HookHelper.getOptionInEventScreen("After them!", screen).getResult = function()
+			::SSU.HookHelper.getOptionInEventScreen("After them!", screen).getResult = function()
 			{
 				local tile = this.Contract.m.Objective2.getTile();
 				local banner = this.Contract.m.Objective2.getBanner();

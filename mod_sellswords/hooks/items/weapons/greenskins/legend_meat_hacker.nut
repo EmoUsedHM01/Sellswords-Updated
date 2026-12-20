@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/legend_meat_hacker", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/legend_meat_hacker", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
 		__original();
 
-		this.m.Description = ::Mod_Sellswords.Strings.legend_meat_hacker.Description;
+		this.m.Description = ::SSU.Strings.legend_meat_hacker.Description;
 		this.m.IsDoubleGrippable = true;		
 		this.m.IsAoE = false;
 
@@ -21,14 +21,14 @@
 	{
 		__original();
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.split_man", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.split_man", function(_skill) {
 			_skill.m.DirectDamageMult = this.m.DirectDamageMult;		
 			_skill.m.ActionPointCost = 5;
 			_skill.m.IsOrcWeapon = true;
 			_skill.m.infantry = 1;
 		});
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.split_shield", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.split_shield", function(_skill) {
 			_skill.m.ActionPointCost = 6;		
 			_skill.setApplyAxeMastery(true);
 		});

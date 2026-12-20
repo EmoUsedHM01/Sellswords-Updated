@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/legend_named_swordstaff", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/legend_named_swordstaff", function ( q ) {
 	q.onEquip = @(__original) function()
 	{
 		this.weapon.onEquip();			

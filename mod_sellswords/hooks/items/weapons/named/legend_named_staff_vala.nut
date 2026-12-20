@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/legend_named_staff_vala", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/legend_named_staff_vala", function ( q ) {
 
 	// this one has fixed stats, it is never randomized
 	q.create = @(__original) function()

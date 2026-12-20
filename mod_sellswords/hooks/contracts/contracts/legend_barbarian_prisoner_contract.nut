@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/legend_barbarian_prisoner_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/legend_barbarian_prisoner_contract", function(q)
 {
 	q.create = @( __original ) function()
 	{
@@ -57,7 +57,7 @@
 				c.addOrder(intercept);
 				c.getBehavior(this.Const.World.AI.Behavior.ID.Flee).setEnabled(false);
 				c.getBehavior(this.Const.World.AI.Behavior.ID.Attack).setEnabled(true);
-				party.setDescription(::Mod_Sellswords.Strings.legend_barbarian_prisoner_contract.Description);
+				party.setDescription(::SSU.Strings.legend_barbarian_prisoner_contract.Description);
 				party.setMovementSpeed(this.Const.World.MovementSettings.Speed * 1.4);
 				party.getLoot().Money = this.Math.rand(150, 500);
 				party.getLoot().ArmorParts = this.Math.rand(0, 20);

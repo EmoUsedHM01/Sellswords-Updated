@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/attached_location/winery_location", function(q)
+::SSU.HooksMod.hook("scripts/entity/world/attached_location/winery_location", function(q)
 {
 	q.onUpdateShopList = @(__original) function( _id, _list )
 	{

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/character_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/character_background", function ( q ) {
 
 	q.adjustHiringCostBasedOnEquipment = @(__original) function()
 	{
@@ -192,39 +192,6 @@
 		}
 	}
 
-	// the SSU Reach Advantage removal converter (can delete next version)
-	q.buildPerkTree = @(__original) function()
-	{
-		if (this.m.PerkTree == null && this.m.CustomPerkTree != null)
-		{
-			local hasLegendsPerk = false;
-			foreach (row in this.m.CustomPerkTree)
-			{
-				if (row.find(::Legends.Perk.ReachAdvantage) != null)
-					hasLegendsPerk = true;
-			}
-
-			foreach (row in this.m.CustomPerkTree)
-			{
-				local idx = row.find(::Legends.Perk.SsuReachadvantage);
-				if (idx == null)
-					continue;
-
-				if (hasLegendsPerk)
-				{
-					row.remove(idx);
-				}
-				else
-				{
-					row[idx] = ::Legends.Perk.ReachAdvantage;
-					hasLegendsPerk = true;
-				}
-			}
-		}
-
-		return __original();
-	}
-
 	q.m.Modifiers <- null;
 
 	q.create = @(__original) function()
@@ -265,7 +232,7 @@
 	}
 });
 
-::Mod_Sellswords.HooksMod.hookTree("scripts/skills/backgrounds/character_background", function ( q ) {
+::SSU.HooksMod.hookTree("scripts/skills/backgrounds/character_background", function ( q ) {
 	q.create = @(__original) function()
 	{
 		__original();

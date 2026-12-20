@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ambitions/ambitions/ranged_mastery_ambition", function ( q ) {
+::SSU.HooksMod.hook("scripts/ambitions/ambitions/ranged_mastery_ambition", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.ButtonText = ::Mod_Sellswords.Strings.ranged_mastery_ambition.ButtonText;
-		this.m.UIText = ::Mod_Sellswords.Strings.ranged_mastery_ambition.UIText;
-		this.m.TooltipText = ::Mod_Sellswords.Strings.ranged_mastery_ambition.TooltipText;
+		this.m.ButtonText = ::SSU.Strings.ranged_mastery_ambition.ButtonText;
+		this.m.UIText = ::SSU.Strings.ranged_mastery_ambition.UIText;
+		this.m.TooltipText = ::SSU.Strings.ranged_mastery_ambition.TooltipText;
 	}
 
 	q.getBrosWithMastery = @(__original) function()

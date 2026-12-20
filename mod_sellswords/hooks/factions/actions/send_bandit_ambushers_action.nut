@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_bandit_ambushers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_bandit_ambushers_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -72,7 +72,7 @@
 		}		
 		
 		party.getSprite("banner").setBrush(settlement.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_bandit_ambushers_action.Description);
+		party.setDescription(::SSU.Strings.send_bandit_ambushers_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Brigands);
 		party.getFlags().set("IsRandomlySpawned", true);
 		party.getLoot().Money = this.Math.rand(50, 200);

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/decisive_battle_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/decisive_battle_contract", function(q)
 {
 	q.createStates = @( __original ) function()
 	{
@@ -69,7 +69,7 @@
 						this.Contract.addUnitsToEntity(eparty, this.Const.World.Spawn.SsuMercenariesHIGH, 60 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());					
 					}					
 					eparty.getSprite("body").setBrush(eparty.getSprite("body").getBrush().Name + "_" + this.World.FactionManager.getFaction(this.Flags.get("EnemyNobleHouse")).getBannerString());				
-					eparty.setDescription(::Mod_Sellswords.Strings.decisive_battle_contract.Description1);						
+					eparty.setDescription(::SSU.Strings.decisive_battle_contract.Description1);						
 					eparty.getSprite("banner").setBrush(this.World.FactionManager.getFaction(this.Flags.get("EnemyNobleHouse")).getBannerSmall());
 					this.Const.World.Common.addTroop(eparty, {
 							Type = this.Const.World.Spawn.Troops.SsuKnightcommander
@@ -90,7 +90,7 @@
 							Type = this.Const.World.Spawn.Troops.SsuKnightcommander
 						}, true, 0);					
 					fparty.getSprite("body").setBrush(fparty.getSprite("body").getBrush().Name + "_" + this.World.FactionManager.getFaction(this.Contract.getFaction()).getBannerString());
-					fparty.setDescription(::Mod_Sellswords.Strings.decisive_battle_contract.Description1);					
+					fparty.setDescription(::SSU.Strings.decisive_battle_contract.Description1);					
 					fparty.getSprite("banner").setBrush(this.World.FactionManager.getFaction(this.Contract.getFaction()).getBannerSmall());	
 					fparty.getFlags().add("ContractAlly");						
 															
@@ -143,7 +143,7 @@
 						party = this.World.FactionManager.getFaction(this.Flags.get("EnemyNobleHouse")).spawnEntity(tile, "Scouts", false, this.Const.World.Spawn.SsuNobleenhanced, (50 + 0.1 * dc) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
 					}				
 					party.getSprite("banner").setBrush(this.World.FactionManager.getFaction(this.Flags.get("EnemyNobleHouse")).getBannerSmall());
-					party.setDescription(::Mod_Sellswords.Strings.decisive_battle_contract.Description1);
+					party.setDescription(::SSU.Strings.decisive_battle_contract.Description1);
 					party.setFootprintType(this.Const.World.FootprintsType.Nobles);
 					this.Contract.m.UnitsSpawned.push(party);
 					party.getLoot().Money = this.Math.rand(50, 100);
@@ -247,7 +247,7 @@
 					party.setVisibleInFogOfWar(true);
 					party.setImportant(true);
 					party.setDiscovered(true);
-					party.setDescription(::Mod_Sellswords.Strings.decisive_battle_contract.Description2);
+					party.setDescription(::SSU.Strings.decisive_battle_contract.Description2);
 					party.setFootprintType(this.Const.World.FootprintsType.Caravan);
 					party.setAttackableByAI(false);
 					party.getFlags().add("ContractSupplies");

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/find_artifact_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/find_artifact_contract", function(q)
 {
 	q.createStates = @(__original) function()
 	{
@@ -78,7 +78,7 @@
 			switch(screen.ID)
 			{
 			case "AlmostLost":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Useful knowledge to have.", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Useful knowledge to have.", screen).getResult = function()
 				{
 					this.Contract.m.Destination.die();
 					this.Contract.m.Destination = null;
@@ -127,7 +127,7 @@
 				break;
 
 			case "Lost":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Damnit!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Damnit!", screen).getResult = function()
 				{
 					this.Contract.m.Destination.die();
 					this.Contract.m.Destination = null;
@@ -182,7 +182,7 @@
 				break;
 
 			case "TooLate1":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("An unexpected twist!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("An unexpected twist!", screen).getResult = function()
 				{
 					this.Contract.m.Destination.die();
 					this.Contract.m.Destination = null;

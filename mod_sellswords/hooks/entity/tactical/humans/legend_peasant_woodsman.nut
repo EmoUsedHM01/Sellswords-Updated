@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_peasant_woodsman", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_peasant_woodsman", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -118,7 +118,7 @@
 				this.m.Items.equip(this.new("scripts/items/weapons/legend_infantry_axe"));
 			}
 		}
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);	
 		
 		if (dc <= 25)
 		{

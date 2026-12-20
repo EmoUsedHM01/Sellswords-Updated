@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_beast_roamers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_beast_roamers_action", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -40,7 +40,7 @@
 
 			local party = _action.getFaction().spawnEntity(tile, "Dryads", false, this.Const.World.Spawn.SsuDryads, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.7, this.Math.minf(1.5, distanceToNextSettlement / 14.0)));
 			party.getSprite("banner").setBrush("banner_beasts_01");
-			party.setDescription(::Mod_Sellswords.Strings.send_beast_roamers_action.Description);
+			party.setDescription(::SSU.Strings.send_beast_roamers_action.Description);
 			party.setFootprintType(this.Const.World.FootprintsType.Schrats);
 			party.setSlowerAtNight(false);
 			party.setUsingGlobalVision(false);

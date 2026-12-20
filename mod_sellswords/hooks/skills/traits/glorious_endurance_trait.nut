@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/glorious_endurance_trait", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/glorious_endurance_trait", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -9,7 +9,7 @@
 
 	q.getDescription = @(__original) function()
 	{
-		return ::Mod_Sellswords.Strings.glorious_endurance_trait.Description;
+		return ::SSU.Strings.glorious_endurance_trait.Description;
 	}
 
 	q.getTooltip = @(__original) function()
@@ -19,7 +19,7 @@
 			id = 12,
 			type = "text",
 			icon = "ui/icons/asset_daily_money.png",
-			text = ::Mod_Sellswords.Strings.glorious_endurance_trait.Wage
+			text = ::SSU.Strings.glorious_endurance_trait.Wage
 		});
 		return ret;
 	}

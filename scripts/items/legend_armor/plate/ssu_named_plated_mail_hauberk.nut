@@ -19,7 +19,7 @@ this.ssu_named_plated_mail_hauberk <- this.inherit("scripts/items/legend_armor/l
 			"Plated Vest",
 			"Lifesaver"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_plated_mail_hauberk.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_plated_mail_hauberk.Description;
 		this.m.ArmorDescription = "A thick mail hauberk combined with sturdy metal plates. This armor will protect its wearer even in the fiercest of battles.";
 		this.m.Variant = 36;
 		this.updateVariant();

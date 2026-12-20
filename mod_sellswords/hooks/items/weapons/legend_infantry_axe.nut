@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/legend_infantry_axe", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/legend_infantry_axe", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
@@ -15,11 +15,11 @@
 	{
 		__original();
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.chop", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.chop", function(_skill) {
 			_skill.m.infantry = true;	
 		});
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.split_man", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.split_man", function(_skill) {
 			_skill.m.DirectDamageMult = this.m.DirectDamageMult;
 			_skill.m.infantry = 1;	
 		});

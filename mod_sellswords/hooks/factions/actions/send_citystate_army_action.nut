@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_citystate_army_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_citystate_army_action", function ( q ) {
 
 	q.onExecute = @() function( _faction )
 	{
@@ -63,7 +63,7 @@
 		for (local i = 0; i < num; i = ++i) {
 			local party = _faction.spawnEntity(spawnpoints[i], "Regiment of " + _faction.getNameOnly(), true, days >= 150 ? ::Const.World.Spawn.SsuSouthernenhanced : ::Const.World.Spawn.Southern, (days >= 150 ? ::Math.rand(80 + 0.1 * days, 135) : ::Math.rand(90, 120)) * this.getScaledDifficultyMult());
 			party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + _faction.getBannerString());
-			party.setDescription(::Mod_Sellswords.Strings.send_citystate_army_action.Description);
+			party.setDescription(::SSU.Strings.send_citystate_army_action.Description);
 			party.setFootprintType(::Const.World.FootprintsType.CityState);
 			party.getFlags().set("IsRandomlySpawned", true);
 			party.getLoot().Money = ::Math.rand(50, 200);

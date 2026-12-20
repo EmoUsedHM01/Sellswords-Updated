@@ -1,8 +1,8 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/locations/legendary/black_monolith_location", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/locations/legendary/black_monolith_location", function ( q ) {
 
 	q.onSpawned = @(__original) function()
 	{
-		this.m.Name = ::Mod_Sellswords.Strings.black_monolith_location.Name;
+		this.m.Name = ::SSU.Strings.black_monolith_location.Name;
 		this.location.onSpawned();
 
 		for( local i = 0; i < 6; ++i )

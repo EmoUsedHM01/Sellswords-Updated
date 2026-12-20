@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_peasant_farmhand", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_peasant_farmhand", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{
@@ -125,7 +125,7 @@
 				this.m.Items.equip(this.new("scripts/items/weapons/pike"));
 			}
 		}	
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);
 		
 		if (dc <= 25)
 		{
