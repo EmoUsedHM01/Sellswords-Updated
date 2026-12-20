@@ -340,6 +340,12 @@
   - `scripts/entity/tactical/humans/ssu_lindwurm_slayer.nut`
   - `scripts/entity/tactical/humans/ssu_sellsword_elite.nut`
 
+- Veteran Sellswords now show up for hire as often as regular Sellswords
+  - `mod_sellswords/hook_helper.nut`
+
+- Removed the unused helpers from the hook helper
+  - `mod_sellswords/hook_helper.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
