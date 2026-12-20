@@ -8,7 +8,7 @@ this.perk_ssu_initiative <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "perk.ssu_initiative";
 		this.m.Name = this.Const.Strings.PerkName.SsuInitiative;
 		this.m.Description = this.Const.Strings.PerkDescription.SsuInitiative;
-		this.m.Icon = "ui/perks/ssu_initiative.png";
+		this.m.Icon = "ui/perks/ssu_special_initiative.png";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.Perk;
 		this.m.IsActive = false;

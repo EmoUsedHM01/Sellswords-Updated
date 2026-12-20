@@ -5,7 +5,7 @@ this.perk_ssu_blocknormal <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "perk.ssu_blocknormal";
 		this.m.Name = this.Const.Strings.PerkName.SsuBlocknormal;
 		this.m.Description = ::Mod_Sellswords.Strings.perk_ssu_blocknormal.Description;
-		this.m.Icon = "ui/perks/ssu_blocknormal.png";		
+		this.m.Icon = "ui/perks/ssu_block.png";		
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.Perk;
 		this.m.IsActive = false;

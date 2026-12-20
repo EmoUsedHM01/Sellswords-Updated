@@ -7,7 +7,7 @@ this.perk_ssu_hitpoints <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "perk.ssu_hitpoints";
 		this.m.Name = this.Const.Strings.PerkName.SsuHitpoints;
 		this.m.Description = this.Const.Strings.PerkDescription.SsuHitpoints;
-		this.m.Icon = "ui/perks/ssu_hitpoints.png";
+		this.m.Icon = "ui/perks/ssu_special_hitpoints.png";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.Perk;
 		this.m.IsActive = false;

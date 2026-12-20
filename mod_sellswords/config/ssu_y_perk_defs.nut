@@ -108,56 +108,56 @@
 		Script = "scripts/skills/perks/perk_ssu_bravery",
 		Name = this.Const.Strings.PerkName.SsuBravery,
 		Tooltip = this.Const.Strings.PerkDescription.SsuBravery,
-		Icon = "ui/perks/ssu_bravery.png",
-		IconDisabled = "ui/perks/ssu_bravery_bw.png"
+		Icon = "ui/perks/ssu_special_resolve.png",
+		IconDisabled = "ui/perks/ssu_special_resolve_bw.png"
 	},
 	SsuInitiative = {
 		ID = "perk.ssu_initiative",
 		Script = "scripts/skills/perks/perk_ssu_initiative",
 		Name = this.Const.Strings.PerkName.SsuInitiative,
 		Tooltip = this.Const.Strings.PerkDescription.SsuInitiative,
-		Icon = "ui/perks/ssu_initiative.png",
-		IconDisabled = "ui/perks/ssu_initiative_bw.png"
+		Icon = "ui/perks/ssu_special_initiative.png",
+		IconDisabled = "ui/perks/ssu_special_initiative_bw.png"
 	},
 	SsuHitpoints = {
 		ID = "perk.ssu_hitpoints",
 		Script = "scripts/skills/perks/perk_ssu_hitpoints",
 		Name = this.Const.Strings.PerkName.SsuHitpoints,
 		Tooltip = this.Const.Strings.PerkDescription.SsuHitpoints,
-		Icon = "ui/perks/ssu_hitpoints.png",
-		IconDisabled = "ui/perks/ssu_hitpoints_bw.png"
+		Icon = "ui/perks/ssu_special_hitpoints.png",
+		IconDisabled = "ui/perks/ssu_special_hitpoints_bw.png"
 	},
 	SsuStamina = {
 		ID = "perk.ssu_stamina",
 		Script = "scripts/skills/perks/perk_ssu_stamina",
 		Name = this.Const.Strings.PerkName.SsuStamina,
 		Tooltip = this.Const.Strings.PerkDescription.SsuStamina,
-		Icon = "ui/perks/ssu_stamina.png",
-		IconDisabled = "ui/perks/ssu_stamina_bw.png"
+		Icon = "ui/perks/ssu_special_fatigue.png",
+		IconDisabled = "ui/perks/ssu_special_fatigue_bw.png"
 	},
 	SsuMeleeskill = {
 		ID = "perk.ssu_meleeskill",
 		Script = "scripts/skills/perks/perk_ssu_meleeskill",
 		Name = this.Const.Strings.PerkName.SsuMeleeskill,
 		Tooltip = this.Const.Strings.PerkDescription.SsuMeleeskill,
-		Icon = "ui/perks/ssu_meleeskill.png",
-		IconDisabled = "ui/perks/ssu_meleeskill_bw.png"
+		Icon = "ui/perks/ssu_special_meleeskill.png",
+		IconDisabled = "ui/perks/ssu_special_meleeskill_bw.png"
 	},
 	SsuRangedskill = {
 		ID = "perk.ssu_rangedskill",
 		Script = "scripts/skills/perks/perk_ssu_rangedskill",
 		Name = this.Const.Strings.PerkName.SsuRangedskill,
 		Tooltip = this.Const.Strings.PerkDescription.SsuRangedskill,
-		Icon = "ui/perks/ssu_rangedskill.png",
-		IconDisabled = "ui/perks/ssu_rangedskill_bw.png"
+		Icon = "ui/perks/ssu_special_rangedskill.png",
+		IconDisabled = "ui/perks/ssu_special_rangedskill_bw.png"
 	},
 	SsuRangeddefense = {
 		ID = "perk.ssu_rangeddefense",
 		Script = "scripts/skills/perks/perk_ssu_rangeddefense",
 		Name = this.Const.Strings.PerkName.SsuRangeddefense,
 		Tooltip = this.Const.Strings.PerkDescription.SsuRangeddefense,
-		Icon = "ui/perks/ssu_rangeddefense.png",
-		IconDisabled = "ui/perks/ssu_rangeddefense_bw.png"
+		Icon = "ui/perks/ssu_special_rangeddefense.png",
+		IconDisabled = "ui/perks/ssu_special_rangeddefense_bw.png"
 	},
 	SsuRetrofithooks = {
 		ID = "perk.ssu_retrofithooks",
@@ -252,24 +252,24 @@
 		Script = "scripts/skills/perks/perk_ssu_blocknormal",
 		Name = this.Const.Strings.PerkName.SsuBlocknormal,
 		Tooltip = this.Const.Strings.PerkDescription.SsuBlocknormal,
-		Icon = "ui/perks/ssu_blocknormal.png",
-		IconDisabled = "ui/perks/ssu_blocknormal_bw.png"
+		Icon = "ui/perks/ssu_block.png",
+		IconDisabled = "ui/perks/ssu_block_bw.png"
 	},
 	SsuBlockskilled = {
 		ID = "perk.ssu_blockskilled",
 		Script = "scripts/skills/perks/perk_ssu_blockskilled",
 		Name = this.Const.Strings.PerkName.SsuBlockskilled,
 		Tooltip = this.Const.Strings.PerkDescription.SsuBlockskilled,
-		Icon = "ui/perks/ssu_blocknormal.png",
-		IconDisabled = "ui/perks/ssu_blocknormal_bw.png"
+		Icon = "ui/perks/ssu_block.png",
+		IconDisabled = "ui/perks/ssu_block_bw.png"
 	},
 	SsuBlockmaster = {
 		ID = "perk.ssu_blockmaster",
 		Script = "scripts/skills/perks/perk_ssu_blockmaster",
 		Name = this.Const.Strings.PerkName.SsuBlockmaster,
 		Tooltip = this.Const.Strings.PerkDescription.SsuBlockmaster,
-		Icon = "ui/perks/ssu_blocknormal.png",
-		IconDisabled = "ui/perks/ssu_blocknormal_bw.png"
+		Icon = "ui/perks/ssu_block.png",
+		IconDisabled = "ui/perks/ssu_block_bw.png"
 	},
 	SsuDiscipline = {
 		ID = "perk.ssu_discipline",

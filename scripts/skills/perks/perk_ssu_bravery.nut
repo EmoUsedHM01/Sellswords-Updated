@@ -5,7 +5,7 @@ this.perk_ssu_bravery <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "perk.ssu_bravery";
 		this.m.Name = this.Const.Strings.PerkName.SsuBravery;
 		this.m.Description = this.Const.Strings.PerkDescription.SsuBravery;
-		this.m.Icon = "ui/perks/ssu_bravery.png";
+		this.m.Icon = "ui/perks/ssu_special_resolve.png";
 		this.m.Type = this.Const.SkillType.Perk;
 		this.m.Order = this.Const.SkillOrder.Perk;
 		this.m.IsActive = false;

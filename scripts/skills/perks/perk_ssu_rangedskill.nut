@@ -7,7 +7,7 @@ this.perk_ssu_rangedskill <- this.inherit("scripts/skills/skill", {
 		this.m.ID = "perk.ssu_rangedskill";
 		this.m.Name = this.Const.Strings.PerkName.SsuRangedskill;
 		this.m.Description = this.Const.Strings.PerkDescription.SsuRangedskill;
-		this.m.Icon = "ui/perks/ssu_rangedskill.png";
+		this.m.Icon = "ui/perks/ssu_special_rangedskill.png";
 		this.m.Type = this.Const.SkillType.Perk;
 		this.m.Order = this.Const.SkillOrder.Perk;
 		this.m.IsActive = false;

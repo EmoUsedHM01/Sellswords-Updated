@@ -8,7 +8,7 @@ this.ssu_meleeskill_effect <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "effects.ssu_meleeskill";
 		this.m.Name = "";
-		this.m.Icon = "ui/perks/ssu_meleeskill.png";
+		this.m.Icon = "ui/perks/ssu_special_meleeskill.png";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;
 		this.m.IsStacking = false;
