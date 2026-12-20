@@ -36,6 +36,7 @@ this.ssu_bleeding_arrows_effect <- this.inherit("scripts/skills/skill", {
 		switch (true)
 		{
 			case this.isGarbage():
+			case _damageInflictedHitpoints < ::Const.Combat.MinDamageToApplyBleeding:
 			case _targetEntity.getCurrentProperties().IsImmuneToBleeding:
 			case !_skill.isAttack():
 			case !_skill.isRanged():

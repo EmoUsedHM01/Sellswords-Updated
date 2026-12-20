@@ -36,6 +36,7 @@ this.ssu_freezing_arrows_effect <- this.inherit("scripts/skills/skill", {
 		switch (true)
 		{
 			case this.isGarbage():
+			case _damageInflictedHitpoints < ::Const.Combat.MinDamageToApplyBleeding:
 			case _targetEntity.getType() == this.Const.EntityType.TricksterGod:
 			case !_skill.isAttack():
 			case !_skill.isRanged():

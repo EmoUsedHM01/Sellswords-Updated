@@ -36,6 +36,7 @@ this.ssu_poisoned_arrows_effect <- this.inherit("scripts/skills/skill", {
 		switch (true)
 		{
 			case this.isGarbage():
+			case _damageInflictedHitpoints < ::Const.Combat.PoisonEffectMinDamage:
 			case _targetEntity.getHitpoints() <= 0:
 			case _targetEntity.getCurrentProperties().IsImmuneToPoison:
 			case _targetEntity.getFlags().has("undead"):

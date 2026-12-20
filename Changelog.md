@@ -317,6 +317,16 @@
 - Moved the remnant Special perks into regular trait trees
   - `mod_sellswords\hooks\config\z_perks_tree_traits.nut`
 
+- Bleeding, Freezing, and Poisoned arrows/bolts now only apply their effect when the hit deals at least the minimum Hitpoint damage needed (this is the same as all other bleeds and poisons btw)
+  - `scripts/skills/effects/ssu_bleeding_arrows_effect.nut`
+  - `scripts/skills/effects/ssu_freezing_arrows_effect.nut`
+  - `scripts/skills/effects/ssu_poisoned_arrows_effect.nut`
+
+- Reworked Phantom arrows and bolts. Every hit is followed by one phantom strike for 20% of the damage, growing by 10% with every consecutive hit up to 100%. A miss resets it, and the effect now shows the hit count and the damage of the next strike
+  - `scripts/skills/effects/ssu_phantom_strike_effect.nut`
+  - `mod_sellswords/hooks/skills/actives/aimed_shot.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

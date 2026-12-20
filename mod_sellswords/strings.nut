@@ -2619,12 +2619,6 @@ Unleash an arcing barrage of lightning!
 	RawDescription = "You found %name% being thrown out of a pub and at first glance thought that was little more than a drunken miscreant. But you watched as off three would-be muggers were soon on the ground. They still managed to take off with a coin purse in the end, sure, but they could not truly defeat %name%. Impressed, you took the newly-impoverished fighter on as a caravan hand."
 };
 
-// mod_sellswords\hooks\skills\actives\aimed_shot.nut
-::SSU.Strings.aimed_shot <- {
-	Name1 = "Phantom Strike",
-	Name2 = "Aimed Shot"
-};
-
 // mod_sellswords\hooks\skills\actives\bash.nut
 ::SSU.Strings.bash <- {
 	Tooltip = "For each negative effect your target has, deal [color=%positive%]33%[/color] more damage"
@@ -5293,8 +5287,10 @@ Unleash an arcing barrage of lightning!
 // scripts\skills\effects\ssu_phantom_strike_effect.nut
 ::SSU.Strings.ssu_phantom_strike_effect <- {
 	Name = "Phantom Strike",
-	Text = "This charater has accumulated [color=%positive%]{1}[/color] charges for Phantom Strike",
-	Log = "{1} has connected with a phantom strike!"
+	Description = "Every arrow or bolt that hits its target is followed by a phantom strike. Each consecutive hit makes the next strike stronger, a miss starts over.",
+	Tooltip1 = "[color=%positive%]{1}[/color] of {2} consecutive hits",
+	Tooltip2 = "The next phantom strike deals [color=%positive%]{1}%[/color] of the attack's damage",
+	Log = "{1} follows up on {2} with a phantom strike for {3}% damage"
 };
 
 // scripts\skills\effects\ssu_poisoned_arrows_effect.nut
