@@ -241,6 +241,14 @@
 - Lowered Frozen Madman mdef
   - `ssu_barbarian_madman_frozen`
 
+- Reworked the Special Resolve Perk
+  - `scripts/skills/perks/perk_ssu_special_resolve.nut`
+  - `mod_sellswords/strings.nut`
+
+- Reworked the Special Initiative Perk
+  - `scripts/skills/perks/perk_ssu_special_initiative.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

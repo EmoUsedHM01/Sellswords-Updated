@@ -1285,7 +1285,7 @@ Summon unwavering courage in the face of adversity.
 Harness the power of quick reflexes.
 
 [color=%passive%][u]Passive:[/u][/color]
-• [color=%positive%]Double[/color] your Initiative value when determining turn order.
+• Deal [color=%positive%]25%[/color] more damage for the rest of the round when you are the first to act in it.
 
 • Also grants immunity to [color=%status%]Staggered[/color].
 ";
@@ -5552,7 +5552,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\perks\perk_ssu_special_initiative.nut
 ::SSU.Strings.perk_ssu_special_initiative <- {
-	Tooltip = "Use [color=%positive%]{1}[/color] Initiative for determining turn order"
+	Tooltip = "First to act this round: [color=%positive%]+{1}%[/color] damage"
 };
 
 // scripts\skills\perks\perk_ssu_necro_ghost_soul_eater.nut
