@@ -58,7 +58,7 @@ this.ssu_mercenary <- this.inherit("scripts/entity/tactical/human", {
 			[1, ::Legends.Perk.LegendAssuredConquest, 1],
 			[3, ::Legends.Perk.Fearsome, 2],
 			[3, ::Legends.Perk.Steadfast, 1],
-			[2, ::Legends.Perk.SsuBlocknormal, 1],
+			[2, ::Legends.Perk.SsuBlock, 1],
 			[2, ::Legends.Perk.SsuTrumpcard, 1],
 			[2, ::Legends.Perk.SsuBruiser, 1],
 			[2, ::Legends.Perk.SsuRavager, 1],

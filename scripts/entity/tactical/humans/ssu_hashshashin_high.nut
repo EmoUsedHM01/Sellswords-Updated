@@ -76,15 +76,15 @@ this.ssu_hashshashin_high <- this.inherit("scripts/entity/tactical/human", {
 			local blk = this.Math.rand(1, 100);
 			if (dc > 180 && blk >= 80)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockmaster"));
+				::SSU.HookHelper.addBlock(this, 2);
 			}
 			else if(dc > 140 && blk >= 50)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockskilled"));
+				::SSU.HookHelper.addBlock(this, 1);
 			}
 			else if(dc > 100 && blk >= 20)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blocknormal"));
+				::SSU.HookHelper.addBlock(this);
 			}
 		}			
 

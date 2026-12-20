@@ -41,7 +41,7 @@ this.ssu_sellswordveteran_polearm <- this.inherit("scripts/entity/tactical/human
 			[2, [::Legends.Perk.Colossus, ::Legends.Perk.Steadfast], 1],
 			[1, [::Legends.Perk.LoneWolf, ::Legends.Perk.Anticipation], 1],
 			[2, ::Legends.Perk.NineLives, 2],
-			[2, ::Legends.Perk.SsuBlocknormal, 1],
+			[2, ::Legends.Perk.SsuBlock, 1],
 			[2, ::Legends.Perk.SsuTrumpcard, 1],
 			[1, ::Legends.Perk.SsuBruiser, 1],
 			[1, ::Legends.Perk.SsuRavager, 1],

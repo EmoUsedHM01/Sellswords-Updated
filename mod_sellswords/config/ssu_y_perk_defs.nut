@@ -231,27 +231,11 @@
 		Icon = "ui/perks/ssu_honorheritage.png",
 		IconDisabled = "ui/perks/ssu_honorheritage_bw.png"
 	},
-	SsuBlocknormal = {
-		ID = "perk.ssu_blocknormal",
-		Script = "scripts/skills/perks/perk_ssu_blocknormal",
-		Name = this.Const.Strings.PerkName.SsuBlocknormal,
-		Tooltip = this.Const.Strings.PerkDescription.SsuBlocknormal,
-		Icon = "ui/perks/ssu_block.png",
-		IconDisabled = "ui/perks/ssu_block_bw.png"
-	},
-	SsuBlockskilled = {
-		ID = "perk.ssu_blockskilled",
-		Script = "scripts/skills/perks/perk_ssu_blockskilled",
-		Name = this.Const.Strings.PerkName.SsuBlockskilled,
-		Tooltip = this.Const.Strings.PerkDescription.SsuBlockskilled,
-		Icon = "ui/perks/ssu_block.png",
-		IconDisabled = "ui/perks/ssu_block_bw.png"
-	},
-	SsuBlockmaster = {
-		ID = "perk.ssu_blockmaster",
-		Script = "scripts/skills/perks/perk_ssu_blockmaster",
-		Name = this.Const.Strings.PerkName.SsuBlockmaster,
-		Tooltip = this.Const.Strings.PerkDescription.SsuBlockmaster,
+	SsuBlock = {
+		ID = "perk.ssu_block",
+		Script = "scripts/skills/perks/perk_ssu_block",
+		Name = this.Const.Strings.PerkName.SsuBlock,
+		Tooltip = this.Const.Strings.PerkDescription.SsuBlock,
 		Icon = "ui/perks/ssu_block.png",
 		IconDisabled = "ui/perks/ssu_block_bw.png"
 	},

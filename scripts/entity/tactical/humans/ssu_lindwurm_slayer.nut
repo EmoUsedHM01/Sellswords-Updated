@@ -52,7 +52,7 @@ this.ssu_lindwurm_slayer <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_duelist"));	
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_second_wind"));					
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_smackdown"));
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blocknormal"));	
+		::SSU.HookHelper.addBlock(this);	
 		
 
 		local dc = this.World.getTime().Days;

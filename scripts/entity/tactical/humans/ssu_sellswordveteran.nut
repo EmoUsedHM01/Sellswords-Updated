@@ -67,7 +67,7 @@ this.ssu_sellswordveteran <- this.inherit("scripts/entity/tactical/human", {
 			[1, ::Legends.Perk.HeadHunter, 1],
 			[2, ::Legends.Perk.LegendLastStand, 1],
 			[2, ::Legends.Perk.NineLives, 2],
-			[2, ::Legends.Perk.SsuBlocknormal, 1],
+			[2, ::Legends.Perk.SsuBlock, 1],
 			[2, ::Legends.Perk.SsuTrumpcard, 1],
 			[1, ::Legends.Perk.SsuBruiser, 1],
 			[1, ::Legends.Perk.SsuRavager, 1],

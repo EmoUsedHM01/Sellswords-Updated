@@ -66,7 +66,7 @@ this.ssu_sellsword_tank <- this.inherit("scripts/entity/tactical/human", {
 			[3, ::Legends.Perk.LegendLastStand, 1],
 			[3, ::Legends.Perk.NineLives, 2],
 			[4, ::Legends.Perk.LegendSecondWind, 1],
-			[2, ::Legends.Perk.SsuBlocknormal, 1],
+			[2, ::Legends.Perk.SsuBlock, 1],
 			[1, ::Legends.Perk.SsuDiscipline, 1],
 			[1,::Legends.Perk.LegendAnchor, 1],
 		];

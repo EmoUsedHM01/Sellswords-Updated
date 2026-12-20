@@ -81,15 +81,15 @@ this.ssu_knight_guest <- this.inherit("scripts/entity/tactical/player", {
 		local blk = this.Math.rand(1, 100);
 		if (dc > 180 && blk >= 85)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockmaster"));
+			::SSU.HookHelper.addBlock(this, 2);
 		}
 		else if(dc > 150 && blk >= 70)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockskilled"));
+			::SSU.HookHelper.addBlock(this, 1);
 		}
 		else if(dc > 120 && blk >= 55)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blocknormal"));
+			::SSU.HookHelper.addBlock(this);
 		}		
 		if (this.World.getTime().Days >= 80)
 		{

@@ -11,11 +11,11 @@
 		local blk = this.Math.rand(1, 100);
 
 		if (dc > 220 && blk >= 90)
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockmaster"));
+			::SSU.HookHelper.addBlock(this, 2);
 		else if(dc > 180 && blk >= 75)
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockskilled"));
+			::SSU.HookHelper.addBlock(this, 1);
 		else if(dc > 140 && blk >= 60)
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blocknormal"));
+			::SSU.HookHelper.addBlock(this);
 
 		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 80)
 		{

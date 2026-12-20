@@ -1467,37 +1467,17 @@ Your optimism has its benefits.
 • Gain a [color=%positive%]35%[/color] chance to increase your morale by one stage at the end of each turn.
 ";
 
-::Const.Strings.PerkName.SsuBlocknormal <- "Block Training";
+::Const.Strings.PerkName.SsuBlock <- "Block Training";
 
-::Const.Strings.PerkDescription.SsuBlocknormal <- @"
+::Const.Strings.PerkDescription.SsuBlock <- @"
 You have learned to block blows with your weapon.
 
 [color=%passive%][u]Passive:[/u][/color]
 • Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
 
 • On a success, you receive only [color=%negative%]40%[/color] of the attack's damage. Otherwise gain between [color=%positive%]0-20%[/color] damage reduction based on the result.
-";
 
-::Const.Strings.PerkName.SsuBlockskilled <- "Skilled Blocker";
-
-::Const.Strings.PerkDescription.SsuBlockskilled <- @"
-You have become skilled in blocking blows with your weapon.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
-
-• On a success, you receive only [color=%negative%]35%[/color] of the attack's damage. Otherwise gain between [color=%positive%]0-30%[/color] damage reduction based on the result.
-";
-
-::Const.Strings.PerkName.SsuBlockmaster <- "Master Blocker";
-
-::Const.Strings.PerkDescription.SsuBlockmaster <- @"
-You have mastered blocking blows with your weapon.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
-
-• On a success, you receive only [color=%negative%]30%[/color] of the attack's damage. Otherwise gain between [color=%positive%]0-40%[/color] damage reduction based on the result.
+• Skilled and master blockers receive only [color=%negative%]35%[/color] and [color=%negative%]30%[/color] on a success, and up to [color=%positive%]30%[/color] and [color=%positive%]40%[/color] damage reduction otherwise.
 ";
 
 ::Const.Strings.PerkName.SsuDiscipline <- "Discipline";
@@ -2217,9 +2197,7 @@ Unleash an arcing barrage of lightning!
 	SsuBruiser = true,
 	SsuTrumpcard = true,
 	SsuHonorheritage = true,
-	SsuBlocknormal = true,
-	SsuBlockskilled = true,
-	SsuBlockmaster = true,
+	SsuBlock = true,
 	SsuDiscipline = true,
 	SsuRavager = true,
 	SsuAssistance = true,
@@ -5561,21 +5539,11 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "[color=%positive%]+{1}[/color] Action Point(s)"
 };
 
-// scripts\skills\perks\perk_ssu_blockmaster.nut
-::SSU.Strings.perk_ssu_blockmaster <- {
+// scripts\skills\perks\perk_ssu_block.nut
+::SSU.Strings.perk_ssu_block <- {
+	Names = ["Block Training", "Skilled Blocker", "Master Blocker"],
 	Description = "You are poised to block enemies' melee attack",
-	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
-};
-
-// scripts\skills\perks\perk_ssu_blocknormal.nut
-::SSU.Strings.perk_ssu_blocknormal <- {
-	Description = "You are poised to block enemies' melee attack",
-	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
-};
-
-// scripts\skills\perks\perk_ssu_blockskilled.nut
-::SSU.Strings.perk_ssu_blockskilled <- {
-	Description = "You are poised to block enemies' melee attack",
+	Tooltip = "Receives only [color=%negative%]{1}%[/color] of a melee attack's damage on a successful block, and up to [color=%positive%]{2}%[/color] damage reduction otherwise",
 	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
 };
 

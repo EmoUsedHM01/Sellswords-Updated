@@ -125,6 +125,38 @@
   - `scripts/!mods_preload/mod_sellswords.nut`
   - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
 
+- Merged Block Training, Skilled Blocker, and Master Blocker into one Perk
+  - `scripts/skills/perks/perk_ssu_blocknormal.nut` -> `scripts/skills/perks/perk_ssu_block.nut`
+  - `scripts/skills/perks/perk_ssu_blockskilled.nut` (deleted)
+  - `scripts/skills/perks/perk_ssu_blockmaster.nut` (deleted)
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
+  - `mod_sellswords/hook_helper.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_class.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_robber_baron.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/desert_devil.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/hedge_knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/swordmaster.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/legend_commander_crusader_background.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/entity/tactical/humans/ssu_baron.nut`
+  - `scripts/entity/tactical/humans/ssu_baron02.nut`
+  - `scripts/entity/tactical/humans/ssu_hashshashin_high.nut`
+  - `scripts/entity/tactical/humans/ssu_hedge_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knight_guest.nut`
+  - `scripts/entity/tactical/humans/ssu_knightcommander.nut`
+  - `scripts/entity/tactical/humans/ssu_lindwurm_slayer.nut`
+  - `scripts/entity/tactical/humans/ssu_mercenary.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_elite.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_polearm.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_tank.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_polearm.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -569,3 +569,17 @@
 	::Legends.Effects.grant(_skill, _effect, setCommander);
 	return true;
 }
+
+::SSU.HookHelper.addBlock <- function( _entity, _tier = 0 )
+{
+	local flags = _entity.getFlags();
+
+	if (_tier >= 1)
+		flags.set("SsuBlockSkilled", true);
+
+	if (_tier >= 2)
+		flags.set("SsuBlockMaster", true);
+
+	if (!_entity.getSkills().hasSkill("perk.ssu_block"))
+		_entity.getSkills().add(::new("scripts/skills/perks/perk_ssu_block"));
+}

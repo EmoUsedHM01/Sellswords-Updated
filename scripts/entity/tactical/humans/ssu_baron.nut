@@ -49,7 +49,7 @@ this.ssu_baron <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_fast_adaption"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_terrifying_visage"));	
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_blockskilled"));
+			::SSU.HookHelper.addBlock(this, 1);
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
 		}	
 		

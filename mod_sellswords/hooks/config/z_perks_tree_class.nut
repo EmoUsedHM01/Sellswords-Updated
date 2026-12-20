@@ -10,7 +10,7 @@
 		[],
 		[],
 		[],
-		[::Const.Perks.PerkDefs.SsuBlocknormal],
+		[::Const.Perks.PerkDefs.SsuBlock],
 		[],
 		[]
 	]

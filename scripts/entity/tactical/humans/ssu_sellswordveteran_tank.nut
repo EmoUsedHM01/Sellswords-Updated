@@ -64,7 +64,7 @@ this.ssu_sellswordveteran_tank <- this.inherit("scripts/entity/tactical/human", 
 			[1, [::Legends.Perk.LoneWolf, ::Legends.Perk.Anticipation], 2],
 			[1, ::Legends.Perk.HeadHunter, 1],
 			[2, ::Legends.Perk.NineLives, 2],
-			[2, ::Legends.Perk.SsuBlocknormal, 1],
+			[2, ::Legends.Perk.SsuBlock, 1],
 			[2, ::Legends.Perk.SsuIronsideweak, 1],
 		];
 
