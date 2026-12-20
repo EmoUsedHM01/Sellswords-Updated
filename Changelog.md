@@ -241,6 +241,12 @@
 - Lowered Frozen Madman mdef
   - `ssu_barbarian_madman_frozen`
 
+- Removed the Veteran perk tree. Block Training is now in the Trained tree
+  - `mod_sellswords/hooks/config/z_perks_tree_class.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/veteran_background_hooks.nut` -> `mod_sellswords/hooks/skills/backgrounds/trained_background_hooks.nut`
+  - `mod_sellswords/strings.nut`
+
 - Reworked the Special Resolve Perk
   - `scripts/skills/perks/perk_ssu_special_resolve.nut`
   - `mod_sellswords/strings.nut`
@@ -249,10 +255,9 @@
   - `scripts/skills/perks/perk_ssu_special_initiative.nut`
   - `mod_sellswords/strings.nut`
 
-- Removed the Veteran perk tree. Block Training is now in the Trained tree
-  - `mod_sellswords/hooks/config/z_perks_tree_class.nut`
-  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
-  - `mod_sellswords/hooks/skills/backgrounds/veteran_background_hooks.nut` -> `mod_sellswords/hooks/skills/backgrounds/trained_background_hooks.nut`
+- Reworked the Special Fatigue Perk
+  - `scripts/skills/perks/perk_ssu_special_fatigue.nut`
+  - `scripts/skills/actives/ssu_stamina_skill.nut` (deleted)
   - `mod_sellswords/strings.nut`
 
 

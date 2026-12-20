@@ -1302,16 +1302,12 @@ Embrace your indomitable spirit.
 ::Const.Strings.PerkName.SsuSpecialFatigue <- "Cycled Breathing";
 
 ::Const.Strings.PerkDescription.SsuSpecialFatigue <- @"
-Master your breath to transform fatigue into adrenaline.
+Master your breath so that no moment of rest is wasted.
 
-[color=%passive%][u]Active:[/u][/color]
-• Unlocks the [color=%skill%]Unceasing Mysteries[/color] skill which allows you to gain a stacking increase to Action Points every round.
+[color=%passive%][u]Passive:[/u][/color]
+• When you end your turn, any Action Points you have left are spent to recover, reducing Fatigue by [color=%positive%]8%[/color] of your maximum Fatigue for each point.
 
-• Each time you use this skill increase Action Points gained by [color=%positive%]+1[/color] up to a maximum of [color=%positive%]9[/color] and increase Fatigue cost by [color=%negative%]5[/color].
-
-• Also unlocks the [color=%skill%]Recover[/color] skill.
-
-• Costs [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.
+• Does not trigger on a turn in which you used the [color=%skill%]Recover[/color] skill.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialMeleeskill <- "Unpredictible Attacker";
@@ -4862,12 +4858,9 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} struck a blow that leaves {2} dazed"
 };
 
-// scripts\skills\actives\ssu_stamina_skill.nut
-::SSU.Strings.ssu_stamina_skill <- {
-	Name = "Unceasing Mysteries",
-	Description = "The Grail ripped the Thunderskin from flesh. The Heart is the Blood's Drum, and here is its secret doctrine...",
-	Tooltip1 = "Gain [color=%positive%]+{1}[/color] action point",
-	Tooltip2 = "Will gain [color=%positive%]1[/color] more action point and cost [color=%negative%]5[/color] more fatigue each time you use it."
+// scripts\skills\perks\perk_ssu_special_fatigue.nut
+::SSU.Strings.perk_ssu_special_fatigue <- {
+	Log = "{1} catches their breath and recovers {2} Fatigue"
 };
 
 // scripts\skills\actives\ssu_throw_acid_flask_02.nut
