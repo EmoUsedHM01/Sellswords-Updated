@@ -1,17 +1,17 @@
 ::Const.CharacterProperties.IsSpecializedInFirearms <- false;
 
-::Mod_Sellswords.Firearms <- {
-	MatchlockIDs = [
-		"weapon.ssu_matchlock",
-		"weapon.ssu_named_matchlock"
+::SSU.Firearms <- {
+	ArquebusIDs = [
+		"weapon.ssu_arquebus",
+		"weapon.ssu_named_arquebus"
 	],
 	FlintlockID = "weapon.ssu_flintlocks",
 	PistolID = "weapon.ssu_flintlock",
 	TakeAimID = "effects.ssu_take_aim",
 
-	function isMatchlock( _item )
+	function isArquebus( _item )
 	{
-		return _item != null && this.MatchlockIDs.find(_item.getID()) != null;
+		return _item != null && this.ArquebusIDs.find(_item.getID()) != null;
 	}
 
 	function isFlintlocks( _item )
@@ -165,7 +165,7 @@
 		}
 	}
 
-	function addMatchlockSkills( _item )
+	function addArquebusSkills( _item )
 	{
 		_item.addSkill(::new("scripts/skills/actives/ssu_fire_shot"));
 		::Legends.Actives.grant(_item, ::Legends.Active.LegendLineThemUp);
@@ -183,7 +183,7 @@
 				id = _id,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.AmmoLeft, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_firearms.AmmoLeft, ammo)
 			};
 		}
 
@@ -191,7 +191,7 @@
 			id = _id,
 			type = "text",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_firearms.AmmoNeeded
+			text = ::SSU.Strings.ssu_firearms.AmmoNeeded
 		};
 	}
 
@@ -201,7 +201,7 @@
 			id = _id,
 			type = "text",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_firearms.MustReload
+			text = ::SSU.Strings.ssu_firearms.MustReload
 		};
 	}
 
@@ -211,7 +211,7 @@
 			id = _id,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.TakeAim, _text)
+			text = ::SSU.text(::SSU.Strings.ssu_firearms.TakeAim, _text)
 		};
 	}
 
@@ -221,7 +221,7 @@
 			id = _id,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_firearms.Barrage
+			text = ::SSU.Strings.ssu_firearms.Barrage
 		};
 	}
 };

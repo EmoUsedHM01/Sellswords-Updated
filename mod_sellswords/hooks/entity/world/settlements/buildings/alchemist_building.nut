@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/settlements/buildings/alchemist_building", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/settlements/buildings/alchemist_building", function( q ) {
 	q.fillStash = @( __original ) function(_list, _stash, _priceMult, _allowDamagedEquipment = false)
 	{
 		// firearms are split by region: matchlocks, flintlocks and shot in the north, handgonnes and powder in the south
@@ -23,12 +23,12 @@
 				{
 					R = 40,
 					P = 1.0,
-					S = "weapons/ssu_matchlock"
+					S = "weapons/ssu_arquebus"
 				},
 				{
 					R = 99,
 					P = 1.0,
-					S = "weapons/named/ssu_named_matchlock"
+					S = "weapons/named/ssu_named_arquebus"
 				},
 				{
 					R = 60,

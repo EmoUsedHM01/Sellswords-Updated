@@ -1334,7 +1334,7 @@
 	Strength = 25,
 	Cost = 25,
 	Row = 1,
-	Script = "scripts/entity/tactical/humans/ssu_rifleman",
+	Script = "scripts/entity/tactical/humans/ssu_arquebusier",
 	NameList = this.Const.Strings.CharacterNames,
 	TitleList = null
 }
