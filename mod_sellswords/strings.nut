@@ -2625,11 +2625,6 @@ Unleash an arcing barrage of lightning!
 	Name2 = "Aimed Shot"
 };
 
-// mod_sellswords\hooks\skills\actives\bandage_ally_skill.nut
-::SSU.Strings.bandage_ally_skill <- {
-	Description = "Save yourself or another character from bleeding to death by applying pressure and provisional bandaging to any such wound. Heals 5 hitpoints instantly and 5 hitpoints next turn if user has Bandage Mastery. Neither the character using this skill nor the patient may be engaged in melee, unless the character using this skill has Bandage Mastery."
-};
-
 // mod_sellswords\hooks\skills\actives\bash.nut
 ::SSU.Strings.bash <- {
 	Tooltip = "For each negative effect your target has, deal [color=%positive%]33%[/color] more damage"

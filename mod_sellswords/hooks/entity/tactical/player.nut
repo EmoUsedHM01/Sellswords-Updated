@@ -85,13 +85,19 @@
 		return ret;
 	}
 
-	// whoever loses the Icy Cave duel to the Frostbound Madman does not walk away from it
 	q.isReallyKilled = @(__original) function( _fatalityType )
 	{
 		if (!this.Tactical.State.isScenarioMode() && this.World.Flags.get("SsuIceCaveDuel"))
 			return true;
 
 		return __original(_fatalityType);
+	}
+
+	// talents are rolled here, so this is where a brother with 3 stars gets his Special perk
+	q.fillTalentValues = @(__original) function( _num, _force = false )
+	{
+		__original(_num, _force);
+		::SSU.HookHelper.addSpecialPerks(this);
 	}
 
 });

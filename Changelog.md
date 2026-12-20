@@ -308,6 +308,15 @@
   - `scripts/entity/tactical/humans/ssu_paladin_guest.nut`
   - `scripts/entity/tactical/humans/ssu_sellsword_elite.nut`
 
+- Reworked how the Special perks are handed out. A brother who is generated with 3 talent stars in an attribute now gets the Special perk of that attribute on the last row of his perk tree
+  - `mod_sellswords/config/ssu_z_perks_tree_special.nut`
+  - `mod_sellswords/hook_helper.nut`
+  - `mod_sellswords/hooks/entity/tactical/player.nut`
+  - `mod_sellswords/hooks/states/world_state.nut`
+
+- Moved the remnant Special perks into regular trait trees
+  - `mod_sellswords\hooks\config\z_perks_tree_traits.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

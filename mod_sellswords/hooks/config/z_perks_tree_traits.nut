@@ -3,22 +3,32 @@
 // Agile tree
 ::Const.Perks.AgileTree.Tree[1].push(::Const.Perks.PerkDefs.SsuBackswing);
 
+// Devious tree
+::Const.Perks.DeviousTree.Tree[3].push(::Const.Perks.PerkDefs.SsuTrumpcard);
+
 // Fast tree
 ::Const.Perks.FastTree.Tree[4].push(::Const.Perks.PerkDefs.SsuFurinkazan);
 
-// Fit tree, Patient Hunter is the Legends perk
+// Fit tree
 ::Const.Perks.FitTree.Tree[5].push(::Const.Perks.PerkDefs.LegendPatientHunter);
 
 // Indestructible tree
-::Const.Perks.IndestructibleTree.Tree[5].push(::Const.Perks.PerkDefs.SsuPerseverance);
+::Const.Perks.IndestructibleTree.Tree[5].push(::Const.Perks.PerkDefs.SsuDiscipline);
 
 // Large tree
 ::Const.Perks.LargeTree.Tree[2].push(::Const.Perks.PerkDefs.SsuAudaciouscharge);
 ::Const.Perks.LargeTree.Tree[6].push(::Const.Perks.PerkDefs.SsuGrandslam);
 
+// Sturdy tree
+::Const.Perks.SturdyTree.Tree[1].push(::Const.Perks.PerkDefs.SsuPerseverance);
+
 // Trained tree
-::Const.Perks.TrainedTree.Tree[4].push(::Const.Perks.PerkDefs.SsuBlock);
-::Const.Perks.TrainedTree.Tree[5].push(::Const.Perks.PerkDefs.SsuBattlerhaposdy);
+::Const.Perks.TrainedTree.Tree[5].push(::Const.Perks.PerkDefs.SsuBlock);
+::Const.Perks.TrainedTree.Tree[6].push(::Const.Perks.PerkDefs.SsuBattlerhaposdy);
+
+// Vicious tree
+::Const.Perks.ViciousTree.Tree[2].push(::Const.Perks.PerkDefs.SsuBruiser);
+::Const.Perks.ViciousTree.Tree[6].push(::Const.Perks.PerkDefs.SsuRavager);
 
 // Making all the trees appear in alphabetical order because it's nice
 ::Const.Perks.TraitsTrees.Tree.sort(@( _a, _b ) _a.ID <=> _b.ID);

@@ -570,6 +570,22 @@
 	return true;
 }
 
+// adds the Special perk of every attribute the brother has enough talent stars in to his perk tree
+::SSU.HookHelper.addSpecialPerks <- function( _player )
+{
+	local background = _player.getBackground();
+	local talents = _player.getTalents();
+
+	if (background == null)
+		return;
+
+	foreach (special in ::SSU.SpecialPerks)
+	{
+		if (special.Attribute < talents.len() && talents[special.Attribute] >= ::SSU.SpecialPerkStars)
+			background.addPerk(special.Perk, ::SSU.SpecialPerkRow);
+	}
+}
+
 ::SSU.HookHelper.addBlock <- function( _entity, _tier = 0 )
 {
 	local flags = _entity.getFlags();
