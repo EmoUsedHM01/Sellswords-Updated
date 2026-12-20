@@ -14,7 +14,7 @@ this.ssu_barbarian_madman_frozen <- this.inherit("scripts/entity/tactical/humans
 		b.ActionPoints += 3;
 		b.Hitpoints += 250;
 		b.MeleeSkill += 20;
-		b.MeleeDefense += 30;
+		b.MeleeDefense += 10;
 		b.RangedDefense += 30;
 		b.Initiative += 45;
 		b.IsImmuneToDisarm = true;

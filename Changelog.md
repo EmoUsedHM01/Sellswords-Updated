@@ -193,6 +193,54 @@
   - `mod_sellswords/config/ssu_y_perk_defs.nut`
   - every script under `scripts/skills/perks/` that has a perk definition (42 files)
 
+- Removed the Iron-hide perk
+  - `scripts/skills/perks/perk_ssu_ironsideweak.nut` (deleted)
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/strings.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_orc_behemoth.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_orc_elite.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/orc_warlord.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/barbarian_chosen.nut`
+  - `scripts/entity/tactical/enemies/ssu_orc_packleader.nut`
+  - `scripts/entity/tactical/humans/ssu_barbarian_king.nut`
+  - `scripts/entity/tactical/humans/ssu_desperado_high.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_polearm.nut`
+  - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
+
+- Merged Honoured Heritage into Once More Into the Breach
+  - `scripts/skills/perks/perk_ssu_honorheritage.nut` (deleted)
+  - `scripts/skills/perks/perk_ssu_special_resolve.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/strings.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/orc_warlord.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/barbarian_chosen.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/hedge_knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/oathbringer.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/officer.nut`
+  - `scripts/entity/tactical/enemies/ssu_dryad_enemy_shaman.nut`
+  - `scripts/entity/tactical/enemies/ssu_dryad_enemy_warrior.nut`
+  - `scripts/entity/tactical/enemies/ssu_orc_packleader.nut`
+  - `scripts/entity/tactical/humans/ssu_barbarian_king.nut`
+  - `scripts/entity/tactical/humans/ssu_baron.nut`
+  - `scripts/entity/tactical/humans/ssu_baron02.nut`
+  - `scripts/entity/tactical/humans/ssu_hedge_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_honoraryknight.nut`
+  - `scripts/entity/tactical/humans/ssu_knight.nut`
+  - `scripts/entity/tactical/humans/ssu_knightcommander.nut`
+  - `scripts/entity/tactical/humans/ssu_oathbringer.nut`
+
+- Ravager and Trump Card now have their own perk icons
+  - `gfx/ui/perks/ssu_ravager.png`
+  - `gfx/ui/perks/ssu_ravager_bw.png`
+  - `gfx/ui/perks/ssu_trumpcard.png`
+  - `gfx/ui/perks/ssu_trumpcard_bw.png`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+
+- Lowered Frozen Madman mdef
+  - `ssu_barbarian_madman_frozen`
+
 
 -----------------------------------------------------------------------------------------------------
 

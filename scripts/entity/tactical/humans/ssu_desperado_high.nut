@@ -85,7 +85,6 @@ this.ssu_desperado_high <- this.inherit("scripts/entity/tactical/human", {
 		{				
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));			
 			this.m.Skills.add(this.new("scripts/skills/traits/iron_jaw_trait"));	
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));			
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_coup_de_grace"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_bruiser"));

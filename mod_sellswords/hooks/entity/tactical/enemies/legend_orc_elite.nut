@@ -16,7 +16,6 @@
 			this.m.BaseProperties.Armor[this.Const.BodyPart.Head] += 20;
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Head] += 20;
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ravager"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));
 			if (dc >= 120)
 			{
 

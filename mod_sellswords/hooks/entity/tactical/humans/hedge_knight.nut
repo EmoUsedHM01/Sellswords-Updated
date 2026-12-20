@@ -30,7 +30,7 @@
 				if (this.World.getTime().Days >= 150)
 				{
 
-					this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+					this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 					this.m.BaseProperties.MeleeSkill += 2;
 					this.m.BaseProperties.MeleeDefense += 2;
 					this.m.BaseProperties.RangedDefense += 2;

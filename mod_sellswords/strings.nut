@@ -1275,6 +1275,8 @@ Summon unwavering courage in the face of adversity, enhancing your combat prowes
 • When Morale state is [color=%status%]Breaking[/color] increase Resolve, Ranged Skill, Melee Skill, Melee Defense, and Ranged Defense by [color=%positive%]38%[/color].
 
 • When Morale state is [color=%status%]Fleeing[/color] increase Resolve, Ranged Skill, Melee Skill, Melee Defense, and Ranged Defense by [color=%positive%]57%[/color].
+
+• Gain a [color=%positive%]35%[/color] chance to increase your Morale by one stage at the end of each turn.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialInitiative <- "In Delay, There Lies No Plenty";
@@ -1429,15 +1431,6 @@ Once you experience near-death you simply know what to expect, and learn to mast
 • If all four of the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
 ";
 
-::Const.Strings.PerkName.SsuIronsideweak <- "Iron-hide";
-
-::Const.Strings.PerkDescription.SsuIronsideweak <- @"
-Thrive in the worst of conditions.
-
-[color=%passive%][u]Passive:[/u][/color]
-• All damage received is reduced by [color=%negative%]-3.3%[/color] for each adjacent opponent, up to a maximum of [color=%negative%]-20%[/color] damage reduction.
-";
-
 ::Const.Strings.PerkName.SsuBruiser <- "Bruiser";
 
 ::Const.Strings.PerkDescription.SsuBruiser <- @"
@@ -1456,15 +1449,6 @@ This character is quick to understand the fighting style of their opponents, get
 • Your first melee attack against each enemy, hit or miss, applies a stack of [color=%status%]Distracted[/color] to them.
 
 • [color=%status%]Distracted[/color] enemies have their Melee Skill and Ranged Skill reduced by [color=%negative%]5%[/color], [color=%negative%]15%[/color], [color=%negative%]30%[/color] or [color=%negative%]50%[/color] with one, two, three or four stacks, and lose a stack at the start of each of their turns.
-";
-
-::Const.Strings.PerkName.SsuHonorheritage <- "Honoured Heritage";
-
-::Const.Strings.PerkDescription.SsuHonorheritage <- @"
-Your optimism has its benefits.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Gain a [color=%positive%]35%[/color] chance to increase your morale by one stage at the end of each turn.
 ";
 
 ::Const.Strings.PerkName.SsuBlock <- "Block Training";
@@ -2193,10 +2177,8 @@ Unleash an arcing barrage of lightning!
 	SsuBattlerhaposdy = true,
 	SsuPerseverance = true,
 	LegendNearDeathExperience = true,
-	SsuIronsideweak = true,
 	SsuBruiser = true,
 	SsuTrumpcard = true,
-	SsuHonorheritage = true,
 	SsuBlock = true,
 	SsuDiscipline = true,
 	SsuRavager = true,
@@ -5563,20 +5545,14 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "Receives only [color=%positive%]{1}%[/color] of any damage"
 };
 
-// scripts\skills\perks\perk_ssu_honorheritage.nut
-::SSU.Strings.perk_ssu_honorheritage <- {
-	Description = "This character has not moved yet and can take %their% time to get a better aim for ranged attacks.",
-	Log = "{1}\'s increases morale due to Honor Heritage"
+// scripts\skills\perks\perk_ssu_special_resolve.nut
+::SSU.Strings.perk_ssu_special_resolve <- {
+	Log = "{1} rallies due to {2}"
 };
 
 // scripts\skills\perks\perk_ssu_special_initiative.nut
 ::SSU.Strings.perk_ssu_special_initiative <- {
 	Tooltip = "Use [color=%positive%]{1}[/color] Initiative for determining turn order"
-};
-
-// scripts\skills\perks\perk_ssu_ironsideweak.nut
-::SSU.Strings.perk_ssu_ironsideweak <- {
-	Text = "This character gains [color=%positive%]{1}%[/color] damage reduction because of adjacent opponents."
 };
 
 // scripts\skills\perks\perk_ssu_necro_ghost_soul_eater.nut

@@ -82,7 +82,7 @@ this.ssu_knightcommander <- this.inherit("scripts/entity/tactical/human", {
 			if (this.World.getTime().Days >= 120)
 			{
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));	
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));				
+				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));				
 				this.m.BaseProperties.Stamina += 5;	
 				if (this.World.getTime().Days >= 150)
 				{							

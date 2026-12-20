@@ -306,7 +306,7 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_berserk"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_assured_conquest"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));				
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));				
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
 		}
 
@@ -321,7 +321,6 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Body] += 20;	
 			if (dc >= 150)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));					
 				if (dc >= 200)
 				{
 					this.m.BaseProperties.Armor[this.Const.BodyPart.Head] += 20;

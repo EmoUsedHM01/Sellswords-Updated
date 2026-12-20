@@ -85,7 +85,7 @@ this.ssu_hedge_knight <- this.inherit("scripts/entity/tactical/human", {
 				if (this.World.getTime().Days >= 125)
 				{
 					
-					this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));					
+					this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));					
 					this.m.BaseProperties.MeleeSkill += 2;			
 					this.m.BaseProperties.MeleeDefense += 2;			
 					this.m.BaseProperties.RangedDefense += 2;				

@@ -5,7 +5,6 @@
 		__original();
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_bruiser"));
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));
 
 		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 80)
 		{
@@ -13,7 +12,7 @@
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Head] += 10;
 			this.m.BaseProperties.Armor[this.Const.BodyPart.Body] += 10;
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Body] += 10;	
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));	
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));	
 
 			if (this.World.getTime().Days >= 160)
 			{

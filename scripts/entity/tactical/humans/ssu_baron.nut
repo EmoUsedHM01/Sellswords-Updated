@@ -50,7 +50,7 @@ this.ssu_baron <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_terrifying_visage"));	
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
 			::SSU.HookHelper.addBlock(this, 1);
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 		}	
 		
 		if (this.World.getTime().Days >= 180)

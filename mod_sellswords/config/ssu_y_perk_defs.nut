@@ -24,22 +24,11 @@ local perks = {
 	SsuAudaciouscharge = {},
 	SsuBattlerhaposdy = {},
 	SsuPerseverance = {},
-	SsuIronsideweak = {
-		Icon = "ui/perks/perk_56.png",
-		IconDisabled = "ui/perks/perk_56_sw.png"
-	},
 	SsuBruiser = {},
-	SsuTrumpcard = {
-		Icon = "ui/perks/perk_56.png",
-		IconDisabled = "ui/perks/perk_56_sw.png"
-	},
-	SsuHonorheritage = {},
+	SsuTrumpcard = {},
 	SsuBlock = {},
 	SsuDiscipline = {},
-	SsuRavager = {
-		Icon = "ui/perks/perk_56.png",
-		IconDisabled = "ui/perks/perk_56_sw.png"
-	},
+	SsuRavager = {},
 	SsuAssistance = {},
 	SsuParthianshot = {
 		Icon = "ui/perks/legend_horse_parthian_shot.png",

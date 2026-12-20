@@ -47,7 +47,7 @@ this.ssu_dryad_enemy_warrior <- this.inherit("scripts/entity/tactical/human", {
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 		}
 	}
 

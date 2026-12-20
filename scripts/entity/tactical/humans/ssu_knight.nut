@@ -85,7 +85,7 @@ this.ssu_knight <- this.inherit("scripts/entity/tactical/human", {
 			if (dc >= 120)
 			{
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));	
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));				
+				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));				
 				this.m.BaseProperties.Stamina += 5;	
 				if (dc >= 150)
 				{							

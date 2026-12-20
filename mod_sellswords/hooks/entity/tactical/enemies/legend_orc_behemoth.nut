@@ -21,7 +21,6 @@
 			if (dc >= 120)
 			{
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_fast_adaption"));
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));
 				this.m.BaseProperties.MeleeSkill += 2;
 
 				if (dc >= 160)

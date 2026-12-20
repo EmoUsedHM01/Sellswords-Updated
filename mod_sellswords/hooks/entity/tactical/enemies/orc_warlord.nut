@@ -4,7 +4,7 @@
 	{
 		__original();
 
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 
 		this.m.BaseProperties.Initiative += 15;
 		local dc = this.World.getTime().Days;
@@ -20,7 +20,6 @@
 			if (dc >= 120)
 			{
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_backstabber"));
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));
 
 				if (dc >= 160)
 				{

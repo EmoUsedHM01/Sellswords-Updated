@@ -80,7 +80,7 @@ this.ssu_honoraryknight <- this.inherit("scripts/entity/tactical/human", {
 			{
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));				
 				this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_balance"));			
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 
 				if (dc >= 150)
 				{

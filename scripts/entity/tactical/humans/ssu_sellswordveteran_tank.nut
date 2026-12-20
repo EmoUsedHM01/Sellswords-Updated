@@ -65,7 +65,6 @@ this.ssu_sellswordveteran_tank <- this.inherit("scripts/entity/tactical/human", 
 			[1, ::Legends.Perk.HeadHunter, 1],
 			[2, ::Legends.Perk.NineLives, 2],
 			[2, ::Legends.Perk.SsuBlock, 1],
-			[2, ::Legends.Perk.SsuIronsideweak, 1],
 		];
 
 		perkpool = this.Const.World.Common.pickPerks(perkpool, 10);

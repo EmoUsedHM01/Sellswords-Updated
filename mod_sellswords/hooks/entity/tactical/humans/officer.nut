@@ -5,7 +5,7 @@
 		__original();
 		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 120)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));	
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));	
 		}			
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getEconomicDifficulty() == this.Const.Difficulty.Legendary)
 		{

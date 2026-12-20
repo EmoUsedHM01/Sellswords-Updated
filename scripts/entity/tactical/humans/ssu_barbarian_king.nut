@@ -86,10 +86,9 @@ this.ssu_barbarian_king <- this.inherit("scripts/entity/tactical/human", {
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Head] += 10;
 			this.m.BaseProperties.Armor[this.Const.BodyPart.Body] += 10;
 			this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Body] += 10;
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_honorheritage"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_resolve"));
 			if (dc >= 160)
 			{
-				this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_ironsideweak"));
 				this.m.BaseProperties.Armor[this.Const.BodyPart.Head] += 20;
 				this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Head] += 20;
 				this.m.BaseProperties.Armor[this.Const.BodyPart.Body] += 10;

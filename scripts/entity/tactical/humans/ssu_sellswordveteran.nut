@@ -71,7 +71,6 @@ this.ssu_sellswordveteran <- this.inherit("scripts/entity/tactical/human", {
 			[2, ::Legends.Perk.SsuTrumpcard, 1],
 			[1, ::Legends.Perk.SsuBruiser, 1],
 			[1, ::Legends.Perk.SsuRavager, 1],
-			[1, ::Legends.Perk.SsuIronsideweak, 1],
 			[1, ::Legends.Perk.SsuBattlerhaposdy, 1]
 		];
 
