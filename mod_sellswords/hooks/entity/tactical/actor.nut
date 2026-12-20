@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/actor", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/actor", function ( q ) {
 
 	q.onInit = @(__original) function()
 	{
@@ -11,7 +11,7 @@
 	{
 		local p = this.getCurrentProperties();
 
-		if (!::Mod_Sellswords.FatigueRecoveryRework)
+		if (!::SSU.FatigueRecoveryRework)
 			return p.FatigueRecoveryRate;
 
 		return p.FatigueRecoveryRate - 5 + this.Math.floor(this.getFatigueMax() / 10);
@@ -19,7 +19,7 @@
 
 	q.onTurnStart = @(__original) function()
 	{
-		if (!::Mod_Sellswords.FatigueRecoveryRework || !this.isAlive())
+		if (!::SSU.FatigueRecoveryRework || !this.isAlive())
 			return __original();
 
 		local p = this.m.CurrentProperties;
@@ -171,12 +171,7 @@
 		if (this.m.MoraleState == this.Const.MoraleState.Fleeing || this.getCurrentProperties().IsStunned)
 			return false;
 
-		local reachadvantage = this.m.Skills.getSkillByID("perk.ssu_reachadvantage");
-		local spearwall = false;	
-		if (reachadvantage != null && reachadvantage.m.Opponents.find(_entity.getID()) != null)
-			spearwall = true;  //if true, attack when entering ZOC
-
-		if (_isOnEnter && !spearwall && (!this.getCurrentProperties().IsAttackingOnZoneOfControlEnter || !this.getCurrentProperties().IsAttackingOnZoneOfControlAlways && this.getTile().getZoneOfControlCountOtherThan(this.getAlliedFactions()) > 1))
+		if (_isOnEnter && (!this.getCurrentProperties().IsAttackingOnZoneOfControlEnter || !this.getCurrentProperties().IsAttackingOnZoneOfControlAlways && this.getTile().getZoneOfControlCountOtherThan(this.getAlliedFactions()) > 1))
 			return false;
 
 		if (!_entity.getCurrentProperties().IsImmuneToZoneOfControl && !_entity.isAlliedWith(this))
@@ -201,12 +196,7 @@
 		if (this.m.MoraleState == this.Const.MoraleState.Fleeing || this.getCurrentProperties().IsStunned)
 			return false;
 
-		local reachadvantage = this.m.Skills.getSkillByID("perk.ssu_reachadvantage");
-		local spearwall = false;
-		if (reachadvantage != null && reachadvantage.m.Opponents.find(_entity.getID()) != null)
-			spearwall = true;  //if true, attack when entering ZOC
-
-		if (_isOnEnter && !spearwall && (!this.getCurrentProperties().IsAttackingOnZoneOfControlEnter || !this.getCurrentProperties().IsAttackingOnZoneOfControlAlways && this.getTile().getZoneOfControlCountOtherThan(this.getAlliedFactions()) > 1))
+		if (_isOnEnter && (!this.getCurrentProperties().IsAttackingOnZoneOfControlEnter || !this.getCurrentProperties().IsAttackingOnZoneOfControlAlways && this.getTile().getZoneOfControlCountOtherThan(this.getAlliedFactions()) > 1))
 			return false;
 
 		if (_entity.getTile().Properties.Effect != null && _entity.getTile().Properties.Effect.Type == "smoke")
@@ -240,7 +230,7 @@
 		{
 			if (flag.Key.find("favoured_enemy") != null)
 			{
-				::Mod_Sellswords.Mod.Debug.printLog("Removing flag \"" + flag.Key + "\" for " + this.getName());
+				::SSU.Mod.Debug.printLog("Removing flag \"" + flag.Key + "\" for " + this.getName());
 				flags.remove(flag.Key);
 				flagsRemoved++;
 			}
@@ -277,7 +267,7 @@
 	q.flipOffhandSprite = @(__original) function()
 	{
 		// with the Dual-Wield Visuals setting off the Legends crossed weapons are used, anything left of the SSU pose comes off first
-		if (!::Mod_Sellswords.DualWieldVisuals)
+		if (!::SSU.DualWieldVisuals)
 		{
 			this.removeSsuDualWieldTilt();
 			this.getSprite("shield_icon").Rotation = 0;
@@ -289,7 +279,7 @@
 
 		__original();
 
-		local pose = ::Mod_Sellswords.DualWield;
+		local pose = ::SSU.DualWield;
 		local flip = !this.isAlliedWithPlayer();
 		local facing = flip ? -1 : 1;
 		local offhand = this.getSprite("shield_icon");
@@ -347,7 +337,7 @@
 
 		local sprite = this.getSprite("arms_icon");
 		local rotation = sprite.Rotation;
-		local pivot = rotation > -0.01 && rotation < 0.01 || !sprite.HasBrush ? null : ::Mod_Sellswords.WeaponPivot.get(sprite.getBrush().Name);
+		local pivot = rotation > -0.01 && rotation < 0.01 || !sprite.HasBrush ? null : ::SSU.WeaponPivot.get(sprite.getBrush().Name);
 
 		if (pivot == null)
 		{
@@ -360,7 +350,7 @@
 			return;
 		}
 
-		local offset = ::Mod_Sellswords.WeaponPivot.getOffset(pivot, rotation);
+		local offset = ::SSU.WeaponPivot.getOffset(pivot, rotation);
 		this.setSpriteOffset("arms_icon", this.createVec(this.isAlliedWithPlayer() ? offset[0] : -offset[0], offset[1]));
 		this.m.IsSsuWeaponPivoted = true;
 	}
@@ -434,14 +424,14 @@
 
 });
 
-::Mod_Sellswords.HooksMod.hookTree("scripts/entity/tactical/actor", function ( q ) {
+::SSU.HooksMod.hookTree("scripts/entity/tactical/actor", function ( q ) {
 
 	if (!q.contains("getLootForTile"))
 		return;
 
 	q.getLootForTile = @(__original) function ( _killer, _loot )
 	{
-		return __original(::Mod_Sellswords.AllLootDrops ? null : _killer, _loot);
+		return __original(::SSU.AllLootDrops ? null : _killer, _loot);
 	}
 
 });

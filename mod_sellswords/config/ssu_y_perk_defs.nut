@@ -207,14 +207,6 @@
 		Icon = "ui/perks/ssu_tic.png",
 		IconDisabled = "ui/perks/ssu_tic_bw.png"
 	},
-	SsuNavigator = {
-		ID = "perk.ssu_navigator",
-		Script = "scripts/skills/perks/perk_ssu_navigator",
-		Name = this.Const.Strings.PerkName.SsuNavigator,
-		Tooltip = this.Const.Strings.PerkDescription.SsuNavigator,
-		Icon = "ui/perks/ssu_navigator.png",
-		IconDisabled = "ui/perks/ssu_navigator_bw.png"
-	},
 	SsuIronsideweak = {
 		ID = "perk.ssu_ironsideweak",
 		Script = "scripts/skills/perks/perk_ssu_ironsideweak",
@@ -286,14 +278,6 @@
 		Tooltip = this.Const.Strings.PerkDescription.SsuRavager,
 		Icon = "ui/perks/perk_56.png",
 		IconDisabled = "ui/perks/perk_56_sw.png"
-	},
-	SsuReachadvantage = {
-		ID = "perk.ssu_reachadvantage",
-		Script = "scripts/skills/perks/perk_ssu_reachadvantage",
-		Name = this.Const.Strings.PerkName.SsuReachadvantage,
-		Tooltip = this.Const.Strings.PerkDescription.SsuReachadvantage,
-		Icon = "ui/perks/perk_19.png",
-		IconDisabled = "ui/perks/perk_19_sw.png"
 	},
 	SsuAssistance = {
 		ID = "perk.ssu_assistance",
