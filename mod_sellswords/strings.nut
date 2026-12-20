@@ -2009,19 +2009,6 @@ You've learned advanced net throwing techniques.
 • Can now double grip with a net in your offhand and unlocks Hand to Hand abilities that might be locked from holding a net in offhand.
 ";
 
-::Const.Strings.PerkDescription.LegendEscapeArtist = @"
-Others see it as magic, but your deft hands know better.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Grants a chance to dodge nets, roots and webs with Ranged Defense.
-
-• At the start of your turn, perform a free [color=%skill%]Break Free[/color] action.
-
-• Grants a baseline [color=%positive%]95%[/color] chance to break yourself free from [color=%status%]Rooting[/color] effects, such as Nets and Webs.
-
-• Reduces the Action Point cost of breaking yourself and your allies free by [color=%negative%]1[/color] and the Fatigue cost by [color=%negative%]70%[/color].
-";
-
 ::Const.Strings.PerkDescription.LegendFreedomOfMovement = @"
 Stand your ground, but be ready to leave if necessary.
 
@@ -2207,7 +2194,6 @@ Unleash an arcing barrage of lightning!
 	Bullseye = true,
 	LegendNetCasting = true,
 	LegendMasteryNets = true,
-	LegendEscapeArtist = true,
 	LegendFreedomOfMovement = true,
 	LegendDogHandling = true,
 	LegendDogWhisperer = true,
@@ -2979,8 +2965,8 @@ Unleash an arcing barrage of lightning!
 	Hover = "[color=%positive%]+{1}[/color] Melee Defense, {2} Ranged Defense"
 };
 
-// mod_sellswords\hooks\skills\perks\perk_legend_escape_artist.nut
-::SSU.Strings.perk_legend_escape_artist <- {
+// mod_sellswords\hooks\skills\perks\perk_legend_freedom_of_movement.nut
+::SSU.Strings.perk_legend_freedom_of_movement <- {
 	Log1 = "{1} breaks free (Chance: {2}, Rolled: {3})",
 	Log2 = "{1} fails to break free (Chance: {2}, Rolled: {3})",
 	Log3 = "{1} slips free before being caught (Chance: {2}, Rolled: {3})"

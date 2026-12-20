@@ -53,7 +53,6 @@ this.ssu_hashshashin <- this.inherit("scripts/entity/tactical/human", {
 
 		if("Assets" in this.World && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_escape_artist"));	
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_mastery_nets"));			
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_discipline"));

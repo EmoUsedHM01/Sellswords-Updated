@@ -61,7 +61,7 @@ this.ssu_lindwurm_slayer <- this.inherit("scripts/entity/tactical/human", {
 		if (dc >= 80)
 		{
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_backstabber"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_escape_artist"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_freedom_of_movement"));
 
 			if (dc >= 120)
 			{

@@ -322,10 +322,23 @@
   - `scripts/skills/effects/ssu_freezing_arrows_effect.nut`
   - `scripts/skills/effects/ssu_poisoned_arrows_effect.nut`
 
-- Reworked Phantom arrows and bolts. Every hit is followed by one phantom strike for 20% of the damage, growing by 10% with every consecutive hit up to 100%. A miss resets it, and the effect now shows the hit count and the damage of the next strike
+- Reworked Phantom arrows/bolts. Every ranged hit is now followed by a phantom strike for 20% of the damage, growing by 10% with every consecutive hit up to 100%. A miss resets it, and the effect tooltip now shows the hit count and the damage of the next strike
   - `scripts/skills/effects/ssu_phantom_strike_effect.nut`
   - `mod_sellswords/hooks/skills/actives/aimed_shot.nut`
   - `mod_sellswords/strings.nut`
+
+- Removed the SSU changes to Escape Artist (we have FoM now)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut` (deleted)
+  - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
+  - `mod_sellswords/hooks/skills/actives/throw_net.nut`
+  - `mod_sellswords/hooks/config/strings.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/skills/actives/ssu_throw_net_free.nut`
+  - `scripts/skills/perks/perk_ssu_armor_mastery_cloth.nut`
+  - `scripts/entity/tactical/humans/ssu_hashshashin.nut`
+  - `scripts/entity/tactical/humans/ssu_hashshashin_high.nut`
+  - `scripts/entity/tactical/humans/ssu_lindwurm_slayer.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_elite.nut`
 
 
 -----------------------------------------------------------------------------------------------------

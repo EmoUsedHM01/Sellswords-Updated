@@ -1,6 +1,4 @@
-Waiting on Legends 20.1 (the local Legends is still the 20.0 release branch, which has both of these):
-
-Legends 20.1 removes all peasant enemies, remove the SSU ones with it:
+Waiting on Legends 20.1 to remove all peasant enemies, then remove the SSU ones with it:
 delete */scripts/entity/tactical/humans/ssu_peasantblacksmith.nut
 delete */scripts/entity/tactical/humans/ssu_peasantbutcher.nut
 delete */scripts/entity/tactical/humans/ssu_peasantminstrel.nut
@@ -20,20 +18,3 @@ clean up their references in:
   */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
   */mod_sellswords/strings.nut
 
-Escape Artist is merged into Freedom of Movement, gotta delete the perk from SSU:
-move ::SSU.autoBreakFree from */mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut into */mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut, then delete the Escape Artist hook file
-swap perk_legend_escape_artist for perk_legend_freedom_of_movement on the enemies that still have it:
-  */scripts/entity/tactical/humans/ssu_hashshashin.nut
-  */scripts/entity/tactical/humans/ssu_hashshashin_high.nut
-  */scripts/entity/tactical/humans/ssu_lindwurm_slayer.nut
-  */scripts/entity/tactical/humans/ssu_sellsword_elite.nut
-drop the perk.legend_escape_artist checks in:
-  */mod_sellswords/hooks/skills/actives/throw_net.nut
-  */scripts/skills/actives/ssu_throw_net_free.nut
-  */scripts/skills/perks/perk_ssu_armor_mastery_cloth.nut
-remove the Escape Artist strings:
-  */mod_sellswords/strings.nut (PerkDescription.LegendEscapeArtist, LegendEscapeArtist in PerkDescriptions, rename the perk_legend_escape_artist log table)
-  */mod_sellswords/hooks/config/strings.nut (LegendEscapeArtist tooltip line)
-
-Leftover from the 10.0 clean-up:
-rebuild the ssu_orcs brush, 15 unused orc helmet sprites were taken out of */unpacked_brushes/ssu_orcs/metadata.xml

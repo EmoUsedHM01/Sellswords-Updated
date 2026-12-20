@@ -69,7 +69,6 @@ this.ssu_hashshashin_high <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.removeByID("perk.underdog");			
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_discipline"));	
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_nine_lives"));
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_escape_artist"));					
 			this.m.Skills.add(this.new("scripts/skills/traits/fearless_trait"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_battleheart"));
 			local dc = this.World.getTime().Days;			
