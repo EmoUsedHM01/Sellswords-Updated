@@ -8,15 +8,9 @@ this.perk_ssu_battlerhaposdy <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_battlerhaposdy";
-		this.m.Name = this.Const.Strings.PerkName.SsuBattlerhaposdy;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuBattlerhaposdy;
-		this.m.Icon = "ui/perks/ssu_battlerhaposdy.png";
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuBattlerhaposdy);
 		this.m.IconMini = "ssu_battlerhaposdy_mini";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
 		this.m.IsHidden = true;
 	}
 

@@ -2,15 +2,7 @@ this.perk_ssu_bruiser <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "perk.ssu_bruiser";
-		this.m.Name = this.Const.Strings.PerkName.SsuBruiser;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuBruiser;
-		this.m.Icon = "ui/perks/ssu_bruiser.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuBruiser);
 	}	
 
 	function onUpdate( _properties )

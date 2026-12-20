@@ -60,7 +60,7 @@ this.ssu_fob_effect <- this.inherit("scripts/skills/skill", {
 	function onRefresh()
 	{
 		local actor = this.getContainer().getActor();
-		local crrd = this.getContainer().hasSkill("perk.ssu_rangeddefense") ? this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense : false;
+		local crrd = this.getContainer().hasSkill("perk.ssu_special_rangeddefense") ? this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense : false;
 
 		if ((this.getContainer().getActor().getCurrentProperties().IsResistantToAnyStatuses && this.Math.rand(1, 100) <= 50) || crrd)
 		{

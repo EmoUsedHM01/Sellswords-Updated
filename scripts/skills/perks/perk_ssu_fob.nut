@@ -2,15 +2,7 @@ this.perk_ssu_fob <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "perk.ssu_fob";
-		this.m.Name = this.Const.Strings.PerkName.SsuFob;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuFob;
-		this.m.Icon = "ui/perks/ssu_fob.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuFob);
 	}
 
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )

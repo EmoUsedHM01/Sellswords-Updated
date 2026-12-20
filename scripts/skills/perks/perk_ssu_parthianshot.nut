@@ -4,15 +4,7 @@ this.perk_ssu_parthianshot <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_parthianshot";
-		this.m.Name = this.Const.Strings.PerkName.SsuParthianshot;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuParthianshot;
-		this.m.Icon = "ui/perks/legend_horse_parthian_shot.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuParthianshot);
 	}
 
 	function onUpdate ( _properties )

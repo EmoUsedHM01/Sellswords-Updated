@@ -1,18 +1,10 @@
-this.perk_ssu_rangedskill <- this.inherit("scripts/skills/skill", {
+this.perk_ssu_special_rangedskill <- this.inherit("scripts/skills/skill", {
 	m = {
 		KillCount = 0
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_rangedskill";
-		this.m.Name = this.Const.Strings.PerkName.SsuRangedskill;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuRangedskill;
-		this.m.Icon = "ui/perks/ssu_special_rangedskill.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialRangedskill);
 	}
 
 	function onUpdate( _properties )

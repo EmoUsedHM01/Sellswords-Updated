@@ -4,7 +4,7 @@
 	{
 		__original();
 
-		if (this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= this.getContainer().getActor().getBaseProperties().RangedDefense)
+		if (this.getContainer().hasSkill("perk.ssu_special_rangeddefense") && this.Math.rand(1, 100) <= this.getContainer().getActor().getBaseProperties().RangedDefense)
 			this.removeSelf();
 	}
 });

@@ -4,14 +4,7 @@ this.perk_ssu_perseverance <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_perseverance";
-		this.m.Name = this.Const.Strings.PerkName.SsuPerseverance;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuPerseverance;
-		this.m.Icon = "ui/perks/ssu_perseverance.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuPerseverance);
 		this.m.IsHidden = true;
 	}
 	

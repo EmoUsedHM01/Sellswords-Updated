@@ -8,15 +8,9 @@ this.perk_ssu_block <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_block";
-		this.m.Name = this.Const.Strings.PerkName.SsuBlock;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuBlock);
 		this.m.Description = ::SSU.Strings.perk_ssu_block.Description;
-		this.m.Icon = "ui/perks/ssu_block.png";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	// 0 = Block Training, 1 = Skilled Blocker, 2 = Master Blocker

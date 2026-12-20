@@ -2,15 +2,9 @@ this.perk_ssu_ironsideweak <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "perk.ssu_ironsideweak";
-		this.m.Name = this.Const.Strings.PerkName.SsuIronsideweak;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuIronsideweak;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuIronsideweak);
 		this.m.Icon = "skills/passive_03.png";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	function getDescription()

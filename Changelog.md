@@ -157,6 +157,42 @@
   - `scripts/entity/tactical/humans/ssu_sellswordveteran_polearm.nut`
   - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
 
+- Renamed the Special Perks
+  - `scripts/skills/perks/perk_ssu_bravery.nut` -> `scripts/skills/perks/perk_ssu_special_resolve.nut`
+  - `scripts/skills/perks/perk_ssu_stamina.nut` -> `scripts/skills/perks/perk_ssu_special_fatigue.nut`
+  - `scripts/skills/perks/perk_ssu_hitpoints.nut` -> `scripts/skills/perks/perk_ssu_special_hitpoints.nut`
+  - `scripts/skills/perks/perk_ssu_initiative.nut` -> `scripts/skills/perks/perk_ssu_special_initiative.nut`
+  - `scripts/skills/perks/perk_ssu_meleeskill.nut` -> `scripts/skills/perks/perk_ssu_special_meleeskill.nut`
+  - `scripts/skills/perks/perk_ssu_rangedskill.nut` -> `scripts/skills/perks/perk_ssu_special_rangedskill.nut`
+  - `scripts/skills/perks/perk_ssu_rangeddefense.nut` -> `scripts/skills/perks/perk_ssu_special_rangeddefense.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/config/ssu_z_perks_tree_special.nut`
+  - `mod_sellswords/hooks/skills/actives/charm_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/hex_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/throw_net.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/legend_commander_ranger_background.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/legend_warden_background.nut`
+  - `mod_sellswords/hooks/skills/effects/bleeding_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/dazed_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/disarmed_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/distracted_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/goblin_poison_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/horrified_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/insect_swarm_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/legend_baffled_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/legend_zombie_poison_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/staggered_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/stunned_effect.nut`
+  - `mod_sellswords/hooks/skills/effects/withered_effect.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/skills/actives/ssu_throw_net_free.nut`
+  - `scripts/skills/effects/ssu_distracted_effect.nut`
+  - `scripts/skills/effects/ssu_fob_effect.nut`
+
+- SSU perks now get their ID, script, tooltip and icons from their name the way Legends perks do
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - every script under `scripts/skills/perks/` that has a perk definition (42 files)
+
 
 -----------------------------------------------------------------------------------------------------
 

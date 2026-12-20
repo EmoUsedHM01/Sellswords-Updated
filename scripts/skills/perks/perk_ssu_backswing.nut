@@ -5,15 +5,8 @@ this.perk_ssu_backswing <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_backswing";
-		this.m.Name = this.Const.Strings.PerkName.SsuBackswing;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuBackswing;
-		this.m.Icon = "ui/perks/ssu_backswing.png";
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuBackswing);
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 	
 	function onTargetMissed( _skill, _targetEntity )

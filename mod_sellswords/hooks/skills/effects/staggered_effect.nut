@@ -4,7 +4,7 @@
 	{
 		local actor = this.getContainer().getActor();
 
-		if (actor.isPlacedOnMap() && (this.getContainer().hasSkill("perk.ssu_initiative") || this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense))
+		if (actor.isPlacedOnMap() && (this.getContainer().hasSkill("perk.ssu_special_initiative") || this.getContainer().hasSkill("perk.ssu_special_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense))
 		{
 			if (!actor.isHiddenToPlayer())
 				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.staggered_effect.Log, this.Const.UI.getColorizedEntityName(actor)));

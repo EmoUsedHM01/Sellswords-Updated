@@ -85,7 +85,7 @@ function getRandomPerk()
 }
 };
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuBravery, 7, "Once More Unto the Breach", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialResolve, 7, "Once More Unto the Breach", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.Bravery];
@@ -98,7 +98,7 @@ function getRandomPerk()
 	return _chance;
 });	
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuInitiative, 7, "In Delay There Lies No Plenty", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialInitiative, 7, "In Delay There Lies No Plenty", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.Initiative];
@@ -111,7 +111,7 @@ function getRandomPerk()
 	return _chance;
 });	
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuHitpoints, 7, "Too Stubborn to Die", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialHitpoints, 7, "Too Stubborn to Die", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.Hitpoints];
@@ -124,7 +124,7 @@ function getRandomPerk()
 	return _chance;
 });
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuStamina, 7, "A Waking Chant", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialFatigue, 7, "A Waking Chant", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.Fatigue];
@@ -137,7 +137,7 @@ function getRandomPerk()
 	return _chance;
 });
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuMeleeskill, 7, "Strive for Perfection", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialMeleeskill, 7, "Strive for Perfection", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.MeleeSkill];
@@ -150,7 +150,7 @@ function getRandomPerk()
 	return _chance;
 });
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuRangedskill, 7, "Ace of Aces", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialRangedskill, 7, "Ace of Aces", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.RangedSkill];
@@ -163,7 +163,7 @@ function getRandomPerk()
 	return _chance;
 });
 
-::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuRangeddefense, 7, "Wrong Door", function( _player, _chance ) {
+::Const.Perks.SpecialTrees.addSpecialPerk(1, ::Const.Perks.PerkDefs.SsuSpecialRangeddefense, 7, "Wrong Door", function( _player, _chance ) {
 
 	local talents = _player.getTalents();
 	local tl = talents.len() == 0 ? 0 : talents[::Const.Attributes.RangedDefense];

@@ -1264,9 +1264,9 @@ Learn to take advantage of your weapon's momentum!
 • If your first attack connects and doesn't cost any AP, then the follow-up attack will gain an additional [color=%positive%]+10%[/color] hitchance instead.
 ";
 
-::Const.Strings.PerkName.SsuBravery <- "Once More Into the Breach";
+::Const.Strings.PerkName.SsuSpecialResolve <- "Once More Into the Breach";
 
-::Const.Strings.PerkDescription.SsuBravery <- @"
+::Const.Strings.PerkDescription.SsuSpecialResolve <- @"
 Summon unwavering courage in the face of adversity, enhancing your combat prowess as your morale wavers or breaks.
 
 [color=%passive%][u]Passive:[/u][/color]
@@ -1277,9 +1277,9 @@ Summon unwavering courage in the face of adversity, enhancing your combat prowes
 • When Morale state is [color=%status%]Fleeing[/color] increase Resolve, Ranged Skill, Melee Skill, Melee Defense, and Ranged Defense by [color=%positive%]57%[/color].
 ";
 
-::Const.Strings.PerkName.SsuInitiative <- "In Delay, There Lies No Plenty";
+::Const.Strings.PerkName.SsuSpecialInitiative <- "In Delay, There Lies No Plenty";
 
-::Const.Strings.PerkDescription.SsuInitiative <- @"
+::Const.Strings.PerkDescription.SsuSpecialInitiative <- @"
 Harness the power of quick reflexes.
 
 [color=%passive%][u]Passive:[/u][/color]
@@ -1288,18 +1288,18 @@ Harness the power of quick reflexes.
 • Also grants immunity to [color=%status%]Staggered[/color].
 ";
 
-::Const.Strings.PerkName.SsuHitpoints <- "Too Stubborn to Die";
+::Const.Strings.PerkName.SsuSpecialHitpoints <- "Too Stubborn to Die";
 
-::Const.Strings.PerkDescription.SsuHitpoints <- @"
+::Const.Strings.PerkDescription.SsuSpecialHitpoints <- @"
 Embrace your indomitable spirit.
 
 [color=%passive%][u]Passive:[/u][/color]
 • Gain [color=%positive%]0.75%[/color] damage reduction for every [color=%negative%]1%[/color] of missing Hitpoints.
 ";
 
-::Const.Strings.PerkName.SsuStamina <- "Cycled Breathing";
+::Const.Strings.PerkName.SsuSpecialFatigue <- "Cycled Breathing";
 
-::Const.Strings.PerkDescription.SsuStamina <- @"
+::Const.Strings.PerkDescription.SsuSpecialFatigue <- @"
 Master your breath to transform fatigue into adrenaline.
 
 [color=%passive%][u]Active:[/u][/color]
@@ -1312,18 +1312,18 @@ Master your breath to transform fatigue into adrenaline.
 • Costs [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.
 ";
 
-::Const.Strings.PerkName.SsuMeleeskill <- "Unpredictible Attacker";
+::Const.Strings.PerkName.SsuSpecialMeleeskill <- "Unpredictible Attacker";
 
-::Const.Strings.PerkDescription.SsuMeleeskill <- @"
+::Const.Strings.PerkDescription.SsuSpecialMeleeskill <- @"
 Confound your foes with deceptive strikes.
 
 [color=%passive%][u]Passive:[/u][/color]
 • When attacking a target, you follow-up with a quick attack that deals [color=%positive%]20%[/color] total damage of the initial attack.
 ";
 
-::Const.Strings.PerkName.SsuRangedskill <- "The Ace of Aces";
+::Const.Strings.PerkName.SsuSpecialRangedskill <- "The Ace of Aces";
 
-::Const.Strings.PerkDescription.SsuRangedskill <- @"
+::Const.Strings.PerkDescription.SsuSpecialRangedskill <- @"
 Boom, headshot.
 
 [color=%passive%][u]Passive:[/u][/color]
@@ -1332,9 +1332,9 @@ Boom, headshot.
 • Additionally, for every ranged enemy that you kill, gain a permanent [color=%positive%]+1%[/color] to that chance.
 ";
 
-::Const.Strings.PerkName.SsuRangeddefense <- "Evasive Maneuvers";
+::Const.Strings.PerkName.SsuSpecialRangeddefense <- "Evasive Maneuvers";
 
-::Const.Strings.PerkDescription.SsuRangeddefense <- @"
+::Const.Strings.PerkDescription.SsuSpecialRangeddefense <- @"
 Increased reaction speed helps you avoid being inflicted by negative effects.
 
 [color=%passive%][u]Passive:[/u][/color]
@@ -2180,13 +2180,13 @@ Unleash an arcing barrage of lightning!
 	SsuArmorMasteryHeavy = true,
 	SsuClarity = true,
 	SsuSignaturemove = true,
-	SsuBravery = true,
-	SsuInitiative = true,
-	SsuHitpoints = true,
-	SsuStamina = true,
-	SsuMeleeskill = true,
-	SsuRangedskill = true,
-	SsuRangeddefense = true,
+	SsuSpecialResolve = true,
+	SsuSpecialInitiative = true,
+	SsuSpecialHitpoints = true,
+	SsuSpecialFatigue = true,
+	SsuSpecialMeleeskill = true,
+	SsuSpecialRangedskill = true,
+	SsuSpecialRangeddefense = true,
 	SsuRetrofithooks = true,
 	SsuIrresistibleimpulse = true,
 	SsuAudaciouscharge = true,
@@ -5309,8 +5309,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} is chilled"
 };
 
-// scripts\skills\perks\perk_ssu_meleeskill.nut
-::SSU.Strings.perk_ssu_meleeskill <- {
+// scripts\skills\perks\perk_ssu_special_meleeskill.nut
+::SSU.Strings.perk_ssu_special_meleeskill <- {
 	Log1 = "{1} uses a feinted {2} and hits {3} (Chance: {4}, Rolled: {5})",
 	Log2 = "{1} uses a feinted {2} and misses {3} (Chance: {4}, Rolled: {5})"
 };
@@ -5558,8 +5558,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} culls the weak and regains {2} Action Points and {3} Fatigue"
 };
 
-// scripts\skills\perks\perk_ssu_hitpoints.nut
-::SSU.Strings.perk_ssu_hitpoints <- {
+// scripts\skills\perks\perk_ssu_special_hitpoints.nut
+::SSU.Strings.perk_ssu_special_hitpoints <- {
 	Tooltip = "Receives only [color=%positive%]{1}%[/color] of any damage"
 };
 
@@ -5569,8 +5569,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1}\'s increases morale due to Honor Heritage"
 };
 
-// scripts\skills\perks\perk_ssu_initiative.nut
-::SSU.Strings.perk_ssu_initiative <- {
+// scripts\skills\perks\perk_ssu_special_initiative.nut
+::SSU.Strings.perk_ssu_special_initiative <- {
 	Tooltip = "Use [color=%positive%]{1}[/color] Initiative for determining turn order"
 };
 

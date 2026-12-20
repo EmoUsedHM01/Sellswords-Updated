@@ -2,15 +2,8 @@ this.perk_ssu_honorheritage <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "perk.ssu_honorheritage";
-		this.m.Name = this.Const.Strings.PerkName.SsuHonorheritage;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuHonorheritage);
 		this.m.Description = ::SSU.Strings.perk_ssu_honorheritage.Description;
-		this.m.Icon = "ui/perks/ssu_honorheritage.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	function onTurnEnd()

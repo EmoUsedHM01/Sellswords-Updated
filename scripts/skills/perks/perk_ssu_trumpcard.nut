@@ -4,16 +4,10 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_trumpcard";
-		this.m.Name = this.Const.Strings.PerkName.SsuTrumpcard;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuTrumpcard;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuTrumpcard);
 		this.m.Icon = "skills/status_effect_06.png";
 		this.m.IconMini = "status_effect_06_mini";
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	function isHidden()

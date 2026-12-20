@@ -1,18 +1,10 @@
-this.perk_ssu_meleeskill <- this.inherit("scripts/skills/skill", {
+this.perk_ssu_special_meleeskill <- this.inherit("scripts/skills/skill", {
 	m = {
 		IsFollowingUp = false
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_meleeskill";
-		this.m.Name = this.Const.Strings.PerkName.SsuMeleeskill;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuMeleeskill;
-		this.m.Icon = "ui/perks/ssu_special_meleeskill.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialMeleeskill);
 	}
 	
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
@@ -62,7 +54,7 @@ this.perk_ssu_meleeskill <- this.inherit("scripts/skills/skill", {
 		_tag.Properties.DamageTotalMult *= 0.2;
 		local chance_to_hit = _tag.Skill.getHitchance(target);
 		local rolled = ::Math.rand(1, 100);
-		local log = rolled <= chance_to_hit ? ::SSU.Strings.perk_ssu_meleeskill.Log1 : ::SSU.Strings.perk_ssu_meleeskill.Log2;
+		local log = rolled <= chance_to_hit ? ::SSU.Strings.perk_ssu_special_meleeskill.Log1 : ::SSU.Strings.perk_ssu_special_meleeskill.Log2;
 		::Tactical.EventLog.logEx(::SSU.text(log, ::Const.UI.getColorizedEntityName(actor), _tag.Skill.getName(), ::Const.UI.getColorizedEntityName(target), ::Math.min(95, ::Math.max(5, chance_to_hit)), rolled));
 
 		if (rolled > chance_to_hit)

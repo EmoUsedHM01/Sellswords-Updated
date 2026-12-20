@@ -4,15 +4,7 @@ this.perk_ssu_ravager <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_ravager";
-		this.m.Name = this.Const.Strings.PerkName.SsuRavager;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuRavager;
-		this.m.Icon = "ui/perks/perk_56.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuRavager);
 	}
 
 	function onAnySkillUsed( _skill, _targetEntity, _properties )

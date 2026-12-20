@@ -1,16 +1,8 @@
-this.perk_ssu_bravery <- this.inherit("scripts/skills/skill", {
+this.perk_ssu_special_resolve <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "perk.ssu_bravery";
-		this.m.Name = this.Const.Strings.PerkName.SsuBravery;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuBravery;
-		this.m.Icon = "ui/perks/ssu_special_resolve.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialResolve);
 	}
 	
 	function onUpdate( _properties )
@@ -45,4 +37,3 @@ this.perk_ssu_bravery <- this.inherit("scripts/skills/skill", {
 	}	
 
 });
-

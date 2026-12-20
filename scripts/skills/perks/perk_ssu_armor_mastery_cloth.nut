@@ -4,15 +4,8 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_armor_mastery_cloth";
-		this.m.Name = this.Const.Strings.PerkName.SsuArmorMasteryCloth;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuArmorMasteryCloth;
-		this.m.Icon = "ui/perks/ssu_armor_mastery_cloth.png";
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuArmorMasteryCloth);
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	function enemyCheck()

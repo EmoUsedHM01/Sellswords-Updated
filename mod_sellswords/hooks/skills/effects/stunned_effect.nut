@@ -40,7 +40,7 @@
 				return;
 			}
 
-			if (this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense)
+			if (this.getContainer().hasSkill("perk.ssu_special_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense)
 			{
 				if (!actor.isHiddenToPlayer())
 					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.stunned_effect.Log3, this.Const.UI.getColorizedEntityName(actor)));

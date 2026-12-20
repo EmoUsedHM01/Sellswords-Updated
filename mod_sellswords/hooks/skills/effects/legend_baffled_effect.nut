@@ -2,7 +2,7 @@
 
 	q.onAdded = @(__original) function()
 	{
-		if (this.getContainer().getActor().getCurrentProperties().IsResistantToAnyStatuses && this.Math.rand(1, 100) <= 25 || this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= this.getContainer().getActor().getBaseProperties().RangedDefense)
+		if (this.getContainer().getActor().getCurrentProperties().IsResistantToAnyStatuses && this.Math.rand(1, 100) <= 25 || this.getContainer().hasSkill("perk.ssu_special_rangeddefense") && this.Math.rand(1, 100) <= this.getContainer().getActor().getBaseProperties().RangedDefense)
 		{
 			this.removeSelf();
 		}

@@ -3,15 +3,7 @@ this.perk_ssu_grandslam <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_grandslam";
-		this.m.Name = this.Const.Strings.PerkName.SsuGrandslam;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuGrandslam;
-		this.m.Icon = "ui/perks/ssu_grandslam.png";
-		this.m.Type = this.Const.SkillType.Perk;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuGrandslam);
 	}
 	
 	function onAfterUpdate( _properties )

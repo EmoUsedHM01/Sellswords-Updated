@@ -1,18 +1,11 @@
-this.perk_ssu_hitpoints <- this.inherit("scripts/skills/skill", {
+this.perk_ssu_special_hitpoints <- this.inherit("scripts/skills/skill", {
 	m = {
 	cof = 0.75
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_hitpoints";
-		this.m.Name = this.Const.Strings.PerkName.SsuHitpoints;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuHitpoints;
-		this.m.Icon = "ui/perks/ssu_special_hitpoints.png";
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialHitpoints);
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 
 	function isHidden()
@@ -31,7 +24,7 @@ this.perk_ssu_hitpoints <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::SSU.text(::SSU.Strings.perk_ssu_hitpoints.Tooltip, currentPercent)
+			text = ::SSU.text(::SSU.Strings.perk_ssu_special_hitpoints.Tooltip, currentPercent)
 		});
 
 		return tooltip;
@@ -44,4 +37,3 @@ this.perk_ssu_hitpoints <- this.inherit("scripts/skills/skill", {
 	}	
 
 });
-

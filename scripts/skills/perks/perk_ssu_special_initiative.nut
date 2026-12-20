@@ -1,19 +1,12 @@
-this.perk_ssu_initiative <- this.inherit("scripts/skills/skill", {
+this.perk_ssu_special_initiative <- this.inherit("scripts/skills/skill", {
 	m = {
 		IsWait = false,
 		Afterwait = 1,		
 	},
 	function create()
 	{
-		this.m.ID = "perk.ssu_initiative";
-		this.m.Name = this.Const.Strings.PerkName.SsuInitiative;
-		this.m.Description = this.Const.Strings.PerkDescription.SsuInitiative;
-		this.m.Icon = "ui/perks/ssu_special_initiative.png";
+		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialInitiative);
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
-		this.m.Order = this.Const.SkillOrder.Perk;
-		this.m.IsActive = false;
-		this.m.IsStacking = false;
-		this.m.IsHidden = false;
 	}
 	
 	function getTooltip()
@@ -25,7 +18,7 @@ this.perk_ssu_initiative <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::SSU.text(::SSU.Strings.perk_ssu_initiative.Tooltip, ini)
+			text = ::SSU.text(::SSU.Strings.perk_ssu_special_initiative.Tooltip, ini)
 		});
 
 		return tooltip;
@@ -48,4 +41,3 @@ this.perk_ssu_initiative <- this.inherit("scripts/skills/skill", {
 	}		
 	
 });
-

@@ -5,7 +5,7 @@
 		__original();
 
 		if (this.m.IsNew)
-			this.m.Container.add(this.new("scripts/skills/perks/perk_ssu_rangedskill"));
+			this.m.Container.add(this.new("scripts/skills/perks/perk_ssu_special_rangedskill"));
 	}
 
 });
