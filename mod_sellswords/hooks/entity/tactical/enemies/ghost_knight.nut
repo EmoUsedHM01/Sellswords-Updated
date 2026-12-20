@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/ghost_knight", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/ghost_knight", function ( q ) {
 
 	q.assignRandomEquipment = @(__original) function()
 	{

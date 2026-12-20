@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/legends_beggar_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/legends_beggar_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{

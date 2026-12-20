@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc8/oathbreaker_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc8/oathbreaker_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -26,7 +26,7 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/" + item.getIcon(),
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
+						text = ::SSU.text(::SSU.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
 					});
 					item = ::Legends.Items.pickArmor([
 						[
@@ -39,7 +39,7 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/armor/icon_body_armor_109.png",
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
+						text = ::SSU.text(::SSU.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
 					});
 					item = ::Legends.Items.pickHelmet([
 						[
@@ -52,13 +52,13 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/helmets/inventory_helmet_239.png",
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
+						text = ::SSU.text(::SSU.Strings.oathbreaker_event.Tooltip1, this.Const.Strings.getArticle(item.getName()), item.getName())
 					});
 					this.World.Assets.addMoney(-9000);
 					this.List.push({
 						id = 10,
 						icon = "ui/icons/asset_money.png",
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.oathbreaker_event.Tooltip2, this.Const.UI.Color.NegativeEventValue)
+						text = ::SSU.text(::SSU.Strings.oathbreaker_event.Tooltip2, this.Const.UI.Color.NegativeEventValue)
 					});
 				}
 				break;
@@ -71,8 +71,8 @@
 					_event.m.Dude.setStartValuesEx([
 						"paladin_background"
 					]);
-					_event.m.Dude.setTitle(::Mod_Sellswords.Strings.oathbreaker_event.Title);
-					_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.oathbreaker_event.RawDescription;
+					_event.m.Dude.setTitle(::SSU.Strings.oathbreaker_event.Title);
+					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.oathbreaker_event.RawDescription;
 					_event.m.Dude.getBackground().buildDescription(true);
 					_event.m.Dude.m.PerkPoints = 0;
 					_event.m.Dude.m.LevelUps = 0;

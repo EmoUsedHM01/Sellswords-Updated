@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/split_man", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/split_man", function ( q ) {
 
 	q.m.crcriticalbonus <- 0.5;
 	q.m.infantry <- 0;

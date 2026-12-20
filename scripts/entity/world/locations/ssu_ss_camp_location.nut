@@ -2,7 +2,7 @@ this.ssu_ss_camp_location <- this.inherit("scripts/entity/world/location", {
 	m = {},
 	function getDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_ss_camp_location.Text;
+		return ::SSU.Strings.ssu_ss_camp_location.Text;
 	}
 
 	function create()
@@ -20,7 +20,7 @@ this.ssu_ss_camp_location <- this.inherit("scripts/entity/world/location", {
 
 	function onSpawned()
 	{
-		this.m.Name = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_ss_camp_location.Name, this.Const.Strings.MercenaryCompanyNames[this.Math.rand(0, this.Const.Strings.MercenaryCompanyNames.len() - 1)]);
+		this.m.Name = ::SSU.text(::SSU.Strings.ssu_ss_camp_location.Name, this.Const.Strings.MercenaryCompanyNames[this.Math.rand(0, this.Const.Strings.MercenaryCompanyNames.len() - 1)]);
 		::logInfo("Built Legendary Sellsword location");
 		this.location.onSpawned();		
 		for( local i = 0; i < 2; i = i )

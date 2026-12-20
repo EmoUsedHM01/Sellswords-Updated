@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_muscularity", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_muscularity", function ( q ) {
 
 	q.onAnySkillUsed = @(__original) function ( _skill, _targetEntity, _properties )
 	{
@@ -59,14 +59,14 @@
 				id = 3,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_muscularity.Tooltip, this.getBonusDamage(null, 1, 4, _actor), this.getBonusDamage(null, 1, 6, _actor))
+				text = ::SSU.text(::SSU.Strings.perk_legend_muscularity.Tooltip, this.getBonusDamage(null, 1, 4, _actor), this.getBonusDamage(null, 1, 6, _actor))
 			}
 		];
 	}
 
 	q.getActorHoverTooltip = @(__original) function ( _activeEntity, _stacks = 1 )
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_muscularity.Hover, this.getBonusDamage(null, 1, 4), this.getBonusDamage(null, 1, 6));
+		return ::SSU.text(::SSU.Strings.perk_legend_muscularity.Hover, this.getBonusDamage(null, 1, 4), this.getBonusDamage(null, 1, 6));
 	}
 
 });

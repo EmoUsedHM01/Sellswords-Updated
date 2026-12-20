@@ -18,7 +18,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 			this.m.DifficultyMult = this.Math.rand(145, 165) * 0.01;
 
 		this.m.Type = "contract.destroy_rebellions";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Name;
+		this.m.Name = ::SSU.Strings.ssu_destroy_rebellions_contract.Name;
 		this.m.TimeOut = this.Time.getVirtualTimeF() + this.World.getTime().SecondsPerDay * 5.0;
 		this.m.MakeAllSpawnsResetOrdersOnContractEnd = false;
 		this.m.MakeAllSpawnsAttackableByAIOnceDiscovered = true;
@@ -129,7 +129,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Bandits);					
 						party = f.spawnEntity(nearest_bandits.getTile(), "Rebels", false, this.Const.World.Spawn.SsuBanditMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
-						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
+						party.setDescription(::SSU.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_player_02");
 						party.getSprite("banner").setBrush(nearest_bandits.getBanner());						
 					}
@@ -137,7 +137,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.OrientalBandits);						
 						party = f.spawnEntity(nearest_nomads.getTile(), "Rebels", false, this.Const.World.Spawn.SsuNomadMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
-						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
+						party.setDescription(::SSU.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_player_14");	
 						party.getSprite("banner").setBrush(nearest_nomads.getBanner());						
 					}
@@ -145,7 +145,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					{
 						local f = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Barbarians);						
 						party = f.spawnEntity(nearest_barbarians.getTile(), "Rebels", false, this.Const.World.Spawn.SsuBarbarianMilitary, (225 + (this.Math.rand(100, 130) - 20 * number) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult()));
-						party.setDescription(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Description);
+						party.setDescription(::SSU.Strings.ssu_destroy_rebellions_contract.Description);
 						party.getSprite("body").setBrush("figure_wildman_02");
 						party.getSprite("banner").setBrush(nearest_barbarians.getBanner());						
 					}					
@@ -337,23 +337,23 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		this.importScreens(this.Const.Contracts.Overview);
 		this.m.Screens.push({
 			ID = "Task",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title1,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text1,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title1,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text1,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			ShowDifficulty = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text2,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text2,
 					function getResult()
 					{
-						return ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text3;
+						return ::SSU.Strings.ssu_destroy_rebellions_contract.Text3;
 					}
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text4,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text4,
 					function getResult()
 					{
 						this.World.Contracts.removeContract(this.Contract);
@@ -369,13 +369,13 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "DefaultAttack",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title2,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text5,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title2,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text5,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text6,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text6,
 					function getResult()
 					{
 						return 0;
@@ -386,13 +386,13 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "ItsOver",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title2,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text7,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title2,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text7,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text8,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text8,
 					function getResult()
 					{
 						return 0;
@@ -403,13 +403,13 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "ItsOverDidNothing",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title2,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text9,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title2,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text9,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text10,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text10,
 					function getResult()
 					{
 						return 0;
@@ -420,13 +420,13 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "Militia1",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title3,
-			Text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text11, this.Const.UI.Color.NegativeValue),
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title3,
+			Text = ::SSU.text(::SSU.Strings.ssu_destroy_rebellions_contract.Text11, this.Const.UI.Color.NegativeValue),
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text12,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text12,
 					function getResult()
 					{
 						this.Flags.set("SsuAllies", 1);
@@ -434,7 +434,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					}
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text13,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text13,
 					function getResult()
 					{
 						this.Flags.set("SsuAllies", 2);
@@ -442,7 +442,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					}
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text14,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text14,
 					function getResult()
 					{
 						this.Flags.set("SsuAllies", 3);
@@ -450,7 +450,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 					}
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text15,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text15,
 					function getResult()
 					{
 						this.Flags.set("SsuAllies", 4);
@@ -461,15 +461,15 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "Success1",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text16,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title4,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text16,
 			Image = "",
 			Characters = [],
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text17,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text17,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractSuccess);
@@ -488,21 +488,21 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Reward)
+					text = ::SSU.text(::SSU.Strings.ssu_destroy_rebellions_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Reward)
 				});
 			}
 
 		});
 		this.m.Screens.push({
 			ID = "Success2",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text18,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title4,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text18,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text19,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text19,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractSuccess);
@@ -521,7 +521,7 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Reward)
+					text = ::SSU.text(::SSU.Strings.ssu_destroy_rebellions_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Reward)
 				});
 				this.Contract.addSituation(this.new("scripts/entity/world/settlements/situations/raided_situation"), 3, this.Contract.m.Home, this.List);
 			}
@@ -529,14 +529,14 @@ this.ssu_destroy_rebellions_contract <- this.inherit("scripts/contracts/contract
 		});
 		this.m.Screens.push({
 			ID = "Failure1",
-			Title = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text20,
+			Title = ::SSU.Strings.ssu_destroy_rebellions_contract.Title4,
+			Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text20,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract.Text21,
+					Text = ::SSU.Strings.ssu_destroy_rebellions_contract.Text21,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractFail);

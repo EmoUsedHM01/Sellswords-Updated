@@ -5,11 +5,11 @@ this.ssu_necro_embalmbed_priest <- this.inherit("scripts/skills/backgrounds/char
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_mummy";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_embalmbed_priest.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_embalmbed_priest.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_embalmbed_priest.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_embalmbed_priest.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_embalmbed_priest.BadEnding;
 		this.m.HiringCost = 1000;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -128,7 +128,7 @@ this.ssu_necro_embalmbed_priest <- this.inherit("scripts/skills/backgrounds/char
 				id = 10,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.Tooltip
+				text = ::SSU.Strings.ssu_necro_embalmbed_priest.Tooltip
 			}
 		];
 
@@ -141,7 +141,7 @@ this.ssu_necro_embalmbed_priest <- this.inherit("scripts/skills/backgrounds/char
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest.Text;
+		return ::SSU.Strings.ssu_necro_embalmbed_priest.Text;
 	}
 
 	function onChangeAttributes()

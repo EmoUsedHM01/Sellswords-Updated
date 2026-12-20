@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/legend_swordstaff", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/legend_swordstaff", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

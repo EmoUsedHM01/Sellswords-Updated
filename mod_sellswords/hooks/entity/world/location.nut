@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/location", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/location", function ( q ) {
 
 	q.createDefenders = @(__original) function()
 	{

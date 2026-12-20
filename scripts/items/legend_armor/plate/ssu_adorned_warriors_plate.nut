@@ -5,8 +5,8 @@ this.ssu_adorned_warriors_plate <- this.inherit("scripts/items/legend_armor/lege
 		this.legend_armor_upgrade.create();
 		this.m.Type = this.Const.Items.ArmorUpgrades.Plate;
 		this.m.ID = "legend_armor.body.ssu_adorned_warriors_plate";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_adorned_warriors_plate.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_adorned_warriors_plate.Description;
+		this.m.Name = ::SSU.Strings.ssu_adorned_warriors_plate.Name;
+		this.m.Description = ::SSU.Strings.ssu_adorned_warriors_plate.Description;
 		this.m.ArmorDescription = "Includes a long mail shirt covered by a riveted leather gambeson. Heavily worn from extensive use, but adorned with relics and well-maintained.";
 		this.m.Variants = [
 			0

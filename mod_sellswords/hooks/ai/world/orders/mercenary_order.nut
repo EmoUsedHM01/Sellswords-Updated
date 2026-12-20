@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ai/world/orders/mercenary_order", function ( q ) {
+::SSU.HooksMod.hook("scripts/ai/world/orders/mercenary_order", function ( q ) {
 
 	q.onExecute = @( __original ) function( _entity, _hasChanged )
 	{

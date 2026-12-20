@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/legend_druid_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/legend_druid_background", function ( q ) {
 	
 	q.getTooltip = @(__original) function()
 	{
@@ -7,7 +7,7 @@
 			id = 12,
 			type = "text",
 			icon = "ui/icons/regular_damage.png",
-			text = ::Mod_Sellswords.Strings.legend_druid_background.Tooltip
+			text = ::SSU.Strings.legend_druid_background.Tooltip
 		});
 		return ret;
 	}

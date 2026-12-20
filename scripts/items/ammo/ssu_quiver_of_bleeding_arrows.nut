@@ -4,8 +4,8 @@ this.ssu_quiver_of_bleeding_arrows <- this.inherit("scripts/items/ammo/ammo", {
 	{
 		this.ammo.create();
 		this.m.ID = "ammo.arrows";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_arrows.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_arrows.Description;
+		this.m.Name = ::SSU.Strings.ssu_quiver_of_bleeding_arrows.Name;
+		this.m.Description = ::SSU.Strings.ssu_quiver_of_bleeding_arrows.Description;
 		this.m.Icon = "ammo/ssu_quiver_bleed.png";
 		this.m.IconEmpty = "ammo/ssu_quiver_bleed_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;
@@ -67,7 +67,7 @@ this.ssu_quiver_of_bleeding_arrows <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_arrows.Tooltip1, this.m.Ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_quiver_of_bleeding_arrows.Tooltip1, this.m.Ammo)
 			});
 		}
 		else
@@ -76,7 +76,7 @@ this.ssu_quiver_of_bleeding_arrows <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_arrows.Tooltip2
+				text = ::SSU.Strings.ssu_quiver_of_bleeding_arrows.Tooltip2
 			});
 		}
 

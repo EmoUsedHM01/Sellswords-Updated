@@ -4,13 +4,13 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_hammer";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_hammer.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_hammer.Description;
 		this.m.IconLarge = "weapons/melee/ssu_earth_hammer.png"; 
 		this.m.Icon = "weapons/melee/ssu_earth_hammer_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_hammer.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.TwoHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAgainstShields = true;
 		this.m.IsAoE = true;
@@ -39,19 +39,19 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_hammer.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_hammer.Tooltip2
 		});
 		result.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_hammer.Tooltip3
+			text = ::SSU.Strings.ssu_legendary_hammer.Tooltip3
 		});
 
 		return result;

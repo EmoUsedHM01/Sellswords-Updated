@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/racial/skeleton_racial", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/racial/skeleton_racial", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Name = ::Mod_Sellswords.Strings.skeleton_racial.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.skeleton_racial.Description;
+		this.m.Name = ::SSU.Strings.skeleton_racial.Name;
+		this.m.Description = ::SSU.Strings.skeleton_racial.Description;
 		this.m.Icon = "ui/perks/perk_32.png";
 		this.m.IconMini = "perk_32_mini";
 		this.m.IsHidden = true;

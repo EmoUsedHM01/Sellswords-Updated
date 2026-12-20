@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/stunned_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/stunned_effect", function ( q ) {
 
 	q.getTooltip = @(__original) function()
 	{
@@ -11,9 +11,9 @@
 				continue;
 
 			if (line.icon == "ui/icons/melee_defense.png")
-				line.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.stunned_effect.Tooltip1, penalty);
+				line.text = ::SSU.text(::SSU.Strings.stunned_effect.Tooltip1, penalty);
 			else if (line.icon == "ui/icons/ranged_defense.png")
-				line.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.stunned_effect.Tooltip2, penalty);
+				line.text = ::SSU.text(::SSU.Strings.stunned_effect.Tooltip2, penalty);
 		}
 
 		return ret;
@@ -31,7 +31,7 @@
 			if (shieldwall != null)
 			{
 				if (actor.getTile().IsVisibleForPlayer)
-					this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.stunned_effect.Log2, this.Const.UI.getColorizedEntityName(actor), shieldwall.getName()));
+					this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.stunned_effect.Log2, this.Const.UI.getColorizedEntityName(actor), shieldwall.getName()));
 
 				if (!actor.getCurrentProperties().IsImmuneToStun)
 					shieldwall.removeSelf();
@@ -43,7 +43,7 @@
 			if (this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense)
 			{
 				if (!actor.isHiddenToPlayer())
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.stunned_effect.Log3, this.Const.UI.getColorizedEntityName(actor)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.stunned_effect.Log3, this.Const.UI.getColorizedEntityName(actor)));
 
 				this.removeSelf();
 				return;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_skin_ghoul_blood_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_skin_ghoul_blood_effect", function ( q ) {
 
 	q.m.SoundsA <- [
 		"sounds/combat/cleave_hit_hitpoints_01.wav",
@@ -35,13 +35,13 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/days_wounded.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_skin_ghoul_blood_effect.Tooltip1, healthAdded)
+				text = ::SSU.text(::SSU.Strings.legend_skin_ghoul_blood_effect.Tooltip1, healthAdded)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/days_wounded.png",
-				text = ::Mod_Sellswords.Strings.legend_skin_ghoul_blood_effect.Tooltip2
+				text = ::SSU.Strings.legend_skin_ghoul_blood_effect.Tooltip2
 			}
 		];
 		return ret;
@@ -89,7 +89,7 @@
 			if (this.m.SoundOnUse.len() != 0)
 				this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect * 1.25, actor.getPos());
 
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_skin_ghoul_blood_effect.Log, this.Const.UI.getColorizedEntityName(actor), healthAdded));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.legend_skin_ghoul_blood_effect.Log, this.Const.UI.getColorizedEntityName(actor), healthAdded));
 		}
 	}
 

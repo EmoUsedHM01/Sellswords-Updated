@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_climb_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_climb_skill", function ( q ) {
 
 	q.onAfterUpdate = @( __original ) function ( _properties )
 	{		

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/legend_demon_hound", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/legend_demon_hound", function(q)
 {
 	q.onInit = @( __original ) function()
 	{

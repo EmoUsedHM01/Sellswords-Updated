@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ambitions/oaths/oath_of_sacrifice_ambition", function( q ) {
+::SSU.HooksMod.hook("scripts/ambitions/oaths/oath_of_sacrifice_ambition", function( q ) {
 
 	q.create = @( __original ) function()
 	{

@@ -20,7 +20,7 @@ this.ssu_named_heraldic_mail <- this.inherit("scripts/items/legend_armor/legend_
 			"Honor",
 			"Noble Plate"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_heraldic_mail.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_heraldic_mail.Description;
 		this.m.ArmorDescription = "Truly fit for a knight, this plate coat is made from the highest quality materials and boasts precious decorations and ornaments.";
 		this.m.Variant = 36;
 		this.updateVariant();

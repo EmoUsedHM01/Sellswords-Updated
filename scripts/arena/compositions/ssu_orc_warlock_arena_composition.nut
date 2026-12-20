@@ -8,8 +8,8 @@ this.ssu_orc_warlock_arena_composition <- this.inherit("scripts/arena/compositio
 	{
 		this.arena_composition.create();
 		this.m.Type = "arena_composition.ssu_orc_warlock";
-		this.m.DisplayName = ::Mod_Sellswords.Strings.ssu_orc_warlock_arena_composition.DisplayName;
-		this.m.DisplayText = ::Mod_Sellswords.Strings.ssu_orc_warlock_arena_composition.DisplayText;
+		this.m.DisplayName = ::SSU.Strings.ssu_orc_warlock_arena_composition.DisplayName;
+		this.m.DisplayText = ::SSU.Strings.ssu_orc_warlock_arena_composition.DisplayText;
 		this.m.SignatureEntities = [
 			::BDP.Arena.EntityTypes.SsuOrcWarlock
 		];

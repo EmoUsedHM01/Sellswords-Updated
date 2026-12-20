@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/raise_undead", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/raise_undead", function( q ) {
 
 	q.m.SpawnedUndead <- [];
 
@@ -6,7 +6,7 @@
 	{
 		__original();
 
-		this.m.Description = ::Mod_Sellswords.Strings.raise_undead.Description;
+		this.m.Description = ::SSU.Strings.raise_undead.Description;
 		this.m.IconDisabled = "skills/active_26_sw.png";
 		this.m.MaxRange = 9;
 	}
@@ -33,13 +33,13 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.raise_undead.Tooltip1, this.getMaxRange())
+				text = ::SSU.text(::SSU.Strings.raise_undead.Tooltip1, this.getMaxRange())
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.raise_undead.Tooltip2
+				text = ::SSU.Strings.raise_undead.Tooltip2
 			}
 		];
 	}

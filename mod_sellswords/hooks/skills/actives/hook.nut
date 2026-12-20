@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/hook", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/hook", function ( q ) {
 
 	q.onAfterUpdate = @(__original) function( _properties )
 	{

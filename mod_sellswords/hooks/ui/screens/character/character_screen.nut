@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ui/screens/character/character_screen", function ( q ) {
+::SSU.HooksMod.hook("scripts/ui/screens/character/character_screen", function ( q ) {
 
 	q.onDismissCharacter = @(__original) function( _data )
 	{

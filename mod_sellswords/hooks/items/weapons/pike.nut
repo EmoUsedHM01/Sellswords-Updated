@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/pike", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/pike", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

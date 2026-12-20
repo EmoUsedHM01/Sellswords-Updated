@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_lithe", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_lithe", function ( q ) {
 
 	q.isHidden = @( __original ) function()
 	{
@@ -16,7 +16,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_lithe.Tooltip1, (100-hpBonus))
+				text = ::SSU.text(::SSU.Strings.perk_legend_lithe.Tooltip1, (100-hpBonus))
 			});
 		}
 
@@ -28,7 +28,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_lithe.Tooltip2, (100-armorBonus))
+				text = ::SSU.text(::SSU.Strings.perk_legend_lithe.Tooltip2, (100-armorBonus))
 			});
 		}
 
@@ -38,7 +38,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_legend_lithe.Tooltip3
+				text = ::SSU.Strings.perk_legend_lithe.Tooltip3
 			});
 		}
 
@@ -47,7 +47,7 @@
 
 	q.getActorHoverTooltip = @( __original ) function( _activeEntity, _stacks = 1 )
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_lithe.Hover, 100 - ::Math.round(this.getArmorDamageReduction() * 100), 100 - ::Math.round(this.getHitpointsDamageReduction() * 100));
+		return ::SSU.text(::SSU.Strings.perk_legend_lithe.Hover, 100 - ::Math.round(this.getArmorDamageReduction() * 100), 100 - ::Math.round(this.getHitpointsDamageReduction() * 100));
 	}
 
 	q.getHitpointsDamageReduction <- function( _actor = null )

@@ -5,11 +5,11 @@ this.ssu_necro_necrosavant <- this.inherit("scripts/skills/backgrounds/character
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_vampire";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_necrosavant.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_necrosavant.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_vampire.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_necrosavant.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_necrosavant.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_necrosavant.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_necrosavant.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_necrosavant.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_necrosavant.BadEnding;
 		this.m.HiringCost = 1000;
 		this.m.DailyCost = 20;
 		this.m.Excluded = [
@@ -24,7 +24,7 @@ this.ssu_necro_necrosavant <- this.inherit("scripts/skills/backgrounds/character
 			"trait.loyal"
 		];
 
-		this.m.Titles = ::Mod_Sellswords.Strings.ssu_necro_necrosavant.Titles;
+		this.m.Titles = ::SSU.Strings.ssu_necro_necrosavant.Titles;
 
 		this.m.ExcludedTalents = [
 			this.Const.Attributes.Fatigue,
@@ -116,7 +116,7 @@ this.ssu_necro_necrosavant <- this.inherit("scripts/skills/backgrounds/character
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_necrosavant.Text;
+		return ::SSU.Strings.ssu_necro_necrosavant.Text;
 	}
 	
 	function onChangeAttributes()

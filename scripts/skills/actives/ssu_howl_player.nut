@@ -3,8 +3,8 @@ this.ssu_howl_player <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_howl_player";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_howl_player.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_howl_player.Description;
+		this.m.Name = ::SSU.Strings.ssu_howl_player.Name;
+		this.m.Description = ::SSU.Strings.ssu_howl_player.Description;
 		this.m.Icon = "skills/ssu_active_22.png";
 		this.m.IconDisabled = "skills/ssu_active_22_sw.png";
 		this.m.Overlay = "active_22";

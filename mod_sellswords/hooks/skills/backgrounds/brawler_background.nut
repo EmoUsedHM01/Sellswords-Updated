@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/brawler_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/brawler_background", function ( q ) {
 
 	q.onChangeAttributes = @(__original) function()
 	{
@@ -45,7 +45,7 @@
 			id = 12,
 			type = "text",
 			icon = "ui/icons/regular_damage.png",
-			text = ::Mod_Sellswords.Strings.brawler_background.Tooltip
+			text = ::SSU.Strings.brawler_background.Tooltip
 		});
 		return ret;
 	}

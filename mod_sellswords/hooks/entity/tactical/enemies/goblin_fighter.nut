@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/goblin_fighter", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/goblin_fighter", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/hand_to_hand", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/hand_to_hand", function ( q ) {
 
 	q.getTooltip = @( __original ) function ()
 	{
@@ -15,7 +15,7 @@
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.hand_to_hand.Tooltip1, this.Const.Combat.FatigueReceivedPerHit * fatigueMultiplier)
+			text = ::SSU.text(::SSU.Strings.hand_to_hand.Tooltip1, this.Const.Combat.FatigueReceivedPerHit * fatigueMultiplier)
 		});
 
 		if (this.getContainer().getActor().getCurrentProperties().IsSpecializedInFists)
@@ -24,7 +24,7 @@
 				id = 8,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.hand_to_hand.Tooltip2
+				text = ::SSU.Strings.hand_to_hand.Tooltip2
 			});
 		}
 

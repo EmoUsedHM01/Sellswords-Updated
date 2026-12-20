@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_grappled_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_grappled_effect", function ( q ) {
 
 	q.getTooltip = @(__original) function()
 	{
@@ -17,13 +17,13 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.Strings.legend_grappled_effect.Tooltip1
+				text = ::SSU.Strings.legend_grappled_effect.Tooltip1
 			},
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.Strings.legend_grappled_effect.Tooltip2
+				text = ::SSU.Strings.legend_grappled_effect.Tooltip2
 			}
 		];
 	}	

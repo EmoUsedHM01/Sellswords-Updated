@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/misc/anatomist/apotheosis_potion_item", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/misc/anatomist/apotheosis_potion_item", function ( q ) {
 
 	q.getTooltip = @(__original) function()
 	{
@@ -18,7 +18,7 @@
 					id = 11,
 					type = "text",
 					icon = "ui/icons/special.png",
-					text = ::Mod_Sellswords.Strings.apotheosis_potion_item.Tooltip
+					text = ::SSU.Strings.apotheosis_potion_item.Tooltip
 				});
 				break;
 			}

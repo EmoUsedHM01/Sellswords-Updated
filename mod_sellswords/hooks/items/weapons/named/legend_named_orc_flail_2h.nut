@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/legend_named_orc_flail_2h", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/legend_named_orc_flail_2h", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		local baseWeapon = ::new("scripts/items/weapons/greenskins/orc_flail_2h");
 		this.m.Condition = baseWeapon.m.Condition;
 		this.m.ConditionMax = baseWeapon.m.ConditionMax;

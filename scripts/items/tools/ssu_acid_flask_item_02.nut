@@ -7,8 +7,8 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_acid_flask_02";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Description1;
+		this.m.Name = ::SSU.Strings.ssu_acid_flask_item_02.Name1;
+		this.m.Description = ::SSU.Strings.ssu_acid_flask_item_02.Description1;
 		this.m.OriginalDescription = this.m.Description;
 		this.m.IconLarge = "tools/ssu_acid_flask_02.png";
 		this.m.Icon = "tools/ssu_acid_flask_02_70x70.png";
@@ -69,31 +69,31 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 		{
 			id = 64,
 			type = "text",
-			text = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip1
+			text = ::SSU.Strings.ssu_acid_flask_item_02.Tooltip1
 		},
 		{
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip2, this.m.RangeMax)
+			text = ::SSU.text(::SSU.Strings.ssu_acid_flask_item_02.Tooltip2, this.m.RangeMax)
 		},
 		{
 			id = 4,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip3
+			text = ::SSU.Strings.ssu_acid_flask_item_02.Tooltip3
 		},
 		{
 			id = 5,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip4
+			text = ::SSU.Strings.ssu_acid_flask_item_02.Tooltip4
 		},
 		{
 			id = 5,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip5, 2)
+			text = ::SSU.text(::SSU.Strings.ssu_acid_flask_item_02.Tooltip5, 2)
 		}]);
 		if (!this.World.Retinue.hasFollower("follower.alchemist"))
 		{
@@ -101,7 +101,7 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Tooltip6
+				text = ::SSU.Strings.ssu_acid_flask_item_02.Tooltip6
 			});
 		}
 		return result;
@@ -140,7 +140,7 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 
 		if (this.m.Ammo > 0)
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Name2;
+			this.m.Name = ::SSU.Strings.ssu_acid_flask_item_02.Name2;
 			this.m.IconLarge = "tools/ssu_acid_flask_02.png";
 			this.m.Icon = "tools/ssu_acid_flask_02_70x70.png";
 			this.m.ShowArmamentIcon = true;
@@ -149,11 +149,11 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 		}
 		else
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Name3;
+			this.m.Name = ::SSU.Strings.ssu_acid_flask_item_02.Name3;
 			this.m.IconLarge = "tools/ssu_acid_flask_02.png";
 			this.m.Icon = "tools/ssu_acid_flask_02_70x70.png";
 			this.m.ShowArmamentIcon = false;
-			this.m.Description = ::Mod_Sellswords.Strings.ssu_acid_flask_item_02.Description2;
+			this.m.Description = ::SSU.Strings.ssu_acid_flask_item_02.Description2;
 			this.m.Value = 0;
 		}
 

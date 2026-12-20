@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/aimed_shot", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/aimed_shot", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -30,10 +30,10 @@
 					local prop = _user.getCurrentProperties();
 					prop.DamageTotalMult *= (0.1*(stacks)+ 0.3);
 					prop.RangedAttackBlockedChanceMult *= 0;
-					this.m.Name =::Mod_Sellswords.Strings.aimed_shot.Name1;
+					this.m.Name =::SSU.Strings.aimed_shot.Name1;
 					this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectChop);
 					this.attackEntity(_user, target);
-					this.m.Name =::Mod_Sellswords.Strings.aimed_shot.Name2;
+					this.m.Name =::SSU.Strings.aimed_shot.Name2;
 					this.m.ProjectileType = this.Const.ProjectileType.Arrow;
 				}
 			}.bindenv(this), this);
@@ -47,10 +47,10 @@
 					local prop = _user.getCurrentProperties();
 					prop.DamageTotalMult *= (0.1*(stacks)+ 0.3);
 					prop.RangedAttackBlockedChanceMult *= 0;
-					this.m.Name =::Mod_Sellswords.Strings.aimed_shot.Name1;
+					this.m.Name =::SSU.Strings.aimed_shot.Name1;
 					this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectChop);
 					this.attackEntity(_user, target);
-					this.m.Name =::Mod_Sellswords.Strings.aimed_shot.Name2;
+					this.m.Name =::SSU.Strings.aimed_shot.Name2;
 					this.m.ProjectileType = this.Const.ProjectileType.Arrow;
 				}
 				this.getContainer().setBusy(false);

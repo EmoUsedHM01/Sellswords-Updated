@@ -191,7 +191,7 @@ this.ssu_orc_warlock <- this.inherit("scripts/entity/tactical/actor", {
 			_tile.Properties.set("Corpse", corpse);
 			this.Tactical.Entities.addCorpse(_tile);
 
-			if (::Mod_Sellswords.AllLootDrops || _killer == null || _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals)
+			if (::SSU.AllLootDrops || _killer == null || _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals)
 			{
 				if (this.Math.rand(1, 100) <= 4)
 				{
@@ -218,7 +218,7 @@ this.ssu_orc_warlock <- this.inherit("scripts/entity/tactical/actor", {
 
 		local chance = 5;
 		local item = "scripts/items/misc/anatomist/ssu_orc_warlord_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 	function onInit()
@@ -326,7 +326,7 @@ this.ssu_orc_warlock <- this.inherit("scripts/entity/tactical/actor", {
 		if (this.m.Items.getItemAtSlot(this.Const.ItemSlot.Body) == null)
 			this.m.Items.equip(this.new("scripts/items/armor/ssu_guerdan_armor"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 	function makeMiniboss()

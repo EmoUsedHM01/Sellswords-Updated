@@ -7,7 +7,7 @@ this.ssu_houndmaster_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_houndmaster_01";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_houndmaster_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_houndmaster_effect.Name;
 		this.m.Icon = "ui/perks/perk_60.png";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;

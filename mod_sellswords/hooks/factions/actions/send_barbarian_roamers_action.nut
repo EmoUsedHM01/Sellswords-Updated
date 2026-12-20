@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_barbarian_roamers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_barbarian_roamers_action", function ( q ) {
 
 	q.onExecute = @() function( _faction )
 	{
@@ -26,7 +26,7 @@
 		local hunters = ::Math.rand(1, 100) > 80 - 0.25 * ::Math.min(40, 10 + 10 * (::World.getTime().Days / 50));
 		local party = this.getFaction().spawnEntity(settlement.getTile(), hunters ? "Barbarians Hunters" : "Barbarians", false, hunters ? ::Const.World.Spawn.BarbarianHunters : ::Const.World.Spawn.Barbarians, difficulty);
 		party.getSprite("banner").setBrush(settlement.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_barbarian_roamers_action.Description);
+		party.setDescription(::SSU.Strings.send_barbarian_roamers_action.Description);
 		party.setFootprintType(::Const.World.FootprintsType.Barbarians);
 		party.getFlags().set("IsRandomlySpawned", true);
 		party.getLoot().ArmorParts = ::Math.rand(0, 5);

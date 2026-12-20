@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/states/tactical_state", function( q ) {
+::SSU.HooksMod.hook("scripts/states/tactical_state", function( q ) {
 
 	// the corpses for the SSU summoning skills, on top of the Legends loot
 	q.gatherLoot = @(__original) function()

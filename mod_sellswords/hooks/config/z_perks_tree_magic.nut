@@ -3,7 +3,7 @@
 	Descriptions = [
 		"healing the soul"
 	],
-	Name = ::Mod_Sellswords.Strings.z_perks_tree_magic.Name1,
+	Name = ::SSU.Strings.z_perks_tree_magic.Name1,
 	Tree = [
 		[::Const.Perks.PerkDefs.LegendWither],
 		[::Const.Perks.PerkDefs.LegendRoots],
@@ -20,7 +20,7 @@
 	Descriptions = [
 		"taming wildlife"
 	],
-	Name = ::Mod_Sellswords.Strings.z_perks_tree_magic.Name2,
+	Name = ::SSU.Strings.z_perks_tree_magic.Name2,
 	Tree = [
 		[],
 		[::Const.Perks.PerkDefs.SsuDryadSummonWolf],

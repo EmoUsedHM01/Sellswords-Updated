@@ -3,8 +3,8 @@ this.ssu_necro_ghost_phase_through <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_necro_ghost_phase";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_ghost_phase_through.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_ghost_phase_through.Description;
 		this.m.Icon = "skills/ssu_active_ghost_phase.png";
 		this.m.IconDisabled = "skills/ssu_active_ghost_phase_sw.png";
 		this.m.Overlay = "active_ghost_phase";
@@ -41,19 +41,19 @@ this.ssu_necro_ghost_phase_through <- this.inherit("scripts/skills/skill", {
 				id = 7,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through.Tooltip1, this.getMaxRange())
+				text = ::SSU.text(::SSU.Strings.ssu_necro_ghost_phase_through.Tooltip1, this.getMaxRange())
 			},
 			{
 				id = 8,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through.Tooltip2
+				text = ::SSU.Strings.ssu_necro_ghost_phase_through.Tooltip2
 			},
 			{
 				id = 8,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through.Tooltip3
+				text = ::SSU.Strings.ssu_necro_ghost_phase_through.Tooltip3
 			}
 		]);
 

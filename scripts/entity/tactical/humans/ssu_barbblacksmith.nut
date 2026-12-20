@@ -154,7 +154,7 @@ this.ssu_barbblacksmith <- this.inherit("scripts/entity/tactical/human", {
 		
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}	
 

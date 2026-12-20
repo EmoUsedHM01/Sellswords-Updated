@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/old_trait", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/old_trait", function ( q ) {
 	
 	q.getTooltip = @(__original) function()
 	{
@@ -8,7 +8,7 @@
 			id = 10,
 			type = "text",
 			icon = "ui/icons/regular_damage.png",
-			text = ::Mod_Sellswords.Strings.old_trait.Tooltip
+			text = ::SSU.Strings.old_trait.Tooltip
 		});
 
 		return ret;

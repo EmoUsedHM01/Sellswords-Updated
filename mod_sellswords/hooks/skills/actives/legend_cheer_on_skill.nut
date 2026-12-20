@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_cheer_on_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_cheer_on_skill", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
@@ -17,7 +17,7 @@
 			id = 7,
 			type = "text",
 			icon = "ui/icons/asset_medicine.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_cheer_on_skill.Tooltip, ::World.Assets.getMedicine())
+			text = ::SSU.text(::SSU.Strings.legend_cheer_on_skill.Tooltip, ::World.Assets.getMedicine())
 		});
 
 		return ret;

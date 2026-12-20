@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/overwhelmed_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/overwhelmed_effect", function ( q ) {
 
 	q.getPenalty <- function()
 	{
@@ -19,9 +19,9 @@
 		foreach (line in ret)
 		{
 			if (line.id == 10)
-				line.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.overwhelmed_effect.Tooltip1, penalty);
+				line.text = ::SSU.text(::SSU.Strings.overwhelmed_effect.Tooltip1, penalty);
 			else if (line.id == 11)
-				line.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.overwhelmed_effect.Tooltip2, penalty);
+				line.text = ::SSU.text(::SSU.Strings.overwhelmed_effect.Tooltip2, penalty);
 		}
 
 		return ret;
@@ -36,7 +36,7 @@
 
 	q.getActorHoverTooltip = @(__original) function( _activeEntity, _stacks = 1 )
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.overwhelmed_effect.Hover, this.getPenalty()) + ::Legends.Text.inlineIcons(["melee_skill", "ranged_skill"]);
+		return ::SSU.text(::SSU.Strings.overwhelmed_effect.Hover, this.getPenalty()) + ::Legends.Text.inlineIcons(["melee_skill", "ranged_skill"]);
 	}
 
 });

@@ -6,8 +6,8 @@ this.ssu_necro_summon_zombie_dog <- this.inherit("scripts/skills/actives/legend_
 	{
 		this.legend_spawn_skill.create();
 		this.m.ID = "actives.ssu_necro_summon_zombie_dog_skill";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_summon_zombie_dog.Name1;
+		this.m.Description = ::SSU.Strings.ssu_necro_summon_zombie_dog.Description;
 		this.m.Icon = "skills/ssu_active_summon_zombie_dog.png";
 		this.m.IconDisabled = "skills/ssu_active_summon_zombie_dog_sw.png";
 		this.m.Overlay = "ssu_active_summon_zombie_dog";
@@ -39,25 +39,25 @@ this.ssu_necro_summon_zombie_dog <- this.inherit("scripts/skills/actives/legend_
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Tooltip1
+			text = ::SSU.Strings.ssu_necro_summon_zombie_dog.Tooltip1
 		}]);
 		ret.extend([{
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Tooltip2
+			text = ::SSU.Strings.ssu_necro_summon_zombie_dog.Tooltip2
 		}]);
 		ret.extend([{
 			id = 8,
 			type = "text",
 			icon = "ui/icons/miniboss.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Tooltip3, this.getNumberOfSpawnsAvailable())
+			text = ::SSU.text(::SSU.Strings.ssu_necro_summon_zombie_dog.Tooltip3, this.getNumberOfSpawnsAvailable())
 		}]);
 		ret.extend([{
 			id = 9,
 			type = "text",
 			icon = "ui/icons/miniboss.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Tooltip4
+			text = ::SSU.Strings.ssu_necro_summon_zombie_dog.Tooltip4
 		}]);
 		
 		return ret;
@@ -100,7 +100,7 @@ this.ssu_necro_summon_zombie_dog <- this.inherit("scripts/skills/actives/legend_
 			entity.setFaction(this.Const.Faction.PlayerAnimals);
 
 		entity.setItem(spawnItem);
-		entity.setName(::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Name2);
+		entity.setName(::SSU.Strings.ssu_necro_summon_zombie_dog.Name2);
 		entity.assignRandomEquipment();
 		entity.riseFromGround();
 		entity.getFlags().add("IsSummoned", true);
@@ -117,7 +117,7 @@ this.ssu_necro_summon_zombie_dog <- this.inherit("scripts/skills/actives/legend_
 		for (local i = 0; i < this.m.Casts; ++i)
 		{
 			actor.checkMorale(-1, 0, this.Const.MoraleCheckType.MentalAttack);
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog.Log, this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_summon_zombie_dog.Log, this.Const.UI.getColorizedEntityName(actor)));
 		}
 		
 		this.Sound.play("sounds/enemies/horrific_scream_01.wav", this.Const.Sound.Volume.RacialEffect * 0.5, actor.getPos());

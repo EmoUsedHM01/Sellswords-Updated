@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditRoamers, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditRoamers, [
 	{
 		Weight = 10,
 		MinR = 225,
@@ -34,7 +34,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditScouts, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditScouts, [
 	{
 		Weight = 10,
 		MinR = 225,
@@ -70,7 +70,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditRaiders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditRaiders, [
 	{
 		Weight = 100,
 		MinR = 250,
@@ -101,7 +101,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditRaiders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditRaiders, [
 	{
 		Weight = 16,
 		MinR = 225,
@@ -193,7 +193,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditDefenders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditDefenders, [
 	{
 		Weight = 100,
 		MinR = 250,
@@ -224,7 +224,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditDefenders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditDefenders, [
 	{
 		Weight = 16,
 		MinR = 225,
@@ -335,7 +335,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
 	{
 		Weight = 100,
 		MinR = 180,
@@ -371,7 +371,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditBoss, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditBoss, [
 	{
 		Weight = 16,
 		MinR = 225,
@@ -435,7 +435,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
 	{
 		Weight = 100,
 		MinR = 400,
@@ -459,7 +459,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BanditArmy, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BanditArmy, [
 	{
 		Weight = 16,
 		MinR = 225,
@@ -551,7 +551,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditsDisguisedAsDirewolves, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditsDisguisedAsDirewolves, [
 	{
 		MinR = 180,
 		Weight = 100,
@@ -562,7 +562,7 @@
 
 foreach (party in [::Const.World.Spawn.BanditRaiders, ::Const.World.Spawn.BanditDefenders])
 {
-	::Mod_Sellswords.HookHelper.addFixed(party, [
+	::SSU.HookHelper.addFixed(party, [
 		{
 			Weight = 2,
 			Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
@@ -574,7 +574,7 @@ foreach (party in [::Const.World.Spawn.BanditRaiders, ::Const.World.Spawn.Bandit
 	]);
 }
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditBoss, [
 	{
 		Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
 		Weight = 1,
@@ -585,7 +585,7 @@ foreach (party in [::Const.World.Spawn.BanditRaiders, ::Const.World.Spawn.Bandit
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.BanditArmy, [
 	{
 		Type = this.Const.World.Spawn.Troops.SsuBrigandCaptain,
 		Weight = 20,

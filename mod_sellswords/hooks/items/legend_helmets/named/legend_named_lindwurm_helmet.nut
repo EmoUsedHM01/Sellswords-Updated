@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/legend_helmets/named/legend_named_lindwurm_helmet", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/legend_helmets/named/legend_named_lindwurm_helmet", function ( q ) {
 
 	q.m.Potential = {
 		Condition = { min = 168, max = 189 },

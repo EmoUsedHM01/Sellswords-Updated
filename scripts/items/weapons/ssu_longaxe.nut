@@ -4,9 +4,9 @@ this.ssu_longaxe <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_longaxe";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_longaxe.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_longaxe.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_longaxe.Categories;
+		this.m.Name = ::SSU.Strings.ssu_longaxe.Name;
+		this.m.Description = ::SSU.Strings.ssu_longaxe.Description;
+		this.m.Categories = ::SSU.Strings.ssu_longaxe.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_refined_longaxe_01.png";
 		this.m.Icon = "weapons/melee/ssu_refined_longaxe_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;

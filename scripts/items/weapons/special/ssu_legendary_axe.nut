@@ -4,12 +4,12 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_axe";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_axe.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_axe.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_axe.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_axe.Description;
 		this.m.IconLarge = "weapons/melee/ssu_ice_axe.png"; 
 		this.m.Icon = "weapons/melee/ssu_ice_axe_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_axe.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_axe.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.OneHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAgainstShields = true;
 		this.m.IsDoubleGrippable = true;
@@ -38,19 +38,19 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_axe.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_axe.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_axe.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_axe.Tooltip2
 		});
 		result.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_axe.Tooltip3
+			text = ::SSU.Strings.ssu_legendary_axe.Tooltip3
 		});
 		
 		return result;

@@ -139,30 +139,30 @@ this.ssu_sellswordveteran_polearm <- this.inherit("scripts/entity/tactical/human
 			}			
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 3.0)
-				::Mod_Sellswords.add_serpent(this.actor, false);
+				::SSU.add_serpent(this.actor, false);
 			else if (roll <= 6.0)
-				::Mod_Sellswords.add_spider(this.actor, false);
+				::SSU.add_spider(this.actor, false);
 			else if (roll <= 9.0)
-				::Mod_Sellswords.add_direwolf(this.actor, false);
+				::SSU.add_direwolf(this.actor, false);
 			else if (roll <= 12.0)
-				::Mod_Sellswords.add_ghoul(this.actor, false);
+				::SSU.add_ghoul(this.actor, false);
 			else if (roll <= 15.0)
-				::Mod_Sellswords.add_orc(this.actor, false);
+				::SSU.add_orc(this.actor, false);
 			else if (roll <= 18.0)
-				::Mod_Sellswords.add_basilisk(this.actor, false);
+				::SSU.add_basilisk(this.actor, false);
 			else if (roll <= 21.0)
-				::Mod_Sellswords.add_hyena(this.actor, false);
+				::SSU.add_hyena(this.actor, false);
 		}
 	}
 
 	function onDeath(_killer, _skill, _tile, _fatalityType)
 	{
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 		this.human.onDeath(_killer, _skill, _tile, _fatalityType);
 	}
 
@@ -187,7 +187,7 @@ this.ssu_sellswordveteran_polearm <- this.inherit("scripts/entity/tactical/human
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));							
 		}
 	
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		
 		if (this.getIdealRange() == 1 && this.Math.rand(1, 100) <= 80)
 		{

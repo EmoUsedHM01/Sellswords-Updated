@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_duelist", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_duelist", function ( q ) {
 	q.getBonus = @(__original) function( _actor = null )
 	{
 		local bonus = __original(_actor);

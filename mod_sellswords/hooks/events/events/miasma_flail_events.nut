@@ -6,7 +6,7 @@ foreach (name in [
 	"miasma_flail_spooks_bro_3_event"
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/events/events/" + name, function ( q ) {
+	::SSU.HooksMod.hook("scripts/events/events/" + name, function ( q ) {
 
 		q.onUpdateScore = @(__original) function()
 		{

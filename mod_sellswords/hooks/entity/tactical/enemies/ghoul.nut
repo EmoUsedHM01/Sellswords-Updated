@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/ghoul", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/ghoul", function ( q ) {
 
 	q.onDeath = @(__original) function(_killer, _skill, _tile, _fatalityType)
 	{
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_nachzehrer_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

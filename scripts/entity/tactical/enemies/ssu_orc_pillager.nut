@@ -201,7 +201,7 @@ this.ssu_orc_pillager <- this.inherit("scripts/entity/tactical/actor", {
 
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 	function onFactionChanged()
@@ -414,7 +414,7 @@ this.ssu_orc_pillager <- this.inherit("scripts/entity/tactical/actor", {
 
 		this.m.Items.equip(::Legends.Items.pickArmor(armor));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 
 		local weapon = this.getMainhandItem();
 	}

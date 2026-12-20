@@ -599,7 +599,7 @@ if (!("Spawn" in ::Const.World))
 	]
 };
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Mercenaries, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.Mercenaries, [
 	{
 		MinR = 750,
 		MinCount = 1,
@@ -624,7 +624,7 @@ if (!("Spawn" in ::Const.World))
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Mercenaries, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Mercenaries, [
 	{
 		Weight = 6,
 		MinR = 200,
@@ -987,7 +987,7 @@ if (!("Spawn" in ::Const.World))
 	]
 };
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.UndeadArmy, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.UndeadArmy, [
 	{
 		Join = ::Const.World.Spawn.Troops.SkeletonLight,
 		Weight = 50,
@@ -1012,7 +1012,7 @@ if (!("Spawn" in ::Const.World))
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.VampiresAndSkeletons, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.VampiresAndSkeletons, [
 	{
 		Join = ::Const.World.Spawn.Troops.SkeletonLight,
 		Weight = 65,
@@ -1036,7 +1036,7 @@ if (!("Spawn" in ::Const.World))
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Militia, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Militia, [
 	{
 		Weight = 15,
 		Types = [
@@ -1087,7 +1087,7 @@ if (!("Spawn" in ::Const.World))
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Caravan, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Caravan, [
 	{
 		Weight = 40,
 		MinR = 200,
@@ -1110,7 +1110,7 @@ if (!("Spawn" in ::Const.World))
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.UndeadScourge, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.UndeadScourge, [
 	{
 		Weight = 5,
 		Types = [

@@ -1,19 +1,19 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/reload_handgonne_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/reload_handgonne_skill", function ( q ) {
 
 	q.isSsuFlintlocks <- function()
 	{
-		return ::Mod_Sellswords.Firearms.isLoadedByShot(this.getItem());
+		return ::SSU.Firearms.isLoadedByShot(this.getItem());
 	}
 
 	q.getSsuReloadTarget <- function()
 	{
-		return ::Mod_Sellswords.Firearms.getReloadTarget(this.getContainer().getActor(), this.getItem());
+		return ::SSU.Firearms.getReloadTarget(this.getContainer().getActor(), this.getItem());
 	}
 
 	q.onAfterUpdate = @(__original) function( _properties )
 	{
 		__original(_properties);
-		local specialized = ::Mod_Sellswords.Firearms.isSpecialized(_properties);
+		local specialized = ::SSU.Firearms.isSpecialized(_properties);
 		this.m.FatigueCostMult = specialized ? ::Const.Combat.WeaponSpecFatigueMult : 1.0;
 		this.m.ActionPointCost = specialized ? 6 : 9;
 
@@ -37,7 +37,7 @@
 			return true;
 
 		local actor = this.getContainer().getActor();
-		return this.skill.isUsable() && ::Mod_Sellswords.Firearms.getAmmo(actor) > 0 && this.getSsuReloadTarget() != null && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
+		return this.skill.isUsable() && ::SSU.Firearms.getAmmo(actor) > 0 && this.getSsuReloadTarget() != null && !actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions());
 	}
 
 	q.onUse = @(__original) function( _user, _targetTile )

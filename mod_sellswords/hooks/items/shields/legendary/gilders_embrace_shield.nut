@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/shields/legendary/gilders_embrace_shield", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/shields/legendary/gilders_embrace_shield", function ( q ) {
 
 	q.create = @(__original) function()
 	{

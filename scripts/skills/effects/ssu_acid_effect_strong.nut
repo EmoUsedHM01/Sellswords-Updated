@@ -7,7 +7,7 @@ this.ssu_acid_effect_strong <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_acid_strong";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_acid_effect_strong.Name;
+		this.m.Name = ::SSU.Strings.ssu_acid_effect_strong.Name;
 		this.m.Icon = "skills/status_effect_78.png";
 		this.m.IconMini = "status_effect_78_mini";
 		this.m.SoundOnUse = [
@@ -22,7 +22,7 @@ this.ssu_acid_effect_strong <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_acid_effect_strong.Text, this.m.TurnsLeft);
+		return ::SSU.text(::SSU.Strings.ssu_acid_effect_strong.Text, this.m.TurnsLeft);
 	}
 
 	function getTooltip()
@@ -46,7 +46,7 @@ this.ssu_acid_effect_strong <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/armor_head.png",
-				text = ::Mod_Sellswords.Strings.ssu_acid_effect_strong.Tooltip1
+				text = ::SSU.Strings.ssu_acid_effect_strong.Tooltip1
 			});
 		}
 
@@ -56,7 +56,7 @@ this.ssu_acid_effect_strong <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/armor_body.png",
-				text = ::Mod_Sellswords.Strings.ssu_acid_effect_strong.Tooltip2
+				text = ::SSU.Strings.ssu_acid_effect_strong.Tooltip2
 			});
 		}
 
@@ -170,7 +170,7 @@ this.ssu_acid_effect_strong <- this.inherit("scripts/skills/skill", {
 
 		if (!this.getContainer().getActor().isHiddenToPlayer())
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_acid_effect_strong.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_acid_effect_strong.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 		}
 	}
 

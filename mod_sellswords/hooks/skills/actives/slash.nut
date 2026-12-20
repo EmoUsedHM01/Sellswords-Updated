@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/slash", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/slash", function ( q ) {
 
 	q.m.isBunt <- false;
 

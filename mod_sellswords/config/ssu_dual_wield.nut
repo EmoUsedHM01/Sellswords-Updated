@@ -1,4 +1,4 @@
-::Mod_Sellswords.DualWield <- {
+::SSU.DualWield <- {
 	Distance = 64,			// pixels between the main hand and the off hand weapon
 	Forward = 42,			// pixels both weapons are moved towards where the unit is facing
 	Down = 0,				// pixels both weapons are moved down
@@ -17,7 +17,7 @@
 };
 
 // true while the character holds one of the Bloodfang Twinblades in each hand
-::Mod_Sellswords.DualWield.hasUnitedTwinblades <- function( _actor )
+::SSU.DualWield.hasUnitedTwinblades <- function( _actor )
 {
 	local main = _actor.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
 	local off = _actor.getItems().getItemAtSlot(::Const.ItemSlot.Offhand);
@@ -27,9 +27,9 @@
 
 // when both weapons have the skill that was just used, the other hand follows up with that skill instead of its basic attack
 // e.g. two Qatal Daggers both use Deathblow, rather than Deathblow and then Stab
-::Mod_Sellswords.DualWield.MatchSkillID <- null;
+::SSU.DualWield.MatchSkillID <- null;
 
-::Mod_Sellswords.DualWield.findMatchingSkill <- function( _actor, _weapon, _id )
+::SSU.DualWield.findMatchingSkill <- function( _actor, _weapon, _id )
 {
 	foreach (skill in _weapon.m.SkillPtrs)
 	{
@@ -57,9 +57,9 @@
 local findPrimaryAttackSkill = ::Legends.Weapons.findPrimaryAttackSkill;
 ::Legends.Weapons.findPrimaryAttackSkill = function( _actor, _weapon )
 {
-	if (::Mod_Sellswords.DualWield.MatchSkillID != null && _actor != null && _weapon != null)
+	if (::SSU.DualWield.MatchSkillID != null && _actor != null && _weapon != null)
 	{
-		local skill = ::Mod_Sellswords.DualWield.findMatchingSkill(_actor, _weapon, ::Mod_Sellswords.DualWield.MatchSkillID);
+		local skill = ::SSU.DualWield.findMatchingSkill(_actor, _weapon, ::SSU.DualWield.MatchSkillID);
 
 		if (skill != null)
 		{
@@ -70,7 +70,7 @@ local findPrimaryAttackSkill = ::Legends.Weapons.findPrimaryAttackSkill;
 	return findPrimaryAttackSkill(_actor, _weapon);
 }
 
-::Mod_Sellswords.DualWield.equipPotAndSpare <- function( _actor, _spare )
+::SSU.DualWield.equipPotAndSpare <- function( _actor, _spare )
 {
 	local items = _actor.getItems();
 

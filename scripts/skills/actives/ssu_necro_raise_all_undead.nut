@@ -6,8 +6,8 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.raise_all_undead";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_raise_all_undead.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_raise_all_undead.Description;
 		this.m.Icon = "skills/ssu_active_213.png";
 		this.m.IconDisabled = "skills/ssu_active_213_sw.png";
 		this.m.Overlay = "active_black_book";
@@ -42,19 +42,19 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip1
+			text = ::SSU.Strings.ssu_necro_raise_all_undead.Tooltip1
 		});
 		ret.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip2
+			text = ::SSU.Strings.ssu_necro_raise_all_undead.Tooltip2
 		});
 		ret.push({
 			id = 9,
 			type = "text",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip3
+			text = ::SSU.Strings.ssu_necro_raise_all_undead.Tooltip3
 		});
 
 		if (this.m.IsSpent)
@@ -63,7 +63,7 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip4
+				text = ::SSU.Strings.ssu_necro_raise_all_undead.Tooltip4
 			});
 
 			return ret;
@@ -79,7 +79,7 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 					id = 11,
 					type = "text",
 					icon = "ui/icons/kills.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip5, count)
+					text = ::SSU.text(::SSU.Strings.ssu_necro_raise_all_undead.Tooltip5, count)
 				});
 			}
 			else if (count >= 2)
@@ -88,7 +88,7 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 					id = 12,
 					type = "text",
 					icon = "ui/icons/kills.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip6, count)
+					text = ::SSU.text(::SSU.Strings.ssu_necro_raise_all_undead.Tooltip6, count)
 				});
 			}
 			else
@@ -97,7 +97,7 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 					id = 13,
 					type = "text",
 					icon = "ui/tooltips/warning.png",
-					text = ::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Tooltip7
+					text = ::SSU.Strings.ssu_necro_raise_all_undead.Tooltip7
 				});
 			}
 		}
@@ -202,7 +202,7 @@ this.ssu_necro_raise_all_undead <- ::inherit("scripts/skills/skill", {
 			}
 		}
 
-		::Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_raise_all_undead.Log, ::Const.UI.getColorizedEntityName(_user)));
+		::Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_raise_all_undead.Log, ::Const.UI.getColorizedEntityName(_user)));
 		this.m.IsSpent = true;
 		return true;
 	}

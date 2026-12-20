@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_greenskin_army_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_greenskin_army_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -103,7 +103,7 @@
 			party = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Orcs).spawnEntity(myTile, "Greenskin Horde", false, this.Const.World.Spawn.SsuGreenskinHordeenhanced, rand * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("banner").setBrush(nearestOrcs.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_greenskin_army_action.Description);
+		party.setDescription(::SSU.Strings.send_greenskin_army_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Orcs);
 		party.getFlags().set("IsRandomlySpawned", true);
 		party.getLoot().ArmorParts = this.Math.rand(0, 10);

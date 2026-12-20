@@ -30,13 +30,13 @@ this.perk_ssu_discipline <- this.inherit("scripts/skills/skill", {
 					id = 10,
 					type = "text",
 					icon = "ui/icons/melee_defense.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_discipline.Tooltip1, 10)
+					text = ::SSU.text(::SSU.Strings.perk_ssu_discipline.Tooltip1, 10)
 				},
 				{
 					id = 10,
 					type = "text",
 					icon = "ui/icons/ranged_defense.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_discipline.Tooltip2, 5)
+					text = ::SSU.text(::SSU.Strings.perk_ssu_discipline.Tooltip2, 5)
 				}
 			]
 		);

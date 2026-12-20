@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc8/lindwurm_slayer_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc8/lindwurm_slayer_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -17,7 +17,7 @@
 					_event.m.Dude.setStartValuesEx([
 						"lindwurm_slayer_background"
 					]);
-					_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.lindwurm_slayer_event.RawDescription;
+					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.lindwurm_slayer_event.RawDescription;
 					_event.m.Dude.getBackground().buildDescription(true);
 
 					if (_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand) != null)
@@ -69,7 +69,7 @@
 					_event.m.Dude.setStartValuesEx([
 						"lindwurm_slayer_background"
 					]);
-					_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.lindwurm_slayer_event.RawDescription;
+					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.lindwurm_slayer_event.RawDescription;
 					_event.m.Dude.getBackground().buildDescription(true);
 
 					if (_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand) != null)

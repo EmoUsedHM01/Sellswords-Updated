@@ -16,7 +16,7 @@ this.perk_ssu_ironsideweak <- this.inherit("scripts/skills/skill", {
 	function getDescription()
 	{
 		local bonus = this.getBonus();
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_ironsideweak.Text, bonus);
+		return ::SSU.text(::SSU.Strings.perk_ssu_ironsideweak.Text, bonus);
 	}
 	
 	function getBonus()

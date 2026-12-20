@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_halberd_smite_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_halberd_smite_skill", function ( q ) {
 
 	q.getTooltip = @( __original ) function()
 	{
@@ -10,7 +10,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.legend_halberd_smite_skill.Tooltip
+				text = ::SSU.Strings.legend_halberd_smite_skill.Tooltip
 			});
 		}	
 

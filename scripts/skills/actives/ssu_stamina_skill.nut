@@ -6,8 +6,8 @@ this.ssu_stamina_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_stamina";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_stamina_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_stamina_skill.Description;
+		this.m.Name = ::SSU.Strings.ssu_stamina_skill.Name;
+		this.m.Description = ::SSU.Strings.ssu_stamina_skill.Description;
 		this.m.Icon = "skills/dawn_cricle.png";
 		this.m.IconDisabled = "skills/dawn_cricle_bw.png";
 		this.m.Overlay = "perk_37_active";
@@ -47,13 +47,13 @@ this.ssu_stamina_skill <- this.inherit("scripts/skills/skill", {
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_stamina_skill.Tooltip1, this.m.time)
+				text = ::SSU.text(::SSU.Strings.ssu_stamina_skill.Tooltip1, this.m.time)
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_stamina_skill.Tooltip2
+				text = ::SSU.Strings.ssu_stamina_skill.Tooltip2
 			}			
 			
 		];

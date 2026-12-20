@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/privateering_contract", function ( q ) {
+::SSU.HooksMod.hook("scripts/contracts/contracts/privateering_contract", function ( q ) {
 
 	q.createStates = @( __original ) function()
 	{
@@ -190,7 +190,7 @@
 							party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());					
 						}
 					}				
-					party.setDescription(::Mod_Sellswords.Strings.privateering_contract.Description);
+					party.setDescription(::SSU.Strings.privateering_contract.Description);
 					this.Contract.m.UnitsSpawned.push(party.getID());
 					party.getLoot().Money = this.Math.rand(50, 200);
 					party.getLoot().ArmorParts = this.Math.rand(0, 25);

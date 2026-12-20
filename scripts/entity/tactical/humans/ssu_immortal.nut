@@ -135,7 +135,7 @@ this.ssu_immortal <- this.inherit("scripts/entity/tactical/human", {
 			];
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 			
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		}
 
 		if (this.getIdealRange() == 1 && this.Math.rand(1, 100) <= 50)
@@ -219,7 +219,7 @@ this.ssu_immortal <- this.inherit("scripts/entity/tactical/human", {
 			]));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_devastating_strikes"));
 		return true;
 	}

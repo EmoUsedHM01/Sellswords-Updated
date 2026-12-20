@@ -6,8 +6,8 @@ this.ssu_militia_armband_item <- this.inherit("scripts/items/accessory/accessory
 	{
 		this.accessory.create();
 		this.m.ID = "accessory.ssu_militia_armband";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_militia_armband_item.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_militia_armband_item.Description;
+		this.m.Name = ::SSU.Strings.ssu_militia_armband_item.Name;
+		this.m.Description = ::SSU.Strings.ssu_militia_armband_item.Description;
 		this.m.SlotType = this.Const.ItemSlot.Accessory;
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
@@ -34,13 +34,13 @@ this.ssu_militia_armband_item <- this.inherit("scripts/items/accessory/accessory
 				id = 10,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.Strings.ssu_militia_armband_item.Tooltip1
+				text = ::SSU.Strings.ssu_militia_armband_item.Tooltip1
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_militia_armband_item.Tooltip2, this.m.ResolveBonus)
+				text = ::SSU.text(::SSU.Strings.ssu_militia_armband_item.Tooltip2, this.m.ResolveBonus)
 			}
 		];
 		result.push({

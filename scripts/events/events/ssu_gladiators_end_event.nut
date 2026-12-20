@@ -5,17 +5,17 @@ this.ssu_gladiators_end_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.ssu_gladiators_end";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_gladiators_end_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_gladiators_end_event.Title;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_gladiators_end_event.Text1,
+			Text = ::SSU.Strings.ssu_gladiators_end_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_gladiators_end_event.Text2,
+					Text = ::SSU.Strings.ssu_gladiators_end_event.Text2,
 					function getResult( _event )
 					{
 						this.World.Assets.getOrigin().m.IsEndEventDone = true;

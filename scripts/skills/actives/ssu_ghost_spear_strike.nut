@@ -3,8 +3,8 @@ this.ssu_ghost_spear_strike <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_ghost_spear_strike";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_ghost_spear_strike.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_ghost_spear_strike.Description;
+		this.m.Name = ::SSU.Strings.ssu_ghost_spear_strike.Name;
+		this.m.Description = ::SSU.Strings.ssu_ghost_spear_strike.Description;
 		this.m.KilledString = "Chopped";
 		this.m.Icon = "skills/ssu_ghost_spear_strike.png";
 		this.m.IconDisabled = "skills/ssu_ghost_spear_strike_sw.png";
@@ -50,7 +50,7 @@ this.ssu_ghost_spear_strike <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.ssu_ghost_spear_strike.Tooltip1
+				text = ::SSU.Strings.ssu_ghost_spear_strike.Tooltip1
 			});
 		}
 
@@ -58,7 +58,7 @@ this.ssu_ghost_spear_strike <- this.inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.Strings.ssu_ghost_spear_strike.Tooltip2
+			text = ::SSU.Strings.ssu_ghost_spear_strike.Tooltip2
 		});
 
 		return ret;

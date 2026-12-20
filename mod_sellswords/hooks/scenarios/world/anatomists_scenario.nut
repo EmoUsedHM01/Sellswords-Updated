@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/anatomists_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/anatomists_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.anatomists_scenario.Description;
+		this.m.Description = ::SSU.Strings.anatomists_scenario.Description;
 	}
 
 	q.onSpawnAssets = @(__original) function()
@@ -23,7 +23,7 @@
 		bros[0].setStartValuesEx([
 			"anatomist_background"
 		]);
-		bros[0].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.anatomists_scenario.RawDescription1;
+		bros[0].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription1;
 		bros[0].setPlaceInFormation(3);
 		bros[0].setVeteranPerks(2);
 		bros[0].m.Talents = [];
@@ -55,7 +55,7 @@
 		bros[1].setStartValuesEx([
 			"anatomist_background"
 		]);
-		bros[1].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.anatomists_scenario.RawDescription2;
+		bros[1].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription2;
 		bros[1].setPlaceInFormation(4);
 		bros[1].setVeteranPerks(2);
 		bros[1].m.Talents = [];
@@ -85,7 +85,7 @@
 		bros[2].setStartValuesEx([
 			"anatomist_background"
 		]);
-		bros[2].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.anatomists_scenario.RawDescription3;
+		bros[2].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription3;
 		bros[2].setPlaceInFormation(5);
 		bros[2].setVeteranPerks(2);
 		bros[2].m.Talents = [];

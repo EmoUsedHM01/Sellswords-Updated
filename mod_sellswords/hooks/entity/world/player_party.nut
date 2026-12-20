@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/player_party", function ( q )
+::SSU.HooksMod.hook("scripts/entity/world/player_party", function ( q )
 {
 	q.updateStrength = @(__original) function()
 	{

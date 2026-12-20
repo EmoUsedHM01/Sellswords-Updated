@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/oriental/handgonne", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/oriental/handgonne", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

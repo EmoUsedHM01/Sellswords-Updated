@@ -20,10 +20,10 @@ this.ssu_vampire_sequence_effect <- this.inherit("scripts/skills/effects/ssu_seq
 		local actor = this.getContainer().getActor();
 		actor.getFlags().set("IsRejuvinated", true);
 		actor.getSkills().removeByID("trait.old");
-		::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.NineLives, 0);
+		::SSU.addSequencePerk(actor, ::Legends.Perk.NineLives, 0);
 
 		if (this.isStrong())
-			::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.LegendDarkflight, 6);
+			::SSU.addSequencePerk(actor, ::Legends.Perk.LegendDarkflight, 6);
 	}
 
 	// the Lord Strain also keeps morale from falling below Steady, which is done in the setMoraleState player hook
@@ -95,7 +95,7 @@ this.ssu_vampire_sequence_effect <- this.inherit("scripts/skills/effects/ssu_seq
 		if (!actor.isHiddenToPlayer())
 		{
 			this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect, actor.getPos());
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_sequence_effect.LogHealed, this.Const.UI.getColorizedEntityName(actor), healed));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_sequence_effect.LogHealed, this.Const.UI.getColorizedEntityName(actor), healed));
 		}
 	}
 

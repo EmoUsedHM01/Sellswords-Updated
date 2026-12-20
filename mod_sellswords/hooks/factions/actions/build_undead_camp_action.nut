@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/build_undead_camp_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/build_undead_camp_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{

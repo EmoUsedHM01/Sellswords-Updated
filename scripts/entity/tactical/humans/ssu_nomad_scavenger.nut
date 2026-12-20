@@ -172,7 +172,7 @@ this.ssu_nomad_scavenger <- this.inherit("scripts/entity/tactical/human", {
 			]));
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);	
 	}
 
 });

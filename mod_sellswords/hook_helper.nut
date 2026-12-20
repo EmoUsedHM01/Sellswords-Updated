@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper <- 
+::SSU.HookHelper <- 
 {
 	hookDoubleAP_CostIfEngageMelee = function( _object , _withTooltip = true )
 	{
@@ -437,12 +437,12 @@
 		}
 	},
 
-	// equips the weapon, the ones listed in ::Mod_Sellswords.DualWield.Paired get a second one for the off hand and the Ambidextrous perk
+	// equips the weapon, the ones listed in ::SSU.DualWield.Paired get a second one for the off hand and the Ambidextrous perk
 	equipWeapon = function( _actor, _script )
 	{
 		_actor.getItems().equip(::new("scripts/items/" + _script));
 
-		if (::Mod_Sellswords.DualWield.Paired.find(_script) != null)
+		if (::SSU.DualWield.Paired.find(_script) != null)
 		{
 			_actor.getItems().equip(::new("scripts/items/" + _script));
 
@@ -546,19 +546,19 @@
 	}
 }
 
-::Mod_Sellswords.HookHelper.getAllies <- function( _actor )
+::SSU.HookHelper.getAllies <- function( _actor )
 {
 	return ::Tactical.Entities.getAllInstancesAsArray().filter(@(_, _entity) _entity.getID() != _actor.getID() && _entity.isAlive() && !_entity.isDying() && _entity.isPlacedOnMap() && _entity.isAlliedWith(_actor));
 }
 
-::Mod_Sellswords.HookHelper.commandAllies <- function( _skill, _user, _effect, _range = 4 )
+::SSU.HookHelper.commandAllies <- function( _skill, _user, _effect, _range = 4 )
 {
 	local myTile = _user.getTile();
 	local setCommander = function( _e ) {
 		_e.setCommander(_user);
 	};
 
-	foreach (ally in ::Mod_Sellswords.HookHelper.getAllies(_user))
+	foreach (ally in ::SSU.HookHelper.getAllies(_user))
 	{
 		if (myTile.getDistanceTo(ally.getTile()) > _range || ally.getSkills().hasEffect(_effect))
 			continue;

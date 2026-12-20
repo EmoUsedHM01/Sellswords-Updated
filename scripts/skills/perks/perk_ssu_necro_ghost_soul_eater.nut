@@ -40,7 +40,7 @@ this.perk_ssu_necro_ghost_soul_eater <- this.inherit("scripts/skills/skill", {
 		if (NineLives != null)
 		{
 			if (!actor.isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_necro_ghost_soul_eater.Log, this.Const.UI.getColorizedEntityName(actor), this.Const.UI.getColorizedEntityName(_targetEntity)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_necro_ghost_soul_eater.Log, this.Const.UI.getColorizedEntityName(actor), this.Const.UI.getColorizedEntityName(_targetEntity)));
 
 			NineLives.addNineLivesCount();
 		}

@@ -106,7 +106,7 @@ this.ssu_squire_fencer <- this.inherit("scripts/entity/tactical/human", {
 
 		this.m.Items.equip(this.new("scripts/items/weapons/fencing_sword"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		if (this.Math.rand(1, 100) <= 33)
 		{

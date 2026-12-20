@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/two_handed_wooden_hammer", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/two_handed_wooden_hammer", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

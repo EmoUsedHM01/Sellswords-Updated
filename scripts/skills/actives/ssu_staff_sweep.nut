@@ -3,8 +3,8 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_staff_sweep";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_staff_sweep.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_staff_sweep.Description;
+		this.m.Name = ::SSU.Strings.ssu_staff_sweep.Name;
+		this.m.Description = ::SSU.Strings.ssu_staff_sweep.Description;
 		this.m.Icon = "skills/active_06.png";
 		this.m.IconDisabled = "skills/active_06_sw.png";
 		this.m.Overlay = "active_06";
@@ -56,7 +56,7 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_staff_sweep.Tooltip1
+			text = ::SSU.Strings.ssu_staff_sweep.Tooltip1
 		});
 
 		if (!this.getContainer().getActor().getCurrentProperties().IsSpecializedInStaves)
@@ -65,7 +65,7 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.ssu_staff_sweep.Tooltip2
+				text = ::SSU.Strings.ssu_staff_sweep.Tooltip2
 			});
 		}
 
@@ -92,7 +92,7 @@ this.ssu_staff_sweep <- this.inherit("scripts/skills/skill", {
 
 			if (!attacker.isHiddenToPlayer() && _targetEntity.getTile().IsVisibleForPlayer)
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_staff_sweep.Log, this.Const.UI.getColorizedEntityName(attacker), this.Const.UI.getColorizedEntityName(_targetEntity)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_staff_sweep.Log, this.Const.UI.getColorizedEntityName(attacker), this.Const.UI.getColorizedEntityName(_targetEntity)));
 			}
 		}
 	}

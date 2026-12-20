@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/defend_holy_site_southern_contract", function ( q ) {
+::SSU.HooksMod.hook("scripts/contracts/contracts/defend_holy_site_southern_contract", function ( q ) {
 
 	q.createStates = @( __original ) function()
 	{
@@ -60,7 +60,7 @@
 
 						local party = f.spawnEntity(this.Contract.m.Destination.getTile(), candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.Noble, this.Math.rand(100, 150) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
 						party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-						party.setDescription(::Mod_Sellswords.Strings.defend_holy_site_southern_contract.Description);
+						party.setDescription(::SSU.Strings.defend_holy_site_southern_contract.Description);
 						party.getLoot().Money = this.Math.rand(100, 300);
 						party.getLoot().ArmorParts = this.Math.rand(10, 35);
 						party.getLoot().Medicine = this.Math.rand(5, 15);
@@ -306,7 +306,7 @@
 			party = f.spawnEntity(tiles[0].Tile, candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.SsuNobleenhanced, (this.m.Flags.get("IsEnemyLuredAway") ? 155 : 190) * this.getDifficultyMult() * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-		party.setDescription(::Mod_Sellswords.Strings.defend_holy_site_southern_contract.Description);
+		party.setDescription(::SSU.Strings.defend_holy_site_southern_contract.Description);
 		party.setAttackableByAI(false);
 		party.setAlwaysAttackPlayer(true);
 		party.getLoot().Money = this.Math.rand(50, 200);

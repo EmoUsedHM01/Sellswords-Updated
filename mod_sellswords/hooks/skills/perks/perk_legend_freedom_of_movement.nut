@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_freedom_of_movement", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_freedom_of_movement", function ( q ) {
 
 	q.create = @(__original) function()
 	{

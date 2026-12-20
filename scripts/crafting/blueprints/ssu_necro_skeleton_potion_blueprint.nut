@@ -2,7 +2,7 @@ this.ssu_necro_skeleton_potion_blueprint <- this.inherit("scripts/crafting/bluep
 	m = {},
 	function create()
 	{
-		::Legends.Blueprints.onCreate(this, ::Mod_Sellswords.Blueprint.SsuNecroSkeletonPotion);
+		::Legends.Blueprints.onCreate(this, ::SSU.Blueprint.SsuNecroSkeletonPotion);
 		this.blueprint.create();
 	}
 

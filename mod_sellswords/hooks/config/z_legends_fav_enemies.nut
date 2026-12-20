@@ -116,7 +116,7 @@
 ]);
 
 // Ranged enemies that count towards The Ace of Aces
-::Mod_Sellswords.RangedEnemies <- [
+::SSU.RangedEnemies <- [
 	::Const.EntityType.MasterArcher,
 	::Const.EntityType.BanditMarksman,
 	::Const.EntityType.BanditRabblePoacher,

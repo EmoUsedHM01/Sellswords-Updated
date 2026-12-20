@@ -111,7 +111,7 @@ this.ssu_abjectgladiator <- this.inherit("scripts/entity/tactical/human", {
 		
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));	
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 
 		if (this.Math.rand(1, 100)<= 35)
 		{
@@ -229,7 +229,7 @@ this.ssu_abjectgladiator <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_duelist"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 		return true;
 	}
 

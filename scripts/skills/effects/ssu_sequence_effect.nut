@@ -14,7 +14,7 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 		this.m.IsStacking = false;
 	}
 
-	// ::Mod_Sellswords.Sequences
+	// ::SSU.Sequences
 	function setSequence( _sequence )
 	{
 		this.m.Sequence = _sequence;
@@ -25,12 +25,12 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 
 	function getStrings()
 	{
-		return ::Mod_Sellswords.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
+		return ::SSU.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
 	}
 
 	function isStrong()
 	{
-		local flag = ::Mod_Sellswords.Sequences[this.m.Sequence].StrongFlag;
+		local flag = ::SSU.Sequences[this.m.Sequence].StrongFlag;
 		return flag != null && this.getContainer().getActor().getFlags().has(flag);
 	}
 
@@ -93,7 +93,7 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 			id = 12,
 			type = "hint",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_sequence_effect.Warning
+			text = ::SSU.Strings.ssu_sequence_effect.Warning
 		});
 		return ret;
 	}
@@ -132,7 +132,7 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 		this.spawnIcon("status_effect_54", _targetEntity.getTile());
 
 		if (!_targetEntity.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_sequence_effect.LogPoisoned, this.Const.UI.getColorizedEntityName(_targetEntity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_sequence_effect.LogPoisoned, this.Const.UI.getColorizedEntityName(_targetEntity)));
 	}
 
 	// Hyperactive Cell Growth of the Ghoul and Unhold Sequences
@@ -151,7 +151,7 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 		{
 			this.spawnIcon("status_effect_79", actor.getTile());
 			this.Sound.play("sounds/enemies/unhold_regenerate_01.wav", this.Const.Sound.Volume.RacialEffect * 1.25, actor.getPos());
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_sequence_effect.LogHealed, this.Const.UI.getColorizedEntityName(actor), healed));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_sequence_effect.LogHealed, this.Const.UI.getColorizedEntityName(actor), healed));
 		}
 	}
 

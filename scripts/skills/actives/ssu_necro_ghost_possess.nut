@@ -5,8 +5,8 @@ this.ssu_necro_ghost_possess <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_necro_ghost_possess";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ghost_possess.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_ghost_possess.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_ghost_possess.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_ghost_possess.Description;
 		this.m.Icon = "skills/ssu_active_ghost_possess.png";
 		this.m.IconDisabled = "skills/ssu_active_ghost_possess_sw.png";
 		this.m.Overlay = "active_ghost_possess";
@@ -129,7 +129,7 @@ this.ssu_necro_ghost_possess <- this.inherit("scripts/skills/skill", {
 		this.Tactical.getTemporaryRoster().add(_user);
 
 		if (!_user.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possess.Log1, this.Const.UI.getColorizedEntityName(_user)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possess.Log1, this.Const.UI.getColorizedEntityName(_user)));
 
 		this.spawnGhostEffect(myTile);
 		local time = this.Tactical.spawnProjectileEffect(_tag.Sprite, _tag.OriginTile, _targetTile, 1.0, 1.0, false, flip);
@@ -137,7 +137,7 @@ this.ssu_necro_ghost_possess <- this.inherit("scripts/skills/skill", {
 		{
 			target.getSkills().add(possessed);
 			target.setMoraleState(this.Const.MoraleState.Wavering);
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possess.Log2, this.Const.UI.getColorizedEntityName(target)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possess.Log2, this.Const.UI.getColorizedEntityName(target)));
 			_user.getSkills().setBusy(false);
 			_user.removeFromMap();
 		}.bindenv(this), this);

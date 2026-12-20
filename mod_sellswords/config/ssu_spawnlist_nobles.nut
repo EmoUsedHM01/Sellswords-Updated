@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Noble, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.Noble, [
 	{
 		MinR = 400,
 		Weight = 100,
@@ -63,7 +63,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Noble, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Noble, [
 	{
 		Weight = 12,
 		MinR = 150,
@@ -123,7 +123,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.MixedNobleCaravan, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.MixedNobleCaravan, [
 	{
 		Weight = 20,
 		Types = [

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/states/tactical_state", function ( q ) {
+::SSU.HooksMod.hook("scripts/states/tactical_state", function ( q ) {
 
 	q.getFreeMoveSkills = @( __original ) function ( _activeEntity )
 	{

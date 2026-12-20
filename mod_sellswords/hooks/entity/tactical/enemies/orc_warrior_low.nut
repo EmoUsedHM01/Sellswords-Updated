@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/orc_warrior_low", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/orc_warrior_low", function( q ) {
 
 	q.assignRandomEquipment = @( __original ) function()
 	{
@@ -22,9 +22,9 @@
 			this.m.Items.equip(this.new("scripts/items/shields/greenskins/orc_heavy_shield"));
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 		else
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 
 
 		local helmet;
@@ -92,7 +92,7 @@
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

@@ -21,7 +21,7 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		this.m.IsEmittingMovementSounds = false;
 		this.m.XP = 3000;
 		this.actor.create();
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ghost_praetorian_boss.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_ghost_praetorian_boss.Name;
 		this.m.Sound[::Const.Sound.ActorEvent.Death] = [
 			"sounds/enemies/ghost_death_01.wav",
 			"sounds/enemies/ghost_death_02.wav"
@@ -207,7 +207,7 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		if (!this.m.IsAbleToDie)
 		{
 			this.m.IsAbleToDie = true;
-			::Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_praetorian_boss.Log, ::Const.UI.getColorizedEntityName(this)));
+			::Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_ghost_praetorian_boss.Log, ::Const.UI.getColorizedEntityName(this)));
 			local b = this.getAIAgent().getBehavior(70);
 			b.onEvaluate(this, true);
 			b.onExecute(this);

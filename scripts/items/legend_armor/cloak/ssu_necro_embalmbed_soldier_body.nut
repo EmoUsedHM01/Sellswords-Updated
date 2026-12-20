@@ -3,8 +3,8 @@ this.ssu_necro_embalmbed_soldier_body <- this.inherit("scripts/items/legend_armo
 	{
 		this.legend_armor_cloak.create();
 		this.m.ID = "legend_armor.body.ssu_necro_embalmbed_soldier_body";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_soldier_body.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_soldier_body.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_embalmbed_soldier_body.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_embalmbed_soldier_body.Description;
 		this.m.ArmorDescription = "An ancient piece of armor, designed to protect the torso from attacks.";
 		this.m.ImpactSound = this.Const.Sound.ArmorChainmailImpact;
 		this.m.InventorySound = this.Const.Sound.ClothEquip;

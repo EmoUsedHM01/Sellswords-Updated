@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcRaiders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.OrcRaiders, [
 	{
 		Weight = 100,
 		MinR = 350,
@@ -38,7 +38,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcRaiders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.OrcRaiders, [
 	{
 		Weight = 1,
 		Types = [
@@ -73,7 +73,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcDefenders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.OrcDefenders, [
 	{
 		Weight = 100,
 		MinR = 300,
@@ -88,7 +88,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcDefenders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.OrcDefenders, [
 	{
 		Weight = 5,
 		Types = [
@@ -123,7 +123,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.OrcBoss, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.OrcBoss, [
 	{
 		Weight = 100
 		Type = this.Const.World.Spawn.Troops.SsuOrcPackleader,
@@ -180,7 +180,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.OrcBoss, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.OrcBoss, [
 	{
 		Weight = 10,
 		MinR = 500,
@@ -203,7 +203,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.YoungOrcsAndBerserkers, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.YoungOrcsAndBerserkers, [
 	{
 		Weight = 20,
 		MinR = 500,
@@ -226,7 +226,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.BerserkersOnly, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.BerserkersOnly, [
 	{
 		Weight = 10,
 		MinR = 650,

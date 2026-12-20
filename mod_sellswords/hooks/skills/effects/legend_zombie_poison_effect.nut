@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_zombie_poison_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_zombie_poison_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{
@@ -40,19 +40,19 @@
 				id = 10,
 				type = "text",
 				icon = "ui/icons/action_points.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_zombie_poison_effect.Tooltip1, 1 * remaining)
+				text = ::SSU.text(::SSU.Strings.legend_zombie_poison_effect.Tooltip1, 1 * remaining)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_zombie_poison_effect.Tooltip2, 1 * remaining)
+				text = ::SSU.text(::SSU.Strings.legend_zombie_poison_effect.Tooltip2, 1 * remaining)
 			},
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_zombie_poison_effect.Tooltip3, seriouslevel * remaining)
+				text = ::SSU.text(::SSU.Strings.legend_zombie_poison_effect.Tooltip3, seriouslevel * remaining)
 			}
 		];
 	}

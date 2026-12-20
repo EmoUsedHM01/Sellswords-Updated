@@ -93,10 +93,10 @@ this.ssu_barbarian_billman <- this.inherit("scripts/entity/tactical/human", {
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		}	
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 	}
 
 });

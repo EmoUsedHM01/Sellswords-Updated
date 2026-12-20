@@ -3,7 +3,7 @@
 	Descriptions = [
 		"warfare"
 	],
-	Name = ::Mod_Sellswords.Strings.z_perks_tree_class.Name,
+	Name = ::SSU.Strings.z_perks_tree_class.Name,
 	SelfWeightMultiplier = 0.33,
 	Tree = [
 		[],

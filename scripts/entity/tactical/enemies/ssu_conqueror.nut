@@ -65,7 +65,7 @@ this.ssu_conqueror <- this.inherit("scripts/entity/tactical/skeleton", {
 		]);
 		this.m.Items.equip(item);
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 });

@@ -13,8 +13,8 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_rapid_shots";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_rapid_shots.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_rapid_shots.Description;
+		this.m.Name = ::SSU.Strings.ssu_rapid_shots.Name;
+		this.m.Description = ::SSU.Strings.ssu_rapid_shots.Description;
 		this.m.KilledString = "Shot";
 		this.m.Icon = "skills/ssu_rapid_shots.png";
 		this.m.IconDisabled = "skills/ssu_rapid_shots_sw.png";
@@ -69,13 +69,13 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.Range, this.getMaxRange())
+			text = ::SSU.text(::SSU.Strings.ssu_firearms.Range, this.getMaxRange())
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = accuracy == 0 ? ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChancePerTile, -3 + this.m.AdditionalHitChance) : ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
+			text = accuracy == 0 ? ::SSU.text(::SSU.Strings.ssu_firearms.HitChancePerTile, -3 + this.m.AdditionalHitChance) : ::SSU.text(::SSU.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
 		});
 
 		if (shots > 0)
@@ -84,7 +84,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_rapid_shots.Tooltip1, shots)
+				text = ::SSU.text(::SSU.Strings.ssu_rapid_shots.Tooltip1, shots)
 			});
 		}
 		else
@@ -93,15 +93,15 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_rapid_shots.Tooltip2
+				text = ::SSU.Strings.ssu_rapid_shots.Tooltip2
 			});
 		}
 
-		if (::Mod_Sellswords.Firearms.hasTakeAim(this.getContainer().getActor()))
-			ret.push(::Mod_Sellswords.Firearms.getTakeAimTooltip(10, ::Mod_Sellswords.Strings.ssu_rapid_shots.TakeAim));
+		if (::SSU.Firearms.hasTakeAim(this.getContainer().getActor()))
+			ret.push(::SSU.Firearms.getTakeAimTooltip(10, ::SSU.Strings.ssu_rapid_shots.TakeAim));
 
 		if (this.getContainer().hasPerk(::Legends.Perk.LegendBarrage))
-			ret.push(::Mod_Sellswords.Firearms.getBarrageTooltip(11));
+			ret.push(::SSU.Firearms.getBarrageTooltip(11));
 
 		return ret;
 	}
@@ -113,10 +113,10 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 
 	function onAfterUpdate( _properties )
 	{
-		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
+		this.m.FatigueCostMult = ::SSU.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		this.m.AdditionalAccuracy = this.m.Item.getAdditionalAccuracy();
 		this.m.ActionPointCost = (this.Math.max(1, this.m.Item.getAmmo()) * 3 + 1) / 2;
-		this.m.MaxRange = this.m.Item.getRangeMax() + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
+		this.m.MaxRange = this.m.Item.getRangeMax() + (::SSU.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	function fire( _user, _target, _aimed )
@@ -128,7 +128,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 		local targetTile = _target.getTile();
 		local ret = this.attackEntity(_user, _target);
 
-		if (::Mod_Sellswords.Firearms.getHits(_user) > 1 && !::Legends.S.isEntityNullOrDead(_target, _user))
+		if (::SSU.Firearms.getHits(_user) > 1 && !::Legends.S.isEntityNullOrDead(_target, _user))
 			ret = this.attackEntity(_user, _target) || ret;
 
 		if (!ret || !_aimed || ::Legends.S.isEntityNullOrDead(_user))
@@ -155,7 +155,7 @@ this.ssu_rapid_shots <- this.inherit("scripts/skills/skill", {
 		local item = this.getItem();
 		local target = _targetTile.getEntity();
 		local shots = item.getAmmo();
-		local aimed = ::Mod_Sellswords.Firearms.consumeTakeAim(_user);
+		local aimed = ::SSU.Firearms.consumeTakeAim(_user);
 
 		for (local i = 0; i < shots; ++i)
 			item.consumeAmmo();

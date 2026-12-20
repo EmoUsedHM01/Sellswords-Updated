@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/legend_skullbreaker", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/legend_skullbreaker", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

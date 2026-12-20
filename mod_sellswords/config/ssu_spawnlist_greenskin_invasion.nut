@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.GreenskinHorde, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.GreenskinHorde, [
 	{
 		MinR = 400,
 		Weight = 100,
@@ -13,7 +13,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GreenskinHorde, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GreenskinHorde, [
 	{
 		Weight = 10,
 		Types = [

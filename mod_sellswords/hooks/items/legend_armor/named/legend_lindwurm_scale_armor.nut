@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/legend_armor/named/legend_lindwurm_scale_armor", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/legend_armor/named/legend_lindwurm_scale_armor", function ( q ) {
 
 	q.m.Potential = {
 		Condition = { min = 143, max = 162 },

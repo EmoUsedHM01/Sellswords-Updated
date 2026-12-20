@@ -12,10 +12,10 @@ this.ssu_ghoul_sequence_effect <- this.inherit("scripts/skills/effects/ssu_seque
 	function onStrainAdded()
 	{
 		local actor = this.getContainer().getActor();
-		::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.LegendGruesomeFeast, 0);
+		::SSU.addSequencePerk(actor, ::Legends.Perk.LegendGruesomeFeast, 0);
 
 		if (this.isStrong())
-			::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.LegendLacerate, 6);
+			::SSU.addSequencePerk(actor, ::Legends.Perk.LegendLacerate, 6);
 	}
 
 	function onUpdate( _properties )

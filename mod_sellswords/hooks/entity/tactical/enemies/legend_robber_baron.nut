@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/legend_robber_baron", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/legend_robber_baron", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -20,21 +20,21 @@
 			this.m.BaseProperties.Hitpoints += 2 * dca;	
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 20.0)
 			{
 				if (roll <= 4.0)
-					::Mod_Sellswords.add_ghoul(this.actor, true);
+					::SSU.add_ghoul(this.actor, true);
 				else if (roll <= 8.0)
-					::Mod_Sellswords.add_ghoul(this.actor, false);
+					::SSU.add_ghoul(this.actor, false);
 				else if (roll <= 12.0)
-					::Mod_Sellswords.add_orc(this.actor, true);
+					::SSU.add_orc(this.actor, true);
 				else if (roll <= 16.0)
-					::Mod_Sellswords.add_orc(this.actor, false);
+					::SSU.add_orc(this.actor, false);
 				else if (roll <= 20.0)
-					::Mod_Sellswords.add_necrosavant(this.actor, true);
+					::SSU.add_necrosavant(this.actor, true);
 			}
 		}
 	}
@@ -42,8 +42,8 @@
 	q.onDeath = @(__original) function(_killer, _skill, _tile, _fatalityType)
 	{
 		__original(_killer, _skill, _tile, _fatalityType);
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 	}
 
 	q.assignRandomEquipment = @( __original ) function()

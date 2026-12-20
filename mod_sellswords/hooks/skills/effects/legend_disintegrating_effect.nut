@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_disintegrating_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_disintegrating_effect", function ( q ) {
 
 	q.create = @(__original) function()
 	{

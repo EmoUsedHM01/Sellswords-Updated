@@ -122,30 +122,30 @@ this.ssu_sellsword <- this.inherit("scripts/entity/tactical/human", {
 			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 3.0)
-				::Mod_Sellswords.add_serpent(this.actor, false);
+				::SSU.add_serpent(this.actor, false);
 			else if (roll <= 6.0)
-				::Mod_Sellswords.add_spider(this.actor, false);
+				::SSU.add_spider(this.actor, false);
 			else if (roll <= 9.0)
-				::Mod_Sellswords.add_direwolf(this.actor, false);
+				::SSU.add_direwolf(this.actor, false);
 			else if (roll <= 12.0)
-				::Mod_Sellswords.add_ghoul(this.actor, false);
+				::SSU.add_ghoul(this.actor, false);
 			else if (roll <= 15.0)
-				::Mod_Sellswords.add_orc(this.actor, false);
+				::SSU.add_orc(this.actor, false);
 			else if (roll <= 18.0)
-				::Mod_Sellswords.add_basilisk(this.actor, false);
+				::SSU.add_basilisk(this.actor, false);
 			else if (roll <= 21.0)
-				::Mod_Sellswords.add_hyena(this.actor, false);
+				::SSU.add_hyena(this.actor, false);
 		}
 	}
 
 	function onDeath(_killer, _skill, _tile, _fatalityType)
 	{
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 		this.human.onDeath(_killer, _skill, _tile, _fatalityType);
 	}
 
@@ -224,7 +224,7 @@ this.ssu_sellsword <- this.inherit("scripts/entity/tactical/human", {
 					"weapons/barbarians/blunt_cleaver",					
 				]
 			}										
-			::Mod_Sellswords.HookHelper.equipWeapon(this, weapons[this.Math.rand(0, weapons.len() - 1)]);							
+			::SSU.HookHelper.equipWeapon(this, weapons[this.Math.rand(0, weapons.len() - 1)]);							
 		}
 		
 		if (this.m.Items.getItemAtSlot(this.Const.ItemSlot.Offhand) == null)
@@ -510,7 +510,7 @@ this.ssu_sellsword <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_battle_forged"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);	
 	}
 });
 

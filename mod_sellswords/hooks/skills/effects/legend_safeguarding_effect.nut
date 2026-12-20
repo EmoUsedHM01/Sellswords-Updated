@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_safeguarding_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_safeguarding_effect", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
 
-		this.m.Description = ::Mod_Sellswords.Strings.legend_safeguarding_effect.Description;
+		this.m.Description = ::SSU.Strings.legend_safeguarding_effect.Description;
 	}
 
 	q.onUpdate = @(__original) function( _properties )

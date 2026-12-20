@@ -109,7 +109,7 @@ this.ssu_zweihander_guest <- this.inherit("scripts/entity/tactical/player", {
 			this.m.Items.equip(this.new("scripts/items/weapons/greatsword"));
 		}		
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		
 		if (dc <= 80)
 		{

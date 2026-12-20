@@ -33,7 +33,7 @@ this.ssu_paladin_guest <- this.inherit("scripts/entity/tactical/player", {
 			0
 		]);
 		this.m.Name = this.Const.Strings.CharacterNames[this.Math.rand(0, this.Const.Strings.CharacterNames.len() - 1)];
-		local Titles = ::Mod_Sellswords.Strings.ssu_paladin_guest.Titles;
+		local Titles = ::SSU.Strings.ssu_paladin_guest.Titles;
 		this.m.Title = Titles[this.Math.rand(0, Titles.len() - 1)];		
 		this.setAppearance();
 		this.getSprite("socket").setBrush("bust_base_military");
@@ -88,7 +88,7 @@ this.ssu_paladin_guest <- this.inherit("scripts/entity/tactical/player", {
 			this.m.Items.equip(this.new("scripts/items/weapons/winged_mace"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		local shield = this.new("scripts/items/shields/faction_heater_shield");
 		shield.setFaction(banner);

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/officer", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/officer", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{

@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/ghastly_touch", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/ghastly_touch", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.ghastly_touch.Description;
+		this.m.Description = ::SSU.Strings.ghastly_touch.Description;
 		this.m.KilledString = "Frightened to death";
 		this.m.Icon = "skills/ssu_active_42.png";
 		this.m.IconDisabled = "skills/active_42_sw.png";
@@ -16,7 +16,7 @@
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ghastly_touch.Tooltip
+			text = ::SSU.Strings.ghastly_touch.Tooltip
 		});
 		return ret;
 	}

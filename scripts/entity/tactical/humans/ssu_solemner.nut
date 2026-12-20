@@ -262,7 +262,7 @@ this.ssu_solemner <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_mastery_polearm"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);				
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);				
 	}
 
 });

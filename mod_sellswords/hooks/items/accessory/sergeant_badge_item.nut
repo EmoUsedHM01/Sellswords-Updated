@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/accessory/sergeant_badge_item", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/accessory/sergeant_badge_item", function ( q ) {
 
 	q.m.ResolveBonus <- 0;
 
@@ -10,13 +10,13 @@
 			id = 10,
 			type = "text",
 			icon = "ui/icons/bravery.png",
-			text = ::Mod_Sellswords.Strings.sergeant_badge_item.Tooltip1
+			text = ::SSU.Strings.sergeant_badge_item.Tooltip1
 		});
 		ret.push({
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.sergeant_badge_item.Tooltip2, this.m.ResolveBonus)
+			text = ::SSU.text(::SSU.Strings.sergeant_badge_item.Tooltip2, this.m.ResolveBonus)
 		});
 
 		return ret;

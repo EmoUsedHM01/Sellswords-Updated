@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/tools/player_banner", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/tools/player_banner", function ( q ) {
 
 	q.getTooltip = @(__original) function()
 	{
@@ -7,7 +7,7 @@
 			id = 10,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.player_banner.Tooltip
+			text = ::SSU.Strings.player_banner.Tooltip
 		});
 		return result;
 	};

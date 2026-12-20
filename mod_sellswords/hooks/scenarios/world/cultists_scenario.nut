@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/cultists_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/cultists_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.cultists_scenario.Description;		
+		this.m.Description = ::SSU.Strings.cultists_scenario.Description;		
 	}	
 	q.onSpawnAssets = @(__original) function()
 	{
@@ -34,7 +34,7 @@
 		bros[0].setStartValuesEx([
 			"legend_magister_background"
 		]);
-		bros[0].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.cultists_scenario.RawDescription1;
+		bros[0].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription1;
 		bros[0].getSkills().add(this.new("scripts/skills/perks/perk_rally_the_troops"));
 		this.addScenarioPerk(bros[0].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
 		bros[0].setPlaceInFormation(2);
@@ -45,7 +45,7 @@
 		bros[1].setStartValuesEx([
 			"legend_husk_background"
 		]);
-		bros[1].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.cultists_scenario.RawDescription2;
+		bros[1].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription2;
 		this.addScenarioPerk(bros[1].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
 		bros[1].getBaseProperties().MeleeSkill += 10;
 		bros[1].setPlaceInFormation(3);
@@ -56,7 +56,7 @@
 		bros[2].setStartValuesEx([
 			"cultist_background"
 		]);
-		bros[2].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.cultists_scenario.RawDescription3;
+		bros[2].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription3;
 		this.addScenarioPerk(bros[2].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
 		bros[2].getBaseProperties().MeleeSkill += 10;
 		bros[2].setPlaceInFormation(4);
@@ -81,7 +81,7 @@
 		bros[3].setStartValuesEx([
 			"cultist_background"
 		]);
-		bros[3].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.cultists_scenario.RawDescription4;
+		bros[3].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription4;
 		this.addScenarioPerk(bros[3].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
 		bros[3].setPlaceInFormation(5);
 		bros[3].setVeteranPerks(2);
@@ -106,7 +106,7 @@
 		bros[4].setStartValuesEx([
 			"legend_lurker_background"
 		]);
-		bros[4].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.cultists_scenario.RawDescription4;
+		bros[4].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription4;
 		this.addScenarioPerk(bros[4].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
 		bros[4].setPlaceInFormation(6);
 		bros[4].setVeteranPerks(2);

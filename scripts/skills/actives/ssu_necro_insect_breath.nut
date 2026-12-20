@@ -5,8 +5,8 @@ this.ssu_necro_insect_breath <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_necro_insect_breath";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_insect_breath.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_insect_breath.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_insect_breath.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_insect_breath.Description;
 		this.m.Icon = "skills/ssu_active_69.png";
 		this.m.IconDisabled = "skills/ssu_active_69_sw.png";
 		this.m.Overlay = "active_69";
@@ -45,7 +45,7 @@ this.ssu_necro_insect_breath <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_insect_breath.Tooltip
+				text = ::SSU.Strings.ssu_necro_insect_breath.Tooltip
 			});
 		}
 

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/trade/legend_cooking_spices_trade_item", function ( q )  {
+::SSU.HooksMod.hook("scripts/items/trade/legend_cooking_spices_trade_item", function ( q )  {
 	
 	q.create = @(__original) function()
 	{
@@ -16,7 +16,7 @@
 			ret.push({
 				id = 4,
 				type = "text",
-				text = ::Mod_Sellswords.Strings.legend_cooking_spices_trade_item.Tooltip1
+				text = ::SSU.Strings.legend_cooking_spices_trade_item.Tooltip1
 			});	
 		}
 		else
@@ -24,7 +24,7 @@
 			ret.push({
 				id = 4,
 				type = "text",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_cooking_spices_trade_item.Tooltip2, this.m.Uses)
+				text = ::SSU.text(::SSU.Strings.legend_cooking_spices_trade_item.Tooltip2, this.m.Uses)
 			});
 		}
 

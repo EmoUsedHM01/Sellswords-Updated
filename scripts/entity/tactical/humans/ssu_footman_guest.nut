@@ -92,7 +92,7 @@ this.ssu_footman_guest <- this.inherit("scripts/entity/tactical/player", {
 			this.m.Items.equip(this.new("scripts/items/weapons/morning_star"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);
 
 		r = this.Math.rand(1, 2);
 		local shield;

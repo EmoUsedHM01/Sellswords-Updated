@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/ammo/large_powder_bag", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/ammo/large_powder_bag", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Name = ::Mod_Sellswords.Strings.large_powder_bag.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.large_powder_bag.Description;
+		this.m.Name = ::SSU.Strings.large_powder_bag.Name;
+		this.m.Description = ::SSU.Strings.large_powder_bag.Description;
 		this.m.Value = 1250;
 		this.m.Ammo = 10;
 		this.m.AmmoMax = 10;
@@ -14,7 +14,7 @@
 	{
 		local result = __original();
 
-		foreach (i, text in ::Mod_Sellswords.Strings.large_powder_bag.Tooltips)
+		foreach (i, text in ::SSU.Strings.large_powder_bag.Tooltips)
 		{
 			result.push({
 				id = 7 + i,
@@ -27,11 +27,11 @@
 		return result;
 	}
 
-	// every firearm skill hits twice, see ::Mod_Sellswords.Firearms.getHits
+	// every firearm skill hits twice, see ::SSU.Firearms.getHits
 	q.onUpdateProperties = @(__original) function( _properties )
 	{
 		__original(_properties);
-		if (::Mod_Sellswords.Firearms.hasFirearm(this.getContainer().getActor()))
+		if (::SSU.Firearms.hasFirearm(this.getContainer().getActor()))
 			_properties.RangedDamageMult *= 0.75;
 	}
 

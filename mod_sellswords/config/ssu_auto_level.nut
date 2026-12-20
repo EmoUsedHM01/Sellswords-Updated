@@ -1,17 +1,17 @@
-::Mod_Sellswords.AutoLevelUp <- {
+::SSU.AutoLevelUp <- {
 	Penalty = 1,
 	Flag = "SsuAutoLevel"
 };
 
-::Mod_Sellswords.AutoLevelUp.isActive <- function( _bro )
+::SSU.AutoLevelUp.isActive <- function( _bro )
 {
 	if (typeof _bro == "instance")
 		_bro = _bro.get();
 
-	return ::Mod_Sellswords.AutoLevel && !::isKindOf(_bro, "ssu_necro_ghost_player");
+	return ::SSU.AutoLevel && !::isKindOf(_bro, "ssu_necro_ghost_player");
 }
 
-::Mod_Sellswords.AutoLevelUp.roll <- function( _bro, _attribute )
+::SSU.AutoLevelUp.roll <- function( _bro, _attribute )
 {
 	local talent = _bro.m.Talents[_attribute];
 	local range = ::Const.AttributesLevelUp[_attribute];
@@ -19,7 +19,7 @@
 	return ::Math.max(0, value - this.Penalty);
 }
 
-::Mod_Sellswords.AutoLevelUp.fill <- function( _bro, _amount, _maxOnly )
+::SSU.AutoLevelUp.fill <- function( _bro, _amount, _maxOnly )
 {
 	if (_bro.m.Attributes.len() == 0)
 	{
@@ -39,7 +39,7 @@
 	}
 }
 
-::Mod_Sellswords.AutoLevelUp.sync <- function( _bro )
+::SSU.AutoLevelUp.sync <- function( _bro )
 {
 	local flags = _bro.getFlags();
 	local isActive = this.isActive(_bro);
@@ -85,7 +85,7 @@ local getStatPotential = ::Legends.Player.getStatPotential;
 ::Legends.Player.getStatPotential = function( _bro, _attribute )
 {
 	local ret = getStatPotential(_bro, _attribute);
-	local auto = ::Mod_Sellswords.AutoLevelUp;
+	local auto = ::SSU.AutoLevelUp;
 
 	if (!auto.isActive(_bro))
 		return ret;

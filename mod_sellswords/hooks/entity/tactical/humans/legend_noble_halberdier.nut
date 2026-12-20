@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_noble_halberdier", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_noble_halberdier", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{

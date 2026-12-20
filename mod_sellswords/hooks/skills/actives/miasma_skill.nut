@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/miasma_skill", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/miasma_skill", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.miasma_skill.Description;
+		this.m.Description = ::SSU.Strings.miasma_skill.Description;
 		this.m.Icon = "skills/ssu_active_101.png";
 		this.m.IconDisabled = "skills/active_101_sw.png";
 		this.m.Order = this.Const.SkillOrder.UtilityTargeted + 3;
@@ -33,19 +33,19 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.miasma_skill.Tooltip1, this.getMaxRange())
+				text = ::SSU.text(::SSU.Strings.miasma_skill.Tooltip1, this.getMaxRange())
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/damage_received.png",
-				text = ::Mod_Sellswords.Strings.miasma_skill.Tooltip2
+				text = ::SSU.Strings.miasma_skill.Tooltip2
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/damage_received.png",
-				text = ::Mod_Sellswords.Strings.miasma_skill.Tooltip3
+				text = ::SSU.Strings.miasma_skill.Tooltip3
 			}
 		]);
 		return ret;

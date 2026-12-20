@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/militia_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/militia_background", function ( q ) {
 
 	q.onAddEquipment = @(__original) function()
 	{

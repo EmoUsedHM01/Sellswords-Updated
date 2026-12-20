@@ -30,8 +30,8 @@ this.ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_dryad_summon_unhold";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_summon_unhold.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_summon_unhold.Description;
 		this.m.Icon = "skills/ssu_dryad_summon_unhold.png";
 		this.m.IconDisabled = "skills/ssu_dryad_summon_unhold_sw.png";
 		this.m.Overlay = "ssu_dryad_summon_unhold";
@@ -82,13 +82,13 @@ this.ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Tooltip1
+			text = ::SSU.Strings.ssu_dryad_summon_unhold.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Tooltip2
+			text = ::SSU.Strings.ssu_dryad_summon_unhold.Tooltip2
 		});
 		if (ammo > 0)
 		{
@@ -96,7 +96,7 @@ this.ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Tooltip3, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_summon_unhold.Tooltip3, ammo)
 			});
 		}
 		else
@@ -105,7 +105,7 @@ this.ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Tooltip4
+				text = ::SSU.Strings.ssu_dryad_summon_unhold.Tooltip4
 			});
 		}
 		if (this.Tactical.isActive() && this.getContainer().getActor().getTile().hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()))
@@ -114,7 +114,7 @@ this.ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_unhold.Tooltip5
+				text = ::SSU.Strings.ssu_dryad_summon_unhold.Tooltip5
 			});
 		}
 		return ret;

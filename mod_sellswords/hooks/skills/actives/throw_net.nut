@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/throw_net", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/throw_net", function( q ) {
 	
 	q.onUse = @( __original ) function( _user, _targetTile )
 	{

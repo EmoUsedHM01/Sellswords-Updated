@@ -6,8 +6,8 @@ this.ssu_named_staff <- this.inherit("scripts/items/weapons/named/named_weapon",
 		this.m.IconLarge = "weapons/melee/ssu_staff_01.png";
 		this.m.Icon = "weapons/melee/ssu_staff_01_70x70.png";
 		this.m.ID = "weapon.ssu_named_staff";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_named_staff.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_staff.Description;
+		this.m.Name = ::SSU.Strings.ssu_named_staff.Name;
+		this.m.Description = ::SSU.Strings.ssu_named_staff.Description;
 		this.m.IconLarge = "weapons/melee/ssu_staff_01.png";
 		this.m.Icon = "weapons/melee/ssu_staff_01_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Staff | this.Const.Items.WeaponType.MagicStaff;

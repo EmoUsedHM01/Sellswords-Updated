@@ -5,11 +5,11 @@ this.ssu_necro_ancient_honour_guard <- this.inherit("scripts/skills/backgrounds/
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_skeleton";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_ancient_honour_guard.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_ancient_honour_guard.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_ancient_honour_guard.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_ancient_honour_guard.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_ancient_honour_guard.BadEnding;
 		this.m.HiringCost = 1000;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -136,7 +136,7 @@ this.ssu_necro_ancient_honour_guard <- this.inherit("scripts/skills/backgrounds/
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard.Text;
+		return ::SSU.Strings.ssu_necro_ancient_honour_guard.Text;
 	}
 
 	function onChangeAttributes()

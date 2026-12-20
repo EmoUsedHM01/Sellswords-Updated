@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/location/abandoned_village_enter_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/location/abandoned_village_enter_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -17,7 +17,7 @@
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.abandoned_village_enter_event.Tooltip, item.getName())
+					text = ::SSU.text(::SSU.Strings.abandoned_village_enter_event.Tooltip, item.getName())
 				});
 
 				foreach (location in this.World.EntityManager.getLocations())

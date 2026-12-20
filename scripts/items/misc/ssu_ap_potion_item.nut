@@ -3,8 +3,8 @@ this.ssu_ap_potion_item <- this.inherit("scripts/items/item", {
 	function create()
 	{
 		this.m.ID = "misc.ssu_gain_ap_potion";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_ap_potion_item.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_ap_potion_item.Description;
+		this.m.Name = ::SSU.Strings.ssu_ap_potion_item.Name;
+		this.m.Description = ::SSU.Strings.ssu_ap_potion_item.Description;
 		this.m.Icon = "consumables/ssu_vial_red_01.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;
@@ -33,7 +33,7 @@ this.ssu_ap_potion_item <- this.inherit("scripts/items/item", {
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_ap_potion_item.Tooltip1
+			text = ::SSU.Strings.ssu_ap_potion_item.Tooltip1
 		});
 		result.push({
 			id = 66,
@@ -62,7 +62,7 @@ this.ssu_ap_potion_item <- this.inherit("scripts/items/item", {
 		result.push({
 			id = 65,
 			type = "text",
-			text = ::Mod_Sellswords.Strings.ssu_ap_potion_item.Tooltip2
+			text = ::SSU.Strings.ssu_ap_potion_item.Tooltip2
 		});
 		return result;
 	}

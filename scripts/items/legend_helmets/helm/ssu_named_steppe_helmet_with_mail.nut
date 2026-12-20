@@ -17,7 +17,7 @@ this.ssu_named_steppe_helmet_with_mail <- this.inherit("scripts/items/legend_hel
 			"Headdress Helmet",
 			"Horsehair Helmet"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_steppe_helmet_with_mail.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_steppe_helmet_with_mail.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

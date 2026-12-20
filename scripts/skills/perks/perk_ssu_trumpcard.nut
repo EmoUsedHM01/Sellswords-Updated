@@ -43,7 +43,7 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/plus.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_trumpcard.Tooltip1
+				text = ::SSU.Strings.perk_ssu_trumpcard.Tooltip1
 			}
 		);		
 
@@ -60,7 +60,7 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 					id = 10,
 					type = "text",
 					icon = "ui/orientation/" + opponent.getOverlayImage() + ".png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_trumpcard.Tooltip2, opponent.getName())
+					text = ::SSU.text(::SSU.Strings.perk_ssu_trumpcard.Tooltip2, opponent.getName())
 				}
 			);
 		}

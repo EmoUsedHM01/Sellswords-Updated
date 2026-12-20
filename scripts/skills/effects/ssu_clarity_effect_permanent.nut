@@ -3,7 +3,7 @@ this.ssu_clarity_effect_permanent <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_clarity_permanent";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_clarity_effect_permanent.Name;
+		this.m.Name = ::SSU.Strings.ssu_clarity_effect_permanent.Name;
 		this.m.Icon = "ui/perks/ssu_clarity.png";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;
@@ -32,7 +32,7 @@ this.ssu_clarity_effect_permanent <- this.inherit("scripts/skills/skill", {
 			id = 10,
 			type = "text",
 			icon = "ui/icons/action_points.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_clarity_effect_permanent.Tooltip, 1)
+			text = ::SSU.text(::SSU.Strings.ssu_clarity_effect_permanent.Tooltip, 1)
 		});		
 	}			
 });

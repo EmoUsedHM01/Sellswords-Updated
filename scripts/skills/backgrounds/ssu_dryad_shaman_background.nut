@@ -7,7 +7,7 @@ this.ssu_dryad_shaman_background <- ::inherit("scripts/skills/backgrounds/charac
 		this.character_background.create();
 		this.m.ID = "background.ssu_dryad_shaman";
 		this.m.Icon = "ui/backgrounds/ssu_dryad_shaman_background.png";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_shaman_background.Name;
+		this.m.Name = ::SSU.Strings.ssu_dryad_shaman_background.Name;
 		this.m.HiringCost = 0;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -77,7 +77,7 @@ this.ssu_dryad_shaman_background <- ::inherit("scripts/skills/backgrounds/charac
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_dryad_shaman_background.Text;
+		return ::SSU.Strings.ssu_dryad_shaman_background.Text;
 	}
 
 	function getTooltip()

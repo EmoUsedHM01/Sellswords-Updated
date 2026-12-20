@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/dazed_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/dazed_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{
@@ -11,7 +11,7 @@
 		{
 			if (!actor.isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.dazed_effect.Log, this.Const.UI.getColorizedEntityName(actor)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.dazed_effect.Log, this.Const.UI.getColorizedEntityName(actor)));
 			}
 
 			this.removeSelf();

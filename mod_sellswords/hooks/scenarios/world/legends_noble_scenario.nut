@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/legends_noble_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/legends_noble_scenario", function ( q ) {
 
 	q.onSpawnAssets = @(__original) function()
 	{
@@ -52,7 +52,7 @@
 		}
 
 		items.equip(shield);
-		bros[1].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription1;
+		bros[1].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription1;
 		bros[1].getBackground().buildDescription(true);
 		bros[1].m.Talents = [];
 		local talents = bros[1].getTalents();
@@ -68,7 +68,7 @@
 		bros[2].setStartValuesEx([
 			::Legends.Background.LegendHouseGuard
 		], false);
-		bros[2].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription2;
+		bros[2].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription2;
 		bros[2].getBackground().buildDescription(true);
 		bros[2].m.Talents = [];
 		local talents = bros[2].getTalents();
@@ -100,7 +100,7 @@
 		}
 
 		items.equip(shield);
-		bros[3].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription3;
+		bros[3].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription3;
 		bros[3].getBackground().buildDescription(true);
 		bros[3].m.Talents = [];
 		local talents = bros[3].getTalents();
@@ -116,7 +116,7 @@
 		bros[4].setStartValuesEx([
 			"servant_background"
 		], false);
-		bros[4].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription4;
+		bros[4].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription4;
 		bros[4].getBackground().buildDescription(true);
 		bros[4].m.Talents = [];
 		local talents = bros[4].getTalents();
@@ -148,7 +148,7 @@
 		bros[5].setStartValuesEx([
 			::Legends.Background.LegendArbalester
 		], false);
-		bros[5].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.legends_noble_scenario.RawDescription5;
+		bros[5].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription5;
 		bros[5].getBackground().buildDescription(true);
 		bros[5].m.Talents = [];
 		local talents = bros[5].getTalents();

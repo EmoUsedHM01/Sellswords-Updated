@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/location/artifact_reliquary_enter_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/location/artifact_reliquary_enter_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{

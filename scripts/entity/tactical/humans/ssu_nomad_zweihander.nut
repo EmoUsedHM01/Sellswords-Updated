@@ -81,7 +81,7 @@ this.ssu_nomad_zweihander <- this.inherit("scripts/entity/tactical/human", {
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 
 		this.m.Items.equip(::Legends.Items.pickArmor([
 			[1, "ssu_nomad_armor_late"],  

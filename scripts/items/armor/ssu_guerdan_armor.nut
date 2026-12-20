@@ -5,7 +5,7 @@ this.ssu_guerdan_armor <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.updateVariant();
 		this.m.ID = "armor.body.ssu_guerdan_armor";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_guerdan_armor.Name;
+		this.m.Name = ::SSU.Strings.ssu_guerdan_armor.Name;
 		this.m.Description = "";
 		this.m.IconLarge = "";
 		this.m.Icon = "";

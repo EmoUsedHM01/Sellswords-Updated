@@ -137,7 +137,7 @@ this.ssu_goblinwarrior <- this.inherit("scripts/entity/tactical/goblin", {
 			}
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);
 	}
 });
 

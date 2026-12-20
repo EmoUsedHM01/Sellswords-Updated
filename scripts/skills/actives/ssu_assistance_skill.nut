@@ -3,8 +3,8 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_assistance";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_assistance_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_assistance_skill.Description;
+		this.m.Name = ::SSU.Strings.ssu_assistance_skill.Name;
+		this.m.Description = ::SSU.Strings.ssu_assistance_skill.Description;
 		this.m.Icon = "skills/ssu_active_assistance.png";
 		this.m.IconDisabled = "skills/ssu_active_assistance_sw.png";
 		this.m.Overlay = "ssu_assistance";
@@ -34,13 +34,13 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_assistance_skill.Tooltip1
+			text = ::SSU.Strings.ssu_assistance_skill.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/damage_dealt.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_assistance_skill.Tooltip2, effect.m.DamageMalus)
+			text = ::SSU.text(::SSU.Strings.ssu_assistance_skill.Tooltip2, effect.m.DamageMalus)
 		});
 
 		if (!this.hasTwoHandedMeleeWeapon())
@@ -49,7 +49,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_assistance_skill.WarningWeapon
+				text = ::SSU.Strings.ssu_assistance_skill.WarningWeapon
 			});
 		}
 
@@ -59,7 +59,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_assistance_skill.WarningEngaged
+				text = ::SSU.Strings.ssu_assistance_skill.WarningEngaged
 			});
 		}
 

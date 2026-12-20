@@ -30,7 +30,7 @@ this.perk_ssu_armor_mastery_light <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_light.Tooltip1, fm)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_light.Tooltip1, fm)
 			});
 		}
 		else
@@ -39,7 +39,7 @@ this.perk_ssu_armor_mastery_light <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_armor_mastery_light.Tooltip2
+				text = ::SSU.Strings.perk_ssu_armor_mastery_light.Tooltip2
 			});
 		}
 

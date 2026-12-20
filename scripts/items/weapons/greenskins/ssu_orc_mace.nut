@@ -6,9 +6,9 @@ this.ssu_orc_mace <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_orc_mace";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_orc_mace.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_orc_mace.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_orc_mace.Categories;
+		this.m.Name = ::SSU.Strings.ssu_orc_mace.Name;
+		this.m.Description = ::SSU.Strings.ssu_orc_mace.Description;
+		this.m.Categories = ::SSU.Strings.ssu_orc_mace.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_orc_mace.png";
 		this.m.Icon = "weapons/melee/ssu_orc_mace_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;

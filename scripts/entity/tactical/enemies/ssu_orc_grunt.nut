@@ -210,7 +210,7 @@ this.ssu_orc_grunt <- this.inherit("scripts/entity/tactical/actor", {
 
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 	function onInit()
@@ -385,7 +385,7 @@ this.ssu_orc_grunt <- this.inherit("scripts/entity/tactical/actor", {
 			]));
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 	}
 	
 	function makeMiniboss()
@@ -403,7 +403,7 @@ this.ssu_orc_grunt <- this.inherit("scripts/entity/tactical/actor", {
 		this.m.Items.unequip(this.m.Items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}	
 

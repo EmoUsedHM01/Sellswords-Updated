@@ -6,7 +6,7 @@ this.ssu_named_orc_axe_infantry <- this.inherit("scripts/items/weapons/named/nam
 		this.m.ID = "weapon.ssu_named_orc_axe_infantry";
 		this.m.NameList = this.Const.Strings.CleaverNames;
 		this.m.UseRandomName = false;		
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_orc_axe_infantry.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_orc_axe_infantry.Description;
 		this.m.IconLarge = "weapons/melee/ssu_orc_axe_named_04.png";
 		this.m.Icon = "weapons/melee/ssu_orc_axe_named_04_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Axe;

@@ -78,7 +78,7 @@ this.ssu_abjectgladiator02 <- this.inherit("scripts/entity/tactical/human", {
 		
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));	
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Offhand))
 		{	

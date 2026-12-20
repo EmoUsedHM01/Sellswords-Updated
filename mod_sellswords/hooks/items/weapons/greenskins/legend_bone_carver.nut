@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/legend_bone_carver", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/legend_bone_carver", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

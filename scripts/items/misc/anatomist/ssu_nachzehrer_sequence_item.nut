@@ -4,8 +4,8 @@ this.ssu_nachzehrer_sequence_item <- this.inherit("scripts/items/misc/anatomist/
 	{
 		this.ssu_sequence_item.create();
 		this.m.ID = "misc.ssu_nachzehrer_sequence";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_nachzehrer_sequence_item.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_nachzehrer_sequence_item.Description;
+		this.m.Name = ::SSU.Strings.ssu_nachzehrer_sequence_item.Name;
+		this.m.Description = ::SSU.Strings.ssu_nachzehrer_sequence_item.Description;
 		this.m.Icon = "consumables/potion_36.png";
 		this.m.IconLarge = "";
 		this.m.Value = 5000;

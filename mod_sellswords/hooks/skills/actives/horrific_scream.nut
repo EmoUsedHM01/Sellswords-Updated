@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/horrific_scream", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/horrific_scream", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.horrific_scream.Description;
+		this.m.Description = ::SSU.Strings.horrific_scream.Description;
 		this.m.Icon = "skills/ssu_active_41.png";
 		this.m.IconDisabled = "skills/ssu_active_41_sw.png";
 		this.m.Order = this.Const.SkillOrder.UtilityTargeted;
@@ -16,7 +16,7 @@
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.horrific_scream.Tooltip, this.getMaxRange())
+			text = ::SSU.text(::SSU.Strings.horrific_scream.Tooltip, this.getMaxRange())
 		});
 		return ret;
 	}

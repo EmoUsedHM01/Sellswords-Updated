@@ -34,8 +34,8 @@ this.ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_dryad_summon_snake";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_summon_snake.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_summon_snake.Description;
 		this.m.Icon = "skills/ssu_dryad_summon_snake.png";
 		this.m.IconDisabled = "skills/ssu_dryad_summon_snake_sw.png";
 		this.m.Overlay = "ssu_dryad_summon_snake";
@@ -86,13 +86,13 @@ this.ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Tooltip1
+			text = ::SSU.Strings.ssu_dryad_summon_snake.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Tooltip2
+			text = ::SSU.Strings.ssu_dryad_summon_snake.Tooltip2
 		});
 		if (ammo > 0)
 		{
@@ -100,7 +100,7 @@ this.ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Tooltip3, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_summon_snake.Tooltip3, ammo)
 			});
 		}
 		else
@@ -109,7 +109,7 @@ this.ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Tooltip4
+				text = ::SSU.Strings.ssu_dryad_summon_snake.Tooltip4
 			});
 		}
 		if (this.Tactical.isActive() && this.getContainer().getActor().getTile().hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()))
@@ -118,7 +118,7 @@ this.ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_snake.Tooltip5
+				text = ::SSU.Strings.ssu_dryad_summon_snake.Tooltip5
 			});
 		}
 		return ret;

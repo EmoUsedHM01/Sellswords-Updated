@@ -136,7 +136,7 @@ this.ssu_nomad_sergeant <- this.inherit("scripts/entity/tactical/human", {
 			[1, "heavy_lamellar_armor"]			
 		]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_reach_advantage"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_duelist"));		

@@ -28,7 +28,7 @@ this.perk_ssu_rangedskill <- this.inherit("scripts/skills/skill", {
 		if (_skill.isAttack() && _skill.isRanged()) 
 		{
 			local entityType = _targetEntity.getType();
-			foreach (type in ::Mod_Sellswords.RangedEnemies)
+			foreach (type in ::SSU.RangedEnemies)
 			{
 				if (entityType == type) 
 				{

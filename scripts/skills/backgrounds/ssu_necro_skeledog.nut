@@ -5,11 +5,11 @@ this.ssu_necro_skeledog <- this.inherit("scripts/skills/backgrounds/character_ba
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_demon_hound";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_skeledog.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_skeledog.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_skeledog.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_skeledog.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_skeledog.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_skeledog.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_skeledog.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_skeledog.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_skeledog.BadEnding;
 		this.m.HiringCost = 3500;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -160,7 +160,7 @@ this.ssu_necro_skeledog <- this.inherit("scripts/skills/backgrounds/character_ba
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_skeledog.Text;
+		return ::SSU.Strings.ssu_necro_skeledog.Text;
 	}
 
 	function onChangeAttributes()

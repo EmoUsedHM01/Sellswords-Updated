@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_barbarian_ambushers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_barbarian_ambushers_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -77,7 +77,7 @@
 			party = this.getFaction().spawnEntity(settlement.getTile(), "Barbarians Berserkers", false, this.Const.World.Spawn.SsuBabarianBerserkers, (this.Math.rand(60, 90) + dc * 2) * this.getScaledDifficultyMult() * mult);
 		}	
 		party.getSprite("banner").setBrush(settlement.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_barbarian_ambushers_action.Description);
+		party.setDescription(::SSU.Strings.send_barbarian_ambushers_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Barbarians);
 		party.getFlags().set("IsRandomlySpawned", true);
 		party.getLoot().Money = this.Math.rand(0, 50);

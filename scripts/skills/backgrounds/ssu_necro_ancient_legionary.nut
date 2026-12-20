@@ -5,11 +5,11 @@ this.ssu_necro_ancient_legionary <- this.inherit("scripts/skills/backgrounds/cha
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_skeleton";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ancient_legionary.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_ancient_legionary.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_ancient_legionary.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_ancient_legionary.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_ancient_legionary.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_ancient_legionary.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_ancient_legionary.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_ancient_legionary.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_ancient_legionary.BadEnding;
 		this.m.HiringCost = 500;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -132,7 +132,7 @@ this.ssu_necro_ancient_legionary <- this.inherit("scripts/skills/backgrounds/cha
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_ancient_legionary.Text;
+		return ::SSU.Strings.ssu_necro_ancient_legionary.Text;
 	}
 
 	function onChangeAttributes()

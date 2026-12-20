@@ -35,7 +35,7 @@ addChampionType("ChampionSsuHashshashin", troops.SsuHashshashin, "ssu_hashshashi
 
 addEntityType("SsuOrcWarlock", troops.SsuOrcWarlock, "ssu_orc_warlock", 1);
 
-::BDP.Arena.CompositionNames.SsuDesperados <- ::Mod_Sellswords.Strings.ssu_arena_compositions.DesperadoNames;
-::BDP.Arena.CompositionNames.SsuHashshashins <- ::Mod_Sellswords.Strings.ssu_arena_compositions.HashshashinNames;
-::BDP.Arena.CompositionNames.SsuOrcWarlock <- ::Mod_Sellswords.Strings.ssu_arena_compositions.OrcWarlockNames;
-::BDP.Arena.CompositionTitles.SsuOrcWarlock <- ::Mod_Sellswords.Strings.ssu_arena_compositions.OrcWarlockTitles;
+::BDP.Arena.CompositionNames.SsuDesperados <- ::SSU.Strings.ssu_arena_compositions.DesperadoNames;
+::BDP.Arena.CompositionNames.SsuHashshashins <- ::SSU.Strings.ssu_arena_compositions.HashshashinNames;
+::BDP.Arena.CompositionNames.SsuOrcWarlock <- ::SSU.Strings.ssu_arena_compositions.OrcWarlockNames;
+::BDP.Arena.CompositionTitles.SsuOrcWarlock <- ::SSU.Strings.ssu_arena_compositions.OrcWarlockTitles;

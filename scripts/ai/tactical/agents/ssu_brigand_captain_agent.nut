@@ -18,7 +18,7 @@ this.ssu_brigand_captain_agent <- this.inherit("scripts/ai/tactical/agents/bandi
 		this.bandit_melee_agent.onUpdate();
 		this.drawBlades();
 		local gun = this.m.Actor.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
-		local isShooting = ::Mod_Sellswords.Firearms.isFlintlocks(gun) && gun.isLoaded();
+		local isShooting = ::SSU.Firearms.isFlintlocks(gun) && gun.isLoaded();
 		local mult = this.m.Properties.BehaviorMult;
 		mult[this.Const.AI.Behavior.ID.AttackHandgonne] = isShooting ? 2.0 : 0.0;
 		mult[this.Const.AI.Behavior.ID.EngageRanged] = isShooting ? 1.0 : 0.0;
@@ -35,7 +35,7 @@ this.ssu_brigand_captain_agent <- this.inherit("scripts/ai/tactical/agents/bandi
 		local items = actor.getItems();
 		local gun = items.getItemAtSlot(this.Const.ItemSlot.Mainhand);
 
-		if (!::Mod_Sellswords.Firearms.isFlintlocks(gun) || gun.isLoaded())
+		if (!::SSU.Firearms.isFlintlocks(gun) || gun.isLoaded())
 			return;
 
 		local blades = [];

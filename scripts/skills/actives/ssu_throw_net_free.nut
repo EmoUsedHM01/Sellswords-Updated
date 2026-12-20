@@ -7,8 +7,8 @@ this.ssu_throw_net_free <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_throw_net_free";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_throw_net_free.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_throw_net_free.Description;
+		this.m.Name = ::SSU.Strings.ssu_throw_net_free.Name;
+		this.m.Description = ::SSU.Strings.ssu_throw_net_free.Description;
 		this.m.Icon = "skills/ssu_active_073.png";
 		this.m.IconDisabled = "skills/ssu_active_073_sw.png";
 		this.m.Overlay = "ssu_throw_net_free";
@@ -60,19 +60,19 @@ this.ssu_throw_net_free <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_throw_net_free.Tooltip1, this.getMaxRange())
+				text = ::SSU.text(::SSU.Strings.ssu_throw_net_free.Tooltip1, this.getMaxRange())
 			},
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_throw_net_free.Tooltip2
+				text = ::SSU.Strings.ssu_throw_net_free.Tooltip2
 			},
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_throw_net_free.Tooltip3
+				text = ::SSU.Strings.ssu_throw_net_free.Tooltip3
 			}			
 		]);
 		return ret;

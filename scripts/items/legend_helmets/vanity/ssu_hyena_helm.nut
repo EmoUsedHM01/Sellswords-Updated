@@ -5,8 +5,8 @@ this.ssu_hyena_helm <- this.inherit("scripts/items/legend_helmets/legend_helmet_
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Vanity;
 		this.m.ID = "armor.head.ssu_hyena_helm";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_hyena_helm.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_hyena_helm.Description;
+		this.m.Name = ::SSU.Strings.ssu_hyena_helm.Name;
+		this.m.Description = ::SSU.Strings.ssu_hyena_helm.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [1];
 		this.m.Variant = this.m.Variants[this.Math.rand(0, this.m.Variants.len() - 1)];
@@ -43,7 +43,7 @@ this.ssu_hyena_helm <- this.inherit("scripts/items/legend_helmets/legend_helmet_
 			id = 6,
 			type = "text",
 			icon = "ui/icons/initiative.png",
-			text = ::Mod_Sellswords.Strings.ssu_hyena_helm.Tooltip
+			text = ::SSU.Strings.ssu_hyena_helm.Tooltip
 		});
 		return result;
 	}
@@ -54,7 +54,7 @@ this.ssu_hyena_helm <- this.inherit("scripts/items/legend_helmets/legend_helmet_
 			id = 6,
 			type = "text",
 			icon = "ui/icons/initiative.png",
-			text = ::Mod_Sellswords.Strings.ssu_hyena_helm.Tooltip
+			text = ::SSU.Strings.ssu_hyena_helm.Tooltip
 		});
 	}
 	

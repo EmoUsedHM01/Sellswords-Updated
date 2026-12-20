@@ -3,8 +3,8 @@ this.ssu_hook_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_hook_skill";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_hook_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_hook_skill.Description;
+		this.m.Name = ::SSU.Strings.ssu_hook_skill.Name;
+		this.m.Description = ::SSU.Strings.ssu_hook_skill.Description;
 		this.m.Icon = "skills/active_31.png";
 		this.m.IconDisabled = "skills/active_31_sw.png";
 		this.m.Overlay = "active_31";
@@ -47,19 +47,19 @@ this.ssu_hook_skill <- this.inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.Strings.ssu_hook_skill.Tooltip1
+			text = ::SSU.Strings.ssu_hook_skill.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_hook_skill.Tooltip2
+			text = ::SSU.Strings.ssu_hook_skill.Tooltip2
 		});
 		ret.push({
 			id = 6,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = ::Mod_Sellswords.Strings.ssu_hook_skill.Tooltip3
+			text = ::SSU.Strings.ssu_hook_skill.Tooltip3
 		});
 		return ret;
 	}
@@ -166,7 +166,7 @@ this.ssu_hook_skill <- this.inherit("scripts/skills/skill", {
 
 		if (!_user.isHiddenToPlayer() && pullToTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_hook_skill.Log1, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_hook_skill.Log1, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
 		}
 
 		local skills = target.getSkills();
@@ -183,7 +183,7 @@ this.ssu_hook_skill <- this.inherit("scripts/skills/skill", {
 
 		if (!_user.isHiddenToPlayer() && _targetTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_hook_skill.Log2, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_hook_skill.Log2, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
 		}
 
 		local overwhelm = this.getContainer().getSkillByID("perk.overwhelm");

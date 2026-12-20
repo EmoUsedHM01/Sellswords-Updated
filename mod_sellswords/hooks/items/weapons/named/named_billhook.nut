@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/named_billhook", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/named_billhook", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		local baseWeapon = this.new("scripts/items/weapons/billhook");
 		this.m.Condition = baseWeapon.m.Condition;
 		this.m.ConditionMax = baseWeapon.m.ConditionMax;

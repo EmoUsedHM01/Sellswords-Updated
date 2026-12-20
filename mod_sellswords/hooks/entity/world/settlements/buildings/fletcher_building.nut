@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/settlements/buildings/fletcher_building", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/settlements/buildings/fletcher_building", function( q ) {
 
 	q.fillStash = @( __original ) function(_list, _stash, _priceMult, _allowDamagedEquipment = false)
 	{

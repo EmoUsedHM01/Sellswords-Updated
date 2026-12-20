@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_baffled_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_baffled_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{

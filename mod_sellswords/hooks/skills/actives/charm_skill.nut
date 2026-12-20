@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/charm_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/charm_skill", function ( q ) {
 	q.onDelayedEffect = @( __original ) function ( _tag )
 	{
 		local _targetTile = _tag.TargetTile;
@@ -14,7 +14,7 @@
 			{
 				if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 				{
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.charm_skill.Log1, this.Const.UI.getColorizedEntityName(target)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.charm_skill.Log1, this.Const.UI.getColorizedEntityName(target)));
 				}
 
 				return false;
@@ -24,7 +24,7 @@
 			{
 				if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 				{
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.charm_skill.Log2, this.Const.UI.getColorizedEntityName(target)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.charm_skill.Log2, this.Const.UI.getColorizedEntityName(target)));
 				}
 
 				return false;
@@ -34,7 +34,7 @@
 			{
 				if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 				{
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.charm_skill.Log2, this.Const.UI.getColorizedEntityName(target)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.charm_skill.Log2, this.Const.UI.getColorizedEntityName(target)));
 				}
 
 				return false;
@@ -46,7 +46,7 @@
 			{
 				if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 				{
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.charm_skill.Log3, this.Const.UI.getColorizedEntityName(target)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.charm_skill.Log3, this.Const.UI.getColorizedEntityName(target)));
 				}
 
 				return false;
@@ -60,7 +60,7 @@
 
 			if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.charm_skill.Log4, this.Const.UI.getColorizedEntityName(target)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.charm_skill.Log4, this.Const.UI.getColorizedEntityName(target)));
 			}
 
 			_user.setCharming(true);

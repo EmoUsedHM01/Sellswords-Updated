@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/special/bag_fatigue", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/special/bag_fatigue", function ( q ) {
 
 	q.onUpdate = @(__original) function ( _properties )
 	{

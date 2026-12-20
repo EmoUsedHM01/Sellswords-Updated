@@ -37,7 +37,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 	function getName()
 	{
 		if (this.m.Possessor != null)
-			return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Text1, this.m.Name, this.Const.UI.getColorizedEntityName(this.m.Possessor));
+			return ::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Text1, this.m.Name, this.Const.UI.getColorizedEntityName(this.m.Possessor));
 
 		return this.skill.getName();
 	}
@@ -45,7 +45,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_necro_ghost_possessed";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_ghost_possessed_effect.Name;
 		this.m.Icon = "skills/status_effect_69.png";
 		this.m.IconMini = "status_effect_69_mini";
 		this.m.Overlay = "";
@@ -61,7 +61,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Text2, this.m.TurnsLeft);
+		return ::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Text2, this.m.TurnsLeft);
 	}
 
 	function addTurns( _t )
@@ -234,13 +234,13 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 		{
 			this.setExorcised(true);
 			this.removeSelf();
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
 			return;
 		}
 		else if (this.m.IsActivated && actor.getCurrentProperties().IsStunned)
 		{
 			this.removeSelf();
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
 			return;
 		}
 
@@ -295,7 +295,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 		{
 			this.setExorcised(true);
 			this.removeSelf();
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(actor)));
 		}
 	}
 
@@ -304,7 +304,7 @@ this.ssu_necro_ghost_possessed_effect <- this.inherit("scripts/skills/skill", {
 		if (this.m.IsActivated && _damageHitpoints >= this.Const.Combat.InjuryMinDamage && this.Math.rand(1, 100) <= 25)
 		{
 			this.removeSelf();
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_possessed_effect.Log, this.Const.UI.getColorizedEntityName(this.m.Possessor), this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 		}
 	}
 

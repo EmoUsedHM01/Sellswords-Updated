@@ -156,7 +156,7 @@ this.ssu_knightcommander <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Offhand))
 		{
@@ -259,7 +259,7 @@ this.ssu_knightcommander <- this.inherit("scripts/entity/tactical/human", {
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));		
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_killing_frenzy"));
 		return true;

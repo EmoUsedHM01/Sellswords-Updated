@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/manhunters_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/manhunters_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
 		this.m.RosterTierMax = this.Const.Roster.getTierForSize(27);
-		this.m.Description = ::Mod_Sellswords.Strings.manhunters_scenario.Description;
+		this.m.Description = ::SSU.Strings.manhunters_scenario.Description;
 	}
 
 	q.onUnlockPerk = @(__original) function( _bro, _perkID )
@@ -30,7 +30,7 @@
 		foreach( line in _tooltip )
 		{
 			if (("text" in line) && line.text == "Limited to character level 7")
-				line.text = ::Mod_Sellswords.Strings.manhunters_scenario.Tooltip5;
+				line.text = ::SSU.Strings.manhunters_scenario.Tooltip5;
 		}
 	}
 });

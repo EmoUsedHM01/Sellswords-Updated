@@ -4,8 +4,8 @@ this.ssu_dryad_bow <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_dryad_bow";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_bow.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_bow.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_bow.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_bow.Description;
 		this.m.IconLarge = "weapons/ranged/ssu_dryad_bow.png";
 		this.m.Icon = "weapons/ranged/ssu_dryad_bow_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Bow;
@@ -37,7 +37,7 @@ this.ssu_dryad_bow <- this.inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_bow.Tooltip
+			text = ::SSU.Strings.ssu_dryad_bow.Tooltip
 		});
 		return result;
 	}

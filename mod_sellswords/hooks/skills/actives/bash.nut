@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/bash", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/bash", function ( q ) {
 
 	q.m.BonusPerNegativeStatusEffect <- 0.33;
 	q.m.Effects <- [
@@ -29,7 +29,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.bash.Tooltip
+				text = ::SSU.Strings.bash.Tooltip
 			});
 		}
 		return ret;

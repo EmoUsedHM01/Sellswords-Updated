@@ -3,8 +3,8 @@ this.ssu_jab <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_jab";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_jab.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_jab.Description;
+		this.m.Name = ::SSU.Strings.ssu_jab.Name;
+		this.m.Description = ::SSU.Strings.ssu_jab.Description;
 		this.m.KilledString = "Impaled";
 		this.m.Icon = "skills/ssu_jab.png";
 		this.m.IconDisabled = "skills/ssu_jab_sw.png";
@@ -46,7 +46,7 @@ this.ssu_jab <- this.inherit("scripts/skills/skill", {
 			id = 10,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_jab.Tooltip1
+			text = ::SSU.Strings.ssu_jab.Tooltip1
 		});	
 
 		if (this.getContainer().getActor().getCurrentProperties().IsSpecializedInSpears)
@@ -55,7 +55,7 @@ this.ssu_jab <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.ssu_jab.Tooltip2
+				text = ::SSU.Strings.ssu_jab.Tooltip2
 			});
 		}
 

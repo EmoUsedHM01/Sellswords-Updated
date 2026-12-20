@@ -4,8 +4,8 @@ this.ssu_oath_effect <- this.inherit("scripts/skills/injury/injury", {
 	{
 		this.injury.create();
 		this.m.ID = "effects.ssu_oath_effect";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_oath_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_oath_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_oath_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_oath_effect.Description;
 		this.m.Icon = "skills/status_effect_73.png";
 		this.m.Type = this.m.Type | this.Const.SkillType.StatusEffect;
 		this.m.IsHealingMentioned = false;
@@ -32,19 +32,19 @@ this.ssu_oath_effect <- this.inherit("scripts/skills/injury/injury", {
 				id = 13,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.Strings.ssu_oath_effect.Tooltip1
+				text = ::SSU.Strings.ssu_oath_effect.Tooltip1
 			},
 			{
 				id = 13,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.Strings.ssu_oath_effect.Tooltip2
+				text = ::SSU.Strings.ssu_oath_effect.Tooltip2
 			},			
 			{
 				id = 13,
 				type = "text",
 				icon = "ui/icons/damage_dealt.png",
-				text = ::Mod_Sellswords.Strings.ssu_oath_effect.Tooltip3
+				text = ::SSU.Strings.ssu_oath_effect.Tooltip3
 			}			
 		];
 		this.addTooltipHint(ret);

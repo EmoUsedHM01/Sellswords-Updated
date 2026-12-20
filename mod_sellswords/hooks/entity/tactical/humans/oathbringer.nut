@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/oathbringer", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/oathbringer", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{
@@ -113,7 +113,7 @@
 			[1, "ssu_enclave_armet"],			   //355,-24  			
 		]));		
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 	q.makeMiniboss = @( __original ) function()
@@ -121,7 +121,7 @@
 		if (!__original())
 			return false;
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}
 

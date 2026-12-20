@@ -4,18 +4,18 @@ this.ssu_dryad_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.ssu_dryad_scenario_intro";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_dryad_event.Title;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_event.Text1,
+			Text = ::SSU.Strings.ssu_dryad_event.Text1,
 			Image = "",
 			Banner = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_event.Text2,
+					Text = ::SSU.Strings.ssu_dryad_event.Text2,
 					function getResult( _event )
 					{
 						return 0;

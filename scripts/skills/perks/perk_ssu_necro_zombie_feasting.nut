@@ -34,7 +34,7 @@ this.perk_ssu_necro_zombie_feasting <- this.inherit("scripts/skills/skill", {
 			if (this.m.SoundOnUse.len() != 0)
 				this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect, actor.getPos());
 
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_necro_zombie_feasting.Log, this.Const.UI.getColorizedEntityName(actor), heals));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_necro_zombie_feasting.Log, this.Const.UI.getColorizedEntityName(actor), heals));
 		}
 
 		actor.setHitpoints(this.Math.min(actor.getHitpointsMax(), actor.getHitpoints() + this.Math.round(_damageInflictedHitpoints * mult)));

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_terrifying_visage", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_terrifying_visage", function ( q ) {
 
 	q.onUpdate = @( __original ) function ( _properties )
 	{

@@ -3,8 +3,8 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_take_aim";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_take_aim.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_take_aim.Description;
+		this.m.Name = ::SSU.Strings.ssu_take_aim.Name;
+		this.m.Description = ::SSU.Strings.ssu_take_aim.Description;
 		this.m.Icon = "skills/ssu_take_aim.png";
 		this.m.IconDisabled = "skills/ssu_take_aim_sw.png";
 		this.m.Overlay = "ssu_take_aim";
@@ -28,7 +28,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 
 	function hasFirearm()
 	{
-		return ::Mod_Sellswords.Firearms.hasFirearm(this.getContainer().getActor());
+		return ::SSU.Firearms.hasFirearm(this.getContainer().getActor());
 	}
 
 	function getTooltip()
@@ -51,7 +51,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 			}
 		];
 
-		foreach (i, text in ::Mod_Sellswords.Strings.ssu_take_aim.Bonuses)
+		foreach (i, text in ::SSU.Strings.ssu_take_aim.Bonuses)
 		{
 			ret.push({
 				id = 6 + i,
@@ -67,7 +67,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 				id = 20,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_take_aim.NeedsFirearm
+				text = ::SSU.Strings.ssu_take_aim.NeedsFirearm
 			});
 		}
 
@@ -79,7 +79,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 		local actor = this.getContainer().getActor();
 		local main = actor.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand);
 
-		if (actor.getAIAgent() == null || !::Mod_Sellswords.Firearms.isFirearm(main) || !actor.isPlacedOnMap())
+		if (actor.getAIAgent() == null || !::SSU.Firearms.isFirearm(main) || !actor.isPlacedOnMap())
 			return false;
 
 		if (actor.getTile().hasZoneOfControlOtherThan(actor.getAlliedFactions()))
@@ -89,7 +89,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 
 		foreach (skill in actor.getSkills().getAllSkillsOfType(this.Const.SkillType.Active))
 		{
-			if (::Mod_Sellswords.Firearms.isSkill(skill) && !skill.isHidden() && (fire == 0 || skill.getActionPointCost() < fire))
+			if (::SSU.Firearms.isSkill(skill) && !skill.isHidden() && (fire == 0 || skill.getActionPointCost() < fire))
 				fire = skill.getActionPointCost();
 		}
 
@@ -112,7 +112,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 	{
 		local actor = this.getContainer().getActor();
 
-		if (!this.skill.isUsable() || !this.hasFirearm() || ::Mod_Sellswords.Firearms.hasTakeAim(actor))
+		if (!this.skill.isUsable() || !this.hasFirearm() || ::SSU.Firearms.hasTakeAim(actor))
 			return false;
 
 		return actor.isPlayerControlled() || this.isWorthItForAI();
@@ -131,7 +131,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 		this.getContainer().add(effect);
 
 		if (!_user.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_take_aim.Log, this.Const.UI.getColorizedEntityName(_user)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_take_aim.Log, this.Const.UI.getColorizedEntityName(_user)));
 
 		if (_user.isPlayerControlled())
 		{

@@ -4,8 +4,8 @@ this.ssu_necro_lorekeeper_body <- ::inherit("scripts/items/legend_armor/legend_a
 	{
 		this.legend_armor_cloak.create();
 		this.m.ID = "legend_armor.cloak.ssu_necro_lorekeeper";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_body.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_body.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper_body.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_lorekeeper_body.Description;
 		this.m.ArmorDescription = "A ancient cloak offers extra protection";
 		this.m.SpriteBack = "bust_body_skeleton_80";
 		this.m.SpriteDamagedBack = this.m.SpriteBack + "_damaged";
@@ -38,13 +38,13 @@ this.ssu_necro_lorekeeper_body <- ::inherit("scripts/items/legend_armor/legend_a
 				id = 7,
 				type = "text",
 				icon = "ui/icons/chance_to_hit_head.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_body.Tooltip1
+				text = ::SSU.Strings.ssu_necro_lorekeeper_body.Tooltip1
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_body.Tooltip2
+				text = ::SSU.Strings.ssu_necro_lorekeeper_body.Tooltip2
 			}
 		]);
 		return _result;

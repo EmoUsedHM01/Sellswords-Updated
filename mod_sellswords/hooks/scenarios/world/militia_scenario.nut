@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/militia_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/militia_scenario", function ( q ) {
 
 	q.onSpawnAssets = @(__original) function()
 	{

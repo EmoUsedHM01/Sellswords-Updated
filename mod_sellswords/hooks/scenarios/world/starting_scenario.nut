@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hookTree("scripts/scenarios/world/starting_scenario", function ( q ) {
+::SSU.HooksMod.hookTree("scripts/scenarios/world/starting_scenario", function ( q ) {
 
 	if (!q.contains("onUpdateDraftList"))
 		return;
@@ -7,7 +7,7 @@
 	q.onUpdateDraftList = @(__original) function ( _list )
 	{
 		__original(_list);
-		::Mod_Sellswords.HookHelper.addSellswordsToDraftList(_list);
+		::SSU.HookHelper.addSellswordsToDraftList(_list);
 	}
 
 });

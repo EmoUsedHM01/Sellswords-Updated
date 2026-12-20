@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_gruesome_feast_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_gruesome_feast_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.legend_gruesome_feast_skill.Description;
+		this.m.Description = ::SSU.Strings.legend_gruesome_feast_skill.Description;
 		this.m.ActionPointCost = 6;
 		this.m.FatigueCost = 25;
 	}
@@ -25,7 +25,7 @@
 			}
 
 			if (_user.isDiscovered() && (!_user.isHiddenToPlayer() || _targetTile.IsVisibleForPlayer))
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_gruesome_feast_skill.Log, this.Const.UI.getColorizedEntityName(_user)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.legend_gruesome_feast_skill.Log, this.Const.UI.getColorizedEntityName(_user)));
 		}
 
 		if (!_user.isHiddenToPlayer())

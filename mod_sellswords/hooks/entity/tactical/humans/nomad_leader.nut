@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/nomad_leader", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/nomad_leader", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -45,21 +45,21 @@
 			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 15.0)
-				::Mod_Sellswords.add_serpent(this.actor, true);
+				::SSU.add_serpent(this.actor, true);
 			else if (roll <= 30.0)
-				::Mod_Sellswords.add_hyena(this.actor, true);
+				::SSU.add_hyena(this.actor, true);
 		}
 	}
 
 	q.onDeath = @(__original) function(_killer, _skill, _tile, _fatalityType)
 	{
 		__original(_killer, _skill, _tile, _fatalityType);
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 	}
 
 	q.assignRandomEquipment = @( __original ) function()

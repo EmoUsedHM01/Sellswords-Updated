@@ -12,7 +12,7 @@ this.ssu_goblin_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequ
 	{
 		local actor = this.getContainer().getActor();
 		actor.getSkills().removeByID("trait.huge");
-		::Mod_Sellswords.addSequenceSkill(actor, "trait.tiny", "scripts/skills/traits/tiny_trait");
+		::SSU.addSequenceSkill(actor, "trait.tiny", "scripts/skills/traits/tiny_trait");
 	}
 
 	// the lower costs of Rotation, Footwork, Climb and Evasion are set in the hooks of those skills

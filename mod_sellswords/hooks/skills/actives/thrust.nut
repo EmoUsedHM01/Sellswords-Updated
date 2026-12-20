@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/thrust", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/thrust", function( q ) {
 	q.isDuelistValid <- function()
 	{
 		return true;

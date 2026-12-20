@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_free_company_crossbow", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_free_company_crossbow", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{
@@ -37,7 +37,7 @@
 				this.m.Items.equip(this.new("scripts/items/ammo/quiver_of_bolts"));
 				break;
 		}
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 	}
 
 });

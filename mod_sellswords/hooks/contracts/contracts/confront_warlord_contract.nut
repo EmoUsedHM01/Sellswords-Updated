@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/confront_warlord_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/confront_warlord_contract", function(q)
 {
 	q.createScreens = @( __original ) function()
 	{
@@ -26,7 +26,7 @@
 				}				
 				party.getSprite("banner").setBrush(nearest_orcs.getBanner());
 				party.getSprite("body").setBrush("figure_orc_05");
-				party.setDescription(::Mod_Sellswords.Strings.confront_warlord_contract.Description);
+				party.setDescription(::SSU.Strings.confront_warlord_contract.Description);
 				party.setFootprintType(this.Const.World.FootprintsType.Orcs);
 				this.Contract.m.UnitsSpawned.push(party);
 				local hasWarlord = false;

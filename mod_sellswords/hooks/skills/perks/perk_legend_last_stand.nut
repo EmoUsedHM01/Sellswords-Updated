@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_last_stand", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_last_stand", function ( q ) {
 
 	q.m.IsSpent <- false;
 
@@ -16,7 +16,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_last_stand.Tooltip1, bonus)
+				text = ::SSU.text(::SSU.Strings.perk_legend_last_stand.Tooltip1, bonus)
 			});
 			
 			if (currentPercent < 0.44)
@@ -25,7 +25,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/icons/special.png",
-					text = ::Mod_Sellswords.Strings.perk_legend_last_stand.Tooltip2
+					text = ::SSU.Strings.perk_legend_last_stand.Tooltip2
 				});
 			}
 		}
@@ -36,7 +36,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_last_stand.Tooltip3, actionPoints)
+				text = ::SSU.text(::SSU.Strings.perk_legend_last_stand.Tooltip3, actionPoints)
 			});
 		}
 

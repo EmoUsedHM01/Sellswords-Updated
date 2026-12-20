@@ -13,9 +13,9 @@ this.ssu_brigand_agent <- this.inherit("scripts/ai/tactical/agents/bandit_melee_
 		local actor = this.m.Actor;
 		local canShoot = false;
 
-		foreach (gun in ::Mod_Sellswords.Firearms.getPistols(actor))
+		foreach (gun in ::SSU.Firearms.getPistols(actor))
 		{
-			if (gun.isLoaded() || ::Mod_Sellswords.Firearms.getAmmo(actor) > 0)
+			if (gun.isLoaded() || ::SSU.Firearms.getAmmo(actor) > 0)
 				canShoot = true;
 		}
 

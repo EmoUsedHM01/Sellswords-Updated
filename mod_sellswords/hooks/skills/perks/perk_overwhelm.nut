@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_overwhelm", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_overwhelm", function ( q ) {
 
 	q.onAdded <- function ()
 	{

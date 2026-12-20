@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_military_army_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_military_army_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -130,7 +130,7 @@
 				party = this.getFaction().spawnEntity(spawnpoints[i], origin.getName() + " Company", true, this.Const.World.Spawn.SsuNobleenhanced, this.Math.rand(80 + 0.1 * dc, 135) * this.getScaledDifficultyMult());
 			}				
 			party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + _faction.getBannerString());
-			party.setDescription(::Mod_Sellswords.Strings.send_military_army_action.Description);
+			party.setDescription(::SSU.Strings.send_military_army_action.Description);
 			party.setFootprintType(this.Const.World.FootprintsType.Nobles);
 			party.getFlags().set("IsRandomlySpawned", true);
 			party.getLoot().Money = this.Math.rand(50, 200);

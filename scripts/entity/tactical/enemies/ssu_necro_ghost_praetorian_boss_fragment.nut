@@ -127,7 +127,7 @@ this.ssu_necro_ghost_praetorian_boss_fragment <- ::inherit("scripts/entity/tacti
 		{
 			if (!_killer.isHiddenToPlayer())
 			{
-				::Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_praetorian_boss_fragment.Log, ::Const.UI.getColorizedEntityName(_killer)));
+				::Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghost_praetorian_boss_fragment.Log, ::Const.UI.getColorizedEntityName(_killer)));
 			}
 
 			local num = ::Math.rand(2, 3);

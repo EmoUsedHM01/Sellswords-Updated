@@ -4,9 +4,9 @@ this.ssu_swordlance <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_swordlance";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_swordlance.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_swordlance.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_swordlance.Categories;
+		this.m.Name = ::SSU.Strings.ssu_swordlance.Name;
+		this.m.Description = ::SSU.Strings.ssu_swordlance.Description;
+		this.m.Categories = ::SSU.Strings.ssu_swordlance.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_refined_swordlance_01.png";
 		this.m.Icon = "weapons/melee/ssu_refined_swordlance_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/patrol_roads_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/patrol_roads_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -21,7 +21,7 @@
 		{		
 			party = this.getFaction().spawnEntity(waypoints[0].getTile(), waypoints[0].getName() + " Noble man-at-arms", true, this.Const.World.Spawn.SsuNoblewithbaron, this.Math.rand(180 + 0.4 * dc, 375) * this.getReputationToDifficultyLightMult());
 			party.getSprite("body").setBrush("figure_player_legends_noble");
-			party.setDescription(::Mod_Sellswords.Strings.patrol_roads_action.Description1);
+			party.setDescription(::SSU.Strings.patrol_roads_action.Description1);
 			party.setFootprintType(this.Const.World.FootprintsType.Nobles);
 			party.getFlags().set("IsRandomlySpawned", true);
 			party.getLoot().Money = this.Math.rand(500, 2000);
@@ -35,7 +35,7 @@
 		{		
 			party = this.getFaction().spawnEntity(waypoints[0].getTile(), waypoints[0].getName() + " Company", true, this.Const.World.Spawn.Noble, this.Math.rand(120 + 0.4 * dc, 250) * this.getReputationToDifficultyLightMult());
 			party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + _faction.getBannerString());
-			party.setDescription(::Mod_Sellswords.Strings.patrol_roads_action.Description2);
+			party.setDescription(::SSU.Strings.patrol_roads_action.Description2);
 			party.setFootprintType(this.Const.World.FootprintsType.Nobles);
 			party.getFlags().set("IsRandomlySpawned", true);
 			party.getLoot().Money = this.Math.rand(50, 200);

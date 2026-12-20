@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/bandit_leader", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/bandit_leader", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -43,21 +43,21 @@
 			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 15.0)
 			{
 				if (roll <= 3.0)
-					::Mod_Sellswords.add_ghoul(this.actor, true);
+					::SSU.add_ghoul(this.actor, true);
 				else if (roll <= 6.0)
-					::Mod_Sellswords.add_ghoul(this.actor, false);
+					::SSU.add_ghoul(this.actor, false);
 				else if (roll <= 9.0)
-					::Mod_Sellswords.add_orc(this.actor, true);
+					::SSU.add_orc(this.actor, true);
 				else if (roll <= 12.0)
-					::Mod_Sellswords.add_orc(this.actor, false);
+					::SSU.add_orc(this.actor, false);
 				else
-					::Mod_Sellswords.add_unhold(this.actor, false);
+					::SSU.add_unhold(this.actor, false);
 			}
 		}
 	}
@@ -65,8 +65,8 @@
 	q.onDeath = @(__original) function(_killer, _skill, _tile, _fatalityType)
 	{
 		__original(_killer, _skill, _tile, _fatalityType);
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 	}
 
 	q.assignRandomEquipment = @( __original ) function()

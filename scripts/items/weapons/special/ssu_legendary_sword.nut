@@ -6,13 +6,13 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_sword";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_sword.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_sword.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_sword.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_sword.Description;
 		this.m.IconLarge = "weapons/melee/ssu_lightning_sword.png";
 		this.m.Icon = "weapons/melee/ssu_lightning_sword_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_sword.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_sword.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.TwoHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAgainstShields = true;
 		this.m.IsAoE = true;
@@ -41,13 +41,13 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_sword.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_sword.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_sword.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_sword.Tooltip2
 		});
 		
 		return result;

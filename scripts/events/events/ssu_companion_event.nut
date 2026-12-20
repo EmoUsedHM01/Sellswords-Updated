@@ -5,17 +5,17 @@ this.ssu_companion_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.ssu_companion";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_companion_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_companion_event.Title;
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_companion_event.Text1,
+			Text = ::SSU.Strings.ssu_companion_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_companion_event.Text2,
+					Text = ::SSU.Strings.ssu_companion_event.Text2,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -27,7 +27,7 @@ this.ssu_companion_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_companion_event.Text3,
+					Text = ::SSU.Strings.ssu_companion_event.Text3,
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();
@@ -45,7 +45,7 @@ this.ssu_companion_event <- this.inherit("scripts/events/event", {
 					"cr_aktk_background"
 				]);
 				local bag = this.new("scripts/items/accessory/legend_pack_large");
-				bag.m.Name = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_companion_event.Name, _event.m.Dude.getNameOnly());
+				bag.m.Name = ::SSU.text(::SSU.Strings.ssu_companion_event.Name, _event.m.Dude.getNameOnly());
 				_event.m.Dude.getItems().equip(bag);				
 				this.Characters.push(_event.m.Dude.getImagePath());
 			}

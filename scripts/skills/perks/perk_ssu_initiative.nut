@@ -25,7 +25,7 @@ this.perk_ssu_initiative <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_initiative.Tooltip, ini)
+			text = ::SSU.text(::SSU.Strings.perk_ssu_initiative.Tooltip, ini)
 		});
 
 		return tooltip;

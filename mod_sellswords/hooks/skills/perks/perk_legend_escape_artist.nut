@@ -1,4 +1,4 @@
-::Mod_Sellswords.autoBreakFree <- function( _skill, _chance, _rolled = null, _log = null )
+::SSU.autoBreakFree <- function( _skill, _chance, _rolled = null, _log = null )
 {
 	local _user = _skill.getContainer().getActor();
 	local skillsToCheck = [
@@ -21,7 +21,7 @@
 	local rolled = _rolled != null ? _rolled : ::Math.rand(1, 100);
 
 	if (rolled <= toHit) {
-		::Tactical.EventLog.logEx(::Mod_Sellswords.text(_log != null ? _log : ::Mod_Sellswords.Strings.perk_legend_escape_artist.Log1, ::Const.UI.getColorizedEntityName(_user), toHit, rolled));
+		::Tactical.EventLog.logEx(::SSU.text(_log != null ? _log : ::SSU.Strings.perk_legend_escape_artist.Log1, ::Const.UI.getColorizedEntityName(_user), toHit, rolled));
 
 		local soundFiles = [
 			"sounds/combat/break_free_net_01.wav",
@@ -67,14 +67,14 @@
 	} 
 	else 
 	{
-		::Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_escape_artist.Log2, ::Const.UI.getColorizedEntityName(_user), toHit, rolled));
+		::Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.perk_legend_escape_artist.Log2, ::Const.UI.getColorizedEntityName(_user), toHit, rolled));
 
 		if (_skill.m.SoundOnMiss.len() != 0)
 			::Sound.play(_skill.m.SoundOnMiss[::Math.rand(0, _skill.m.SoundOnMiss.len() - 1)], ::Const.Sound.Volume.Skill, _user.getTile().Pos);
 	}
 }
 
-::Mod_Sellswords.dodgeRooting <- function( _effect )
+::SSU.dodgeRooting <- function( _effect )
 {
 	local actor = _effect.getContainer().getActor();
 	if (!actor.getSkills().hasSkill("perk.legend_freedom_of_movement") && !actor.getSkills().hasSkill("perk.legend_escape_artist"))
@@ -89,15 +89,15 @@
 		if (::MSU.isNull(_tag.Effect) || ::MSU.isNull(_tag.Effect.getContainer()) || !_tag.Effect.getContainer().getActor().isAlive())
 			return;
 
-		::Mod_Sellswords.autoBreakFree(_tag.Effect, _tag.Chance, _tag.Rolled, ::Mod_Sellswords.Strings.perk_legend_escape_artist.Log3);
+		::SSU.autoBreakFree(_tag.Effect, _tag.Chance, _tag.Rolled, ::SSU.Strings.perk_legend_escape_artist.Log3);
 	}, { Effect = ::WeakTableRef(_effect), Chance = chance, Rolled = rolled });
 }
 
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_escape_artist", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_escape_artist", function ( q ) {
 
 	q.onTurnStart <- function()
 	{
-		::Mod_Sellswords.autoBreakFree(this, 95);
+		::SSU.autoBreakFree(this, 95);
 	}
 
 });

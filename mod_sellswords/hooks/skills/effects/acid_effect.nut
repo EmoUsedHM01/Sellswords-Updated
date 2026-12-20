@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/acid_effect", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/acid_effect", function( q ) {
 
 	q.m.Concentrate <- false;
 

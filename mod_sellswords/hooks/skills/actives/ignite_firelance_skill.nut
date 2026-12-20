@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/ignite_firelance_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/ignite_firelance_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -17,7 +17,7 @@
 		{
 			if (tooltip.id != 6 || tooltip.icon != "ui/icons/hitchance.png") continue;
 
-			tooltip.text = ::Mod_Sellswords.Strings.ignite_firelance_skill.Tooltip;
+			tooltip.text = ::SSU.Strings.ignite_firelance_skill.Tooltip;
 			break;
 		}
 		

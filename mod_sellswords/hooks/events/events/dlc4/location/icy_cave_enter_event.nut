@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc4/location/icy_cave_enter_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc4/location/icy_cave_enter_event", function ( q ) {
 
 	// every id on the item, the item itself and each of its layers
 	q.ssuGetIDs <- function( _item )
@@ -63,7 +63,7 @@
 	q.create = @(__original) function()
 	{
 		__original();
-		local strings = ::Mod_Sellswords.Strings.icy_cave_enter_event;
+		local strings = ::SSU.Strings.icy_cave_enter_event;
 		local leave = {
 			Text = strings.Leave,
 			function getResult( _event )
@@ -225,7 +225,7 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/" + item.getIcon(),
-						text = ::Mod_Sellswords.text(strings.Gain, item.getName())
+						text = ::SSU.text(strings.Gain, item.getName())
 					});
 				}
 			}

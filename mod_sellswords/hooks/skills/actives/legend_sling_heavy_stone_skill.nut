@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_sling_heavy_stone_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_sling_heavy_stone_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -16,7 +16,7 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.legend_sling_heavy_stone_skill.Tooltip1
+				text = ::SSU.Strings.legend_sling_heavy_stone_skill.Tooltip1
 			});	
 		}
 		else
@@ -25,7 +25,7 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.legend_sling_heavy_stone_skill.Tooltip2
+				text = ::SSU.Strings.legend_sling_heavy_stone_skill.Tooltip2
 			});	
 		}
 
@@ -35,7 +35,7 @@
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.legend_sling_heavy_stone_skill.Tooltip3
+				text = ::SSU.Strings.legend_sling_heavy_stone_skill.Tooltip3
 			});
 		}
 
@@ -60,7 +60,7 @@
 						_targetEntity.getSkills().add(this.new("scripts/skills/effects/stunned_effect"));
 				
 				if (!user.isHiddenToPlayer() && targetTile.IsVisibleForPlayer)
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_sling_heavy_stone_skill.Log, this.Const.UI.getColorizedEntityName(user), this.Const.UI.getColorizedEntityName(_targetEntity)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.legend_sling_heavy_stone_skill.Log, this.Const.UI.getColorizedEntityName(user), this.Const.UI.getColorizedEntityName(_targetEntity)));
 			}
 		}
 	}

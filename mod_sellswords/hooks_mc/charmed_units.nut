@@ -114,7 +114,7 @@ local dryads = {
 };
 
 // greenskins become the vanilla or Legends type outright
-::Mod_Sellswords.CharmedTypes <- {};
+::SSU.CharmedTypes <- {};
 local remapped = {
 	SsuOrcGrunt = "OrcYoung",
 	SsuOrcVanguard = "OrcBerserker",
@@ -159,17 +159,17 @@ foreach (ssu, background in dryads)
 foreach (ssu, to in remapped)
 {
 	if ((ssu in ::Const.EntityType) && (to in ::Const.EntityType))
-		::Mod_Sellswords.CharmedTypes[::Const.EntityType[ssu]] <- ::Const.EntityType[to];
+		::SSU.CharmedTypes[::Const.EntityType[ssu]] <- ::Const.EntityType[to];
 }
 
 local typeToInfo = ::Const.CharmedUtilities.TypeToInfo;
 ::Const.CharmedUtilities.TypeToInfo = function( _entity, _returnViable = false )
 {
 	local type = _entity.getType();
-	if (!(type in ::Mod_Sellswords.CharmedTypes))
+	if (!(type in ::SSU.CharmedTypes))
 		return typeToInfo.call(this, _entity, _returnViable);
 
-	type = ::Mod_Sellswords.CharmedTypes[type];
+	type = ::SSU.CharmedTypes[type];
 
 	if (_returnViable)
 		return ::Const.CharmedUnits.getRequirements(type, _entity.getFlags().has("human"));

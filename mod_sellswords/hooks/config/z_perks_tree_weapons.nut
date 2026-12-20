@@ -21,9 +21,9 @@ if (index != null)
 // Firearm tree
 ::Const.Perks.FirearmTree <- {
 	ID = "FirearmTree",
-	Name = ::Mod_Sellswords.Strings.ssu_firearms.TreeName,
+	Name = ::SSU.Strings.ssu_firearms.TreeName,
 	Icon = "ui/perks/ssu_mastery_firearm.png",
-	Descriptions = ::Mod_Sellswords.Strings.ssu_firearms.TreeDescriptions,
+	Descriptions = ::SSU.Strings.ssu_firearms.TreeDescriptions,
 	Attributes = clone ::Legends.Backgrounds.EmptyAttr,
 	Tree = [
 		[],

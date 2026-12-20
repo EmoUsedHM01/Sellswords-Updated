@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/oriental/heavy_southern_mace", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/oriental/heavy_southern_mace", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

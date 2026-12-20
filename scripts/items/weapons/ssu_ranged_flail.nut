@@ -4,8 +4,8 @@ this.ssu_ranged_flail <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_ranged_flail";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_ranged_flail.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_ranged_flail.Description;
+		this.m.Name = ::SSU.Strings.ssu_ranged_flail.Name;
+		this.m.Description = ::SSU.Strings.ssu_ranged_flail.Description;
 		this.m.IconLarge = "weapons/melee/ssu_refined_poleflail_01.png";
 		this.m.Icon = "weapons/melee/ssu_refined_poleflail_01_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Flail;

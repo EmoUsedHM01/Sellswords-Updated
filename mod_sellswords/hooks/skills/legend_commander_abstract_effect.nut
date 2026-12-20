@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/legend_commander_abstract_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/legend_commander_abstract_effect", function ( q ) {
 
 	q.removeFromAll = @(__original) function()
 	{
@@ -10,7 +10,7 @@
 		local id = this.m.ID;
 		local commander = this.getCommander();
 
-		foreach (ally in ::Mod_Sellswords.HookHelper.getAllies(actor))
+		foreach (ally in ::SSU.HookHelper.getAllies(actor))
 		{
 			local effect = ally.getSkills().getSkillByID(id);
 

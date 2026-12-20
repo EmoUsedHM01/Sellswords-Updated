@@ -1,7 +1,7 @@
 this.ssu_dryad_lindy_tail <- this.inherit("scripts/entity/tactical/actor", {
 	m = {
 		Body = null,
-		Name = ::Mod_Sellswords.Strings.ssu_dryad_lindy_tail.Name
+		Name = ::SSU.Strings.ssu_dryad_lindy_tail.Name
 	},
 	function create()
 	{
@@ -312,7 +312,7 @@ this.ssu_dryad_lindy_tail <- this.inherit("scripts/entity/tactical/actor", {
 			{
 				overflowDamage = overflowDamage - this.m.Body.m.BaseProperties.Armor[_hitInfo.BodyPart] * this.m.Body.m.BaseProperties.ArmorMult[_hitInfo.BodyPart];
 				this.m.Body.m.BaseProperties.Armor[_hitInfo.BodyPart] = this.Math.max(0, this.m.Body.m.BaseProperties.Armor[_hitInfo.BodyPart] * this.m.Body.m.BaseProperties.ArmorMult[_hitInfo.BodyPart] - _hitInfo.DamageArmor);
-				this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_lindy_tail.Log1, this.Const.UI.getColorizedEntityName(this), this.Math.floor(_hitInfo.DamageArmor)));
+				this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_dryad_lindy_tail.Log1, this.Const.UI.getColorizedEntityName(this), this.Math.floor(_hitInfo.DamageArmor)));
 			}
 
 			if (overflowDamage > 0)
@@ -391,17 +391,17 @@ this.ssu_dryad_lindy_tail <- this.inherit("scripts/entity/tactical/actor", {
 
 					if (this.isPlayerControlled() || !this.isHiddenToPlayer())
 					{
-						this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_lindy_tail.Log2, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage), injury.getNameOnly()));
+						this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_dryad_lindy_tail.Log2, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage), injury.getNameOnly()));
 					}
 				}
 				else if (damage > 0 && !this.isHiddenToPlayer())
 				{
-					this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_lindy_tail.Log3, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage)));
+					this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_dryad_lindy_tail.Log3, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage)));
 				}
 			}
 			else if (damage > 0 && !this.isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_lindy_tail.Log3, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage)));
+				this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_dryad_lindy_tail.Log3, this.Const.UI.getColorizedEntityName(this), this.Const.Strings.BodyPartName[_hitInfo.BodyPart], this.Math.floor(damage)));
 			}
 
 			if (this.m.Body.m.MoraleState != this.Const.MoraleState.Ignore && damage > this.Const.Morale.OnHitMinDamage && this.getCurrentProperties().IsAffectedByLosingHitpoints)

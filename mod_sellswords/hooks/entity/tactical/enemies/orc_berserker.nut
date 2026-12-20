@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/orc_berserker", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/orc_berserker", function ( q ) {
 
 	q.create = @( __original ) function()
 	{
@@ -164,7 +164,7 @@
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

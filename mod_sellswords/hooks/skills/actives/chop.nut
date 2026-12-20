@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/chop", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/chop", function ( q ) {
 	q.m.infantry <- false;
 	q.m.IsOrcWeapon <- false;
 
@@ -19,11 +19,11 @@
 
 			if (this.m.infantry)
 			{
-				tooltip.text = ::Mod_Sellswords.Strings.chop.Tooltip1;
+				tooltip.text = ::SSU.Strings.chop.Tooltip1;
 			}
 			else
 			{
-				tooltip.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.chop.Tooltip2, cd);
+				tooltip.text = ::SSU.text(::SSU.Strings.chop.Tooltip2, cd);
 			}
 
 			break;
@@ -35,7 +35,7 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.chop.Tooltip3
+				text = ::SSU.Strings.chop.Tooltip3
 			});
 		}
 

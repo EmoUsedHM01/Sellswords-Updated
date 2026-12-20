@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/hex_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/hex_skill", function ( q ) {
 
 	q.onDelayedEffect = @( __original ) function ( _tag )
 	{
@@ -11,7 +11,7 @@
 		{
 			if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.hex_skill.Log1, this.Const.UI.getColorizedEntityName(target)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.hex_skill.Log1, this.Const.UI.getColorizedEntityName(target)));
 			}
 
 			return false;
@@ -19,7 +19,7 @@
 
 		if (!_user.isHiddenToPlayer() || _targetTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.hex_skill.Log2, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.hex_skill.Log2, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
 
 			if (this.m.SoundOnHit.len() != 0)
 			{

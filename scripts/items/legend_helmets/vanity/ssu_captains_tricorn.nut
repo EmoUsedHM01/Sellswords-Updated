@@ -5,9 +5,9 @@ this.ssu_captains_tricorn <- this.inherit("scripts/items/legend_helmets/legend_h
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Vanity;
 		this.m.ID = "armor.head.ssu_captains_tricorn";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_captains_tricorn.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_captains_tricorn.Description;
-		this.m.ArmorDescription = ::Mod_Sellswords.Strings.ssu_captains_tricorn.ArmorDescription;
+		this.m.Name = ::SSU.Strings.ssu_captains_tricorn.Name;
+		this.m.Description = ::SSU.Strings.ssu_captains_tricorn.Description;
+		this.m.ArmorDescription = ::SSU.Strings.ssu_captains_tricorn.ArmorDescription;
 		this.m.Variants = [
 			1,
 			2,

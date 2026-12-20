@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/racial/vampire_racial", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/racial/vampire_racial", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
 		
-		this.m.Name = ::Mod_Sellswords.Strings.vampire_racial.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.vampire_racial.Description;
+		this.m.Name = ::SSU.Strings.vampire_racial.Name;
+		this.m.Description = ::SSU.Strings.vampire_racial.Description;
 		this.m.Icon = "ui/racial/ssu_racial_vampire.png";
 		this.m.Type = this.Const.SkillType.Racial | this.Const.SkillType.StatusEffect;
 		this.m.IsHidden = false;
@@ -28,25 +28,25 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/damage_received.png",
-				text = ::Mod_Sellswords.Strings.vampire_racial.Tooltip1
+				text = ::SSU.Strings.vampire_racial.Tooltip1
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/miniboss.png",
-				text = ::Mod_Sellswords.Strings.vampire_racial.Tooltip2
+				text = ::SSU.Strings.vampire_racial.Tooltip2
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.Strings.vampire_racial.Tooltip3
+				text = ::SSU.Strings.vampire_racial.Tooltip3
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.vampire_racial.Tooltip4
+				text = ::SSU.Strings.vampire_racial.Tooltip4
 			}
 		];
 	}

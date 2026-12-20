@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/throw_dirt_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/throw_dirt_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.throw_dirt_skill.Description;
+		this.m.Description = ::SSU.Strings.throw_dirt_skill.Description;
 		this.m.Icon = "skills/active_215.png";
 		this.m.IconDisabled = "skills/active_215_sw.png";
 		this.m.IsUsingHitchance = false;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/objective/donkey", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/objective/donkey", function(q)
 {
 	q.onInit = @(__original) function()
 	{

@@ -174,7 +174,7 @@ this.ssu_guardsman_pol <- this.inherit("scripts/entity/tactical/human", {
 			]);
 			this.m.Items.equip(helm);
 
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_lithe"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_in_the_zone"));				
 		}
@@ -222,7 +222,7 @@ this.ssu_guardsman_pol <- this.inherit("scripts/entity/tactical/human", {
 			]);
 			this.m.Items.equip(helm);
 
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 			this.m.Skills.add(this.new("scripts/skills/effects/dodge_effect"));	
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_nimble"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_freedom_of_movement"));

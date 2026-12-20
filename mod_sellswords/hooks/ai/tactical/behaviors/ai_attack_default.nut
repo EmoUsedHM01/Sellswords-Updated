@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ai/tactical/behaviors/ai_attack_default", function ( q ) {
+::SSU.HooksMod.hook("scripts/ai/tactical/behaviors/ai_attack_default", function ( q ) {
 
 	q.m.PossibleSkills.extend([
 		"actives.ssu_earth_hammer_smite",

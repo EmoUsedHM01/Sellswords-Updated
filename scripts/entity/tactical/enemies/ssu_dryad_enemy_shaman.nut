@@ -81,7 +81,7 @@ this.ssu_dryad_enemy_shaman <- this.inherit("scripts/entity/tactical/human", {
 			]
 		]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 	}
 
 });

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/goblin_wolfrider", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/goblin_wolfrider", function(q)
 {
 	q.onInit = @( __original ) function()
 	{
@@ -46,7 +46,7 @@
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_nimble"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_dodge"));			
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	};
 

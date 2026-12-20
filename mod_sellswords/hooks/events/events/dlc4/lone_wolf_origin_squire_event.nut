@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc4/lone_wolf_origin_squire_event", function ( q )
+::SSU.HooksMod.hook("scripts/events/events/dlc4/lone_wolf_origin_squire_event", function ( q )
 {
 	q.onUpdateScore = @(__original) function()
 	{

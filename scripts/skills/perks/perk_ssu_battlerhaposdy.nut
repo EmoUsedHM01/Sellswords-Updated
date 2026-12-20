@@ -38,13 +38,13 @@ this.perk_ssu_battlerhaposdy <- this.inherit("scripts/skills/skill", {
 			id = 10,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_battlerhaposdy.Tooltip1, this.getSkillBonus())
+			text = ::SSU.text(::SSU.Strings.perk_ssu_battlerhaposdy.Tooltip1, this.getSkillBonus())
 		});
 		tooltip.push({
 			id = 10,
 			type = "text",
 			icon = "ui/icons/initiative.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_battlerhaposdy.Tooltip2, this.getSkillBonus())
+			text = ::SSU.text(::SSU.Strings.perk_ssu_battlerhaposdy.Tooltip2, this.getSkillBonus())
 		});		
 
 		local APBonus = this.getAPBonus();
@@ -54,7 +54,7 @@ this.perk_ssu_battlerhaposdy <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/action_points.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_battlerhaposdy.Tooltip3, APBonus)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_battlerhaposdy.Tooltip3, APBonus)
 			});
 		}
 

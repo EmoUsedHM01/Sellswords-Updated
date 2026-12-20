@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_safeguard_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_safeguard_skill", function ( q ) {
 
 	q.getTooltip = @( __original ) function ()
 	{
@@ -7,7 +7,7 @@
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.legend_safeguard_skill.Tooltip
+			text = ::SSU.Strings.legend_safeguard_skill.Tooltip
 		});
 		return ret;
 	}

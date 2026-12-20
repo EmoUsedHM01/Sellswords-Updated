@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/oriental/two_handed_saif", function( q ) 
+::SSU.HooksMod.hook("scripts/items/weapons/oriental/two_handed_saif", function( q ) 
 {
 	q.create = @(__original) function()
 	{

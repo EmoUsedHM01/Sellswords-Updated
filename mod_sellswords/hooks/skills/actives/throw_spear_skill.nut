@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/throw_spear_skill", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/throw_spear_skill", function( q ) {
 	q.calculateDamage = @(__original) function (_target)
 	{
 		local damage = __original(_target);

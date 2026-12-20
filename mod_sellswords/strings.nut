@@ -1,6 +1,6 @@
-::Mod_Sellswords.Strings <- {};
+::SSU.Strings <- {};
 
-::Mod_Sellswords.text <- function ( _text, ... )
+::SSU.text <- function ( _text, ... )
 {
 	foreach( i, value in vargv )
 	{
@@ -18,7 +18,7 @@
 	return _text;
 }
 
-::Mod_Sellswords.refreshStrings <- function ()
+::SSU.refreshStrings <- function ()
 {
 	foreach( def in ::Const.Perks.PerkDefObjects )
 	{
@@ -28,11 +28,11 @@
 		if (def.Const.find("Ssu") == 0 && def.Const in ::Const.Strings.PerkName)
 			def.Name = ::Const.Strings.PerkName[def.Const];
 
-		if (def.Const in ::Mod_Sellswords.Strings.PerkDescriptions)
+		if (def.Const in ::SSU.Strings.PerkDescriptions)
 			def.Tooltip = ::Const.Strings.PerkDescription[def.Const];
 	}
 
-	foreach( key, names in ::Mod_Sellswords.Strings.Entity )
+	foreach( key, names in ::SSU.Strings.Entity )
 	{
 		local id = ::Const.EntityType[key];
 		::Const.Strings.EntityName[id] = names[0];
@@ -43,7 +43,7 @@
 // ---------------------------------------------------------------------------
 // Enemy names, singular then plural
 // ---------------------------------------------------------------------------
-::Mod_Sellswords.Strings.Entity <- {
+::SSU.Strings.Entity <- {
 	SsuSellswordRanger = ["Sellsword Ranger", "Sellsword Rangers"],
 	SsuSellsword = ["Sellsword", "Sellswords"],
 	SsuSellswordElite = ["Sellsword Elite", "Sellsword Elites"],
@@ -1429,15 +1429,6 @@ Learn to master the chaos of battle.
 • If all the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
 ";
 
-::Const.Strings.PerkName.SsuNavigator <- "Navigator";
-
-::Const.Strings.PerkDescription.SsuNavigator <- @"
-Share your expertise in navigation with your allies.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Grant [color=%perk%]Pathfinder[/color] to all allies adjacent to you at both the start and the end of your turn as long as you are not engaged in melee.
-";
-
 ::Const.Strings.PerkName.SsuIronsideweak <- "Iron-hide";
 
 ::Const.Strings.PerkDescription.SsuIronsideweak <- @"
@@ -1529,20 +1520,6 @@ Take advantage of the fear in their eyes.
 • Gain a stacking buff to Melee and Ranged Skill when attacking an enemy with a lower morale state than yours, and gain an additional bonus based on their total Fatigue percentage.
 
 • Gain [color=%positive%]+5[/color] melee skill and half that as ranged skill for each difference in morale tier, and an additional [color=%positive%]1[/color] for each 20% of their accumulated Fatigue.
-";
-
-::Const.Strings.PerkName.SsuReachadvantage <- "Reach Advantage";
-
-::Const.Strings.PerkDescription.SsuReachadvantage <- @"
-[color=%negative%][u]Requires:[/u] Two-Handed Melee Weapon[/color]
-Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Mark the enemies adjacent to you at the start of the turn, and gain [color=%positive%]+100%[/color] of your melee skill as melee defense against them until waiting or ending your turn.
-
-• When attacked by a marked opponent, reduce incoming damage by [color=%negative%]80%[/color].
-
-• You also prevent them from approaching your Zone of Control with a [color=%perk%]Spearwall[/color]-like attack which deals [color=%negative%]20%[/color] total damage.
 ";
 
 ::Const.Strings.PerkName.SsuAssistance <- "Assistance";
@@ -2191,7 +2168,7 @@ Unleash an arcing barrage of lightning!
 ";
 
 // perks whose description SSU sets, read by refreshStrings
-::Mod_Sellswords.Strings.PerkDescriptions <- {
+::SSU.Strings.PerkDescriptions <- {
 	SsuNecroZombieUndying = true,
 	SsuNecroZombieFeasting = true,
 	SsuNecroZombieInfectious = true,
@@ -2236,7 +2213,6 @@ Unleash an arcing barrage of lightning!
 	SsuBattlerhaposdy = true,
 	SsuPerseverance = true,
 	SsuTic = true,
-	SsuNavigator = true,
 	SsuIronsideweak = true,
 	SsuBruiser = true,
 	SsuTrumpcard = true,
@@ -2246,7 +2222,6 @@ Unleash an arcing barrage of lightning!
 	SsuBlockmaster = true,
 	SsuDiscipline = true,
 	SsuRavager = true,
-	SsuReachadvantage = true,
 	SsuAssistance = true,
 	SsuParthianshot = true,
 	SsuDryadSummonWolf = true,
@@ -2309,53 +2284,53 @@ Unleash an arcing barrage of lightning!
 // Texts of each script and hook, one table per file
 // ---------------------------------------------------------------------------
 // mod_sellswords\hooks\config\z_perks_tree_class.nut
-::Mod_Sellswords.Strings.z_perks_tree_class <- {
+::SSU.Strings.z_perks_tree_class <- {
 	Name = "Veteran"
 };
 
 // mod_sellswords\hooks\config\z_perks_tree_magic.nut
-::Mod_Sellswords.Strings.z_perks_tree_magic <- {
+::SSU.Strings.z_perks_tree_magic <- {
 	Name1 = "Dryad Shaman",
 	Name2 = "Dryad Tamer"
 };
 
 // mod_sellswords\hooks\contracts\contracts\barbarian_king_contract.nut
-::Mod_Sellswords.Strings.barbarian_king_contract <- {
+::SSU.Strings.barbarian_king_contract <- {
 	Description = "A mighty warhost of barbarian tribes, united by a self-proclaimed barbarian king."
 };
 
 // mod_sellswords\hooks\contracts\contracts\break_greenskin_siege_contract.nut
-::Mod_Sellswords.Strings.break_greenskin_siege_contract <- {
+::SSU.Strings.break_greenskin_siege_contract <- {
 	Description1 = "Professional soldiers in service to local lords.",
 	Description2 = "A horde of greenskins and their siege engines.",
 	Description3 = "A horde of greenskins marching to war."
 };
 
 // mod_sellswords\hooks\contracts\contracts\confront_warlord_contract.nut
-::Mod_Sellswords.Strings.confront_warlord_contract <- {
+::SSU.Strings.confront_warlord_contract <- {
 	Description = "A horde of greenskins led by a fearsome orc warlord."
 };
 
 // mod_sellswords\hooks\contracts\contracts\conquer_holy_site_contract.nut
-::Mod_Sellswords.Strings.conquer_holy_site_contract <- {
+::SSU.Strings.conquer_holy_site_contract <- {
 	Description1 = "Professional soldiers in service to local lords.",
 	Description2 = "Conscripted soldiers loyal to their city state."
 };
 
 // mod_sellswords\hooks\contracts\contracts\conquer_holy_site_southern_contract.nut
-::Mod_Sellswords.Strings.conquer_holy_site_southern_contract <- {
+::SSU.Strings.conquer_holy_site_southern_contract <- {
 	Description1 = "Conscripted soldiers loyal to their city state.",
 	Description2 = "Professional soldiers in service to local lords."
 };
 
 // mod_sellswords\hooks\contracts\contracts\decisive_battle_contract.nut
-::Mod_Sellswords.Strings.decisive_battle_contract <- {
+::SSU.Strings.decisive_battle_contract <- {
 	Description1 = "Professional soldiers in service to local lords.",
 	Description2 = "A caravan with armed escorts transporting provisions, supplies and equipment between settlements."
 };
 
 // mod_sellswords\hooks\contracts\contracts\defend_holy_site_contract.nut
-::Mod_Sellswords.Strings.defend_holy_site_contract <- {
+::SSU.Strings.defend_holy_site_contract <- {
 	Description1 = "Conscripted soldiers loyal to their city state.",
 	Tooltip1 = "You gain {1}",
 	Tooltip2 = "You gain [color={1}]+{2}[/color] Tools and Supplies.",
@@ -2363,104 +2338,104 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\contracts\contracts\defend_holy_site_southern_contract.nut
-::Mod_Sellswords.Strings.defend_holy_site_southern_contract <- {
+::SSU.Strings.defend_holy_site_southern_contract <- {
 	Description = "Professional soldiers in service to local lords."
 };
 
 // mod_sellswords\hooks\contracts\contracts\deliver_item_contract.nut
-::Mod_Sellswords.Strings.deliver_item_contract <- {
+::SSU.Strings.deliver_item_contract <- {
 	Tooltip = "You gain [color={1}]{2}[/color] Crowns and [color={3}]{4}[/color] Experience"
 };
 
 // mod_sellswords\hooks\contracts\contracts\free_greenskin_prisoners_contract.nut
-::Mod_Sellswords.Strings.free_greenskin_prisoners_contract <- {
+::SSU.Strings.free_greenskin_prisoners_contract <- {
 	Description = "A horde of greenskins marching to war."
 };
 
 // mod_sellswords\hooks\contracts\contracts\hold_chokepoint_contract.nut
-::Mod_Sellswords.Strings.hold_chokepoint_contract <- {
+::SSU.Strings.hold_chokepoint_contract <- {
 	Description1 = "Professional soldiers in service to local lords.",
 	Description2 = "Conscripted soldiers loyal to their city state."
 };
 
 // mod_sellswords\hooks\contracts\contracts\last_stand_contract.nut
-::Mod_Sellswords.Strings.last_stand_contract <- {
+::SSU.Strings.last_stand_contract <- {
 	Description = "A legion of walking dead, back to claim from the living what was once theirs."
 };
 
 // mod_sellswords\hooks\contracts\contracts\legend_barbarian_prisoner_contract.nut
-::Mod_Sellswords.Strings.legend_barbarian_prisoner_contract <- {
+::SSU.Strings.legend_barbarian_prisoner_contract <- {
 	Description = "These savages would like to have their buddy back."
 };
 
 // mod_sellswords\hooks\contracts\contracts\legend_deliver_money_contract.nut
-::Mod_Sellswords.Strings.legend_deliver_money_contract <- {
+::SSU.Strings.legend_deliver_money_contract <- {
 	Tooltip = "You gain [color={1}]{2}[/color] Crowns and [color={3}]{4}[/color] Experience"
 };
 
 // mod_sellswords\hooks\contracts\contracts\privateering_contract.nut
-::Mod_Sellswords.Strings.privateering_contract <- {
+::SSU.Strings.privateering_contract <- {
 	Description = "Professional soldiers in service to local lords."
 };
 
 // mod_sellswords\hooks\contracts\contracts\return_item_contract.nut
-::Mod_Sellswords.Strings.return_item_contract <- {
+::SSU.Strings.return_item_contract <- {
 	Description = "A group of thieves and bandits."
 };
 
 // mod_sellswords\hooks\contracts\contracts\siege_fortification_contract.nut
-::Mod_Sellswords.Strings.siege_fortification_contract <- {
+::SSU.Strings.siege_fortification_contract <- {
 	Description1 = "Professional soldiers in service to local lords.",
 	Description2 = "A caravan with armed escorts transporting provisions, supplies and equipment between settlements."
 };
 
 // mod_sellswords\hooks\contracts\contracts\tutorial_contract.nut
-::Mod_Sellswords.Strings.tutorial_contract <- {
+::SSU.Strings.tutorial_contract <- {
 	Description = "A mighty warhost of barbarian tribes, united by a self-proclaimed barbarian king."
 };
 
 // mod_sellswords\hooks\entity\tactical\legend_skeleton.nut
-::Mod_Sellswords.Strings.legend_skeleton <- {
+::SSU.Strings.legend_skeleton <- {
 	Name = "Raised Skeleton"
 };
 
 // mod_sellswords\hooks\entity\tactical\legend_zombie.nut
-::Mod_Sellswords.Strings.legend_zombie <- {
+::SSU.Strings.legend_zombie <- {
 	Name = "Raised Wiederganger"
 };
 
 // mod_sellswords\hooks\entity\tactical\tactical_entity_manager.nut
-::Mod_Sellswords.Strings.tactical_entity_manager <- {
+::SSU.Strings.tactical_entity_manager <- {
 	Log = "{1} has risen from the dead"
 };
 
 // mod_sellswords\hooks\entity\world\entity_manager.nut
-::Mod_Sellswords.Strings.entity_manager <- {
+::SSU.Strings.entity_manager <- {
 	Description = "A free mercenary company travelling the lands and lending their swords to the highest bidder."
 };
 
 // mod_sellswords\hooks\entity\world\locations\legendary\black_monolith_location.nut
-::Mod_Sellswords.Strings.black_monolith_location <- {
+::SSU.Strings.black_monolith_location <- {
 	Name = "Black Monolith"
 };
 
 // mod_sellswords\hooks\events\events\dlc2\witchhut_destroyed_event.nut
-::Mod_Sellswords.Strings.witchhut_destroyed_event <- {
+::SSU.Strings.witchhut_destroyed_event <- {
 	Tooltip = "You gain {1}{2}"
 };
 
 // mod_sellswords\hooks\events\events\location\abandoned_village_enter_event.nut
-::Mod_Sellswords.Strings.abandoned_village_enter_event <- {
+::SSU.Strings.abandoned_village_enter_event <- {
 	Tooltip = "You gain {1}"
 };
 
 // mod_sellswords\hooks\events\events\dlc4\location\tundra_elk_destroyed_event.nut
-::Mod_Sellswords.Strings.tundra_elk_destroyed_event <- {
+::SSU.Strings.tundra_elk_destroyed_event <- {
 	Hint = "\n\nBefore the company can move on, a wind comes down out of the north and carries a sound with it, a dull and steady knocking like a pick being put to ice over and over again. It is coming from the direction of that cave. %randombrother% cocks an ear to it and spits.%SPEECH_ON%Tell me I\'m not the only one hearing that.%SPEECH_OFF%The whole company hears it. Stranger still, the knocking grows louder the closer you hold the armor, and when you lift the horned helm to your ear it is as though the sound were coming from somewhere inside of it. You\'ve half a mind to strap the both of them onto one of the men and march the poor bastard back to that hole in the ice to see what answers. The other half of your mind wonders what sort of captain would do such a thing, and already knows."
 };
 
 // mod_sellswords\hooks\events\events\dlc4\location\icy_cave_enter_event.nut
-::Mod_Sellswords.Strings.icy_cave_enter_event <- {
+::SSU.Strings.icy_cave_enter_event <- {
 	Title = "As you approach...",
 	TitleAfter = "After the battle...",
 	Silent = "[img]gfx/ui/events/event_144.png[/img]{You return to the hole in the ice to find its maw barred once more, the icicles grown back twice as thick, as though the mouth of the cave had shut its teeth behind you. The men hack at them for a spell and get little for their trouble but numb hands and notched blades, and what ice they do break away seems to have crept back by the time they turn around from catching their breath. The rear passage is sealed over just the same.\n\nPeering between the bars, you look down the slope to the frozen river. The body is not where you left it. Something sits hunched upon the ice with its back to you instead, chipping away at the river in a slow and steady rhythm, and it does not so much as flinch when you call out. Only when you turn to leave does a voice drift up from below, clear as a bell and without a trace of an echo.%SPEECH_ON%Not yet, not yet, the table is not set. Run along, little captain, and come again another day, when you have brought me someone fit to play.%SPEECH_OFF%The chipping resumes. Whatever it is waiting for, it is plainly not you, and one of the sellswords remarks that this is the best news he has had all week.}",
@@ -2475,12 +2450,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\events\events\dlc8\lindwurm_slayer_event.nut
-::Mod_Sellswords.Strings.lindwurm_slayer_event <- {
+::SSU.Strings.lindwurm_slayer_event <- {
 	RawDescription = "{%name% is a supposedly famous monster hunter with a particular talent for slaying lindwurms. He says he is the son of Dirk the Dragonslayer, the monster hunter who ostensibly slew the last living dragon.}"
 };
 
 // mod_sellswords\hooks\events\events\dlc8\oathbreaker_event.nut
-::Mod_Sellswords.Strings.oathbreaker_event <- {
+::SSU.Strings.oathbreaker_event <- {
 	Tooltip1 = "You gain {1}{2}",
 	Tooltip2 = "You lose [color={1}]9,000[/color] Crowns",
 	Title = "the Oathbreaker",
@@ -2488,158 +2463,158 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\events\events\dlc8\oathtakers_all_oaths_complete_event.nut
-::Mod_Sellswords.Strings.oathtakers_all_oaths_complete_event <- {
+::SSU.Strings.oathtakers_all_oaths_complete_event <- {
 	Tooltip = "{1} gains [color={2}]+2[/color] for ALL attributes"
 };
 
 // mod_sellswords\hooks\events\events\legends\legend_mummy_enter_event.nut
-::Mod_Sellswords.Strings.legend_mummy_enter_event <- {
+::SSU.Strings.legend_mummy_enter_event <- {
 	Title = "After the battle...",
 	Tooltip = "You gain {1}"
 };
 
 // mod_sellswords\hooks\events\events\special\ambition_fulfilled_event.nut
-::Mod_Sellswords.Strings.ambition_fulfilled_event <- {
+::SSU.Strings.ambition_fulfilled_event <- {
 	Tooltip1 = "The company gained renown",
 	Tooltip2 = "You went above and beyond in fulfilling the Oath",
 	Title = "{1} Fulfilled"
 };
 
 // mod_sellswords\hooks\factions\actions\patrol_roads_action.nut
-::Mod_Sellswords.Strings.patrol_roads_action <- {
+::SSU.Strings.patrol_roads_action <- {
 	Description1 = "Soldiers typically well-versed in the use of arms and served as a fully armoured heavy cavalryman.",
 	Description2 = "Professional soldiers in service to local lords."
 };
 
 // mod_sellswords\hooks\factions\actions\send_bandit_ambushers_action.nut
-::Mod_Sellswords.Strings.send_bandit_ambushers_action <- {
+::SSU.Strings.send_bandit_ambushers_action <- {
 	Description = "A rough and tough band of brigands preying on the weak."
 };
 
 // mod_sellswords\hooks\factions\actions\send_barbarian_ambushers_action.nut
-::Mod_Sellswords.Strings.send_barbarian_ambushers_action <- {
+::SSU.Strings.send_barbarian_ambushers_action <- {
 	Description = "A warband of barbarian tribals."
 };
 
 // mod_sellswords\hooks\factions\actions\send_barbarian_roamers_action.nut
-::Mod_Sellswords.Strings.send_barbarian_roamers_action <- {
+::SSU.Strings.send_barbarian_roamers_action <- {
 	Description = "A band of barbarians out to hunt game."
 };
 
 // mod_sellswords\hooks\factions\actions\send_beast_roamers_action.nut
-::Mod_Sellswords.Strings.send_beast_roamers_action <- {
+::SSU.Strings.send_beast_roamers_action <- {
 	Description = "A group of Dryads, a blend between tree and man, patrolling the woods to protect their ancient groves."
 };
 
 // mod_sellswords\hooks\factions\actions\send_caravan_action.nut
-::Mod_Sellswords.Strings.send_caravan_action <- {
+::SSU.Strings.send_caravan_action <- {
 	Description = "A trading caravan from {1} that is transporting all manner of goods between settlements."
 };
 
 // mod_sellswords\hooks\factions\actions\send_citystate_army_action.nut
-::Mod_Sellswords.Strings.send_citystate_army_action <- {
+::SSU.Strings.send_citystate_army_action <- {
 	Description = "Conscripted soldiers loyal to their city state."
 };
 
 // mod_sellswords\hooks\factions\actions\send_greenskin_army_action.nut
-::Mod_Sellswords.Strings.send_greenskin_army_action <- {
+::SSU.Strings.send_greenskin_army_action <- {
 	Description = "A horde of greenskins marching to war."
 };
 
 // mod_sellswords\hooks\factions\actions\send_military_army_action.nut
-::Mod_Sellswords.Strings.send_military_army_action <- {
+::SSU.Strings.send_military_army_action <- {
 	Description = "Professional soldiers in service to local lords."
 };
 
 // mod_sellswords\hooks\factions\actions\send_nomad_ambushers_action.nut
-::Mod_Sellswords.Strings.send_nomad_ambushers_action <- {
+::SSU.Strings.send_nomad_ambushers_action <- {
 	Description = "A band of desert raiders preying on anyone trying to cross the seas of sand."
 };
 
 // mod_sellswords\hooks\factions\actions\send_nomad_roamers_action.nut
-::Mod_Sellswords.Strings.send_nomad_roamers_action <- {
+::SSU.Strings.send_nomad_roamers_action <- {
 	Description = "A band of nomads scouting the area."
 };
 
 // mod_sellswords\hooks\factions\actions\send_supplies_action.nut
-::Mod_Sellswords.Strings.send_supplies_action <- {
+::SSU.Strings.send_supplies_action <- {
 	Description = "A caravan with armed escorts transporting provisions, supplies and equipment between settlements."
 };
 
 // mod_sellswords\hooks\factions\actions\send_undead_ambushers_action.nut
-::Mod_Sellswords.Strings.send_undead_ambushers_action <- {
+::SSU.Strings.send_undead_ambushers_action <- {
 	Description = "A legion of walking dead, back to claim from the living what was once theirs."
 };
 
 // mod_sellswords\hooks\factions\actions\send_undead_army_action.nut
-::Mod_Sellswords.Strings.send_undead_army_action <- {
+::SSU.Strings.send_undead_army_action <- {
 	Description = "A legion of walking dead, back to claim from the living what was once theirs."
 };
 
 // mod_sellswords\hooks\items\accessory\legend_heartwood_sap_flask_item.nut
-::Mod_Sellswords.Strings.legend_heartwood_sap_flask_item <- {
+::SSU.Strings.legend_heartwood_sap_flask_item <- {
 	Tooltip = "This character will gather all his physical strength and willpower to become indomitable for three turns"
 };
 
 // mod_sellswords\hooks\items\accessory\legend_hexen_ichor_potion_item.nut
-::Mod_Sellswords.Strings.legend_hexen_ichor_potion_item <- {
+::SSU.Strings.legend_hexen_ichor_potion_item <- {
 	Description = "A disgusting Hexen brew, will grants user perfect focus, halving the action point costs of all skills for three turns."
 };
 
 // mod_sellswords\hooks\items\accessory\legend_skin_ghoul_blood_flask_item.nut
-::Mod_Sellswords.Strings.legend_skin_ghoul_blood_flask_item <- {
+::SSU.Strings.legend_skin_ghoul_blood_flask_item <- {
 	Tooltip = "Restores up to [color=%positive%]75%[/color] of missing health and heal wounds"
 };
 
 // mod_sellswords\hooks\items\accessory\legend_stollwurm_blood_flask_item.nut
-::Mod_Sellswords.Strings.legend_stollwurm_blood_flask_item <- {
+::SSU.Strings.legend_stollwurm_blood_flask_item <- {
 	Tooltip = "damaging adjacent attackers whenever they deal hitpoint damage or receive hitpoint damage."
 };
 
 // mod_sellswords\hooks\items\accessory\sergeant_badge_item.nut
-::Mod_Sellswords.Strings.sergeant_badge_item <- {
+::SSU.Strings.sergeant_badge_item <- {
 	Tooltip1 = "[color=%positive%]+1[/color] Resolve per ally wearing a militia armband or sergeant\'s sash.",
 	Tooltip2 = "Current bonus: [color=%positive%]{1}[/color]"
 };
 
 // mod_sellswords\hooks\items\tools\player_banner.nut
-::Mod_Sellswords.Strings.player_banner <- {
+::SSU.Strings.player_banner <- {
 	Tooltip = "Allies at a range of 4 tiles or less receive [color=%positive%]10-15%[/color] of the Resolve of the character holding this standard as a bonus, varies from their resolve up to a maximum of the standard bearer\'s Resolve."
 };
 
 // mod_sellswords\hooks\items\trade\legend_cooking_spices_trade_item.nut
-::Mod_Sellswords.Strings.legend_cooking_spices_trade_item <- {
+::SSU.Strings.legend_cooking_spices_trade_item <- {
 	Tooltip1 = "Can be used in recipes 4 times",
 	Tooltip2 = "Uses remaining: {1}/4"
 };
 
 // mod_sellswords\hooks\items\weapons\greenskins\legend_man_mangler.nut
-::Mod_Sellswords.Strings.legend_man_mangler <- {
+::SSU.Strings.legend_man_mangler <- {
 	Name = "Great Bunt"
 };
 
 // mod_sellswords\hooks\items\weapons\greenskins\legend_meat_hacker.nut
-::Mod_Sellswords.Strings.legend_meat_hacker <- {
+::SSU.Strings.legend_meat_hacker <- {
 	Description = "A long shard of sharpened rock firmly wedged into a massive bone. Not well suited for human hands."
 };
 
 // mod_sellswords\hooks\items\weapons\legendary\lightbringer_sword.nut
-::Mod_Sellswords.Strings.lightbringer_sword <- {
+::SSU.Strings.lightbringer_sword <- {
 	Tooltip = "Inflicts an additional [color=%damage%]15%[/color] damage that ignores armor to up to three targets"
 };
 
 // mod_sellswords\hooks\items\weapons\named\legend_named_longsword.nut
-::Mod_Sellswords.Strings.legend_named_longsword <- {
+::SSU.Strings.legend_named_longsword <- {
 	Name = "Bunt"
 };
 
 // mod_sellswords\hooks\items\misc\anatomist\apotheosis_potion_item.nut
-::Mod_Sellswords.Strings.apotheosis_potion_item <- {
+::SSU.Strings.apotheosis_potion_item <- {
 	Tooltip = "Grants a [color=%positive%]Veteran level up[/color], raising the attributes picked by [color=%positive%]+1[/color]"
 };
 
 // mod_sellswords\hooks\scenarios\world\anatomists_scenario.nut
-::Mod_Sellswords.Strings.anatomists_scenario <- {
+::SSU.Strings.anatomists_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_181.png[/img][/p][p]Fueled by an unquenchable thirst for knowledge, the Anatomists have spent years dissecting the exotic and the alien. With social mores dogging their research, however, they\'ve decided to form a mercenary company to acquire new source of fresh specimens.\n\n[color=#bcad8c]Advanced Researchers:[/color] Start with three elite Anatomists and high funds. Doubles the Anatomist drop chance for potions.\n[color=#bcad8c]Fresh Specimens:[/color] Characters come with the \'Resilient\' perk, which allows you to withstand mutations from up to two sequences.[/p]",
 	RawDescription1 = "{Captain? Is it alright if I call you captain? Ah, of course it is. What? No, we were not calling you by another name. Yers is a smooth costard, good sir, and we would not be of such derring-do to refer to you as a sellsword who is as ordinary as any of our coetaneous clodpolls, or state that we were in some sense importuning commerce by conducting business with a man of your particular skills. No sir, we would not. We are not children of perdition, sir.}",
 	RawDescription2 = "{Despite others\' hesitancies, I\'ve no qualms calling you a javel, sir. You are, after all, a javel. A scapegrace. Some sellsword or another, yes? I think only a man who trucks cowardice would avoid calling you what you are. That someone disrespects your intelligence, thinking you yourself know not yourself. Even I see that in you accepting who you are, you are quite a good specimen. I mean, sellsword.}",
@@ -2647,12 +2622,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\scenarios\world\beast_hunters_scenario.nut
-::Mod_Sellswords.Strings.beast_hunters_scenario <- {
+::SSU.Strings.beast_hunters_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]You and your kind make your living by hunting down the many beasts that beset villages on the fringes of civilization. It is dangerous work, but it pays well enough and there is always a bigger beast to slay and more crowns to earn.\n\n[color=#bcad8c]Beast Slayers:[/color] Start with three Beast Slayers and decent equipment, as well as some beast trophies. Beast Slayers gain a unique trait when fighting beasts. Chance to find others that support your cause.\n[color=#bcad8c]Expert Skulkers:[/color] See tracks from further away. Recruits gain Freedom of Movement.\n[color=#bcad8c]Expert Skinners:[/color] Each beast you slay has a 50% chance to drop an additional trophy.\n[color=#bcad8c]Prejudice:[/color] Most people do not trust your kind, get 10% worse prices.[/p]"
 };
 
 // mod_sellswords\hooks\scenarios\world\cultists_scenario.nut
-::Mod_Sellswords.Strings.cultists_scenario <- {
+::SSU.Strings.cultists_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_140.png[/img][/p][p]Davkul awaits. You lead a small flock devoted to the elder god, and it is time to spread the word. Find more followers, acquire riches, and please Davkul with sacrifices.\n\n[color=#bcad8c]Cultists:[/color] Start with a group of five cultists. Encounter fanatical special cultists in towns.\n[color=#bcad8c]Sacrifices:[/color] Davkul will occasionally demand sacrifices from you, but also bestow boons upon those loyal to him. Davkul will not sacrifice his chosen elite. Cultists cost 25% less to buy and maintain.\n[color=#c90000]Let the Blood Flow:[/color] All cultists gain bonus melee skill and the [color=#008060]True Believer[/color] perk.[/p]",
 	RawDescription1 = "When %name% joined, the cultist warmly called you captain, saying \"tis a proper manner to pursue the path into the Black from whence we came\".",
 	RawDescription2 = "%name% found you upon the road, stating with certainty you were a mercenary captain. You wore but ordinary cloth at that moment, but %name% said that by Davkul\'s darkness you had an aura of wanted Black about you.",
@@ -2661,19 +2636,19 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\scenarios\world\gladiators_scenario.nut
-::Mod_Sellswords.Strings.gladiators_scenario <- {
+::SSU.Strings.gladiators_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_155.png[/img][/p][p]You\'ve fought in the arenas of the south for years. First for your freedom, then for crowns, and finally to become immortal. What else does fate have in stock for you?\n\n[color=#bcad8c]Gladiators:[/color] Start with three experienced gladiators with good equipment.\n[color=#bcad8c]Legends of the Arena:[/color] Every gladiator, including any you hire, has one of seven unique traits and demands 50% higher wages.\n[color=#bcad8c]Glorious Few:[/color] You can never have more than 16 fighters in your roster, and if fewer than two gladiators remain, your campaign ends.[/p]"
 };
 
 // mod_sellswords\hooks\scenarios\world\legends_nomad_scenario.nut
-::Mod_Sellswords.Strings.legends_nomad_scenario <- {
+::SSU.Strings.legends_nomad_scenario <- {
 	InterloperOld = "Nomads and Muladis gain the \'Wind Reader\' perk when recruited.",
 	InterloperNew = "Nomads gain the \'Wind Reader\' and \'Fast Adaptation\' perks when recruited, Muladis gain \'Wind Reader\'.",
 	DirtyFighters = "[color=#bcad8c]Dirty Fighters:[/color] All other recruits gain the \'Throw Sand\' perk."
 };
 
 // mod_sellswords\hooks\scenarios\world\legends_noble_scenario.nut
-::Mod_Sellswords.Strings.legends_noble_scenario <- {
+::SSU.Strings.legends_noble_scenario <- {
 	RawDescription1 = "Though a lowly foot soldier %name% has one of the most upbeat outlooks on life you\'ve ever encountered. Unfortunately that extends to an over evaluation of self worth, expecting more pay than most.",
 	RawDescription2 = "%name% is a hulking figure, both upward and outward. Not much of a talker, but a big eater.",
 	RawDescription3 = "%name%\'s parents both served your family, it runs in the blood. While %name% is dependable in a fight and would never dream of leaving you, it also reduces their %name%\'s ambition and drive",
@@ -2682,45 +2657,45 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\scenarios\world\legends_rangers_scenario.nut
-::Mod_Sellswords.Strings.legends_rangers_scenario <- {
+::SSU.Strings.legends_rangers_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_115.png[/img][/p][p]Originally hailing from far afield, the rangers are sworn to protect their ancestral woodlands. Increasing intrusions have led the rangers to these lands. \n\n[color=#bcad8c]Outdoorsmen:[/color] Not everyone is cut out for the Rangers, some love nature and are eager to join, others will need more coin to convince. New recruits gain Pathfinder.\n[color=#bcad8c]Expert Scouts:[/color] You move faster on the campaign map and can always get a scouting report for any enemies near you.\n[color=#bcad8c]Guardians:[/color] If your ranger and druid die, its game over.[/p]"
 };
 
 // mod_sellswords\hooks\scenarios\world\legends_troupe_scenario.nut
-::Mod_Sellswords.Strings.legends_troupe_scenario <- {
+::SSU.Strings.legends_troupe_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_26.png[/img][/p]The life of an artist is not an easy one, misunderstood and under appreciated. Perhaps performers will have more luck together, find and audience, travel the world, or at least stop having things thrown at you. \n\n[color=#bcad8c]Acrobatics:[/color] Anyone you hire gains the Leap ability \n[color=#bcad8c]Exposure:[/color] You will encounter more performers, and they will be cheaper to hire.\n[color=#bcad8c]Busking:[/color] You gain 10 crowns each day for each member of the troupe. Tavern rumors and drinks are cheaper."
 };
 
 // mod_sellswords\hooks\scenarios\world\manhunters_scenario.nut
-::Mod_Sellswords.Strings.manhunters_scenario <- {
+::SSU.Strings.manhunters_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 8, and will die if struck down. However, they are 50% cheaper to buy in towns.[/p]",
 	Tooltip5 = "Limited to character level 10"
 };
 
 // mod_sellswords\hooks\scenarios\world\trader_scenario.nut
-::Mod_Sellswords.Strings.trader_scenario <- {
+::SSU.Strings.trader_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Trader:[/color] Get better prices for buying and selling.\n[color=#bcad8c]Not a Warrior:[/color] Start with no renown, and gain renown at half the normal rate. Every non-combat recruit gains the Peaceful perk. \n[color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Combat backgrounds cost more to hire, peddlers and donkeys cost less.",
 	RawDescription = "You found %name% being thrown out of a pub and at first glance thought that was little more than a drunken miscreant. But you watched as off three would-be muggers were soon on the ground. They still managed to take off with a coin purse in the end, sure, but they could not truly defeat %name%. Impressed, you took the newly-impoverished fighter on as a caravan hand."
 };
 
 // mod_sellswords\hooks\skills\actives\aimed_shot.nut
-::Mod_Sellswords.Strings.aimed_shot <- {
+::SSU.Strings.aimed_shot <- {
 	Name1 = "Phantom Strike",
 	Name2 = "Aimed Shot"
 };
 
 // mod_sellswords\hooks\skills\actives\bandage_ally_skill.nut
-::Mod_Sellswords.Strings.bandage_ally_skill <- {
+::SSU.Strings.bandage_ally_skill <- {
 	Description = "Save yourself or another character from bleeding to death by applying pressure and provisional bandaging to any such wound. Heals 5 hitpoints instantly and 5 hitpoints next turn if user has Bandage Mastery. Neither the character using this skill nor the patient may be engaged in melee, unless the character using this skill has Bandage Mastery."
 };
 
 // mod_sellswords\hooks\skills\actives\bash.nut
-::Mod_Sellswords.Strings.bash <- {
+::SSU.Strings.bash <- {
 	Tooltip = "For each negative effect your target has, deal [color=%positive%]33%[/color] more damage"
 };
 
 // mod_sellswords\hooks\skills\actives\charm_skill.nut
-::Mod_Sellswords.Strings.charm_skill <- {
+::SSU.Strings.charm_skill <- {
 	Log1 = "{1} can not be charmed",
 	Log2 = "{1} resists being charmed thanks to his resolve",
 	Log3 = "{1} resists being charmed thanks to his unnatural physiology",
@@ -2728,43 +2703,43 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\actives\chop.nut
-::Mod_Sellswords.Strings.chop <- {
+::SSU.Strings.chop <- {
 	Tooltip1 = "Always hits the body.",
 	Tooltip2 = "Inflicts additional [color=%positive%]{1}%[/color] damage on a hit to the head",
 	Tooltip3 = "Strikes [color=%positive%]twice[/color], each hit dealing [color=%negative%]-20%[/color] damage"
 };
 
 // mod_sellswords\hooks\skills\actives\ghastly_touch.nut
-::Mod_Sellswords.Strings.ghastly_touch <- {
+::SSU.Strings.ghastly_touch <- {
 	Description = "A touch of something that doesn\'t belong to the living world. Quickly drain away any piece of life or sanity your victim has.",
 	Tooltip = "Completely ignores armor"
 };
 
 // mod_sellswords\hooks\skills\actives\hand_to_hand.nut
-::Mod_Sellswords.Strings.hand_to_hand <- {
+::SSU.Strings.hand_to_hand <- {
 	Tooltip1 = "Inflicts [color=%damage%]{1}[/color] extra fatigue on hit",
 	Tooltip2 = "Has a [color=%positive%]10%[/color] additional chance to hit"
 };
 
 // mod_sellswords\hooks\skills\actives\hex_skill.nut
-::Mod_Sellswords.Strings.hex_skill <- {
+::SSU.Strings.hex_skill <- {
 	Log1 = "{1} resists being hexed thanks to his unnatural physiology",
 	Log2 = "{1} hexes {2}"
 };
 
 // mod_sellswords\hooks\skills\actives\horrific_scream.nut
-::Mod_Sellswords.Strings.horrific_scream <- {
+::SSU.Strings.horrific_scream <- {
 	Description = "Let out a piercing, unworldly sound that is sure to distress anyone unfortunate enough to hear it.",
 	Tooltip = "Has a range of [color=%positive%]{1}[/color] tiles"
 };
 
 // mod_sellswords\hooks\skills\actives\ignite_firelance_skill.nut
-::Mod_Sellswords.Strings.ignite_firelance_skill <- {
+::SSU.Strings.ignite_firelance_skill <- {
 	Tooltip = "Has [color=%positive%]+30%[/color] chance to hit"
 };
 
 // mod_sellswords\hooks\skills\actives\indomitable.nut
-::Mod_Sellswords.Strings.indomitable <- {
+::SSU.Strings.indomitable <- {
 	Tooltip1 = "Only receive [color=%positive%]{1}%[/color] of any damage",
 	Tooltip2 = "Base Resolve will be increased by [color=%positive%]{1}%[/color]",
 	Tooltip3 = "Become immune to being stunned",
@@ -2772,46 +2747,46 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\actives\knock_out.nut
-::Mod_Sellswords.Strings.knock_out <- {
+::SSU.Strings.knock_out <- {
 	Tooltip = "For each negative effect your target has, deal [color=%positive%]33%[/color] more damage",
 	Log = "{1} has stunned {2} for one turn"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_cheer_on_skill.nut
-::Mod_Sellswords.Strings.legend_cheer_on_skill <- {
+::SSU.Strings.legend_cheer_on_skill <- {
 	Tooltip = "You have [color=%positive%]{1}[/color] medicine."
 };
 
 // mod_sellswords\hooks\skills\actives\legend_choke_skill.nut
-::Mod_Sellswords.Strings.legend_choke_skill <- {
+::SSU.Strings.legend_choke_skill <- {
 	Tooltip1 = "Damage halved due to holding something in your off hand",
 	Tooltip2 = "This skill is not useable due to holding something in your main hand"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_coordinated_volleys_skill.nut
-::Mod_Sellswords.Strings.legend_coordinated_volleys_skill <- {
+::SSU.Strings.legend_coordinated_volleys_skill <- {
 	Tooltip1 = "[color=%positive%]10[/color] ranged attack to all allies within [color=%positive%]4[/color] tiles for one turn",
 	Tooltip2 = "The penalty to blocked ranged attack hitchance is reduced by [color=%positive%]20%[/color]"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_demon_hound_bite_skill.nut
-::Mod_Sellswords.Strings.legend_demon_hound_bite_skill <- {
+::SSU.Strings.legend_demon_hound_bite_skill <- {
 	Description = "Tear an enemy assunder with your cursed teeth. A bite can drain the stamina of your victim for 3 turns."
 };
 
 // mod_sellswords\hooks\skills\actives\legend_gruesome_feast_skill.nut
-::Mod_Sellswords.Strings.legend_gruesome_feast_skill <- {
+::SSU.Strings.legend_gruesome_feast_skill <- {
 	Description = "Feast on a corpse to regain health and cure injuries. Will daze and disgust any non-mutated ally within four tiles.",
 	Log = "{1} feasts on a corpse"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_halberd_smite_skill.nut
-::Mod_Sellswords.Strings.legend_halberd_smite_skill <- {
+::SSU.Strings.legend_halberd_smite_skill <- {
 	Tooltip = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_miasma_skill.nut
-::Mod_Sellswords.Strings.legend_miasma_skill <- {
+::SSU.Strings.legend_miasma_skill <- {
 	Description = "Release a dense cloud of noxious gas that only effects living beings",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles",
 	Tooltip2 = "Deals 5-10 damage directly to hitpoints to any living units that end their turn in the miasma",
@@ -2819,18 +2794,18 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\actives\legend_piercing_bolt_skill.nut
-::Mod_Sellswords.Strings.legend_piercing_bolt_skill <- {
+::SSU.Strings.legend_piercing_bolt_skill <- {
 	Name = "Piercing Shot",
 	Description = "A shot with so much force that it passes straight through one enemy to the enemy behind them."
 };
 
 // mod_sellswords\hooks\skills\actives\legend_safeguard_skill.nut
-::Mod_Sellswords.Strings.legend_safeguard_skill <- {
+::SSU.Strings.legend_safeguard_skill <- {
 	Tooltip = "Applies Safeguard to someone, increasing their defenses by [color=%positive%]+15[/color]"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_sling_heavy_stone_skill.nut
-::Mod_Sellswords.Strings.legend_sling_heavy_stone_skill <- {
+::SSU.Strings.legend_sling_heavy_stone_skill <- {
 	Tooltip1 = "Has a [color=%negative%]100%[/color] chance to stun and daze target on a hit to the head if not immunue and always staggers the target",
 	Tooltip2 = "Has a [color=%negative%]100%[/color] chance to daze a target on a hit to the head and always staggers the target",
 	Tooltip3 = "[color=%negative%]Can not be used because this character is engaged in melee[/color]",
@@ -2838,7 +2813,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\actives\miasma_skill.nut
-::Mod_Sellswords.Strings.miasma_skill <- {
+::SSU.Strings.miasma_skill <- {
 	Description = "Release a dense cloud of noxious gas that only effects living beings",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles",
 	Tooltip2 = "Deals 5-10 damage directly to hitpoints to any living units that end their turn in the miasma",
@@ -2846,118 +2821,118 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\actives\puncture.nut
-::Mod_Sellswords.Strings.puncture <- {
+::SSU.Strings.puncture <- {
 	Tooltip1 = "Hit chance determined by your target's fatigue, remaining body armor and negative status like stunned, netted, grappled, etc. [color=%negative%]-50%[/color] hitchance if they are fresh and [color=%negative%]-0%[/color] if they are exhausted. Also has [color=%negative%]-1%[/color] chance to hit for every 5 points of Body Armor durability the target has above 125, up to a maximum of [color=%negative%]-35%[/color]. While negative status can provide you a total of [color=%positive%]+175%[/color] bonus.",
 	Tooltip2 = "Completely ignores armor"
 };
 
 // mod_sellswords\hooks\skills\actives\raise_undead.nut
-::Mod_Sellswords.Strings.raise_undead <- {
+::SSU.Strings.raise_undead <- {
 	Description = "Raise a corpse back to life as an undead, faithfully follows your bidding.",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles.",
 	Tooltip2 = "Raises a suitable corpse as a Wiederganger, lasts until the end of combat."
 };
 
 // mod_sellswords\hooks\skills\actives\release_falcon_skill.nut
-::Mod_Sellswords.Strings.release_falcon_skill <- {
+::SSU.Strings.release_falcon_skill <- {
 	Description = "Release your falcon to gain vision of the surrounding 12 tiles for the duration of the current round. Can be used every other turn.",
 	Tooltip = "You have [color=%positive%]{1}[/color] medicine."
 };
 
 // mod_sellswords\hooks\skills\actives\slash_lightning.nut
-::Mod_Sellswords.Strings.slash_lightning <- {
+::SSU.Strings.slash_lightning <- {
 	Tooltip1 = "Inflicts an additional [color=%damage%]15%[/color] damage that ignores armor to up to three targets",
 	Tooltip2 = "Has [color=%positive%]+{1}%[/color] chance to hit"
 };
 
 // mod_sellswords\hooks\skills\actives\strike_skill.nut
-::Mod_Sellswords.Strings.strike_skill <- {
+::SSU.Strings.strike_skill <- {
 	Tooltip3 = "Do a free extra attack with [color=%positive%]25%[/color] damage on a hit"
 };
 
 // mod_sellswords\hooks\skills\actives\throw_dirt_skill.nut
-::Mod_Sellswords.Strings.throw_dirt_skill <- {
+::SSU.Strings.throw_dirt_skill <- {
 	Description = "Throws dirt or sand to distract the enemy. Reduces Initiative, damage output and Block of the target by 35% for one turn. Wild Nomad used sand-attack!"
 };
 
 // mod_sellswords\hooks\skills\actives\zombie_bite.nut
-::Mod_Sellswords.Strings.zombie_bite <- {
+::SSU.Strings.zombie_bite <- {
 	Description = "A vicious bite. Will revive humanoid enemies as allied Wiedergangers if dealt as a killing blow.",
 	Tooltip1 = "Has an additional [color=%positive%]15%[/color] chance to hit the head",
 	Tooltip2 = "Can poison on hit"
 };
 
 // mod_sellswords\hooks\skills\backgrounds\anatomist_background.nut
-::Mod_Sellswords.Strings.anatomist_background <- {
+::SSU.Strings.anatomist_background <- {
 	BackgroundDescription = "Part scientist, part surgeon. Anatomists are unaccustomed to battle, but are blessed with steady hands.",
 	Tooltip = "After a battle, has a chance to concoct a Sequence for each suitable enemy slain, the chance increases with each Anatomist in the company"
 };
 
 // mod_sellswords\hooks\skills\backgrounds\brawler_background.nut
-::Mod_Sellswords.Strings.brawler_background <- {
+::SSU.Strings.brawler_background <- {
 	Tooltip = "[color=%positive%]+15%[/color] Damage when unarmed"
 };
 
 // mod_sellswords\hooks\skills\backgrounds\legend_berserker_background.nut
-::Mod_Sellswords.Strings.legend_berserker_background <- {
+::SSU.Strings.legend_berserker_background <- {
 	Tooltip = "[color=%positive%]+15%[/color] Damage when unarmed"
 };
 
 // mod_sellswords\hooks\skills\backgrounds\legend_druid_background.nut
-::Mod_Sellswords.Strings.legend_druid_background <- {
+::SSU.Strings.legend_druid_background <- {
 	Tooltip = "[color=%positive%]+15%[/color] Damage when unarmed"
 };
 
 // mod_sellswords\hooks\skills\backgrounds\legend_husk_background.nut
-::Mod_Sellswords.Strings.legend_husk_background <- {
+::SSU.Strings.legend_husk_background <- {
 	Tooltip = "Davkul sees this one as spent goods without any value and will never ask you to sacrifice them."
 };
 
 // mod_sellswords\hooks\skills\effects\bleeding_effect.nut
-::Mod_Sellswords.Strings.bleeding_effect <- {
+::SSU.Strings.bleeding_effect <- {
 	Log = "{1} had his bleeding wound quickly close thanks to his unnatural physiology",
 	Name = "Bleeding from grazes",
 	Text2 = "This character is bleeding slowly from multiple recent deep grazes [color=%negative%]{1}[/color] hitpoints each turn for [color=%negative%]{2}[/color] more turn(s)."
 };
 
 // mod_sellswords\hooks\skills\effects\dazed_effect.nut
-::Mod_Sellswords.Strings.dazed_effect <- {
+::SSU.Strings.dazed_effect <- {
 	Log = "{1} shook off being dazed thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\debilitating_attack_effect.nut
-::Mod_Sellswords.Strings.debilitating_attack_effect <- {
+::SSU.Strings.debilitating_attack_effect <- {
 	Description = "This character has a debilitating attack prepared. Hitting a target will temporarily reduce their ability to inflict damage and increase damage recieved for three turns. Effect removes itself on turn end after a succesful hit or after 3 attacks. Works on Attacks of Opportunity"
 };
 
 // mod_sellswords\hooks\skills\effects\disarmed_effect.nut
-::Mod_Sellswords.Strings.disarmed_effect <- {
+::SSU.Strings.disarmed_effect <- {
 	Log = "{1} quickly recovers from being disarmed thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\distracted_effect.nut
-::Mod_Sellswords.Strings.distracted_effect <- {
+::SSU.Strings.distracted_effect <- {
 	Log = "{1} regained his focus thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\horrified_effect.nut
-::Mod_Sellswords.Strings.horrified_effect <- {
+::SSU.Strings.horrified_effect <- {
 	Log = "{1} resists being frozen with fear thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\indomitable_effect.nut
-::Mod_Sellswords.Strings.indomitable_effect <- {
+::SSU.Strings.indomitable_effect <- {
 	Tooltip1 = "Only receive [color=%positive%]{1}%[/color] of any damage",
 	Tooltip2 = "Base Resolve will be increased by [color=%positive%]{1}%[/color]"
 };
 
 // mod_sellswords\hooks\skills\effects\insect_swarm_effect.nut
-::Mod_Sellswords.Strings.insect_swarm_effect <- {
+::SSU.Strings.insect_swarm_effect <- {
 	Log = "{1} repels insects with his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_beer_buzz_effect .nut
-::Mod_Sellswords.Strings.legend_beer_buzz_effect  <- {
+::SSU.Strings.legend_beer_buzz_effect  <- {
 	Text = "After guzzling beer, this character has [color=%positive%]+9%[/color] damage, damage reduction and  [color=%positive%]+18%[/color] Resolve. At the expense of [color=%negative%]-6%[/color] initiative and hitchance for [color=%negative%]{1}[/color] turn(s).",
 	Tooltip1 = "[color=%positive%]+9%[/color] Damage",
 	Tooltip2 = "[color=%positive%]+9%[/color] Damage Reduction",
@@ -2968,18 +2943,18 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\legend_coordinating_volleys_effect.nut
-::Mod_Sellswords.Strings.legend_coordinating_volleys_effect <- {
+::SSU.Strings.legend_coordinating_volleys_effect <- {
 	Tooltip = "The penalty from ranged cover is reduced by [color=%positive%]20%[/color]"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_grappled_effect.nut
-::Mod_Sellswords.Strings.legend_grappled_effect <- {
+::SSU.Strings.legend_grappled_effect <- {
 	Tooltip1 = "[color=%negative%]-15[/color] Fatigue recovered per turn",
 	Tooltip2 = "[color=%negative%]-40%[/color] Maximum Fatigue"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_mead_warmth_effect.nut
-::Mod_Sellswords.Strings.legend_mead_warmth_effect <- {
+::SSU.Strings.legend_mead_warmth_effect <- {
 	Text = "After consuming mead, this character has [color=%positive%]+12%[/color] damage, damage reduction and  [color=%positive%]+24%[/color] Resolve. At the expense of [color=%negative%]-9%[/color] initiative and hitchance for [color=%negative%]{1}[/color] turn(s).",
 	Tooltip1 = "[color=%positive%]+12%[/color] Damage",
 	Tooltip2 = "[color=%positive%]+12%[/color] Damage Reduction",
@@ -2990,7 +2965,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\legend_return_favor_effect.nut
-::Mod_Sellswords.Strings.legend_return_favor_effect <- {
+::SSU.Strings.legend_return_favor_effect <- {
 	Log1 = "{1} has stunned {2} for one turn",
 	Log2 = "{1} has dazed {2} for one turn",
 	Log3 = "{1} has staggered {2} for one turn",
@@ -3000,19 +2975,19 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\legend_safeguarding_effect.nut
-::Mod_Sellswords.Strings.legend_safeguarding_effect <- {
+::SSU.Strings.legend_safeguarding_effect <- {
 	Description = "This character\'s guard is down while safeguarding"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_skin_ghoul_blood_effect.nut
-::Mod_Sellswords.Strings.legend_skin_ghoul_blood_effect <- {
+::SSU.Strings.legend_skin_ghoul_blood_effect <- {
 	Tooltip1 = "[color=%positive%]+ {1}[/color] this turn",
 	Tooltip2 = "cure all fresh injuries",
 	Log = "{1} heals for {2} points"
 };
 
 // mod_sellswords\hooks\skills\effects\legend_wine_tipsy_effect.nut
-::Mod_Sellswords.Strings.legend_wine_tipsy_effect <- {
+::SSU.Strings.legend_wine_tipsy_effect <- {
 	Text = "After imbibing wine, this character has [color=%positive%]+15%[/color] damage, damage reduction and  [color=%positive%]+30%[/color] Resolve. At the expense of [color=%negative%]-10%[/color] initiative and hitchance for [color=%negative%]{1}[/color] turn(s).",
 	Tooltip1 = "[color=%positive%]+15%[/color] Damage",
 	Tooltip2 = "[color=%positive%]+15%[/color] Damage Reduction",
@@ -3023,14 +2998,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\legend_zombie_poison_effect.nut
-::Mod_Sellswords.Strings.legend_zombie_poison_effect <- {
+::SSU.Strings.legend_zombie_poison_effect <- {
 	Tooltip1 = "[color=%negative%]-{1}[/color] Action Points",
 	Tooltip2 = "[color=%negative%]-{1}[/color] Vision",
 	Tooltip3 = "[color=%negative%]-{1}[/color] Initiative"
 };
 
 // mod_sellswords\hooks\skills\effects\net_effect.nut
-::Mod_Sellswords.Strings.net_effect <- {
+::SSU.Strings.net_effect <- {
 	Tooltip1 = "[color=%negative%]Unable to move[/color]",
 	Tooltip2 = "[color=%negative%]-{1}%[/color] Melee Defense",
 	Tooltip3 = "[color=%negative%]-{1}%[/color] Ranged Defense",
@@ -3039,19 +3014,19 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\overwhelmed_effect.nut
-::Mod_Sellswords.Strings.overwhelmed_effect <- {
+::SSU.Strings.overwhelmed_effect <- {
 	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Skill",
 	Tooltip2 = "[color=%negative%]-{1}%[/color] Ranged Skill",
 	Hover = "[color=%negative%]-{1}%[/color] "
 };
 
 // mod_sellswords\hooks\skills\effects\staggered_effect.nut
-::Mod_Sellswords.Strings.staggered_effect <- {
+::SSU.Strings.staggered_effect <- {
 	Log = "{1} shook off being staggered thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\effects\stunned_effect.nut
-::Mod_Sellswords.Strings.stunned_effect <- {
+::SSU.Strings.stunned_effect <- {
 	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Defense",
 	Tooltip2 = "[color=%negative%]-{1}%[/color] Ranged Defense",
 	Log2 = "{1} shakes off the stun but loses {2}",
@@ -3059,12 +3034,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\effects\withered_effect.nut
-::Mod_Sellswords.Strings.withered_effect <- {
+::SSU.Strings.withered_effect <- {
 	Log = "{1} quickly recovered from withering thanks to his unnatural physiology"
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_balance.nut
-::Mod_Sellswords.Strings.perk_legend_balance <- {
+::SSU.Strings.perk_legend_balance <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Defense",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Ranged Defense",
 	Tooltip3 = "[color=%negative%]-{1}[/color] Ranged Defense",
@@ -3075,14 +3050,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_escape_artist.nut
-::Mod_Sellswords.Strings.perk_legend_escape_artist <- {
+::SSU.Strings.perk_legend_escape_artist <- {
 	Log1 = "{1} breaks free (Chance: {2}, Rolled: {3})",
 	Log2 = "{1} fails to break free (Chance: {2}, Rolled: {3})",
 	Log3 = "{1} slips free before being caught (Chance: {2}, Rolled: {3})"
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_in_the_zone.nut
-::Mod_Sellswords.Strings.perk_legend_in_the_zone <- {
+::SSU.Strings.perk_legend_in_the_zone <- {
 	Tooltip1 = "+[color=%positive%]{1}%[/color] Melee Skill",
 	Tooltip2 = "+[color=%positive%]{1}%[/color] Melee Defense",
 	Tooltip3 = "+[color=%positive%]{1}%[/color] Melee Damage",
@@ -3090,14 +3065,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_last_stand.nut
-::Mod_Sellswords.Strings.perk_legend_last_stand <- {
+::SSU.Strings.perk_legend_last_stand <- {
 	Tooltip1 = "Your melee and ranged defense are increased by [color=%positive%]{1}[/color].",
 	Tooltip2 = "Immune to the effects of fresh injuries, and not upset by health losses.",
 	Tooltip3 = "Action Points are increased by [color=%positive%]{1}[/color]."
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_lithe.nut
-::Mod_Sellswords.Strings.perk_legend_lithe <- {
+::SSU.Strings.perk_legend_lithe <- {
 	Tooltip1 = "Damage to hitpoints from attacks is reduced by [color=%positive%]{1}%[/color]",
 	Tooltip2 = "Damage to armor from attacks is reduced by [color=%positive%]{1}%[/color]",
 	Tooltip3 = "[color=%negative%]This character\'s body and head armor are too heavy to gain any benefit from being lithe[/color]",
@@ -3105,13 +3080,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\perks\perk_legend_muscularity.nut
-::Mod_Sellswords.Strings.perk_legend_muscularity <- {
+::SSU.Strings.perk_legend_muscularity <- {
 	Tooltip = "[color=%positive%]+{1}[/color] damage on melee attacks costing 4 AP and [color=%positive%]+{2}[/color] on those costing 6 AP (based on current Hitpoints)",
 	Hover = "[color=%positive%]+{1}[/color] / [color=%positive%]+{2}[/color] damage on 4 / 6 AP attacks"
 };
 
 // mod_sellswords\hooks\skills\racial\ghost_racial.nut
-::Mod_Sellswords.Strings.ghost_racial <- {
+::SSU.Strings.ghost_racial <- {
 	Description = "This character doesn\'t have a corporeal form, making it extremely hard to land a hit.",
 	Tooltip1 = "Is always [color=%positive%]Levitating[/color]",
 	Tooltip2 = "Immune to bleeding, poison and most types of injuries.",
@@ -3121,20 +3096,20 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\racial\legend_mummy_racial.nut
-::Mod_Sellswords.Strings.legend_mummy_racial <- {
+::SSU.Strings.legend_mummy_racial <- {
 	Name = "Curse of the Mummy",
 	Description = "Curse the attacker upon death, making them recieve 10% more damage from all sources.",
 	Tooltip = "Curse the attacker on death"
 };
 
 // mod_sellswords\hooks\skills\racial\skeleton_racial.nut
-::Mod_Sellswords.Strings.skeleton_racial <- {
+::SSU.Strings.skeleton_racial <- {
 	Name = "Resistant to Ranged Attacks",
 	Description = "Ranged, Slashing and Piercing attacks are not very effective against this character."
 };
 
 // mod_sellswords\hooks\skills\racial\vampire_racial.nut
-::Mod_Sellswords.Strings.vampire_racial <- {
+::SSU.Strings.vampire_racial <- {
 	Name = "Bloodthirsty Curse",
 	Description = "Strikes against enemy hitpoints restore your health by an amount equal to the damage dealt.",
 	Tooltip1 = "Strikes against enemy hitpoints restore your health by an amount equal to the damage dealt.",
@@ -3144,66 +3119,66 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\skills\special\double_grip.nut
-::Mod_Sellswords.Strings.double_grip <- {
+::SSU.Strings.double_grip <- {
 	Tooltip = "+[color=%positive%]{1}%[/color] Damage"
 };
 
 // mod_sellswords\hooks\skills\traits\glorious_endurance_trait.nut
-::Mod_Sellswords.Strings.glorious_endurance_trait <- {
+::SSU.Strings.glorious_endurance_trait <- {
 	Description = "Forged in the arenas of the south, this character has fought many a battle, and every blow will only strengthen their indomitable will and endurance. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Wage = "[color=%negative%]+50%[/color] Daily Wage"
 };
 
 // mod_sellswords\hooks\skills\traits\glorious_quickness_trait.nut
-::Mod_Sellswords.Strings.glorious_quickness_trait <- {
+::SSU.Strings.glorious_quickness_trait <- {
 	Description = "Forged in the arenas of the south, this character has fought many a battle, and is an expert in dispatching multiple opponents in a row. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Wage = "[color=%negative%]+50%[/color] Daily Wage"
 };
 
 // mod_sellswords\hooks\skills\traits\glorious_resolve_trait.nut
-::Mod_Sellswords.Strings.glorious_resolve_trait <- {
+::SSU.Strings.glorious_resolve_trait <- {
 	Description = "Forged in the arenas of the south, this character has fought man and beast alike, and it takes a lot to break their resolve. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Wage = "[color=%negative%]+50%[/color] Daily Wage"
 };
 
 // mod_sellswords\hooks\skills\traits\huge_trait.nut
-::Mod_Sellswords.Strings.huge_trait <- {
+::SSU.Strings.huge_trait <- {
 	Tooltip1 = "Weapons with extra Fatigue build-up on skills have no penalty for this character",
 	Tooltip2 = "Weapons with extra Fatigue build-up on skills have this penalty reduced by [color=%positive%]-3[/color]"
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_fortification_trait.nut
-::Mod_Sellswords.Strings.oath_of_fortification_trait <- {
+::SSU.Strings.oath_of_fortification_trait <- {
 	Tooltip = "The \'Shield Wall\' shield skill has grants an additional [color=%positive%]+10[/color] Melee Defense and [color=%positive%]+10[/color] Ranged Defense."
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_honor_trait.nut
-::Mod_Sellswords.Strings.oath_of_honor_trait <- {
+::SSU.Strings.oath_of_honor_trait <- {
 	Tooltip = "Starts combat at Confident morale if permitted by mood. When you are at Confident morale, gain [color=%positive%]+20%[/color] resolve."
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_sacrifice_trait.nut
-::Mod_Sellswords.Strings.oath_of_sacrifice_trait <- {
+::SSU.Strings.oath_of_sacrifice_trait <- {
 	Tooltip = "Is not paid any wage. And the threshold to sustain injuries on getting hit is increased by [color=%positive%]20%[/color]"
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_valor_trait.nut
-::Mod_Sellswords.Strings.oath_of_valor_trait <- {
+::SSU.Strings.oath_of_valor_trait <- {
 	Tooltip = "Will not flee in battle. while all attributes debuff cause by low morale will be [color=%positive%]halved[/color]"
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_wrath_trait.nut
-::Mod_Sellswords.Strings.oath_of_wrath_trait <- {
+::SSU.Strings.oath_of_wrath_trait <- {
 	Tooltip = "[color=%negative%]-5[/color] Ranged Defense"
 };
 
 // mod_sellswords\hooks\skills\traits\old_trait.nut
-::Mod_Sellswords.Strings.old_trait <- {
+::SSU.Strings.old_trait <- {
 	Tooltip = "[color=%negative%]-15%[/color] Melee Damage"
 };
 
 // mod_sellswords\hooks\ui\screens\tooltip\tooltip_events.nut
-::Mod_Sellswords.Strings.tooltip_events <- {
+::SSU.Strings.tooltip_events <- {
 	Tooltip1 = "Experience",
 	Tooltip2 = "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, they\'ll level up and be able to increase attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, main characters gain a perk every two levels, and supporting characters gain a perk every five levels.",
 	Tooltip3 = "Level",
@@ -3216,7 +3191,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks_bdplus\ssu_arena_compositions.nut
-::Mod_Sellswords.Strings.ssu_arena_compositions <- {
+::SSU.Strings.ssu_arena_compositions <- {
 	DesperadoNames = [
 		"Desperados",
 		"Desperados",
@@ -3253,30 +3228,30 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\ai\tactical\behaviors\ssu_necro_ai_spawn_ghost_fragment.nut
-::Mod_Sellswords.Strings.ssu_necro_ai_spawn_ghost_fragment <- {
+::SSU.Strings.ssu_necro_ai_spawn_ghost_fragment <- {
 	Name = "{1}\'s Fragment"
 };
 
 // scripts\arena\compositions\ssu_desperados_arena_composition.nut
-::Mod_Sellswords.Strings.ssu_desperados_arena_composition <- {
+::SSU.Strings.ssu_desperados_arena_composition <- {
 	DisplayName = "Desperados",
 	DisplayText = "\"Northerners, Crownling, soldiers of some lord or another who decided they would rather keep their pay than earn it. Now they have neither lord nor pay, only those great heavy weapons and a very short temper. They have killed better men than you for less, I am told. Then again, so has my cook.\""
 };
 
 // scripts\arena\compositions\ssu_hashshashins_arena_composition.nut
-::Mod_Sellswords.Strings.ssu_hashshashins_arena_composition <- {
+::SSU.Strings.ssu_hashshashins_arena_composition <- {
 	DisplayName = "Hashshashins",
 	DisplayText = "\"Hashshashins. Knives for hire from the deep desert, the kind a Vizier calls on when he wants a rival to simply stop waking up. Caught, all of them, which says something about their skill, or perhaps about the Vizier\'s. Watch your flanks and keep your back to the wall. They will not fight you, they will hunt you.\""
 };
 
 // scripts\arena\compositions\ssu_orc_warlock_arena_composition.nut
-::Mod_Sellswords.Strings.ssu_orc_warlock_arena_composition <- {
+::SSU.Strings.ssu_orc_warlock_arena_composition <- {
 	DisplayName = "Warlock",
 	DisplayText = "\"An orc that speaks with spirits, can you believe it? The rabble say it drinks the blood of the fallen and grows stronger for it, and after what it did to the last pit crew I am inclined to believe them. It came with its warband, and the warband came with an appetite. Do not let it feed, Crownling. Whatever you do, do not let it feed.\""
 };
 
 // scripts\contracts\contracts\ssu_destroy_rebellions_contract.nut
-::Mod_Sellswords.Strings.ssu_destroy_rebellions_contract <- {
+::SSU.Strings.ssu_destroy_rebellions_contract <- {
 	Name = "Crush Rebellion",
 	Description = "A rabble of outlaws, deserters and turncoats, risen up against their lords.",
 	Title1 = "Negotiations",
@@ -3308,7 +3283,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\contracts\contracts\ssu_explore_treasures_contract.nut
-::Mod_Sellswords.Strings.ssu_explore_treasures_contract <- {
+::SSU.Strings.ssu_explore_treasures_contract <- {
 	Name = "Recover Lost Treasures",
 	Relics = ["the Weeping Saint", "the Harvest Mother", "the Old Man of the Fields", "the Rainmaker", "the Hearthstone", "the Blind Shepherd", "the Founder\'s Stone", "the Laughing Goat"],
 	Title1 = "Negotiations",
@@ -3330,7 +3305,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\contracts\contracts\ssu_purge_infection_contract.nut
-::Mod_Sellswords.Strings.ssu_purge_infection_contract <- {
+::SSU.Strings.ssu_purge_infection_contract <- {
 	Name = "Purge Infection",
 	Title1 = "Negotiations",
 	Text1 = "[img]gfx/ui/events/event_31.png[/img]{%employer% receives you with a cloth pressed to his nose, though you cannot smell anything in the room aside from him. He throws back his silken sleeves and unrolls a map across the table.%SPEECH_ON%%settlementname%. Three weeks ago a sickness took hold at the %location% outside of town. Fever, black gums, the usual, and we thought little of it. Then the ones who died of it stopped lying still. This is no plague, sellsword, it is husbandry. Necromancers have gotten into the stores, and they are raising themselves a herd.%SPEECH_OFF%He taps the map with one ringed finger, then wipes the finger on his coat.%SPEECH_ON%%noblehousename% cannot have this spreading, and I\'ll not be remembered as the man who let it. Go there and burn it out. The dead, the dying, the ones who are only coughing a little. All of them. And mark me, for this is the part I am paying for: the corpse-mongers themselves must not get away. They will run the moment they see steel, they always do. Should even one of them slip off, he will be at it again a valley over by the next moon, and all of this will have been for nothing.%SPEECH_OFF%You ask if he expects you to do this alone. He sniffs behind his cloth.%SPEECH_ON%The temple has lent me two of its paladins, men who have made a life\'s work of putting the dead back down. They will meet you on the road. Two is not enough, which is where you come in. What say you?%SPEECH_OFF%}",
@@ -3352,7 +3327,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\encounters\events\ssu_anatomist_recruit_encounter.nut
-::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter <- {
+::SSU.Strings.ssu_anatomist_recruit_encounter <- {
 	Title = "Anatomist",
 	Text1 = "[img]gfx/ui/events/event_184.png[/img]{The tavern in %settlement% is loud, warm, and full, with the exception of one corner. A lone %person_anatomist% sits there beneath a wide-brimmed hat, with a book open on the table and a dead rat open beside it, and the locals have left a ring of empty stools around %them_anatomist% as one might around a leper. You are about to mind your own business when %they_anatomist% looks up and fixes on you like a hawk on a hare.%SPEECH_ON%Sellswords! Oh, that is fortunate. That is very fortunate indeed. Sit, sit. Mind the rat.%SPEECH_OFF%You do not sit. This does nothing to discourage %them_anatomist%.%SPEECH_ON%%anatomist%, anatomist, late of a university that shall go unnamed on account of a small disagreement over where I was getting my cadavers. Tell me, captain, in your line of work, how many men would you say you kill in a month? A rough figure will do. And what becomes of them after?%SPEECH_OFF%}",
 	Text2 = "They mostly stay where they fall. Why?",
@@ -3368,18 +3343,18 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\entity\tactical\enemies\ssu_deathknight.nut
-::Mod_Sellswords.Strings.ssu_deathknight <- {
+::SSU.Strings.ssu_deathknight <- {
 	Name = "Headless {1}"
 };
 
 // scripts\entity\tactical\enemies\ssu_dryad_lindy.nut
-::Mod_Sellswords.Strings.ssu_dryad_lindy <- {
+::SSU.Strings.ssu_dryad_lindy <- {
 	Name1 = "Forest Avatar",
 	Name2 = "{1}\'s tail"
 };
 
 // scripts\entity\tactical\enemies\ssu_dryad_lindy_tail.nut
-::Mod_Sellswords.Strings.ssu_dryad_lindy_tail <- {
+::SSU.Strings.ssu_dryad_lindy_tail <- {
 	Name = "Avatar tail",
 	Log1 = "{1}\'s natural armor is hit for [b]{2}[/b] damage",
 	Log2 = "{1}\'s {2} is hit for [b]{3}[/b] damage and suffers {4}!",
@@ -3387,53 +3362,53 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\entity\tactical\enemies\ssu_dryad_snake.nut
-::Mod_Sellswords.Strings.ssu_dryad_snake <- {
+::SSU.Strings.ssu_dryad_snake <- {
 	Name = "Thicket Stalker"
 };
 
 // scripts\entity\tactical\enemies\ssu_dryad_unhold.nut
-::Mod_Sellswords.Strings.ssu_dryad_unhold <- {
+::SSU.Strings.ssu_dryad_unhold <- {
 	Name = "Woodland Protector"
 };
 
 // scripts\entity\tactical\enemies\ssu_dryad_wolf.nut
-::Mod_Sellswords.Strings.ssu_dryad_wolf <- {
+::SSU.Strings.ssu_dryad_wolf <- {
 	Name = "Verdant Hound"
 };
 
 // scripts\entity\tactical\enemies\ssu_fallenbetrayer.nut
-::Mod_Sellswords.Strings.ssu_fallenbetrayer <- {
+::SSU.Strings.ssu_fallenbetrayer <- {
 	Name = "Headless {1}"
 };
 
 // scripts\entity\tactical\enemies\ssu_necro_ghost_praetorian_boss.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_praetorian_boss <- {
+::SSU.Strings.ssu_necro_ghost_praetorian_boss <- {
 	Name = "Kriegsgeist",
 	Log = "{1} remains unharmed!"
 };
 
 // scripts\entity\tactical\enemies\ssu_necro_ghost_praetorian_boss_fragment.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_praetorian_boss_fragment <- {
+::SSU.Strings.ssu_necro_ghost_praetorian_boss_fragment <- {
 	Log = "A Horrific Scream echoes in {1}\'s head"
 };
 
 // scripts\entity\tactical\enemies\ssu_zombieswordmaster.nut
-::Mod_Sellswords.Strings.ssu_zombieswordmaster <- {
+::SSU.Strings.ssu_zombieswordmaster <- {
 	Name = "Headless {1}"
 };
 
 // scripts\entity\tactical\humans\ssu_paladin_guest.nut
-::Mod_Sellswords.Strings.ssu_paladin_guest <- {
+::SSU.Strings.ssu_paladin_guest <- {
 	Titles = [ "the Pious", "the Scholar", "the Preacher", "the Devoted", "the Quiet", "the Calm", "of the Light", "the Wise", "the Faithful", "the Paladin", "the Lightbringer", ]
 };
 
 // scripts\entity\tactical\humans\ssu_sergeant_guest.nut
-::Mod_Sellswords.Strings.ssu_sergeant_guest <- {
+::SSU.Strings.ssu_sergeant_guest <- {
 	Title = "the Sergeant"
 };
 
 // scripts\entity\tactical\ssu_necro_undead_player.nut
-::Mod_Sellswords.Strings.ssu_necro_undead_player <- {
+::SSU.Strings.ssu_necro_undead_player <- {
 	Log1 = "{1} has killed {2}",
 	Log2 = "{1} has died",
 	Log3 = "{1} has struck down {2}",
@@ -3441,46 +3416,46 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\entity\tactical\ssu_necro_zombie_dog.nut
-::Mod_Sellswords.Strings.ssu_necro_zombie_dog <- {
+::SSU.Strings.ssu_necro_zombie_dog <- {
 	Name = "Raised Hound"
 };
 
 // scripts\entity\world\locations\ssu_bandit_camp_location.nut
-::Mod_Sellswords.Strings.ssu_bandit_camp_location <- {
+::SSU.Strings.ssu_bandit_camp_location <- {
 	Text = "A reinforced encampment built on a ruin castle, where usually a large group of outlaws are assembled by a notorious bandit warlord."
 };
 
 // scripts\entity\world\locations\ssu_bandit_ruins_location.nut
-::Mod_Sellswords.Strings.ssu_bandit_ruins_location <- {
+::SSU.Strings.ssu_bandit_ruins_location <- {
 	Text = "A once proud fortress now lying in ruins, a once bullied peasant now compelled vicious desperado."
 };
 
 // scripts\entity\world\locations\ssu_dryad_tree_location.nut
-::Mod_Sellswords.Strings.ssu_dryad_tree_location <- {
+::SSU.Strings.ssu_dryad_tree_location <- {
 	Text = "An immensely tall ash tree. You can see things climbing between the giant branches as you gaze from afar.",
 	Name = "Yggdrasil"
 };
 
 // scripts\entity\world\locations\ssu_necro_kriegsgeist_location.nut
-::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_location <- {
+::SSU.Strings.ssu_necro_kriegsgeist_location <- {
 	Text = "A broken down stronghold, one which wraps you in a bone-deep chill when you gaze upon it.",
 	Name = "Kriegsgeist: Castle of Ghastly Screams"
 };
 
 // scripts\entity\world\locations\ssu_orc_fortress_location.nut
-::Mod_Sellswords.Strings.ssu_orc_fortress_location <- {
+::SSU.Strings.ssu_orc_fortress_location <- {
 	Text = "A mighty fortress made from massive iron wood logs and covered in tribal paintings of war. The bloodthirsty shouts of orcs echoing behind the walls can be heard from afar.",
 	Name = "Fortress of the Warlord"
 };
 
 // scripts\entity\world\locations\ssu_ss_camp_location.nut
-::Mod_Sellswords.Strings.ssu_ss_camp_location <- {
+::SSU.Strings.ssu_ss_camp_location <- {
 	Text = "A magnificent tower blending into the surroundings without lacking coordination.",
 	Name = "{1}’s Tower"
 };
 
 // scripts\events\events\dlc6\location\ssu_necro_sunken_library_event.nut
-::Mod_Sellswords.Strings.ssu_necro_sunken_library_event <- {
+::SSU.Strings.ssu_necro_sunken_library_event <- {
 	Title = "As you approach...",
 	Text1 = "[img]gfx/ui/events/event_173.png[/img]{The desert has been busy in your absence. Sand has swallowed another of the library\'s domes whole and is well on its way to finishing a second, and the door you left by now lies a good ten feet under. You have your servants dig. They do not tire and neither do you, so it is merely a matter of patience, a virtue you have had some centuries to practice.\n\nInside, nothing has changed. The same shelves, the same dust, the same silence you once mistook for peace. You spent an age down here convinced that every answer worth having was already written upon these walls. It took leaving to learn how little of the world had ever found its way into them.\n\nStill, it would be a waste to have come all this way and leave with nothing. The old place has a few things left to give.}",
 	Text2 = "The scrolls. One can never have too many.",
@@ -3499,7 +3474,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\special\ssu_check_difficulty_event.nut
-::Mod_Sellswords.Strings.ssu_check_difficulty_event <- {
+::SSU.Strings.ssu_check_difficulty_event <- {
 	Title = "Difficulty Customization",
 	Text1 = "[img]gfx/ui/events/event_64.png[/img]This event comes around every 50 days and lets you adjust the difficulty of your campaign on the fly.\n\nIt does not change the combat difficulty you selected at the start. Instead, it changes how strong the game considers your company to be, which makes enemy parties smaller or larger to match.\n\nOnly your most recent choice applies.",
 	Text2 = "I\'m ready to pick my difficulty.",
@@ -3522,7 +3497,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\ssu_companion_event.nut
-::Mod_Sellswords.Strings.ssu_companion_event <- {
+::SSU.Strings.ssu_companion_event <- {
 	Title = "Like minds and simple hearts",
 	Text1 = "[img]gfx/ui/events/event_127.png[/img]{A figure comes into sight, sitting on a low rock and carefully sharpening their weapon and patching any holes in their armour. Strangely enough, they speak first.%SPEECH_ON%I\'m %recruit%, and there\'s talk across the land of you runnin\' around looking to prove \'urself%SPEECH_OFF%Your hand steadily crawls towards your weapon but the stranger takes note of this.%SPEECH_ON%No — not like that. In fact, im interesting in joining. The arenas in the south only have so many things to kill and the north can be...somewhat empty at times.%SPEECH_OFF%}",
 	Text2 = "You might as well join us.",
@@ -3531,14 +3506,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\ssu_dryad_event.nut
-::Mod_Sellswords.Strings.ssu_dryad_event <- {
+::SSU.Strings.ssu_dryad_event <- {
 	Title = "The Awakening",
 	Text1 = "[img]gfx/ui/events/event_128.png[/img]{The Heartwood has stood since before men had a word for forest. It has no need of them or of their words. It asks only to be left alone, and for a very long time, it was.\n\nThen came the axes. A clearing here, a charcoal pit there, a road cut straight as a wound through groves that had never known a straight line. Men took the trees for their roofs and their ships and their fires, and when the trees ran short they simply walked a little further in. The forest bore it as it bears all things, slowly, and the dryads who tend it kept to the shade and waited for the taking to stop.\n\nIt did not stop. It never does, with men.\n\nSo now the oldest roots are stirring. Things that have slept beneath the moss since the first winter are opening their eyes, and you, who were grown for precisely this, have been sent out past the last of the old trees with a simple task. The forest will have back what was taken from it. Every field, every village, every stump.\n\nYou step out into the sunlight. It is very bright out here, and there is a great deal of work to do.}",
 	Text2 = "Let the forest grow."
 };
 
 // scripts\events\events\ssu_dryad_tree_enter_event.nut
-::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event <- {
+::SSU.Strings.ssu_dryad_tree_enter_event <- {
 	Title1 = "As you approach...",
 	Text1 = "[img]gfx/ui/events/legend_heartwood.png[/img]{The deeper the company marches into these woods, the less the woods seem to care for it. Paths close up behind you. Roots catch at every ankle. %randombrother% swears he has passed the same split oak three times now, and you would call him a fool if you had not counted four.\n\nThen the trees part, and there it is. The locals call it the World Tree, when they dare to call it anything. Its trunk is wider than a keep and its crown is lost somewhere above the canopy, and all about its roots the moss glows a faint and sickly green. Every village the forest has swallowed these past years lay in the shadow of this thing. Every woodcutter found hanging in the branches was found within a day\'s walk of it.\n\nThe men have brought oil and torches enough to burn down a city. Standing here, it does not look like nearly enough. One of the sellswords comes to your side and keeps his voice low, as a man might in a temple.%SPEECH_ON%Captain? You sure about this? I can\'t shake the feeling it knows we\'re here.%SPEECH_OFF%}",
 	Text2 = "Burn it all down!",
@@ -3564,14 +3539,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\ssu_gladiators_end_event.nut
-::Mod_Sellswords.Strings.ssu_gladiators_end_event <- {
+::SSU.Strings.ssu_gladiators_end_event <- {
 	Text1 = "[img]gfx/ui/events/event_155.png[/img]{Captain. A word, and then I am gone.\n\nDo you know what a gladiator is without another gladiator? A man in a silly helmet. There is nobody left to tell me that I, %gladiator%, am the lesser fighter. Nobody to lie about how many he killed while I was busy killing more. Nobody to drink my wine and swear on the Gilder that a sellsword did it. I fought for the crowd my whole life, and it turns out the only crowd I ever cared for was the men bleeding into the sand next to me.\n\nYour sellswords are fine killers, but they fight solely for crowns. I never learned how to do that, and I am too pretty to start now. So I am going back south. The arena will have me, and when it finally takes me, at least it will be loud.\n\nKeep my share. Without its gladiators the %companyname% has no name worth shouting anyway, and by morning the rest of them will have worked that out too.}",
 	Text2 = "It was glorious while it lasted.",
 	Title = "The Last Gladiator"
 };
 
 // scripts\events\events\ssu_necro_kriegsgeist_castle_enter_event.nut
-::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event <- {
+::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event <- {
 	Title1 = "As you approach...",
 	Text1 = "[img]gfx/ui/events/event_99.png[/img]{Every tavern from here to the coast has a story about Kriegsgeist Castle, and they all end the same way. A band of treasure hunters goes in with ropes and lanterns. Sometimes one of them comes back out, and spends what is left of his days talking to the wall.\n\nYou had always put such tales down to drink. Standing before the place now, you are less certain. The village at the foot of the keep lies empty, yet every door hangs open, and a pale green light burns in the windows of the great hall where no fire should be. The air tastes of cold iron. None of the men have said a word in an hour, and these are not men who know how to keep quiet.\n\n%randombrother% clears his throat.%SPEECH_ON%Captain. Remind me why it is we\'re going in there? I don\'t recall anybody offering us pay.%SPEECH_OFF%}",
 	Text2 = "Because nobody who went in ever carried a treasure out. Form up.",
@@ -3587,14 +3562,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\ssu_necro_lorekeeper_intro_event.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_intro_event <- {
+::SSU.Strings.ssu_necro_lorekeeper_intro_event <- {
 	Text1 = "[img]gfx/ui/events/event_173.png[/img]{You have read every book in the library. This took some time. You then read them all again, on the chance you had missed something, and after that you began correcting them in the margins.\n\nIt was somewhere in the middle of the third reading that you noticed you had died. You cannot say precisely when. There was a great deal to get through, and the matter did not seem pressing. The servants had gone the same way long before and had not let it interfere with their duties, so you saw no reason why it should interfere with yours. The sand rose over the windows. The world above forgot the library, and the library was content to forget the world.\n\nBut every shelf has an end, and at last you have come to it. There is not a line left down here that you do not know by heart, and what you know is centuries stale. Kingdoms have risen that are in none of your histories. Men are surely writing things at this very moment, wonderful and foolish things, and you have not read a word of them.\n\nThis will not do.\n\nYou call your two most reliable servants to carry what cannot be left behind, and together you climb the long stair toward the light. The living are unlikely to lend their books willingly to something that looks as you do. That is quite alright. You have never much cared for returning them.}",
 	Text2 = "Time to acquire some new reading material.",
 	Title = "A Wealth of Knowledge Awaits"
 };
 
 // scripts\events\events\ssu_necro_recruit_undead_event.nut
-::Mod_Sellswords.Strings.ssu_necro_recruit_undead_event <- {
+::SSU.Strings.ssu_necro_recruit_undead_event <- {
 	Title = "Along the road...",
 	Text1 = "[img]gfx/ui/events/event_29.png[/img]Something is following the column. It has been at it since morning, {stumbling along in the ditch | weaving through the trees | plodding across the fields} a stone\'s throw behind your rearmost servant, stopping when you stop and starting again when you start. When you finally turn around to look at it properly, it stands there swaying, as though it had been caught at something and could not recall what.\n\nIt is one of the dead, and not one of yours. By the look of it, the thing clawed its way out of {a shallow grave | a battlefield pit | a roadside ditch | some forgotten family plot} with no master to answer to and no notion of what to do next, and it has been wandering ever since, like a sheep that has gotten through the fence. Then it caught wind of you and yours, and did what lost sheep do.\n\nYou look it over. A little worse for wear, but all of the important pieces are still attached, and it would be wasteful to leave it for some village mob with pitchforks.",
 	Text2 = "I shall call you... %joiner%!",
@@ -3602,21 +3577,21 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\events\events\ssu_orc_fortress_destroyed_event.nut
-::Mod_Sellswords.Strings.ssu_orc_fortress_destroyed_event <- {
+::SSU.Strings.ssu_orc_fortress_destroyed_event <- {
 	Title = "After the battle...",
 	Text1 = "[img]gfx/ui/events/event_32.png[/img]{The warlord is right where he should be, dead on the ground. It looks surprisingly at peace given the amount of terror and chaos it put on this earth. You and %randombrother% look at the orc warlord\'s corpse. Flies are already busying themselves on its tongue, farking one another and spreading their plague. One mercenary looks at another and laughs.%SPEECH_ON%Is that the end you see for yourself, a bunch of insects doing the business on your goddam face?%SPEECH_OFF%They shrug and answer.%SPEECH_ON%It\'s a long ways away from dying while wrapped in a blanket and surrounded by family, that\'s for sure.%SPEECH_OFF%Then %randombrother% slaps the sellsword on the shoulder.%SPEECH_ON%C\'mon, enough of that talk. Let\'s get back to the nearest town and have a nice drink.%SPEECH_OFF%}",
 	Text2 = "Still, we prevailed."
 };
 
 // scripts\events\events\ssu_sellswords_intro_event.nut
-::Mod_Sellswords.Strings.ssu_sellswords_intro_event <- {
+::SSU.Strings.ssu_sellswords_intro_event <- {
 	Text1 = "[img]gfx/ui/events/event_80.png[/img]{For ten years you bled for other men\'s banners. You held their lines, stormed their walls and buried their dead, and at the end of every campaign some captain rode off with the purse while you counted what was left of your fingers.\n\nNo more. You have scraped together crowns enough to buy a wagon, a banner and a ledger, and that is all a mercenary company has ever been. The %companyname%, you have decided to call it. It has three men to its name so far: %bro1%, %bro2% and %bro3%, who have stood beside you through worse than this and are either loyal enough or foolish enough to follow you into business.\n\nThree is not a company. You will need more hands, and they are to be had in every village for the price of a meal, farm boys and drunkards and men with something to run from. Most will be dead within the season. Some will not, and those you will build upon.\n\nThere will be no shortage of work. Brigands hold the roads, the lords are forever at each other\'s throats, greenskins stir at the edges of your maps, and in the taverns they whisper of graves found empty. It is a frightened world, and frightened men pay well.\n\n%bro1% has finished loading the wagon. The others stand waiting in the morning cold, and they are looking at you.}",
 	Text2 = "Onwards!",
 	Title = "The {1}"
 };
 
 // scripts\events\events\ssu_volunteer_event.nut
-::Mod_Sellswords.Strings.ssu_volunteer_event <- {
+::SSU.Strings.ssu_volunteer_event <- {
 	Title = "After the battle...",
 	Text1 = "[img]gfx/ui/events/event_53.png[/img]{The surviving man scrambles away from you. He\'s muttering something. You can\'t hear it, but the language is clear nonetheless: he knows who you are, and what you are. | The battle over, you find one survivor in the field. He\'s a little scraped up but could be of use. | %SPEECH_ON%Slaving shit, do your worst.%SPEECH_OFF%Despite being the last man standing, the northerner\'s still got some fight in him. He may do well in the %companyname%. | You find the last man standing, hurt but alive. He\'s a northerner and would look good in chains. Perhaps fetch a solid price in the south, or serve as fodder on the frontlines? | The northern troop has been cut down to its last, a pale man who seems to not dwell long in defeat.%SPEECH_ON%Southern shits, your \'Gilder\' can suck my balls. C\'mon, give me a weapon, I\'ll show you how a northerner dies!%SPEECH_OFF%You can\'t help but like his gusto. Instead of serving worms in the grave, perhaps he could serve the company as one of the indebted?}",
 	Text2 = "Take him as an indebted to the Gilder so that he may earn his salvation.",
@@ -3625,7 +3600,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\accessory\ssu_militia_armband_item.nut
-::Mod_Sellswords.Strings.ssu_militia_armband_item <- {
+::SSU.Strings.ssu_militia_armband_item <- {
 	Name = "Militia Armband",
 	Description = "A crimson armband signaling membership for militias incapable of requisitioning proper uniforms.",
 	Tooltip1 = "[color=%positive%]+1[/color] Resolve per ally wearing a militia armband or sergeant\'s sash.",
@@ -3633,7 +3608,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_dryad_forest_heart_ammo.nut
-::Mod_Sellswords.Strings.ssu_dryad_forest_heart_ammo <- {
+::SSU.Strings.ssu_dryad_forest_heart_ammo <- {
 	Name = "Heart of the Forest",
 	Description = "The life and soul of the forest, used for casting Dryad magic. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains enough power for [color=%positive%]{1}[/color] uses",
@@ -3641,7 +3616,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_bleeding_arrows.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_arrows <- {
+::SSU.Strings.ssu_quiver_of_bleeding_arrows <- {
 	Name = "Quiver of Serrated Arrows",
 	Description = "A quiver of arrows, with arrowheads made of sharp serrated metal.\nIt will cause targets to gain a stacking bleed debuff, causing 10 damage per stack for 2 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
@@ -3649,7 +3624,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_bleeding_bolts.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_bleeding_bolts <- {
+::SSU.Strings.ssu_quiver_of_bleeding_bolts <- {
 	Name = "Quiver of Serrated Bolts",
 	Description = "A quiver of bolts with arrowheads made of sharp serrated metal.\nIt will cause targets to gain a stacking bleed debuff, causing 10 damage per stack for 2 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
@@ -3657,7 +3632,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_fire_arrows.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_fire_arrows <- {
+::SSU.Strings.ssu_quiver_of_fire_arrows <- {
 	Name = "Quiver of Fire Arrows",
 	Description = "A quiver of arrows with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
@@ -3665,7 +3640,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_fire_bolts.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_fire_bolts <- {
+::SSU.Strings.ssu_quiver_of_fire_bolts <- {
 	Name = "Quiver of Fire Bolts",
 	Description = "A quiver of bolts with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
@@ -3673,7 +3648,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_freezing_arrows.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_freezing_arrows <- {
+::SSU.Strings.ssu_quiver_of_freezing_arrows <- {
 	Name = "Quiver of Freezing Arrows",
 	Description = "A quiver of arrows, the heads of which are tipped by the Ebonice of the North.\nIt will chill targets for up to two turns, reducing their action points by 3 and initiative by 30.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
@@ -3681,7 +3656,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_freezing_bolts.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_freezing_bolts <- {
+::SSU.Strings.ssu_quiver_of_freezing_bolts <- {
 	Name = "Quiver of Freezing bolts",
 	Description = "A quiver of bolts, the heads of which are tipped by the Ebonice of the North.\nIt will chill targets for up to two turns, reducing their action points by 3 and initiative by 30.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
@@ -3689,7 +3664,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_phantom_arrows.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_phantom_arrows <- {
+::SSU.Strings.ssu_quiver_of_phantom_arrows <- {
 	Name = "Quiver of Phantom Arrows",
 	Description = "A quiver of quietly humming ghostly arrows. You can't see these translucent arrows clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain.\nFires 2 additional phantom arrows, their damage is based on how many consecutive hits you've performed.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
@@ -3697,7 +3672,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_phantom_bolts.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_phantom_bolts <- {
+::SSU.Strings.ssu_quiver_of_phantom_bolts <- {
 	Name = "Quiver of Phantom Bolts",
 	Description = "A quiver of quietly humming ghostly bolts. You can't see these translucent bolts clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain.\nFires 2 additional phantom bolts, their damage is based on how many consecutive hits you've performed.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
@@ -3705,7 +3680,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_poisoned_arrows.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_poisoned_arrows <- {
+::SSU.Strings.ssu_quiver_of_poisoned_arrows <- {
 	Name = "Quiver of Poisoned Arrows",
 	Description = "A quiver of arrows, taken from the corpse of a dead Goblin.\nIt contains a liquid filling the bottom of the quiver to quickly apply the Goblin\'s poison to inserted arrows, the poison lasts for 3 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
@@ -3713,7 +3688,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_quiver_of_poisoned_bolts.nut
-::Mod_Sellswords.Strings.ssu_quiver_of_poisoned_bolts <- {
+::SSU.Strings.ssu_quiver_of_poisoned_bolts <- {
 	Name = "Quiver of Poisoned Bolts",
 	Description = "A quiver of bolts, taken from the corpse of a dead Goblin.\nIt contains a liquid filling the bottom of the quiver to quickly apply the Goblin\'s poison to inserted bolts, the poison lasts for 3 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
@@ -3721,77 +3696,52 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\armor\greenskins\ssu_orc_berserker_light_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_berserker_light_armor <- {
+::SSU.Strings.ssu_orc_berserker_light_armor <- {
 	Name = "Trophy Bones"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_berserker_medium_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_berserker_medium_armor <- {
+::SSU.Strings.ssu_orc_berserker_medium_armor <- {
 	Name = "Bone Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_grunt_heavy_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_grunt_heavy_armor <- {
+::SSU.Strings.ssu_orc_grunt_heavy_armor <- {
 	Name = "Metal Plated Hide Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_grunt_light_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_grunt_light_armor <- {
+::SSU.Strings.ssu_orc_grunt_light_armor <- {
 	Name = "Hide Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_grunt_medium_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_grunt_medium_armor <- {
+::SSU.Strings.ssu_orc_grunt_medium_armor <- {
 	Name = "Hide Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_packleader_heavy_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_packleader_heavy_armor <- {
+::SSU.Strings.ssu_orc_packleader_heavy_armor <- {
 	Name = "Looted Plate Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_packleader_light_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_packleader_light_armor <- {
+::SSU.Strings.ssu_orc_packleader_light_armor <- {
 	Name = "Looted Scale Armor"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_packleader_medium_armor.nut
-::Mod_Sellswords.Strings.ssu_orc_packleader_medium_armor <- {
+::SSU.Strings.ssu_orc_packleader_medium_armor <- {
 	Name = "Looted Reinforced Mail"
 };
 
 // scripts\items\armor\ssu_guerdan_armor.nut
-::Mod_Sellswords.Strings.ssu_guerdan_armor <- {
+::SSU.Strings.ssu_guerdan_armor <- {
 	Name = "Heavy Armor"
 };
 
-// scripts\items\helmets\ssu_helmet_orc_bear_head_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_bear_head_helm <- {
-	Name = "Helmet"
-};
-
-// scripts\items\helmets\ssu_helmet_orc_bone_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_bone_helm <- {
-	Name = "Helmet"
-};
-
-// scripts\items\helmets\ssu_helmet_orc_faceplate_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_faceplate_helm <- {
-	Name = "Metal Plated Helmet"
-};
-
-// scripts\items\helmets\ssu_helmet_orc_packleader_heavy_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_packleader_heavy_helm <- {
-	Name = "Metal Plate Helmet"
-};
-
-// scripts\items\helmets\ssu_helmet_orc_packleader_medium_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_packleader_medium_helm <- {
-	Name = "Looted Kettle Hat"
-};
-
 // scripts\items\legend_armor\armor_upgrades\ssu_dryad_pauldrons_archer.nut
-::Mod_Sellswords.Strings.ssu_dryad_pauldrons_archer <- {
+::SSU.Strings.ssu_dryad_pauldrons_archer <- {
 	Name = "Greenwood Archer's Pauldrons",
 	Description = "Tough yet flexible wooden pauldrons. Whatever magic was used to craft them seems to have lingered, slowly regrowing them when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3799,7 +3749,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\armor_upgrades\ssu_dryad_pauldrons_grunt.nut
-::Mod_Sellswords.Strings.ssu_dryad_pauldrons_grunt <- {
+::SSU.Strings.ssu_dryad_pauldrons_grunt <- {
 	Name = "Greenwood Pauldrons",
 	Description = "Tough yet flexible wooden pauldrons. Whatever magic was used to craft them seems to have lingered, slowly regrowing them when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3807,7 +3757,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\armor_upgrades\ssu_dryad_pauldrons_shaman.nut
-::Mod_Sellswords.Strings.ssu_dryad_pauldrons_shaman <- {
+::SSU.Strings.ssu_dryad_pauldrons_shaman <- {
 	Name = "Greenwood Shaman Pauldrons",
 	Description = "Tough yet flexible wooden pauldrons. Whatever magic was used to craft them seems to have lingered, slowly regrowing them when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3815,7 +3765,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\armor_upgrades\ssu_dryad_pauldrons_tamer.nut
-::Mod_Sellswords.Strings.ssu_dryad_pauldrons_tamer <- {
+::SSU.Strings.ssu_dryad_pauldrons_tamer <- {
 	Name = "Greenwood Tamer's Pauldrons",
 	Description = "Tough yet flexible wooden pauldrons. Whatever magic was used to craft them seems to have lingered, slowly regrowing them when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3823,7 +3773,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\armor_upgrades\ssu_dryad_pauldrons_warrior.nut
-::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior <- {
+::SSU.Strings.ssu_dryad_pauldrons_warrior <- {
 	Name = "Greenwood Warrior's Pauldrons",
 	Description = "Tough yet flexible wooden pauldrons. Whatever magic was used to craft them seems to have lingered, slowly regrowing them when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3831,13 +3781,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\chain\ssu_armor_hauberk_sleevless_named.nut
-::Mod_Sellswords.Strings.ssu_armor_hauberk_sleevless_named <- {
+::SSU.Strings.ssu_armor_hauberk_sleevless_named <- {
 	Name = "Sleeveless Hauberk",
 	Description = "Truly fit for a knight, this sleevless mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments."
 };
 
 // scripts\items\legend_armor\chain\ssu_dryad_chain_archer.nut
-::Mod_Sellswords.Strings.ssu_dryad_chain_archer <- {
+::SSU.Strings.ssu_dryad_chain_archer <- {
 	Name = "Greenwood Archer's Gorget",
 	Description = "A thick wooden gorget. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3845,7 +3795,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\chain\ssu_dryad_chain_grunt.nut
-::Mod_Sellswords.Strings.ssu_dryad_chain_grunt <- {
+::SSU.Strings.ssu_dryad_chain_grunt <- {
 	Name = "Greenwood Gorget",
 	Description = "A thick wooden gorget. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3853,7 +3803,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\chain\ssu_dryad_chain_shaman.nut
-::Mod_Sellswords.Strings.ssu_dryad_chain_shaman <- {
+::SSU.Strings.ssu_dryad_chain_shaman <- {
 	Name = "Greenwood Shaman's Gorget",
 	Description = "A thick wooden gorget. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3861,7 +3811,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\chain\ssu_dryad_chain_tamer.nut
-::Mod_Sellswords.Strings.ssu_dryad_chain_tamer <- {
+::SSU.Strings.ssu_dryad_chain_tamer <- {
 	Name = "Greenwood Tamer's Gorget",
 	Description = "A thick wooden gorget. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3869,7 +3819,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\chain\ssu_dryad_chain_warrior.nut
-::Mod_Sellswords.Strings.ssu_dryad_chain_warrior <- {
+::SSU.Strings.ssu_dryad_chain_warrior <- {
 	Name = "Greenwood Warrior's Gorget",
 	Description = "A thick wooden gorget. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3877,7 +3827,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_dryad_cloak_archer.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloak_archer <- {
+::SSU.Strings.ssu_dryad_cloak_archer <- {
 	Name = "Greenwood Archer's Cloak",
 	Description = "A magnificent growth of plants which feels as tough as it is intimiating to your enemies. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3885,7 +3835,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_dryad_cloak_grunt.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloak_grunt <- {
+::SSU.Strings.ssu_dryad_cloak_grunt <- {
 	Name = "Greenwood Cloak",
 	Description = "A magnificent growth of plants which feels as tough as it is intimiating to your enemies. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3893,7 +3843,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_dryad_cloak_shaman.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman <- {
+::SSU.Strings.ssu_dryad_cloak_shaman <- {
 	Name = "Greenwood Shaman Cloak",
 	Description = "A magnificent growth of plants which feels as tough as it is intimiating to your enemies. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3901,7 +3851,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_dryad_cloak_tamer.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloak_tamer <- {
+::SSU.Strings.ssu_dryad_cloak_tamer <- {
 	Name = "Greenwood Tamer's Cloak",
 	Description = "A magnificent growth of plants which feels as tough as it is intimiating to your enemies. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3909,7 +3859,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_dryad_cloak_warrior.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloak_warrior <- {
+::SSU.Strings.ssu_dryad_cloak_warrior <- {
 	Name = "Greenwood Warrior Cloak",
 	Description = "A magnificent growth of plants which feels as tough as it is intimiating to your enemies. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3917,13 +3867,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloak\ssu_necro_embalmbed_soldier_body.nut
-::Mod_Sellswords.Strings.ssu_necro_embalmbed_soldier_body <- {
+::SSU.Strings.ssu_necro_embalmbed_soldier_body <- {
 	Name = "Ancient Southern Plate",
 	Description = "An ancient piece of armor, designed to protect the torso from attacks. While the protection offered isn\'t perfect, the armor is just as much of an art piece as it is a defensive tool."
 };
 
 // scripts\items\legend_armor\cloak\ssu_necro_lorekeeper_body.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_body <- {
+::SSU.Strings.ssu_necro_lorekeeper_body <- {
 	Name = "Lorekeeper\'s Shawl",
 	Description = "An ancient, but well-crafted, shawl with intricate decorations. This ceremonial cloak was required to be worn at all times by the acting head librarian.",
 	Tooltip1 = "Makes enemies more likely to attack you",
@@ -3931,7 +3881,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\cloth\ssu_dryad_cloth.nut
-::Mod_Sellswords.Strings.ssu_dryad_cloth <- {
+::SSU.Strings.ssu_dryad_cloth <- {
 	Name = "Dryad Gown",
 	Description = "A long and soft gown, magically woven from long leaves. Whatever magic was used to craft it seems to have lingered, slowly regrowing it when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3939,25 +3889,25 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_adorned_heavy_plate.nut
-::Mod_Sellswords.Strings.ssu_adorned_heavy_plate <- {
+::SSU.Strings.ssu_adorned_heavy_plate <- {
 	Name = "Adorned Heavy Plate",
 	Description = "A heavy chainmail hauberk worn under a thick riveted jacket and reinforced with vambraces. Adorned with trophies and lovingly maintained despite its extensive use, this is the armor of a true questing knight."
 };
 
 // scripts\items\legend_armor\plate\ssu_adorned_mail_shirt.nut
-::Mod_Sellswords.Strings.ssu_adorned_mail_shirt <- {
+::SSU.Strings.ssu_adorned_mail_shirt <- {
 	Name = "Adorned Harness",
 	Description = "A heavy mail shirt covered by a quilted surcoat. An impressive and well-maintained piece, adorned with trophies and holy symbols."
 };
 
 // scripts\items\legend_armor\plate\ssu_adorned_warriors_plate.nut
-::Mod_Sellswords.Strings.ssu_adorned_warriors_plate <- {
+::SSU.Strings.ssu_adorned_warriors_plate <- {
 	Name = "Adorned Warrior\'s Plate",
 	Description = "A long mail shirt covered by a riveted leather gambeson. Heavily worn from extensive use, but adorned with relics and well-maintained."
 };
 
 // scripts\items\legend_armor\plate\ssu_dryad_plate_archer.nut
-::Mod_Sellswords.Strings.ssu_dryad_plate_archer <- {
+::SSU.Strings.ssu_dryad_plate_archer <- {
 	Name = "Greenwood Archer's Breastplate",
 	Description = "A rigid breastplate made from incredibly tough wood. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3965,7 +3915,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_dryad_plate_grunt.nut
-::Mod_Sellswords.Strings.ssu_dryad_plate_grunt <- {
+::SSU.Strings.ssu_dryad_plate_grunt <- {
 	Name = "Greenwood Breastplate",
 	Description = "A rigid breastplate made from incredibly tough wood. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3973,7 +3923,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_dryad_plate_shaman.nut
-::Mod_Sellswords.Strings.ssu_dryad_plate_shaman <- {
+::SSU.Strings.ssu_dryad_plate_shaman <- {
 	Name = "Greenwood Shaman's Breastplate",
 	Description = "A rigid breastplate made from incredibly tough wood. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3981,7 +3931,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_dryad_plate_tamer.nut
-::Mod_Sellswords.Strings.ssu_dryad_plate_tamer <- {
+::SSU.Strings.ssu_dryad_plate_tamer <- {
 	Name = "Greenwood Tamer's Breastplate",
 	Description = "A rigid breastplate made from incredibly tough wood. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3989,7 +3939,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_dryad_plate_warrior.nut
-::Mod_Sellswords.Strings.ssu_dryad_plate_warrior <- {
+::SSU.Strings.ssu_dryad_plate_warrior <- {
 	Name = "Greenwood Warrior's Breastplate",
 	Description = "A rigid breastplate made from incredibly tough wood. Whatever magic was used to craft it seems to have lingered, slowly regrowing the armour when damaged.",
 	Tooltip = "Repairs [color=%positive%]5[/color] armour each turn",
@@ -3997,70 +3947,70 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_armor\plate\ssu_leather_lamellar_harness_heavy_rotten.nut
-::Mod_Sellswords.Strings.ssu_leather_lamellar_harness_heavy_rotten <- {
+::SSU.Strings.ssu_leather_lamellar_harness_heavy_rotten <- {
 	Name = "Decayed Lamellar Harness",
 	Description = "This lamellar harness made of thick overlapping metal plates is worn and parts have come lose or are missing. It still offers very good protection if you don\'t mind the smell."
 };
 
 // scripts\items\legend_armor\plate\ssu_leather_lamellar_heavy_rotten.nut
-::Mod_Sellswords.Strings.ssu_leather_lamellar_heavy_rotten <- {
+::SSU.Strings.ssu_leather_lamellar_heavy_rotten <- {
 	Name = "Decayed Heavy Lamellar Armor",
 	Description = "A heavy lamellar armor that covers most parts of the body with thick that is worn and decayed."
 };
 
 // scripts\items\legend_armor\plate\ssu_named_heraldic_mail.nut
-::Mod_Sellswords.Strings.ssu_named_heraldic_mail <- {
+::SSU.Strings.ssu_named_heraldic_mail <- {
 	Description = "Truly fit for a knight, this plate coat is made from the highest quality materials and boasts precious decorations and ornaments."
 };
 
 // scripts\items\legend_armor\plate\ssu_named_noble_mail_armor.nut
-::Mod_Sellswords.Strings.ssu_named_noble_mail_armor <- {
+::SSU.Strings.ssu_named_noble_mail_armor <- {
 	Description = "This piece of light mail armor was once the personal item of a well known fencing master. It is as light as a tunic, but protects all vital body parts."
 };
 
 // scripts\items\legend_armor\plate\ssu_named_plated_mail_hauberk.nut
-::Mod_Sellswords.Strings.ssu_named_plated_mail_hauberk <- {
+::SSU.Strings.ssu_named_plated_mail_hauberk <- {
 	Description = "A thick mail hauberk combined with sturdy metal plates. This armor will protect its wearer even in the fiercest of battles."
 };
 
 // scripts\items\legend_armor\plate\ssu_named_sellswords_armor.nut
-::Mod_Sellswords.Strings.ssu_named_sellswords_armor <- {
+::SSU.Strings.ssu_named_sellswords_armor <- {
 	Description = "This piece of layered armor belonged to a famed mercenary once. Its high resilience and flexibility make it a remarkable piece of craftsmanship. And it even comes with extra pockets!"
 };
 
 // scripts\items\legend_armor\tabard\ssu_horn_tabard.nut
-::Mod_Sellswords.Strings.ssu_horn_tabard <- {
+::SSU.Strings.ssu_horn_tabard <- {
 	Name = "Horn Plate",
 	Description = "These segments of horn plate are made from one of the hardest yet flexible materials nature has to offer. Worn over common armor, they can help to deflect incoming blows.",
 	Tooltip = "Reduces any melee damage to the body by [color=%negative%]-10%[/color]"
 };
 
 // scripts\items\legend_armor\tabard\ssu_necro_embalmbed_priest_body.nut
-::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest_body <- {
+::SSU.Strings.ssu_necro_embalmbed_priest_body <- {
 	Name = "Ancient Priest Garb",
 	Description = "An ancient dressing for the priests of a civilisation long past. The priests that would wear this were often the centrepiece of horrific ritualistic sacrifice, offering their body and soul on an grim altar to appease their ancient Gods."
 };
 
 // scripts\items\legend_helmets\helm\ssu_adorned_full_helm.nut
-::Mod_Sellswords.Strings.ssu_adorned_full_helm <- {
+::SSU.Strings.ssu_adorned_full_helm <- {
 	Name = "Dumet Full Helm",
 	Description = "A closed metal helm made by heterogeneous alloy to extend its tractility with breathing holes, this is the helmet of a true questing knight."
 };
 
 // scripts\items\legend_helmets\helm\ssu_death_knight_great_helm.nut
-::Mod_Sellswords.Strings.ssu_death_knight_great_helm <- {
+::SSU.Strings.ssu_death_knight_great_helm <- {
 	Name = "Death Knight's Great Helm",
 	Description = "Death Knight's Great Helm."
 };
 
 // scripts\items\legend_helmets\helm\ssu_death_knight_great_helm_02.nut
-::Mod_Sellswords.Strings.ssu_death_knight_great_helm_02 <- {
+::SSU.Strings.ssu_death_knight_great_helm_02 <- {
 	Name = "Death Knight's Great Helm",
 	Description = "Death Knight's Great Helm."
 };
 
 // scripts\items\legend_helmets\helm\ssu_dryad_helm_archer.nut
-::Mod_Sellswords.Strings.ssu_dryad_helm_archer <- {
+::SSU.Strings.ssu_dryad_helm_archer <- {
 	Name = "Dryad Archer's Helm",
 	Description = "A sturdy wooden helm, pilfered from the corpse of a Dryad. For some reason it seems to slowly stitch itself back together when damaged.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
@@ -4068,7 +4018,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\helm\ssu_dryad_helm_shaman.nut
-::Mod_Sellswords.Strings.ssu_dryad_helm_shaman <- {
+::SSU.Strings.ssu_dryad_helm_shaman <- {
 	Name = "Dryad Shaman Helm",
 	Description = "A sturdy wooden helm, pilfered from the corpse of a Dryad. For some reason it seems to slowly stitch itself back together when damaged.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
@@ -4076,7 +4026,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\helm\ssu_dryad_helm_tamer.nut
-::Mod_Sellswords.Strings.ssu_dryad_helm_tamer <- {
+::SSU.Strings.ssu_dryad_helm_tamer <- {
 	Name = "Dryad Tamer's Helm",
 	Description = "A sturdy wooden helm, pilfered from the corpse of a Dryad. For some reason it seems to slowly stitch itself back together when damaged.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
@@ -4084,168 +4034,42 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\helm\ssu_dryad_helm_warrior.nut
-::Mod_Sellswords.Strings.ssu_dryad_helm_warrior <- {
+::SSU.Strings.ssu_dryad_helm_warrior <- {
 	Name = "Dryad Warrior's Helm",
 	Description = "A sturdy wooden helm, pilfered from the corpse of a Dryad. For some reason it seems to slowly stitch itself back together when damaged.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
 	Log = "{1} repaired for {2} points"
 };
 
-// scripts\items\legend_helmets\helm\ssu_helmet_orc_bear_head_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_bear_head_helm_helm <- {
-	Name = "Orc Bear Helm",
-	Description = "The distinctive helm made from a dead bear."
-};
-
-// scripts\items\legend_helmets\helm\ssu_helmet_orc_bone_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_bone_helm_helm <- {
-	Name = "Orc Looted Bone Helm",
-	Description = "An orc helm made from looted bones, patched and forged together."
-};
-
-// scripts\items\legend_helmets\helm\ssu_helmet_orc_faceplate_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_faceplate_helm_helm <- {
-	Name = "Orc Nasal Mask",
-	Description = "An orc helm made of a looted nasal helm."
-};
-
-// scripts\items\legend_helmets\helm\ssu_helmet_orc_packleader_heavy_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_packleader_heavy_helm_helm <- {
-	Name = "Orc Nasal Mask",
-	Description = "An orc helm made of a looted nasal helm."
-};
-
-// scripts\items\legend_helmets\helm\ssu_helmet_orc_packleader_medium_helm.nut
-::Mod_Sellswords.Strings.ssu_helmet_orc_packleader_medium_helm_helm <- {
-	Name = "Orc Looted Bone Helm",
-	Description = "An orc helm made from looted bones, patched and forged together."
-};
-
 // scripts\items\legend_helmets\helm\ssu_knightly_fullhelm.nut
-::Mod_Sellswords.Strings.ssu_knightly_fullhelm <- {
+::SSU.Strings.ssu_knightly_fullhelm <- {
 	Name = "Greenskin Killer Fullhelm",
 	Description = "An embellished helm of a knight with a beautiful design that melds both aesthetics and practicality. The visage is something that strikes fear into the heart of Goblins for they are aware of what a hunter looks like.",
 	Tooltip = "User deals [color=%positive%]20%[/color] more damage to Goblins"
 };
 
 // scripts\items\legend_helmets\helm\ssu_named_conic_helmet.nut
-::Mod_Sellswords.Strings.ssu_named_conic_helmet <- {
+::SSU.Strings.ssu_named_conic_helmet <- {
 	Description = "This conic helmet has often an attached faceguard attached and finely fitted scales to protect the neck."
 };
 
 // scripts\items\legend_helmets\helm\ssu_named_nordic_helmet.nut
-::Mod_Sellswords.Strings.ssu_named_nordic_helmet <- {
+::SSU.Strings.ssu_named_nordic_helmet <- {
 	Description = "This nordic helmet with faceguard is extraordinarly crafted, and as protective as it is impressive looking."
 };
 
 // scripts\items\legend_helmets\helm\ssu_named_red_and_gold_band_helmet.nut
-::Mod_Sellswords.Strings.ssu_named_red_and_gold_band_helmet <- {
+::SSU.Strings.ssu_named_red_and_gold_band_helmet <- {
 	Description = "This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals."
 };
 
 // scripts\items\legend_helmets\helm\ssu_named_steppe_helmet_with_mail.nut
-::Mod_Sellswords.Strings.ssu_named_steppe_helmet_with_mail <- {
+::SSU.Strings.ssu_named_steppe_helmet_with_mail <- {
 	Description = "A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards."
 };
 
-// scripts\items\legend_helmets\helmets\ssu_femaleknight_helmet.nut
-::Mod_Sellswords.Strings.ssu_femaleknight_helmet <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_enclave_armet.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_enclave_armet <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_enclave_great_bascinet.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_enclave_great_bascinet <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_enclave_great_helm.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_enclave_great_helm <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_enclave_great_helm_late.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_enclave_great_helm_late <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_enclave_venitian_bascinet.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_enclave_venitian_bascinet <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_frogmouth_faceplate.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_frogmouth_faceplate <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_armet.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_armet <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_armet_heavy.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_armet_heavy <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_faceplate_01.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_faceplate_01 <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_faceplate_02.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_faceplate_02 <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_faceplate_heavy_01.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_faceplate_heavy_01 <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_faceplate_heavy_02.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_faceplate_heavy_02 <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_frogmouth.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_frogmouth <- {
-	Name = "Chain Hood",
-	Description = "A sturdy chain hood of military grade"
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_frogmouth_heavy.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_frogmouth_heavy <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
-// scripts\items\legend_helmets\helmets\ssu_knight_faction_helm_great_helm_heavy.nut
-::Mod_Sellswords.Strings.ssu_knight_faction_helm_great_helm_heavy <- {
-	Name = "Bevor",
-	Description = "A solid metal bevor."
-};
-
 // scripts\items\legend_helmets\hood\ssu_dryad_horns.nut
-::Mod_Sellswords.Strings.ssu_dryad_horns <- {
+::SSU.Strings.ssu_dryad_horns <- {
 	Name = "Dryad Horns",
 	Description = "Long protruding horns grown from the head of a Dryad.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
@@ -4253,44 +4077,44 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\top\ssu_helmet_ancient_beard_mask.nut
-::Mod_Sellswords.Strings.ssu_helmet_ancient_beard_mask <- {
+::SSU.Strings.ssu_helmet_ancient_beard_mask <- {
 	Name = "Ancient Bearded Mask",
 	Description = "Bearded Mask of an ancient honor guard."
 };
 
 // scripts\items\legend_helmets\top\ssu_helmet_ancient_mask.nut
-::Mod_Sellswords.Strings.ssu_helmet_ancient_mask <- {
+::SSU.Strings.ssu_helmet_ancient_mask <- {
 	Name = "Ancient Mask",
 	Description = "A masked helm of an ancient honor guard."
 };
 
 // scripts\items\legend_helmets\top\ssu_helmet_barbarian_berserker.nut
-::Mod_Sellswords.Strings.ssu_helmet_barbarian_berserker <- {
+::SSU.Strings.ssu_helmet_barbarian_berserker <- {
 	Name = "Northern Berserker Band",
 	Description = "A sturdy yet decorative eye-covering worn by berserkers of the northern tribes."
 };
 
 // scripts\items\legend_helmets\vanity\ssu_death_knight_vanity.nut
-::Mod_Sellswords.Strings.ssu_arquebusiers_cap <- {
+::SSU.Strings.ssu_arquebusiers_cap <- {
 	Name = "Arquebusier's Cap",
 	Description = "The wide brimmed hat of an arquebusier, worn low to shade the eyes while taking aim. Its feathers and rose bristle with confidence, but also make it an easy target for others.",
 	ArmorDescription = "Includes the wide brimmed hat of an arquebusier.",
 	Tooltip = "Makes enemies much more likely to attack you"
 };
 
-::Mod_Sellswords.Strings.ssu_captains_tricorn <- {
+::SSU.Strings.ssu_captains_tricorn <- {
 	Name = "Captain's Tricorn",
 	Description = "A three cornered hat of stiff felt, its brim pinned up on all sides. Favoured by captains who want to be found in a crowd.",
 	ArmorDescription = "Includes a three cornered captain's hat."
 };
 
-::Mod_Sellswords.Strings.ssu_death_knight_vanity <- {
+::SSU.Strings.ssu_death_knight_vanity <- {
 	Name = "Decayed Goddess Helmet Ornament",
 	Description = "Decayed ornament top of the goddess."
 };
 
 // scripts\items\legend_helmets\vanity\ssu_dryad_mask.nut
-::Mod_Sellswords.Strings.ssu_dryad_mask <- {
+::SSU.Strings.ssu_dryad_mask <- {
 	Name = "Dryad's Mask",
 	Description = "A sturdy wooden mask, pilfered from the corpse of a living tree. For some reason it seems to slowly stitch itself back together when damaged.",
 	Tooltip = "Repairs [color=%positive%]10[/color] armour each turn",
@@ -4298,14 +4122,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\vanity\ssu_hyena_helm.nut
-::Mod_Sellswords.Strings.ssu_hyena_helm <- {
+::SSU.Strings.ssu_hyena_helm <- {
 	Name = "Hyena Helm",
 	Description = "An impressive hyena head covering.",
 	Tooltip = "[color=%positive%]+10[/color] Initiative"
 };
 
 // scripts\items\legend_helmets\vanity\ssu_necro_lorekeeper_head.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head <- {
+::SSU.Strings.ssu_necro_lorekeeper_head <- {
 	Name = "Lorekeeper\'s Headpiece",
 	Description = "An ancient, but well-crafted, headpiece with intricate decorations. This ceremonial headdress was required to be worn at all times by the acting head librarian.",
 	Tooltip1 = "Allows the wearer to see at night and negates any penalties due to nighttime.",
@@ -4314,164 +4138,164 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\legend_helmets\vanity\ssu_southern_wrap_vanity.nut
-::Mod_Sellswords.Strings.ssu_southern_wrap_vanity <- {
+::SSU.Strings.ssu_southern_wrap_vanity <- {
 	Name = "Southern Wrap",
 	Description = "A well craft southern wrap."
 };
 
 // scripts\items\misc\anatomist\ssu_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_sequence_item <- {
+::SSU.Strings.ssu_sequence_item <- {
 	Use = "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
 	Sickness = "Heavily mutates the body. Long periods of sickness are expected.",
 	Warning = "WARNING: Aligning yourself to more than one sequence can cause serious health complications such as death."
 };
 
 // scripts\items\misc\anatomist\ssu_alp_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_alp_sequence_item <- {
+::SSU.Strings.ssu_alp_sequence_item <- {
 	Name = "Sequence: Alp\nStrain - Sleeper",
 	Description = "This draft, the result of intensive study into the so-called \'Third Eye\' of the Alp, allows whomever drinks it to see through the night as if it were day, see into the minds of others, and torment them with nightmares!\nBlurry vision and hallucinations are expected while the body acclimates.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_demon_alp_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_demon_alp_sequence_item <- {
+::SSU.Strings.ssu_demon_alp_sequence_item <- {
 	Name = "Sequence: Alp\nStrain - Demon",
 	Description = "This concoction, borne from research into the legendary Demon Alp, further improves the qualities given in the previous Strain.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_basilisk_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_basilisk_sequence_item <- {
+::SSU.Strings.ssu_basilisk_sequence_item <- {
 	Name = "Sequence: Basilisk\nStrain - Drone",
 	Description = "Anyone who has watched a Basilisk hunt knows the bird does not waste a peck, every strike goes for the eyes. This tincture, distilled from the nerves behind a Drone\'s beak, teaches the drinker\'s arm the same habit.\nA twitch of the neck and a newfound interest in shiny helmets are to be expected.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_basilisk_sentry_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_basilisk_sentry_sequence_item <- {
+::SSU.Strings.ssu_basilisk_sentry_sequence_item <- {
 	Name = "Sequence: Basilisk\nStrain - Sentry",
 	Description = "This concoction, borne from research into the Basilisk Sentry, further improves the qualities given in the previous Strain. A Sentry\'s beak goes through a helmet as easily as through bone, and now so do the drinker\'s blows.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_direwolf_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_direwolf_sequence_item <- {
+::SSU.Strings.ssu_direwolf_sequence_item <- {
 	Name = "Sequence: Direwolf\nStrain - Alpha",
 	Description = "This humoural concoction, borne from research into the dreaded Direwolf, will turn even the clumsiest oaf into an elite, lithe warrior.\n Gain the ability to gracefully move with the tides of battle long after lesser men succumb to fatigue!\nMild akathisia after consuming is normal, if not expected.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_white_direwolf_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_white_direwolf_sequence_item <- {
+::SSU.Strings.ssu_white_direwolf_sequence_item <- {
 	Name = "Sequence: Direwolf\nStrain - White",
 	Description = "This concoction, borne from research into the legendary White Direwolf, further improves the qualities given in the previous variant.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_goblin_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_goblin_sequence_item <- {
+::SSU.Strings.ssu_goblin_sequence_item <- {
 	Name = "Sequence: Goblin\nStrain - Grubby-Fingers",
 	Description = "Equal parts terrifying and annoying, the uncanny marksmanship of goblins has long been thought unattainable by ordinary, self-respecting humans. With this wondrous concoction, however, the discerning warrior can harness some of that latent skill and obtain the celerity inherent in these greenskins.\nSome noted effects include loss of height and possible kleptomanic tendencies.\n\nUnfortunately, the anatomist says that this race is too feeble to develop a higher strain variant, so consumption of this Sequence may limit future growth.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_hyena_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_hyena_sequence_item <- {
+::SSU.Strings.ssu_hyena_sequence_item <- {
 	Name = "Sequence: Hyena\nStrain - Scavenger",
 	Description = "The Hyenas of the south run their prey down for miles, biting and letting go and biting again until the blood loss does the rest. This draught lends the drinker their tireless gait and their knack for opening wounds that refuse to close.\nThe Anatomist insists the laughing fits will pass.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_enraged_hyena_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_enraged_hyena_sequence_item <- {
+::SSU.Strings.ssu_enraged_hyena_sequence_item <- {
 	Name = "Sequence: Hyena\nStrain - Enraged",
 	Description = "This concoction, borne from research into the Enraged Hyena, further improves the qualities given in the previous Strain. The drinker covers ground at a frightening pace, and the wounds they leave are deeper still.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_lindwurm_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_lindwurm_sequence_item <- {
+::SSU.Strings.ssu_lindwurm_sequence_item <- {
 	Name = "Sequence: Lindwurm\nStrain - Acidity",
 	Description = "Feel your blood boil! Or, more to the point, don\'t! With this tincture, the burning blood of a lindwurm will flow through your decidedly human veins, with the lucky subject none the wiser. Until they start bleeding, of course.\nFortunately, the Lindwurm is already a creature of exceptional lineage, and as a result, imbimbing this potion will perfect your puny physique!\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_stollwurm_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_stollwurm_sequence_item <- {
+::SSU.Strings.ssu_stollwurm_sequence_item <- {
 	Name = "Sequence: Lindwurm\nStrain - Stoll",
 	Description = "This potion further improves upon the previous strain. In addition to further improving the physique of the drinker, they mutate organs that allow them to better take blows and negative ailments.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_nachzehrer_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_nachzehrer_sequence_item <- {
+::SSU.Strings.ssu_nachzehrer_sequence_item <- {
 	Name = "Sequence: Ghoul\nStrain - Glutton",
 	Description = "If one divorces the horror of the act from its utility, there are few phenomena more marvelous in nature than the Nachzehrer\'s ability to recover by eating the flesh of the recently deceased. No longer! Now man himself may partake in such a feast!\nThis potion also allows the drinker to gain the speed and wild frenzy of the Nachzehrer.\nDespite a few incidents in which townsfolk have run screaming from rabid, naked men devouring their family pets, the Anatomist assures you that this tincture is perfectly safe for consumption.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_skin_ghoul_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_skin_ghoul_sequence_item <- {
+::SSU.Strings.ssu_skin_ghoul_sequence_item <- {
 	Name = "Sequence: Ghoul\nStrain - Skin-Flayer",
 	Description = "From research on the legendary Skin Ghoul, this potion grants the drinker minor regeneration, as well as improving the properties of the previous potion.\nThe drinker seems to have gained an unusual sense for blood and every strike they make causes vicious bleeding.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_necro_necrosavant_lord_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_necro_necrosavant_lord_sequence_item <- {
+::SSU.Strings.ssu_necro_necrosavant_lord_sequence_item <- {
 	Name = "Sequence: Vampyre\nStrain - Lord",
 	Description = "This concoction, borne from research into the legendary necrosavant lord, further improves the qualities given in the sequence 9 potion, Vampire. \n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the sickness."
 };
 
 // scripts\items\misc\anatomist\ssu_necro_necrosavant_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_necro_necrosavant_sequence_item <- {
+::SSU.Strings.ssu_necro_necrosavant_sequence_item <- {
 	Name = "Sequence: Vampyre\nStrain - Bloodletter",
 	Description = "Whoever drinks this incredible potion, produced with the ash of a Necrosavant, will find themselves in possession of the miraculous healing powers of the undead creatures!\nIt does not grant the extended lifespan associated with the abominations, however - quite the opposite, in fact. This may be considered a feature should the imbiber get a bit too comfortable drinking blood.\nConsumers have remarked effects that feel similar to immortality and their bodies regressing in age, although from the associated cost, you\'re not entirely sure if it\'s worth it.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_orc_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_orc_sequence_item <- {
+::SSU.Strings.ssu_orc_sequence_item <- {
 	Name = "Sequence: Orc\nStrain - Unga-Bunga",
 	Description = "Many Generals have wished that Orcs might be cowed, for if one could control the greenskins and direct their strength with the intellect of man, they would surely control an unstoppable force.\nWith this, such fantasies are within reach!\nWhen you asked the Anatomist about side-effects, they assured you that the constant drooling and excessive violent tendencies that were reported are the norm for sellswords anyway.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_orc_warlord_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_orc_warlord_sequence_item <- {
+::SSU.Strings.ssu_orc_warlord_sequence_item <- {
 	Name = "Sequence: Orc\nStrain - Warlord",
 	Description = "Borne from the study of the renowned Orc Warlord, this potion improves upon that of the previous strain, allowing one to wield heavy orc weapons with ease as well as letting an orc\'s rage flow through one\'s veins.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_schrat_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_schrat_sequence_item <- {
+::SSU.Strings.ssu_schrat_sequence_item <- {
 	Name = "Sequence: Schrat\nStrain - Barkskin",
 	Description = "One of the more obscure creatures in these lands. Though this race has lost much of it\'s former glory, they are still derived from the legendary tree of wisdom.\nThis potion grants the drinker the properties of a Schrat as well as a glimpse into the machinations of their mind.\nCommon side-effects include seasonal depression, excessive thirst, and uncontrollable itching of the skin.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_greenwood_schrat_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_greenwood_schrat_sequence_item <- {
+::SSU.Strings.ssu_greenwood_schrat_sequence_item <- {
 	Name = "Sequence: Schrat\nStrain - Greenwood",
 	Description = "From research on the legendary Greenwood Schrat, this potion improves upon the symbiotic relationship formed in the previous strain.\nNow the imbiber can grow roots and branches out of their body to attack.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_serpent_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_serpent_sequence_item <- {
+::SSU.Strings.ssu_serpent_sequence_item <- {
 	Name = "Sequence: Snake\nStrain - Ssssss",
 	Description = "A quite interesting potion, according to the anatomist who made it. Although this species currently cannot support a higher Strain, this potion confers upon the drinker the ability to produce poison from the pores of their skin, as well as various immunities to other types of poisons.\nThey also have developed the survival instinct of a snake and gain excellent pattern recognition skills.\nVarious side-effects have been documented, which include, but are not limited to; developing a forked tongue, an uncontrollable desire to sway with music, and excessive wriggling in your sleep.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_unhold_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_unhold_sequence_item <- {
+::SSU.Strings.ssu_unhold_sequence_item <- {
 	Name = "Sequence: Unhold\nStrain - Giant",
 	Description = "This potion will grant near immortality and power to whomever drinks it! That\'s right, just like the dreaded Unhold, any lucky enough to consume this will have their wounds close mere moments after opening!\nTake it!\nQuickly!\nDon\'t think, act!\nNOTE: Any sudden lumps or otherwise unknown growths are to be removed as soon as possible. Please confer with your local Anatomist for more details.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_rock_unhold_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_rock_unhold_sequence_item <- {
+::SSU.Strings.ssu_rock_unhold_sequence_item <- {
 	Name = "Sequence: Unhold\nStrain - Mountain",
 	Description = "From research on the legendary Rock Unhold of the mountains, this potion improves upon the previous strain, granting the drinker increased regeneration and creating natural armor on their body that regenerates.\n The Anatomist tells you that at this stage, the additional growths are impossible to remove, and if you haven\'t already, a drafted will is advised.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_webknecht_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_webknecht_sequence_item <- {
+::SSU.Strings.ssu_webknecht_sequence_item <- {
 	Name = "Sequence: Spider\nStrain - Weaver",
 	Description = "As any experienced beast hunter could tell you, what makes the overgrown arachnids known as Webknechts truly fearsome is their vicious poison. Imbimbing this potion grants the drinker the venom glands of a Webknecht, the ability to resist various poisons, and nightvision.\nThe Anatomist remarked that it was odd that this potion only granted minor enhancements. Was he missing something? Where was the power of this species concentrated?\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\anatomist\ssu_redback_sequence_item.nut
-::Mod_Sellswords.Strings.ssu_redback_sequence_item <- {
+::SSU.Strings.ssu_redback_sequence_item <- {
 	Name = "Sequence: Spider\nStrain - Redback",
 	Description = "It turns out that the majority of the strength that came from this genus was contained within the legendary Redback.\nWith future research into the species, this potion improves upon the poison of the previous strain, allowing the drinker to poison their enemies with Redback poison instead of the inferior Webnecht.\nThe ability to spew forth webs from your mouth sounds fine in concept, but you wonder if the addition of insects to your diet is a worthy trade-off.\n\nYou can drink potions of the same sequence without serious consequences, but you will still have to deal with the side-effects."
 };
 
 // scripts\items\misc\ssu_ap_potion_item.nut
-::Mod_Sellswords.Strings.ssu_ap_potion_item <- {
+::SSU.Strings.ssu_ap_potion_item <- {
 	Name = "Elixir of Potency",
 	Description = "Few people have heard about this legendary potion, and fewer still would be capable enough to craft it.\nCreated from using the rarest of ingredients, it pushes the abilities of any who imbibe to their upmost limits.",
 	Tooltip1 = "Gain [color=%positive%]+1[/color] Action Point.\nPermanently.",
@@ -4479,7 +4303,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\misc\ssu_necro_skeleton_potion.nut
-::Mod_Sellswords.Strings.ssu_necro_skeleton_potion <- {
+::SSU.Strings.ssu_necro_skeleton_potion <- {
 	Name = "Undead Transformation Potion: Skeleton",
 	Description = "This foul concoction is a glistening, viscous liquid that reeks of decay. Upon consumption, the drinker\'s flesh begins to wither and fall away, revealing a skeletal form underneath. The transformation is both painful and permanent, turning the imbiber into an undead skeleton bound to the whims of dark magic.",
 	Tooltip1 = "Skeletise: Your flesh sloughs off until there\'s nothing left but bone. Transforms the user into a [color=%negative%]SKELETON[/color].",
@@ -4487,7 +4311,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\misc\ssu_necro_zombie_potion.nut
-::Mod_Sellswords.Strings.ssu_necro_zombie_potion <- {
+::SSU.Strings.ssu_necro_zombie_potion <- {
 	Name = "Undead Transformation Potion: Zombie",
 	Description = "This thick, putrid elixir has an odor reminiscent of rot and death. When consumed, the drinker\'s flesh decays rapidly, their body becoming a grotesque, shambling corpse. This transformation grants the imbiber the relentless endurance and primal strength of an undead, but at the cost of a never-ending hunger for living flesh and the loss of all reason.",
 	Tooltip1 = "Zombify: Your flesh rots and decays, granting unnatural vitality but a constant hunger for flesh. Transforms the user into a [color=%negative%]ZOMBIE[/color].",
@@ -4495,25 +4319,25 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\spawns\ssu_necro_zombie_dog.nut
-::Mod_Sellswords.Strings.ssu_necro_zombie_dog_spawns <- {
+::SSU.Strings.ssu_necro_zombie_dog_spawns <- {
 	Name = "Canine Carrion",
 	Description = "A heap of canine offal; limbs, skin, and gore, all salvaged from mans best friend, the perfect medium for your grim work. Requires constant preservation as the encroaching rot threatens to stall your efforts."
 };
 
 // scripts\items\supplies\ssu_banquet_item.nut
-::Mod_Sellswords.Strings.ssu_banquet_item <- {
+::SSU.Strings.ssu_banquet_item <- {
 	Name = "Excellent Banquet",
 	Description = "Provisions. A meal that is well prepared and greatly enjoyed. The ideal provision to take with you on long journeys and expeditions. Can be eaten in battle to increase all of your combat attributes, based on amount of the food. Will be used as provisions if left in the company stash."
 };
 
 // scripts\items\supplies\ssu_salad_item.nut
-::Mod_Sellswords.Strings.ssu_salad_item <- {
+::SSU.Strings.ssu_salad_item <- {
 	Name = "Salad",
 	Description = "Provisions. Food mixtures either arranged on a plate or tossed and served with a moist dressing, usually consisting of greens. Can be eaten in battle to provide up to 5 healing and fatigue recovery over ten turns, based on the amount remaining. Will be used as provisions if left in the company stash."
 };
 
 // scripts\items\tools\ssu_acid_flask_item_02.nut
-::Mod_Sellswords.Strings.ssu_acid_flask_item_02 <- {
+::SSU.Strings.ssu_acid_flask_item_02 <- {
 	Name1 = "Stollwurm's Acid Flask",
 	Description1 = "A flask filled with the concentrate of a Stollwurm\'s acidic blood. It is highly corrosive to many materials and burns through armor quickly and is more robust than normal acid flasks. Can be thrown at short ranges. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use.",
 	Tooltip1 = "Worn in Offhand",
@@ -4528,117 +4352,117 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\barbarians\ssu_war_axe.nut
-::Mod_Sellswords.Strings.ssu_war_axe <- {
+::SSU.Strings.ssu_war_axe <- {
 	Name = "Fiery War Axe",
 	Description = "A heavy northern war axe with a blackened head. The raiders who carry these would rather have a second axe in the other hand than a shield.",
 	Categories = "Axe, One-Handed"
 };
 
 // scripts\items\weapons\dryad\ssu_dryad_bow.nut
-::Mod_Sellswords.Strings.ssu_dryad_bow <- {
+::SSU.Strings.ssu_dryad_bow <- {
 	Name = "Dryad Bow",
 	Description = "This hardwood bow, crafted by the skilled hands of the Dryads, is a masterpiece of natural artistry. The bowstring, unique to the Heartwoods, is woven from the finest threads of spider silk.",
 	Tooltip = "Slowly repairs [color=%positive%]5[/color] durability each turn."
 };
 
 // scripts\items\weapons\dryad\ssu_dryad_cleaver.nut
-::Mod_Sellswords.Strings.ssu_dryad_cleaver <- {
+::SSU.Strings.ssu_dryad_cleaver <- {
 	Name = "Dryad Antler Whip",
 	Description = "A very unique style of whip crafted from an antler and a heart of oak. Unwieldy and blunt, but still dangerous.",
 	Tooltip = "Slowly repairs [color=%positive%]5[/color] durability each turn."
 };
 
 // scripts\items\weapons\dryad\ssu_dryad_flail.nut
-::Mod_Sellswords.Strings.ssu_dryad_flail <- {
+::SSU.Strings.ssu_dryad_flail <- {
 	Name = "Dryad's Thorned Flail",
 	Description = "This two-handed flail crafted by Dryads is a weapon of nature\'s fury, its long wooden handle entwined with living vines and covered in razor-sharp thorns. When swung in battle, the flail not only delivers crushing blows but also tears through flesh with its barbed spikes",
 	Tooltip = "Slowly repairs [color=%positive%]5[/color] durability each turn."
 };
 
 // scripts\items\weapons\dryad\ssu_dryad_spear.nut
-::Mod_Sellswords.Strings.ssu_dryad_spear <- {
+::SSU.Strings.ssu_dryad_spear <- {
 	Name = "Dryad Spear",
 	Description = "A short yet sturdy glaive, crafted from Heartwood by the Dryads. Despite its appearance, the end of the blade holds a dangerously sharp edge.",
 	Tooltip = "Slowly repairs [color=%positive%]5[/color] durability each turn."
 };
 
 // scripts\items\weapons\dryad\ssu_dryad_staff.nut
-::Mod_Sellswords.Strings.ssu_dryad_staff <- {
+::SSU.Strings.ssu_dryad_staff <- {
 	Name = "Dryad Staff",
 	Description = "A sturdy staff crafted by Dryads from their sacred Heartwood. When exposed to blood, the mystical properties of these staves reveal themselves.",
 	Tooltip = "Slowly repairs [color=%positive%]5[/color] durability each turn."
 };
 
 // scripts\items\weapons\greenskins\ssu_orc_mace.nut
-::Mod_Sellswords.Strings.ssu_orc_mace <- {
+::SSU.Strings.ssu_orc_mace <- {
 	Name = "Spiked Mace",
 	Description = "A wooden shaft fitted with a skull for good measure, used to deliver a combination of blunt-force and puncturing blows. Not well suited for human hands.",
 	Categories = "Mace, One-Handed"
 };
 
 // scripts\items\weapons\greenskins\ssu_orc_spear.nut
-::Mod_Sellswords.Strings.ssu_orc_spear <- {
+::SSU.Strings.ssu_orc_spear <- {
 	Name = "Flakes",
 	Description = "A rough yet sturdy patchwork spear used by Orc Young. Not well suited for human hands.",
 	Categories = "Spear, One-Handed"
 };
 
 // scripts\items\weapons\greenskins\ssu_orc_staff.nut
-::Mod_Sellswords.Strings.ssu_orc_staff <- {
+::SSU.Strings.ssu_orc_staff <- {
 	Name = "Orc Bone Stave",
 	Description = "A strange ritualistic bone tipped staff used by the spiritualists of the Orcs. Despite being made from mundane materials, you swear you can feel something otherworldly about it."
 };
 
 // scripts\items\weapons\greenskins\ssu_orc_sword.nut
-::Mod_Sellswords.Strings.ssu_orc_sword <- {
+::SSU.Strings.ssu_orc_sword <- {
 	Name = "Unhold Gutter",
 	Description = "A huge two-handed blade with a rough, jagged edge. The Orcs use this for carving through giants. Not well suited for human hands."
 };
 
 // scripts\items\weapons\named\ssu_named_bastardsword.nut
-::Mod_Sellswords.Strings.ssu_named_bastardsword <- {
+::SSU.Strings.ssu_named_bastardsword <- {
 	Description = "This longsword is a true masterpiece, with a blade that is both flexible yet extremely durable."
 };
 
 // scripts\items\weapons\named\ssu_named_katar.nut
-::Mod_Sellswords.Strings.ssu_named_katar <- {
+::SSU.Strings.ssu_named_katar <- {
 	Description = "An exquisitely crafted H-shaped horizontal blade sitting above the knuckles. Has a thickened tip that is particularily effective at piercing armor but its construction prevents it from being gripped with two hands."
 };
 
 // scripts\items\weapons\named\ssu_named_orc_axe_infantry.nut
-::Mod_Sellswords.Strings.ssu_named_orc_axe_infantry <- {
+::SSU.Strings.ssu_named_orc_axe_infantry <- {
 	Description = "A long shard of sharpened rock firmly wedged into a massive bone. Not well suited for human hands."
 };
 
 // scripts\items\weapons\named\ssu_named_orc_hammer_2h.nut
-::Mod_Sellswords.Strings.ssu_named_orc_hammer_2h <- {
+::SSU.Strings.ssu_named_orc_hammer_2h <- {
 	Description = "A massive crude hammer with a head fashioned from a chunk of solid iron. Too heavy to be used effectively by the average human."
 };
 
 // scripts\items\weapons\named\ssu_named_orc_mace_2h.nut
-::Mod_Sellswords.Strings.ssu_named_orc_mace_2h <- {
+::SSU.Strings.ssu_named_orc_mace_2h <- {
 	Description = "Almost a whole bronze statue uprooted, haphazardly reinforced with protruding iron rivets. Too heavy to be used effectively by the average human."
 };
 
 // scripts\items\weapons\named\ssu_named_orc_sword_1h.nut
-::Mod_Sellswords.Strings.ssu_named_orc_sword_1h <- {
+::SSU.Strings.ssu_named_orc_sword_1h <- {
 	Description = "A huge one-handed blade with a rough, jagged edge. The Orcs use this for carving through fresh meat. Not well suited for human hands."
 };
 
 // scripts\items\weapons\named\ssu_named_orc_sword_2h.nut
-::Mod_Sellswords.Strings.ssu_named_orc_sword_2h <- {
+::SSU.Strings.ssu_named_orc_sword_2h <- {
 	Description = "A massive, crudely sharpened shard of metal that makes up for its stunted length through sheer weight. Too heavy to be used effectively by the average human.",
 	Name = "Great Bunt"
 };
 
 // scripts\items\weapons\named\ssu_named_staff.nut
-::Mod_Sellswords.Strings.ssu_named_staff <- {
+::SSU.Strings.ssu_named_staff <- {
 	Name = "Grimwar's Staff",
 	Description = "A sturdy staff with a crystal ball on its tip, it catches the light in mysterious ways."
 };
 
 // scripts\items\weapons\special\ssu_legendary_axe.nut
-::Mod_Sellswords.Strings.ssu_legendary_axe <- {
+::SSU.Strings.ssu_legendary_axe <- {
 	Name = "[color=#456ca0]Winter\'s Touch, the Ijirok\'s Remembrance[/color]",
 	Description = "The Axe of Legend,\n[color=#456ca0]Winter\'s Touch[/color] is the embodiment of death\'s cold embrace.\nCreated from the frozen lake of the Hunting Grounds, the bitterly cold ice this blade has growing from it never seems to melt.",
 	Categories = "Axe, One-Handed",
@@ -4648,7 +4472,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_cleaver.nut
-::Mod_Sellswords.Strings.ssu_legendary_cleaver <- {
+::SSU.Strings.ssu_legendary_cleaver <- {
 	Name = "[color=#456ca0]Bloodfang Twinblade[/color]",
 	Description = "The Cleaver of Legend,\n[color=#456ca0]Bloodfang Twinblades[/color] gleam with a sinister light, their edges serrated like the fangs they were crafted from.\nIndividually, they are lifeless, but when united, they pulse with a thirst for blood, their true power unleashed in a symphony of blood, bone, and steel.\nThe blades can cut through the toughest armor, leaving behind wounds that never fully heal.",
 	Categories = "Cleaver, One-Handed",
@@ -4660,7 +4484,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_dagger.nut
-::Mod_Sellswords.Strings.ssu_legendary_dagger <- {
+::SSU.Strings.ssu_legendary_dagger <- {
 	Name = "[color=#456ca0]Obsidian Dagger[/color]",
 	Description = "The Dagger of Legend,\nthe [color=#456ca0]Obsidian Dagger[/color] was given to you by a witch after tempering it with your blood.\nReflections in its glass seem to move on their own, but this is clearly a trick of the eye.\nVery curiously, however, blood never seems to dry if it rests upon the obsidian.",
 	Tooltip1 = "The Dagger of [color=#456ca0]Legend[/color].",
@@ -4670,7 +4494,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_flail.nut
-::Mod_Sellswords.Strings.ssu_legendary_flail <- {
+::SSU.Strings.ssu_legendary_flail <- {
 	Name = "[color=#456ca0]Censer of the Diviner[/color]",
 	Description = "The Flail of Legend,\nthe [color=#456ca0]Censer of the Diviner[/color] is a heavy censer, repurposed into a vicious flail-head on a long handle.\nYou know not what incense the Grand Diviner used to fuel his mad visions, but it burns like poison and the weapon produces it from some unknown, inexorable source.",
 	Categories = "Flail, Two-Handed",
@@ -4680,7 +4504,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_hammer.nut
-::Mod_Sellswords.Strings.ssu_legendary_hammer <- {
+::SSU.Strings.ssu_legendary_hammer <- {
 	Name = "[color=#679d5e]Nature\'s Judgement[/color]",
 	Description = "The Hammer of Legend,\n[color=#679d5e]Nature\'s Judgement[/color] is forged from the heartwood of the oldest living tree in the forest and imbued with the essence of nature itself.\nIts construction is entwined with living roots and mystical runes that glow with green light. The sheer force its blows can bring will shatter flesh and steel alike.",
 	Categories = "Hammer, Two-Handed",
@@ -4690,7 +4514,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_spear.nut
-::Mod_Sellswords.Strings.ssu_legendary_spear <- {
+::SSU.Strings.ssu_legendary_spear <- {
 	Name = "[color=#456ca0]Specter\'s Requiem[/color]",
 	Description = "The Spear of Legend,\n[color=#456ca0]Specter\'s Requiem[/color] emits a low, mournful wail that echoes through the air when swung, freezing the blood of any nearby foes. Said to be wielded by a forgotten warrior cursed to eternal unrest, this weapon can phase through armor and shields, leaving only ghostly wounds that fester in the soul of those unfortunate enough to face against the wielder.",
 	Categories = "Spear, Polearm, Two-Handed",
@@ -4699,7 +4523,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\special\ssu_legendary_sword.nut
-::Mod_Sellswords.Strings.ssu_legendary_sword <- {
+::SSU.Strings.ssu_legendary_sword <- {
 	Name = "[color=#456ca0]Reproach of the Old Gods[/color]",
 	Description = "The Sword of Legend,\n[color=#456ca0]Reproach of the Old Gods[/color] bends purples and oranges until it seemingly carries twilight itself in its fuller.\nHeld to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel\'s true charge.",
 	Categories = "Sword, Two-Handed",
@@ -4708,88 +4532,88 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\ssu_advancedfirelance.nut
-::Mod_Sellswords.Strings.ssu_advancedfirelance <- {
+::SSU.Strings.ssu_advancedfirelance <- {
 	Name1 = "Advanced Fire Lance",
 	Description = "An experimental two-handed spear of southern design with multiple explosive charges that will spew fire over two tiles when ignited. This more advanced design can be used up to 3 times per battle and is automatically refilled after.",
 	Name2 = "Advanced Fire Lance (Spent)"
 };
 
 // scripts\items\weapons\ssu_heavy_mining_pick.nut
-::Mod_Sellswords.Strings.ssu_heavy_mining_pick <- {
+::SSU.Strings.ssu_heavy_mining_pick <- {
 	Name = "Two-Handed Miners Pickaxe",
 	Description = "A heavy metal mining pick, used with both hands to crush troublesome rocks. It\'s now being put to use crushing men and their soft metal armor instead.",
 	Categories = "Hammer, Two-Handed"
 };
 
 // scripts\items\weapons\ssu_kriegsmesser.nut
-::Mod_Sellswords.Strings.ssu_kriegsmesser <- {
+::SSU.Strings.ssu_kriegsmesser <- {
 	Name1 = "Kriegsmesser",
 	Description = "Messer are characterized by their single-edged blades. The blade is certainly brutally efficient in cutting, but the simple design has also a subtlety that is easily overlooked.",
 	Name2 = "Bunt"
 };
 
 // scripts\items\weapons\ssu_longaxe.nut
-::Mod_Sellswords.Strings.ssu_longaxe <- {
+::SSU.Strings.ssu_longaxe <- {
 	Name = "Refined Longaxe",
 	Description = "A relatively thin blade on a very long shaft used for devastating cutting attacks over some distance, and to render shields unusable from behind the frontline.",
 	Categories = "Axe, Two-Handed"
 };
 
 // scripts\items\weapons\ssu_necro_lorekeeper_book.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_book <- {
+::SSU.Strings.ssu_necro_lorekeeper_book <- {
 	Name = "The Black Book",
 	Description = "An old and eerie looking tome with a fleshen cover. Its pages are filled with inscrutable writing and mysterious drawings that you can\'t begin to understand. The longer you look at the book, the more uneasy it makes you feel. Perhaps someone with more knowledge in ancient languages could make some sense of it.",
 	Tooltip = "Contains forbidden knowledge that only those well versed in languages of the past can make use of"
 };
 
 // scripts\items\weapons\ssu_polehammer.nut
-::Mod_Sellswords.Strings.ssu_polehammer <- {
+::SSU.Strings.ssu_polehammer <- {
 	Name = "Refined Polehammer",
 	Description = "A warhammer mounted on a long pole, used against armored targets over some distance and from behind the frontline.",
 	Categories = "Hammer, Two-Handed"
 };
 
 // scripts\items\weapons\ssu_polemace.nut
-::Mod_Sellswords.Strings.ssu_polemace <- {
+::SSU.Strings.ssu_polemace <- {
 	Name = "Refined Polemace",
 	Description = "A long mace that can be used to deliver stunning blows over a distance.",
 	Categories = "Mace, Two-Handed"
 };
 
 // scripts\items\weapons\ssu_ranged_flail.nut
-::Mod_Sellswords.Strings.ssu_ranged_flail <- {
+::SSU.Strings.ssu_ranged_flail <- {
 	Name = "Refined Pole Flail",
 	Description = "A separate striking head attached to a pole by a chain. A rather unpredictable weapon, but useful to strike over or around shield cover."
 };
 
 // scripts\items\weapons\ssu_swordlance.nut
-::Mod_Sellswords.Strings.ssu_swordlance <- {
+::SSU.Strings.ssu_swordlance <- {
 	Name = "Refined Swordlance",
 	Description = "A long pole attached to a sharp curved blade, used to deliver deep sweeping strikes over some distance.",
 	Categories = "Polearm, Two-Handed"
 };
 
 // scripts\scenarios\world\ssu_dryad_scenario.nut
-::Mod_Sellswords.Strings.ssu_dryad_scenario <- {
+::SSU.Strings.ssu_dryad_scenario <- {
 	Name = "Dryad",
 	Description = "[p=c][img]gfx/ui/events/legend_heartwood.png[/img][/p][p]The Dryads of the wild woods are wary of humans, prefering the company of the fauna and flora that surrounds them. \n\n[color=#bcad8c]Woodborne:[/color] Can cast Dryad magic, summoning woodland beings and imbuing allies with power.\n[color=#bcad8c]Heart of the Forest:[/color] Start the game with a Forest Heart, use this to attune yourself to that of the Greenwoods.\n[color=#bcad8c]Solitary:[/color] The Dryad hates nearly all humans, refusing to recruit anybody except wildlings, herbalists, beast tamers and other practictioners of wild magic.\n[color=#bcad8c]Avatar:[/color] If your Dryad dies, its game over.[/p]",
 	RawDescription = "%name% has only ever known the heartwoods, the world of man is strange and disgusting."
 };
 
 // scripts\scenarios\world\ssu_necro_lorekeeper_scenario.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_scenario <- {
+::SSU.Strings.ssu_necro_lorekeeper_scenario <- {
 	Name = "The Lorekeeper",
 	Description = "[p=c][img]gfx/ui/events/event_173.png[/img][/p][p] After what felt like an eternity dedicated to research, you finally feel ready to unleash the fruits of your labour upon the living!\n\n[color=#bcad8c]Ancient Loyalties:[/color] Start with the Lorekeeper and two reliable servants. If the Lorekeeper dies, the binds are broken and the journey ends.\n[color=#bcad8c]Grim Companions:[/color] Undead can be found and bound to your will, while mortals wither away from your dark magic. Cultists, Gravediggers, Graverobbers, Anatomists, and Necromancers will flock to join you but other backgrounds cost 30% more to recruit and maintain. Cannot hire pious backgrounds.\n[color=#bcad8c]Terrible reputation:[/color] Recruits cannot hate the undead, relationships are poor with all factions and degrade slowly each day. Undead are passive towards you, and will steadily return to neutral if relations turn negative.[/p]",
 	Title = "the Lorekeeper"
 };
 
 // scripts\scenarios\world\ssu_sellswords_scenario.nut
-::Mod_Sellswords.Strings.ssu_sellswords_scenario <- {
+::SSU.Strings.ssu_sellswords_scenario <- {
 	Name = "Sellswords"
 };
 
 // scripts\skills\actives\ssu_banner_wave.nut
-::Mod_Sellswords.Strings.ssu_banner_wave <- {
+::SSU.Strings.ssu_banner_wave <- {
 	Name = "Emblem of Valor",
 	Description = "As the banner billows in the wind, it serves as a beacon of inspiration for allies, granting them temporary AP.",
 	Tooltip1 = "Grants all allied units within 8 tiles [color=%positive%]1[/color] additional Action Point for their next turn.",
@@ -4797,7 +4621,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_bone_cleaver_flurry.nut
-::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry <- {
+::SSU.Strings.ssu_bone_cleaver_flurry <- {
 	Name = "Mince",
 	Description = "A continuous flurry of blows so oppressive that it will send anything that survives reeling.",
 	Tooltip1 = "Will make five separate strikes for [color=%negative%]50%[/color] of the weapon\'s damage each.",
@@ -4806,14 +4630,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_bone_cleaver_slash.nut
-::Mod_Sellswords.Strings.ssu_bone_cleaver_slash <- {
+::SSU.Strings.ssu_bone_cleaver_slash <- {
 	Name = "Rend Flesh",
 	Description = "A brute force cleaving attack that can inflict devastating bleeding wounds, provided no armour is absorbing the blow.",
 	Tooltip = "Inflicts additional stacking [color=%damage%]{1}[/color] bleeding damage per turn."
 };
 
 // scripts\skills\actives\ssu_bone_cleaver_swing.nut
-::Mod_Sellswords.Strings.ssu_bone_cleaver_swing <- {
+::SSU.Strings.ssu_bone_cleaver_swing <- {
 	Name = "Swing",
 	Description = "Swinging the weapons in a wide arc that hits three adjacent tiles in counter-clockwise order. Be careful around your own men unless you want to relieve your payroll!",
 	Tooltip1 = "Can hit up to 3 targets",
@@ -4825,7 +4649,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_charge.nut
-::Mod_Sellswords.Strings.ssu_charge <- {
+::SSU.Strings.ssu_charge <- {
 	Name = "Charge",
 	Description = "Charge at an enemy up to 2 tiles away, attacking them in the process.",
 	Log1 = "{1} charges and is repelled",
@@ -4836,13 +4660,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_clarity_skill.nut
-::Mod_Sellswords.Strings.ssu_clarity_skill <- {
+::SSU.Strings.ssu_clarity_skill <- {
 	Name = "Clarify",
 	Description = "A well honed mind can perceive more in each instant, making time appear slower in key instants of need."
 };
 
 // scripts\skills\actives\ssu_dryad_forest_blessing.nut
-::Mod_Sellswords.Strings.ssu_dryad_forest_blessing <- {
+::SSU.Strings.ssu_dryad_forest_blessing <- {
 	Name = "Blessings of the Forest",
 	Description = "Instill a target with the power of the Forest's Heart for two turns, granting them additional damage and combat ability. Can not be used while engaged in melee.",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color], can only target damaged units.",
@@ -4857,7 +4681,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_dryad_natural_regrowth.nut
-::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth <- {
+::SSU.Strings.ssu_dryad_natural_regrowth <- {
 	Name = "Natural Regrowth",
 	Description = "Heals a friendly unit, removing all fresh injuries and healing up to 60 health per use. Can not be used while engaged in melee.",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color], can only target damaged units.",
@@ -4868,7 +4692,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_dryad_summon_lindy.nut
-::Mod_Sellswords.Strings.ssu_dryad_summon_lindy <- {
+::SSU.Strings.ssu_dryad_summon_lindy <- {
 	Name = "Summon Forest Avatar",
 	Description = "Summons a wood-bound leviathan. Needs a free nearby tile to spawn in. Can not be used while engaged in melee.",
 	Tooltip1 = "Summons a Woodland Leviathan",
@@ -4879,7 +4703,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_dryad_summon_snake.nut
-::Mod_Sellswords.Strings.ssu_dryad_summon_snake <- {
+::SSU.Strings.ssu_dryad_summon_snake <- {
 	Name = "Conjure Thicket Stalker",
 	Description = "Summons a wood-bound serpent. Needs a free nearby tile to spawn in. Can not be used while engaged in melee.",
 	Tooltip1 = "Summons a Woodland Serpent",
@@ -4890,7 +4714,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_dryad_summon_unhold.nut
-::Mod_Sellswords.Strings.ssu_dryad_summon_unhold <- {
+::SSU.Strings.ssu_dryad_summon_unhold <- {
 	Name = "Beckon Woodland Protector",
 	Description = "Summons a woodland protector. Needs a free nearby tile to spawn in. Can not be used while engaged in melee.",
 	Tooltip1 = "Summons a Woodland Protector",
@@ -4901,7 +4725,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_dryad_summon_wolf.nut
-::Mod_Sellswords.Strings.ssu_dryad_summon_wolf <- {
+::SSU.Strings.ssu_dryad_summon_wolf <- {
 	Name = "Call Verdant Hound",
 	Description = "Summons a wood-bound wolf. Needs a free nearby tile to spawn in. Can not be used while engaged in melee.",
 	Tooltip1 = "Summons a Woodland Wolf",
@@ -4912,7 +4736,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_earth_hammer_smite_skill.nut
-::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill <- {
+::SSU.Strings.ssu_earth_hammer_smite_skill <- {
 	Name = "Nature's Wrath",
 	Description = "A powerful overhead strike performed with full force to smash a target and their surroundings to bits. Anyone hit will be staggered and lose initiative.",
 	Tooltip1 = "Has a [color=%positive%]100%[/color] chance to stagger on a hit.",
@@ -4921,7 +4745,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_ghost_spear_strike.nut
-::Mod_Sellswords.Strings.ssu_ghost_spear_strike <- {
+::SSU.Strings.ssu_ghost_spear_strike <- {
 	Name = "Wailing Strike",
 	Description = "A slow overhead strike performed with full force. Due to the nature of the weapon used, it strikes directly at the soul of the enemy.",
 	Tooltip1 = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
@@ -4929,7 +4753,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_hook_skill.nut
-::Mod_Sellswords.Strings.ssu_hook_skill <- {
+::SSU.Strings.ssu_hook_skill <- {
 	Name = "Hook",
 	Description = "A target 2 tiles away is hooked and pulled close if there is space. Anyone hit will be staggered and lose initiative. A target can not be pulled up a level of height, but may take damage if it is pulled down several levels of height at once. Shieldwall, Spearwall and Riposte will be canceled for a successfully hooked-in target. A rooted target can not be hooked.",
 	Tooltip1 = "Has a range of [color=%positive%]2[/color] tiles",
@@ -4940,13 +4764,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_howl_player.nut
-::Mod_Sellswords.Strings.ssu_howl_player <- {
+::SSU.Strings.ssu_howl_player <- {
 	Name = "Howl",
 	Description = "Let loose a howl, boosting the morale of all allied direwolves within 6 tiles."
 };
 
 // scripts\skills\actives\ssu_jab.nut
-::Mod_Sellswords.Strings.ssu_jab <- {
+::SSU.Strings.ssu_jab <- {
 	Name = "Jab",
 	Description = "A full forced prong performed for maximum reach rather than force that can hit two tiles in a straight line.",
 	Tooltip1 = "Can hit up to 2 targets",
@@ -4954,7 +4778,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_banshee_scream.nut
-::Mod_Sellswords.Strings.ssu_necro_banshee_scream <- {
+::SSU.Strings.ssu_necro_banshee_scream <- {
 	Name = "Banshee Scream",
 	Description = "Unleash a piercing, otherworldly sound that is bound to scar anyone unfortunate enough to hear it.",
 	Tooltip1 = "Inflicts [color=%damage%]{1}[/color] - [color=%damage%]{2}[/color] damage that ignores armor",
@@ -4966,12 +4790,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_ghost_collect_fragment_skill.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_collect_fragment_skill <- {
+::SSU.Strings.ssu_necro_ghost_collect_fragment_skill <- {
 	Log = "{1}\'s fragments return to itself"
 };
 
 // scripts\skills\actives\ssu_necro_ghost_phase_through.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_phase_through <- {
+::SSU.Strings.ssu_necro_ghost_phase_through <- {
 	Name = "Phase Through",
 	Description = "Flying in a straight line, move up to 3 tiles away, dealing damage to any enemies you pass through. Has a 50% chance to apply the \'Distracted\' effect.",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles",
@@ -4980,7 +4804,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_ghost_possess.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_possess <- {
+::SSU.Strings.ssu_necro_ghost_possess <- {
 	Name = "Possess",
 	Description = "Take control of a living creature.",
 	Log1 = "{1} vanishes",
@@ -4988,7 +4812,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_horrific_scream.nut
-::Mod_Sellswords.Strings.ssu_necro_horrific_scream <- {
+::SSU.Strings.ssu_necro_horrific_scream <- {
 	Name = "Horrific Scream",
 	Description = "Unleash a haunting, ethereal wail that is sure to strike fear into the hearts of all who hear it.",
 	Tooltip = "Has a range of [color=%positive%]{1}[/color] tiles",
@@ -4996,14 +4820,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_insect_breath.nut
-::Mod_Sellswords.Strings.ssu_necro_insect_breath <- {
+::SSU.Strings.ssu_necro_insect_breath <- {
 	Name = "Insects Breath",
 	Description = "Exhale a swarm of malevolent insects, enveloping your foes in a torrential cloud of biting and stinging creatures.",
 	Tooltip = "[color=%negative%]Can only be used once per battle[/color]"
 };
 
 // scripts\skills\actives\ssu_necro_raise_all_undead.nut
-::Mod_Sellswords.Strings.ssu_necro_raise_all_undead <- {
+::SSU.Strings.ssu_necro_raise_all_undead <- {
 	Name = "The Danse Macabre",
 	Description = "Witness the darkest depths of necromantic power. Unleash a wave of unholy energy that reanimates all suitable corpses.",
 	Tooltip1 = "Has an [color=%positive%]unlimited[/color] range.",
@@ -5017,7 +4841,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_summon_skeleton.nut
-::Mod_Sellswords.Strings.ssu_necro_summon_skeleton <- {
+::SSU.Strings.ssu_necro_summon_skeleton <- {
 	Name1 = "Reanimate Skeleton",
 	Description = "Use blood magic to re-animate one of your bone piles, and send it marching into the enemy. Takes a toll on the users mental state as they try and drag a spirit from the afterlife to inhabit the remains.",
 	Tooltip1 = "The strength of the reanimated corpse scales based on the current resolve of the caster.",
@@ -5031,7 +4855,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_summon_zombie.nut
-::Mod_Sellswords.Strings.ssu_necro_summon_zombie <- {
+::SSU.Strings.ssu_necro_summon_zombie <- {
 	Name1 = "Reanimate Zombie",
 	Description = "Use blood magic to re-animate a fashioned corpse, and send it stumbling into the enemy. Takes a toll on the users mental state as they try and drag a spirit from the afterlife to inhabit the corpse.",
 	Tooltip1 = "The strength of the reanimated corpse scales based on the current resolve of the caster.",
@@ -5045,7 +4869,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_necro_summon_zombie_dog.nut
-::Mod_Sellswords.Strings.ssu_necro_summon_zombie_dog <- {
+::SSU.Strings.ssu_necro_summon_zombie_dog <- {
 	Name1 = "Reanimate Hound",
 	Description = "Use blood magic to re-animate one of your canid corpses, and send it towards the enemy flank. Takes a toll on the users mental state as they try and drag a spirit from the afterlife to inhabit the remains.",
 	Tooltip1 = "The strength of the reanimated corpse scales based on the current resolve of the caster.",
@@ -5057,7 +4881,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_overwhelm_attack.nut
-::Mod_Sellswords.Strings.ssu_overwhelm_attack <- {
+::SSU.Strings.ssu_overwhelm_attack <- {
 	Name = "Quick Feint",
 	Description = "Use a subtle feint to give yourself a strategic edge in combat by keeping adversaries off guard. Can be used every other turn.",
 	Tooltip1 = "Can affect up to 4 adjacent targets",
@@ -5065,7 +4889,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_assistance_skill.nut
-::Mod_Sellswords.Strings.ssu_assistance_skill <- {
+::SSU.Strings.ssu_assistance_skill <- {
 	Name = "Assistance",
 	Description = "Ready your weapon to strike any enemy within your attack range that gets hit by an ally. Lasts until the start of your next turn.",
 	Tooltip1 = "Performs a free attack against any enemy in attack range that gets hit by an ally's melee attack",
@@ -5075,7 +4899,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_staff_sweep.nut
-::Mod_Sellswords.Strings.ssu_staff_sweep <- {
+::SSU.Strings.ssu_staff_sweep <- {
 	Name = "Sweep",
 	Description = "Sweep your staff along the floor to make your enemies lose their balance!",
 	Tooltip1 = "Can hit up to 3 targets",
@@ -5084,7 +4908,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_stamina_skill.nut
-::Mod_Sellswords.Strings.ssu_stamina_skill <- {
+::SSU.Strings.ssu_stamina_skill <- {
 	Name = "Unceasing Mysteries",
 	Description = "The Grail ripped the Thunderskin from flesh. The Heart is the Blood's Drum, and here is its secret doctrine...",
 	Tooltip1 = "Gain [color=%positive%]+{1}[/color] action point",
@@ -5092,7 +4916,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_throw_acid_flask_02.nut
-::Mod_Sellswords.Strings.ssu_throw_acid_flask_02 <- {
+::SSU.Strings.ssu_throw_acid_flask_02 <- {
 	Name = "Throw Acid Flask",
 	Description = "Throw a flask of acid towards a target, where it will shatter and spray its contents. The acid will slowly corrode away any armor of those hit - friend and foe alike.",
 	Tooltip1 = "Reduces the target\'s armor by [color=%damage%]25%[/color] each turn for 3 turns",
@@ -5103,7 +4927,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_throw_net_free.nut
-::Mod_Sellswords.Strings.ssu_throw_net_free <- {
+::SSU.Strings.ssu_throw_net_free <- {
 	Name = "Throw Portable Net",
 	Description = "Throw a net on your target in order to prevent them from moving or defending themself effectively.",
 	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles",
@@ -5112,48 +4936,48 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_whip.nut
-::Mod_Sellswords.Strings.ssu_whip <- {
+::SSU.Strings.ssu_whip <- {
 	Name = "Whip"
 };
 
 // scripts\skills\backgrounds\ssu_dryad_archer_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_archer_background <- {
+::SSU.Strings.ssu_dryad_archer_background <- {
 	Name = "Dryad Archer",
 	Text = "{%fullname% has roamed the ancient forests for centuries, guarding its secrets and punishing those who defile it. | %fullname% remembers the first sprouting of trees, the bloom of the first flowers, and has vowed to protect them ever since. | With a spirit attuned to the earth and wisdom ancient as the stars, %fullname% has long watched over the Heartwoods. | The forests speak through %fullname%, their whispers guiding every step and decision. | %fullname% is one with the Heartwoods, and to cross paths with them is to face the wrath of nature itself. | As a guardian of the Heartwoods, %fullname% ensures that the balance is maintained, no matter the cost. | Long ago, %fullname% took up the mantle of protector, a duty carried out with unwavering resolve. | %fullname% was born of the Heartwoods, their soul intertwined with every leaf and branch. | %fullname% has seen countless seasons come and go, always ensuring the cycle of life continues. | To disturb the forest is to disturb %fullname%, and that is a mistake few live to repeat.} {With each passing season, %name% grows stronger, learning the ways of nature\'s wrath. | Having witnessed countless trespassers fall to the forest\'s fury, %name% knows the woods like no other. | %name% has honed their skills with nature\'s gifts, their power rivaled by none. | The whispers of the trees guide %name%\'s every move, making them a formidable ally or a terrifying foe. | With a touch, %name% can command the very essence of the forest to do their bidding. | Few can stand against the might of %name% when the forest itself rises to their call. | Each step %name% takes is calculated, guided by centuries of knowledge. | %name%\'s connection to the earth grants them power and insight beyond mortal comprehension. | To face %name% is to face the very soul of the forest itself. | With every rustling leaf and creaking branch, %name% grows more attuned to the world around them.} {The forest has taught %name% to be both fierce and wise in equal measure. | %name% is no stranger to the cycle of life and death, having seen it unfold for eons. | Their resolve is as unyielding as the ancient trees they protect. | Some say %name% can communicate with the very essence of the forest, guiding it to their will. | %name% is a sentinel of nature, ever-watchful and ever-ready to strike down those who threaten the balance. | Tales of %name%\'s deeds echo through the woods, a reminder of the forest\'s fury. | %name% carries the wisdom of the ages, using it to protect and preserve the sanctity of nature. | The forest\'s creatures rally to %name%\'s side, their loyalty born of mutual respect and ancient bonds. | In battle, %name% is a force of nature, their strikes swift and unrelenting.} {For those who respect the forest, %name% offers their protection and guidance. | %name% fights not for gold, but to preserve the sanctity of nature itself. | With a calm nod, %name% agrees to lend their strength to those who share their cause. | Ready to defend the ancient woods, %name% rises to the challenge, eager to uphold the balance. | For the promise of a safer world, %name% is prepared to strike down any who threaten the Heartwoods.}"
 };
 
 // scripts\skills\backgrounds\ssu_dryad_avatar_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_avatar_background <- {
+::SSU.Strings.ssu_dryad_avatar_background <- {
 	Name = "Dryad Avatar",
 	Titles = [ "the Dryad" ]
 };
 
 // scripts\skills\backgrounds\ssu_dryad_grunt_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_grunt_background <- {
+::SSU.Strings.ssu_dryad_grunt_background <- {
 	Name = "Dryad",
 	Text = "{%fullname% has roamed the ancient forests for centuries, guarding its secrets and punishing those who defile it. | %fullname% remembers the first sprouting of trees, the bloom of the first flowers, and has vowed to protect them ever since. | With a spirit attuned to the earth and wisdom ancient as the stars, %fullname% has long watched over the Heartwoods. | The forests speak through %fullname%, their whispers guiding every step and decision. | %fullname% is one with the Heartwoods, and to cross paths with them is to face the wrath of nature itself. | As a guardian of the Heartwoods, %fullname% ensures that the balance is maintained, no matter the cost. | Long ago, %fullname% took up the mantle of protector, a duty carried out with unwavering resolve. | %fullname% was born of the Heartwoods, their soul intertwined with every leaf and branch. | %fullname% has seen countless seasons come and go, always ensuring the cycle of life continues. | To disturb the forest is to disturb %fullname%, and that is a mistake few live to repeat.} {With each passing season, %name% grows stronger, learning the ways of nature\'s wrath. | Having witnessed countless trespassers fall to the forest\'s fury, %name% knows the woods like no other. | %name% has honed their skills with nature\'s gifts, their power rivaled by none. | The whispers of the trees guide %name%\'s every move, making them a formidable ally or a terrifying foe. | With a touch, %name% can command the very essence of the forest to do their bidding. | Few can stand against the might of %name% when the forest itself rises to their call. | Each step %name% takes is calculated, guided by centuries of knowledge. | %name%\'s connection to the earth grants them power and insight beyond mortal comprehension. | To face %name% is to face the very soul of the forest itself. | With every rustling leaf and creaking branch, %name% grows more attuned to the world around them.} {The forest has taught %name% to be both fierce and wise in equal measure. | %name% is no stranger to the cycle of life and death, having seen it unfold for eons. | Their resolve is as unyielding as the ancient trees they protect. | Some say %name% can communicate with the very essence of the forest, guiding it to their will. | %name% is a sentinel of nature, ever-watchful and ever-ready to strike down those who threaten the balance. | Tales of %name%\'s deeds echo through the woods, a reminder of the forest\'s fury. | %name% carries the wisdom of the ages, using it to protect and preserve the sanctity of nature. | The forest\'s creatures rally to %name%\'s side, their loyalty born of mutual respect and ancient bonds. | In battle, %name% is a force of nature, their strikes swift and unrelenting.} {For those who respect the forest, %name% offers their protection and guidance. | %name% fights not for gold, but to preserve the sanctity of nature itself. | With a calm nod, %name% agrees to lend their strength to those who share their cause. | Ready to defend the ancient woods, %name% rises to the challenge, eager to uphold the balance. | For the promise of a safer world, %name% is prepared to strike down any who threaten the Heartwoods.}"
 };
 
 // scripts\skills\backgrounds\ssu_dryad_shaman_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_shaman_background <- {
+::SSU.Strings.ssu_dryad_shaman_background <- {
 	Name = "Dryad Shaman",
 	Text = "{%fullname% has roamed the ancient forests for centuries, guarding its secrets and punishing those who defile it. | %fullname% remembers the first sprouting of trees, the bloom of the first flowers, and has vowed to protect them ever since. | With a spirit attuned to the earth and wisdom ancient as the stars, %fullname% has long watched over the Heartwoods. | The forests speak through %fullname%, their whispers guiding every step and decision. | %fullname% is one with the Heartwoods, and to cross paths with them is to face the wrath of nature itself. | As a guardian of the Heartwoods, %fullname% ensures that the balance is maintained, no matter the cost. | Long ago, %fullname% took up the mantle of protector, a duty carried out with unwavering resolve. | %fullname% was born of the Heartwoods, their soul intertwined with every leaf and branch. | %fullname% has seen countless seasons come and go, always ensuring the cycle of life continues. | To disturb the forest is to disturb %fullname%, and that is a mistake few live to repeat.} {With each passing season, %name% grows stronger, learning the ways of nature\'s wrath. | Having witnessed countless trespassers fall to the forest\'s fury, %name% knows the woods like no other. | %name% has honed their skills with nature\'s gifts, their power rivaled by none. | The whispers of the trees guide %name%\'s every move, making them a formidable ally or a terrifying foe. | With a touch, %name% can command the very essence of the forest to do their bidding. | Few can stand against the might of %name% when the forest itself rises to their call. | Each step %name% takes is calculated, guided by centuries of knowledge. | %name%\'s connection to the earth grants them power and insight beyond mortal comprehension. | To face %name% is to face the very soul of the forest itself. | With every rustling leaf and creaking branch, %name% grows more attuned to the world around them.} {The forest has taught %name% to be both fierce and wise in equal measure. | %name% is no stranger to the cycle of life and death, having seen it unfold for eons. | Their resolve is as unyielding as the ancient trees they protect. | Some say %name% can communicate with the very essence of the forest, guiding it to their will. | %name% is a sentinel of nature, ever-watchful and ever-ready to strike down those who threaten the balance. | Tales of %name%\'s deeds echo through the woods, a reminder of the forest\'s fury. | %name% carries the wisdom of the ages, using it to protect and preserve the sanctity of nature. | The forest\'s creatures rally to %name%\'s side, their loyalty born of mutual respect and ancient bonds. | In battle, %name% is a force of nature, their strikes swift and unrelenting.} {For those who respect the forest, %name% offers their protection and guidance. | %name% fights not for gold, but to preserve the sanctity of nature itself. | With a calm nod, %name% agrees to lend their strength to those who share their cause. | Ready to defend the ancient woods, %name% rises to the challenge, eager to uphold the balance. | For the promise of a safer world, %name% is prepared to strike down any who threaten the Heartwoods.}"
 };
 
 // scripts\skills\backgrounds\ssu_dryad_tamer_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_tamer_background <- {
+::SSU.Strings.ssu_dryad_tamer_background <- {
 	Name = "Dryad Tamer",
 	Text = "{%fullname% has roamed the ancient forests for centuries, guarding its secrets and punishing those who defile it. | %fullname% remembers the first sprouting of trees, the bloom of the first flowers, and has vowed to protect them ever since. | With a spirit attuned to the earth and wisdom ancient as the stars, %fullname% has long watched over the Heartwoods. | The forests speak through %fullname%, their whispers guiding every step and decision. | %fullname% is one with the Heartwoods, and to cross paths with them is to face the wrath of nature itself. | As a guardian of the Heartwoods, %fullname% ensures that the balance is maintained, no matter the cost. | Long ago, %fullname% took up the mantle of protector, a duty carried out with unwavering resolve. | %fullname% was born of the Heartwoods, their soul intertwined with every leaf and branch. | %fullname% has seen countless seasons come and go, always ensuring the cycle of life continues. | To disturb the forest is to disturb %fullname%, and that is a mistake few live to repeat.} {With each passing season, %name% grows stronger, learning the ways of nature\'s wrath. | Having witnessed countless trespassers fall to the forest\'s fury, %name% knows the woods like no other. | %name% has honed their skills with nature\'s gifts, their power rivaled by none. | The whispers of the trees guide %name%\'s every move, making them a formidable ally or a terrifying foe. | With a touch, %name% can command the very essence of the forest to do their bidding. | Few can stand against the might of %name% when the forest itself rises to their call. | Each step %name% takes is calculated, guided by centuries of knowledge. | %name%\'s connection to the earth grants them power and insight beyond mortal comprehension. | To face %name% is to face the very soul of the forest itself. | With every rustling leaf and creaking branch, %name% grows more attuned to the world around them.} {The forest has taught %name% to be both fierce and wise in equal measure. | %name% is no stranger to the cycle of life and death, having seen it unfold for eons. | Their resolve is as unyielding as the ancient trees they protect. | Some say %name% can communicate with the very essence of the forest, guiding it to their will. | %name% is a sentinel of nature, ever-watchful and ever-ready to strike down those who threaten the balance. | Tales of %name%\'s deeds echo through the woods, a reminder of the forest\'s fury. | %name% carries the wisdom of the ages, using it to protect and preserve the sanctity of nature. | The forest\'s creatures rally to %name%\'s side, their loyalty born of mutual respect and ancient bonds. | In battle, %name% is a force of nature, their strikes swift and unrelenting.} {For those who respect the forest, %name% offers their protection and guidance. | %name% fights not for gold, but to preserve the sanctity of nature itself. | With a calm nod, %name% agrees to lend their strength to those who share their cause. | Ready to defend the ancient woods, %name% rises to the challenge, eager to uphold the balance. | For the promise of a safer world, %name% is prepared to strike down any who threaten the Heartwoods.}"
 };
 
 // scripts\skills\backgrounds\ssu_dryad_warrior_background.nut
-::Mod_Sellswords.Strings.ssu_dryad_warrior_background <- {
+::SSU.Strings.ssu_dryad_warrior_background <- {
 	Name = "Dryad Warrior",
 	Text = "{%fullname% has roamed the ancient forests for centuries, guarding its secrets and punishing those who defile it. | %fullname% remembers the first sprouting of trees, the bloom of the first flowers, and has vowed to protect them ever since. | With a spirit attuned to the earth and wisdom ancient as the stars, %fullname% has long watched over the Heartwoods. | The forests speak through %fullname%, their whispers guiding every step and decision. | %fullname% is one with the Heartwoods, and to cross paths with them is to face the wrath of nature itself. | As a guardian of the Heartwoods, %fullname% ensures that the balance is maintained, no matter the cost. | Long ago, %fullname% took up the mantle of protector, a duty carried out with unwavering resolve. | %fullname% was born of the Heartwoods, their soul intertwined with every leaf and branch. | %fullname% has seen countless seasons come and go, always ensuring the cycle of life continues. | To disturb the forest is to disturb %fullname%, and that is a mistake few live to repeat.} {With each passing season, %name% grows stronger, learning the ways of nature\'s wrath. | Having witnessed countless trespassers fall to the forest\'s fury, %name% knows the woods like no other. | %name% has honed their skills with nature\'s gifts, their power rivaled by none. | The whispers of the trees guide %name%\'s every move, making them a formidable ally or a terrifying foe. | With a touch, %name% can command the very essence of the forest to do their bidding. | Few can stand against the might of %name% when the forest itself rises to their call. | Each step %name% takes is calculated, guided by centuries of knowledge. | %name%\'s connection to the earth grants them power and insight beyond mortal comprehension. | To face %name% is to face the very soul of the forest itself. | With every rustling leaf and creaking branch, %name% grows more attuned to the world around them.} {The forest has taught %name% to be both fierce and wise in equal measure. | %name% is no stranger to the cycle of life and death, having seen it unfold for eons. | Their resolve is as unyielding as the ancient trees they protect. | Some say %name% can communicate with the very essence of the forest, guiding it to their will. | %name% is a sentinel of nature, ever-watchful and ever-ready to strike down those who threaten the balance. | Tales of %name%\'s deeds echo through the woods, a reminder of the forest\'s fury. | %name% carries the wisdom of the ages, using it to protect and preserve the sanctity of nature. | The forest\'s creatures rally to %name%\'s side, their loyalty born of mutual respect and ancient bonds. | In battle, %name% is a force of nature, their strikes swift and unrelenting.} {For those who respect the forest, %name% offers their protection and guidance. | %name% fights not for gold, but to preserve the sanctity of nature itself. | With a calm nod, %name% agrees to lend their strength to those who share their cause. | Ready to defend the ancient woods, %name% rises to the challenge, eager to uphold the balance. | For the promise of a safer world, %name% is prepared to strike down any who threaten the Heartwoods.}"
 };
 
 // scripts\skills\backgrounds\ssu_necro_ancient_auxiliary.nut
-::Mod_Sellswords.Strings.ssu_necro_ancient_auxiliary <- {
+::SSU.Strings.ssu_necro_ancient_auxiliary <- {
 	Name = "Ancient Auxiliary",
 	BackgroundDescription = "A reanimated ancient soldier, its bones weathered by the passage of time yet still bearing the marks of formidable skill. Clad in remnants of rusted armor and wielding a tarnished blade, this skeletal auxiliary remains a haunting reminder of battles long past.",
 	GoodEnding = "As the battle\'s tumult waned, %name%, once a mere vessel for darkness, found itself infused with the essence of valor and purpose. With a resolute heart beating in its empty chest, it laid down their ancient arms, a testament to the transformative power of courage and redemption. Amidst the fading echoes of conflict, %name% stood as a sentinel of hope, its hollow gaze now alight with the gentle flicker of peace, a beacon guiding lost souls towards a brighter dawn. And so, in the annals of legend, the tale of %name% was not one of eternal damnation, but a saga of triumph over the shadows, where even the darkest of beings could find solace in the embrace of light.",
@@ -5162,7 +4986,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_ancient_honour_guard.nut
-::Mod_Sellswords.Strings.ssu_necro_ancient_honour_guard <- {
+::SSU.Strings.ssu_necro_ancient_honour_guard <- {
 	Name = "Ancient Honour Guard",
 	BackgroundDescription = "Though lacking in durability, this skeleton champion compensates with agility and precision, darting through the fray with an otherworldly grace. Its movements are fluid yet purposeful, guided by the instincts of a warrior long honed in the crucible of conflict.",
 	GoodEnding = "As the final echoes of battle faded into the night, %name% stood amidst the carnage, its bones weary yet unbroken. No longer a puppet to the whims of darkness, but a guardian of the fractured realm it once sought to conquer. With a solemn reverence, it laid down its weapons, a silent oath sworn to never again sow the seeds of chaos. As dawn kissed the horizon with hues of hope, %name% took its final bow, not in defeat, but in the quiet victory of a soul reborn. And so, in the tapestry of legends, the tale of %name% shall endure not as a harbinger of fear, but as a testament to the boundless potential of redemption—a reminder that even the coldest of hearts can thaw beneath the warmth of forgiveness.",
@@ -5171,7 +4995,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_ancient_legionary.nut
-::Mod_Sellswords.Strings.ssu_necro_ancient_legionary <- {
+::SSU.Strings.ssu_necro_ancient_legionary <- {
 	Name = "Ancient Legionary",
 	BackgroundDescription = "The skeleton of a long dead warrior. Though its form lacks the flesh and sinew of the living, its combat prowess is unmatched, a testament to the discipline and training of its former life.",
 	GoodEnding = "In the hushed aftermath of battle, the once-ferocious %name% found itself standing amidst the remnants of chaos, its bones now adorned not with the stains of blood, but with the grace of newfound purpose. With each clatter of its skeletal frame, it echoed a melody of redemption, a symphony of resilience rising from the ashes of strife. As the sun dipped below the horizon, casting its golden hues upon the scarred landscape, %name% knelt, its bony fingers gently tracing the earth. In that moment of quiet reflection, it vowed not to be defined by its past of darkness, but to embrace a future illuminated by the guiding light of honor and compassion. And so, with each step forward, %name% embarked on a journey not of conquest, but of healing—a testament to the enduring power of redemption in a world where even the bleakest souls can find their way home.",
@@ -5180,7 +5004,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_banshee.nut
-::Mod_Sellswords.Strings.ssu_necro_banshee <- {
+::SSU.Strings.ssu_necro_banshee <- {
 	Name = "Winselmutter",
 	BackgroundDescription = "Winselmutters are spectral entities, known for their mournful wails and chilling presence. With flowing hair and pale features, they are said to appear near places of impending death or to herald the passing of individuals from prominent families. Legends speak of their supernatural abilities to foresee tragedy and lament the departure of souls from the mortal realm, their haunting cries echoing through the night as omens of impending doom.",
 	GoodEnding = "Having embraced the light of forgiveness, %name% found solace in letting go of its earthly attachments and embracing the peace of the afterlife. Through acts of redemption and reconciliation, it resolved the unfinished business that tethered it to the mortal realm, allowing its spirit to ascend to a higher plane of existence. As it faded into the radiant glow of transcendence, %name% left behind a legacy of healing and forgiveness, a testament to the power of love and redemption to conquer even the darkest shadows.",
@@ -5189,7 +5013,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_embalmbed_priest.nut
-::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest <- {
+::SSU.Strings.ssu_necro_embalmbed_priest <- {
 	Name = "Embalmed Priest",
 	BackgroundDescription = "Within the shadowed confines of a long-forgotten temple lay a resplendant figure, its decrepit form draped in tattered vestments and jewellery of a bygone era. The humming of dreadful magics swirl around this spectral figure, though before it can be brought to bear against you, words of power roll of your tongue. Now, your magic has bound its soul to your will, the previous consciousness fading into obscurity like the dimming embers of a forgotten flame.",
 	GoodEnding = "As the desert winds whisper tales of forgotten kings and lost tombs, %name% stands sentinel amidst the sands, its form bathed in the golden glow of redemption. With each passing moment, it sheds the shackles of its cursed existence, emerging not as a harbinger of dread, but as a guardian of ancient wisdom and protector of sacred lands. In the annals of time, %name%\'s legacy endures not as a curse to be feared, but as a beacon of hope—a reminder that even in death, the spark of life and love can never truly be extinguished.",
@@ -5199,7 +5023,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_embalmbed_slave.nut
-::Mod_Sellswords.Strings.ssu_necro_embalmbed_slave <- {
+::SSU.Strings.ssu_necro_embalmbed_slave <- {
 	Name = "Embalmed Slave",
 	BackgroundDescription = "A preserved corpse created using long lost methodology. There are rumours about a terrible curse come their final rest, hopefully that\'s all they are.",
 	GoodEnding = "Amidst the crumbling ruins of a forgotten empire, %name% awakens from its slumber, its eyes alight with the fire of ancient knowledge long suppressed. With each step forward, it carries not the weight of curses past, but the wisdom of centuries untold, a beacon guiding lost souls towards the path of enlightenment. In the tapestry of history, %name%\'s story is not one of lamentation, but of triumph—a testament to the resilience of the human spirit to rise from the ashes of oblivion and illuminate the world with the light of understanding.",
@@ -5209,7 +5033,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_embalmbed_soldier.nut
-::Mod_Sellswords.Strings.ssu_necro_embalmbed_soldier <- {
+::SSU.Strings.ssu_necro_embalmbed_soldier <- {
 	Name = "Embalmed Soldier",
 	BackgroundDescription = "Guarding the sacred tombs of antiquity are the rank and file of the Embalmed, their skeletal forms enshrouded in the remnants of ancient armor and wielding weapons long since dulled by time. Legends weave tales of a malevolent curse that lingers upon these spectral sentinels, cursing any who dare defy their eternal vigil.",
 	GoodEnding = "As the sands of time settle, %name%, once bound by curses and forgotten by the world, finds redemption in the embrace of light. With each bandage unwound, revealing not the decay of flesh, but the radiance of a soul reborn, it steps forth from the shadows of the tomb into the dawn of a new era. No longer a relic of a bygone age, but a guardian of wisdom and keeper of secrets, %name%\'s journey transcends the confines of mortality, a testament to the enduring power of the human spirit to defy the ravages of time and find eternal peace.",
@@ -5219,7 +5043,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_fallen_hero.nut
-::Mod_Sellswords.Strings.ssu_necro_fallen_hero <- {
+::SSU.Strings.ssu_necro_fallen_hero <- {
 	Name = "Fallen Hero",
 	BackgroundDescription = "Once a valiant knight sworn to defend their house, Fallen Heroes are victim to a dark magic that twisted their noble spirit into something unholy. Bound by your will, it now roams the land clad in tarnished armor, a haunting echo of its former self. Though memories of its past life linger in the recesses of its decayed mind, the reanimated knight is driven by an insatiable hunger for flesh, forever torn between its lingering sense of duty and the primal urges now given.",
 	GoodEnding = "Despite its cursed existence, %name% found redemption in an unexpected act of heroism. In a pivotal moment of clarity, memories of its former life as a noble knight flooded back, stirring a long-forgotten sense of duty and honor. With newfound purpose, %name% valiantly defended a village besieged by Greenskins, laying down its undead life to protect the innocent. In the aftermath, its soul found peace, released from the shackles of undeath as a reward for its selfless sacrifice.",
@@ -5228,7 +5052,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_ghost.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost <- {
+::SSU.Strings.ssu_necro_ghost <- {
 	Name = "Geist",
 	BackgroundDescription = "Lingering between the realms of the living and the dead, Geists are spirits bound to the mortal realm by unfinished business or unresolved emotions. Often appearing as ethereal apparitions, they retain a connection to the world they once inhabited, haunting the places of their past or the individuals tied to their fate.",
 	GoodEnding = "Guided by the gentle whispers of benevolent spirits, %name% embarked on a journey of self-discovery and enlightenment. Through acts of kindness and compassion, it learned to transcend the pain of its past and embrace the boundless possibilities of the afterlife. As it ascended to a realm of eternal peace and serenity, %name% became a beacon of hope for lost souls, offering guidance and solace to those who still wandered the mortal realm. In the annals of eternity, its presence shone as a testament to the enduring power of love and compassion to overcome the trials of existence.",
@@ -5237,7 +5061,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_lorekeeper.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper <- {
+::SSU.Strings.ssu_necro_lorekeeper <- {
 	Name = "Lorekeeper",
 	BackgroundDescription = "Once a respected librarian in a grand archive of knowledge, the Lorekeeper\'s existence was forever changed by a dark and ancient curse. In life, they were known for their insatiable thirst for knowledge and their unwavering dedication to preserving the accumulated wisdom of ages past. However, their obsession with forbidden tomes and arcane secrets led them down a path of no return.",
 	GoodEnding = "Driven by their insatiable thirst for forbidden knowledge, %name% delved deeper into the darkest recesses of their buried library, relentlessly seeking to uncover the secrets of ultimate power. They became consumed by their obsession, heedless of the slippery slope that they were heading down. In their reckless pursuit, the Lorekeeper unwittingly stumbled upon a forbidden ritual hidden within the depths of the library\'s archives. Blinded by ambition, %name% attempted to harness the dark power, believing it would grant them the mastery they so desperately sought over undeath.",
@@ -5251,7 +5075,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_necrosavant.nut
-::Mod_Sellswords.Strings.ssu_necro_necrosavant <- {
+::SSU.Strings.ssu_necro_necrosavant <- {
 	Name = "Necrosavant",
 	BackgroundDescription = "In the forbidden depths of ancient tombs and cursed crypts, lurks the necrosavant, a dark and sinister entity born from the forbidden arts of necromancy. Once a mortal practitioner of dark magic, the necrosavant embraced the forbidden knowledge of raising the dead, seeking to defy the natural order and wield power over life and death itself. Through dark rituals and unholy pacts, it became an undead abomination that only survives by feasting on the blood of the living.",
 	GoodEnding = "After years of delving into dark magic and necromancy, %name% found redemption in a moment of clarity and remorse. Faced with the consequences of its twisted ambitions and the suffering it had caused, the necrosavant renounced its dark practices and sought to atone for its sins. Through acts of selflessness and compassion, it used its remaining powers to undo the harm it had wrought, restoring balance to the forces of life and death. In the end, the necrosavant sacrificed its own existence to ensure that no more harm would come from its dark arts, leaving behind a legacy of redemption and forgiveness.",
@@ -5261,7 +5085,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_skeledog.nut
-::Mod_Sellswords.Strings.ssu_necro_skeledog <- {
+::SSU.Strings.ssu_necro_skeledog <- {
 	Name = "Höllenhund",
 	BackgroundDescription = "In the outskirts of unfortunate villages prowls the Höllenhund. Its skeletal frame, adorned with remnants of decaying flesh and jagged bone, exudes an aura of malevolence and dread. With glowing eyes that pierce through the shadows, it traverses the nearby surroundings, ever vigilant in its hunt for lost souls and wayward spirits. It\'s definitely a good boy!",
 	GoodEnding = "In the heart of a nearby battlesite, %name%, found redemption in an unexpected act of compassion. Moved by the plight of a lost soul, it offered guidance and protection, leading the wayward spirit towards the light of salvation. As %name% escorted the soul to its final rest, a profound sense of peace washed over it, dispelling the darkness and illuminating the path to redemption. Transformed by its selfless act, %name% was granted absolution, its spectral form fading into the ether as it found peace in the knowledge that it had helped a soul find its way home.",
@@ -5270,7 +5094,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_necro_zombie.nut
-::Mod_Sellswords.Strings.ssu_necro_zombie <- {
+::SSU.Strings.ssu_necro_zombie <- {
 	Name = "Wiederganger",
 	BackgroundDescription = "A corpse in varying forms of decay. While slow on the uptake, it makes for a frightning opponent to most. You can also pick any name you like!",
 	GoodEnding = "Despite its undead nature, %name% experienced a flicker of humanity amidst the decay and despair. Through a series of unlikely events, it formed a connection with a compassionate individual who saw beyond its rotting exterior. Through patience and kindness, this person helped %name% regain fragments of its former self, reminding it of the warmth of friendship and the value of empathy. In time, the zombie's violent urges waned, replaced by a sense of purpose and belonging. Together with its newfound friend, %name% embarked on a journey of redemption, seeking to make amends for the harm it caused in its mindless state.",
@@ -5279,7 +5103,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\backgrounds\ssu_sellsword_background.nut
-::Mod_Sellswords.Strings.ssu_sellsword_background <- {
+::SSU.Strings.ssu_sellsword_background <- {
 	Name = "Veteran Sellsword",
 	BackgroundDescription = "Sellswords are expensive, but a life of warfare has forged them into skilled fighters.",
 	GoodEnding = "%name% the sellsword left the %companyname% and started his own mercenary company. As far as you know, it\'s a very successful venture and he often buddies up with the men of the %companyname% to work together.",
@@ -5288,7 +5112,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_acid_effect_strong.nut
-::Mod_Sellswords.Strings.ssu_acid_effect_strong <- {
+::SSU.Strings.ssu_acid_effect_strong <- {
 	Name = "Sprayed with Acid",
 	Text = "This character\'s armor has been sprayed with a Stollwurm\'s acidic blood, which is now slowly eating away at it for another [color=%negative%]{1}[/color] turn(s).",
 	Tooltip1 = "[color=%negative%]25%[/color] of head armor is lost each turn",
@@ -5297,7 +5121,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_adrenaline_consequential_effect.nut
-::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect <- {
+::SSU.Strings.ssu_adrenaline_consequential_effect <- {
 	Name = "Irresistible Impulse",
 	Text = "Go, go, go! This character has an adrenaline rush and will present destructive power.",
 	Tooltip1 = "[color=%positive%] +5 [/color] Melee Skill",
@@ -5307,7 +5131,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_alp_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_alp_sequence_effect <- {
+::SSU.Strings.ssu_alp_sequence_effect <- {
 	Name = "Sequence: Alp",
 	Description = "This character\'s eyes have mutated to see through the night as if it were day, and their skin stitches itself back together around small puncture wounds.",
 	Weak = [
@@ -5321,7 +5145,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_armor_fatigue_recovery_effect.nut
-::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect <- {
+::SSU.Strings.ssu_armor_fatigue_recovery_effect <- {
 	Name = "Encumbrance",
 	Description = "This character\'s armor\'s weight is reducing %their% Fatigue Recovery and Flexibility, in exchange for better protection",
 	Text = "{1}[color=%negative%] ({2}[/color]  [color=%positive%]{3}[/color][color=%negative%])[/color]",
@@ -5334,12 +5158,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_bandage_effect.nut
-::Mod_Sellswords.Strings.ssu_bandage_effect <- {
+::SSU.Strings.ssu_bandage_effect <- {
 	Name = "Bandaged"
 };
 
 // scripts\skills\effects\ssu_basilisk_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_basilisk_sequence_effect <- {
+::SSU.Strings.ssu_basilisk_sequence_effect <- {
 	Name = "Sequence: Basilisk",
 	Description = "This character strikes the way a Basilisk pecks: for the eyes, every time.",
 	Weak = [
@@ -5353,13 +5177,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_bleeding_arrows_effect.nut
-::Mod_Sellswords.Strings.ssu_bleeding_arrows_effect <- {
+::SSU.Strings.ssu_bleeding_arrows_effect <- {
 	Tooltip = "Inflicts a bleed on the target that does 10 damage per turn, for 2 turns",
 	Log = "{1} is bleeding"
 };
 
 // scripts\skills\effects\ssu_bolstered_effect.nut
-::Mod_Sellswords.Strings.ssu_bolstered_effect <- {
+::SSU.Strings.ssu_bolstered_effect <- {
 	Name = "Bolstered",
 	Description = "This character is feeling bolstered thanks to the shield of an adjacent ally.",
 	Tooltip1 = "[color=%positive%]+{1}[/color] Initiative",
@@ -5369,32 +5193,32 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_bone_cleaver_effect.nut
-::Mod_Sellswords.Strings.ssu_bone_cleaver_effect <- {
+::SSU.Strings.ssu_bone_cleaver_effect <- {
 	Log = "{1} heals for {2} points"
 };
 
 // scripts\skills\effects\ssu_clarity_effect.nut
-::Mod_Sellswords.Strings.ssu_clarity_effect <- {
+::SSU.Strings.ssu_clarity_effect <- {
 	Name = "Clarity",
 	Tooltip1 = "[color=%positive%]+{1}[/color] Action Points",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Action Point"
 };
 
 // scripts\skills\effects\ssu_clarity_effect_permanent.nut
-::Mod_Sellswords.Strings.ssu_clarity_effect_permanent <- {
+::SSU.Strings.ssu_clarity_effect_permanent <- {
 	Name = "Clarity",
 	Tooltip = "[color=%positive%]+{1}[/color] Action Point"
 };
 
 // scripts\skills\effects\ssu_consecrated_effect.nut
-::Mod_Sellswords.Strings.ssu_consecrated_effect <- {
+::SSU.Strings.ssu_consecrated_effect <- {
 	Name = "Consecrated",
 	Description = "This character is being consecrated by holy light",
 	Tooltip = "Seared by holy light for [color=%negative%]{1}[/color] more turns. Skeletons lose [color=%negative%]1[/color] Action Point while it lasts."
 };
 
 // scripts\skills\effects\ssu_direwolf_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_direwolf_sequence_effect <- {
+::SSU.Strings.ssu_direwolf_sequence_effect <- {
 	Name = "Sequence: Direwolf",
 	Description = "This character has the sinews and the bloodlust of a Direwolf. Their muscles snap back from a wasted swing, and the closer they are to death the harder they bite.",
 	Weak = [
@@ -5408,7 +5232,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_distracted_effect.nut
-::Mod_Sellswords.Strings.ssu_distracted_effect <- {
+::SSU.Strings.ssu_distracted_effect <- {
 	Name = "Distracted",
 	Text = "This character was on the receiving end of a dirty trick. Distracted for [color=%negative%]{1}[/color] stack(s), they have a harder time landing their attacks.",
 	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Skill",
@@ -5417,30 +5241,30 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_dryad_forest_blessing_effect.nut
-::Mod_Sellswords.Strings.ssu_dryad_forest_blessing_effect <- {
+::SSU.Strings.ssu_dryad_forest_blessing_effect <- {
 	Name = "Blessed",
 	Text = "You have been blessed with power for [color=%positive%]{1}[/color] more turn(s)."
 };
 
 // scripts\skills\effects\ssu_earth_hammer_effect.nut
-::Mod_Sellswords.Strings.ssu_earth_hammer_effect <- {
+::SSU.Strings.ssu_earth_hammer_effect <- {
 	Log = "{1} is rooted"
 };
 
 // scripts\skills\effects\ssu_fearsome_effect.nut
-::Mod_Sellswords.Strings.ssu_fearsome_effect <- {
+::SSU.Strings.ssu_fearsome_effect <- {
 	Name = "The Dread",
 	Description = "This character has killed an enemy recently and looks dreaded. Hitting a target will greatly demoralize him. Missing the attack will waste the effect.",
 	Tooltip = "Hitting a target will greatly demoralize him. Missing the attack will waste the effect."
 };
 
 // scripts\skills\effects\ssu_flaming_arrows_effect.nut
-::Mod_Sellswords.Strings.ssu_flaming_arrows_effect <- {
+::SSU.Strings.ssu_flaming_arrows_effect <- {
 	Tooltip = "Deals fire damage instead of piercing damage and ignites the ground beneath the target on a hit"
 };
 
 // scripts\skills\effects\ssu_fob_effect.nut
-::Mod_Sellswords.Strings.ssu_fob_effect <- {
+::SSU.Strings.ssu_fob_effect <- {
 	Name = "Malicious Wound",
 	Tooltip1 = "This character is bleeding profusely from recently dirty tricks or severe piercing wounds.",
 	Tooltip2 = "The threshold to receive injury is lowerd by [color=%negative%]{1}%[/color]",
@@ -5449,13 +5273,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_freezing_arrows_effect.nut
-::Mod_Sellswords.Strings.ssu_freezing_arrows_effect <- {
+::SSU.Strings.ssu_freezing_arrows_effect <- {
 	Tooltip = "Inflicts chill on targets for up to 2 turns, reducing their action points by 3 and initiative by 30.",
 	Log = "{1} is chilled"
 };
 
 // scripts\skills\effects\ssu_ghoul_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_ghoul_sequence_effect <- {
+::SSU.Strings.ssu_ghoul_sequence_effect <- {
 	Name = "Sequence: Ghoul",
 	Description = "This character\'s body has mutated to regrow skin and muscle tissue much more quickly than normal and they gain the speed of nachzehrer. Deep injuries heal much faster than normal as a result. They also seem to have developed a hunger for fresh meat, but that\'s probably unrelated.",
 	Weak = [
@@ -5471,7 +5295,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_goblin_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_goblin_sequence_effect <- {
+::SSU.Strings.ssu_goblin_sequence_effect <- {
 	Name = "Sequence: Goblin",
 	Description = "This character has shrunk, and gained the twitching legs and the keen eye of a Goblin in exchange.",
 	Weak = [
@@ -5483,12 +5307,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_houndmaster_effect.nut
-::Mod_Sellswords.Strings.ssu_houndmaster_effect <- {
+::SSU.Strings.ssu_houndmaster_effect <- {
 	Name = "Well Trianed Hound"
 };
 
 // scripts\skills\effects\ssu_hyena_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_hyena_sequence_effect <- {
+::SSU.Strings.ssu_hyena_sequence_effect <- {
 	Name = "Sequence: Hyena",
 	Description = "This character lopes across the battlefield without tiring, and leaves wounds that refuse to close.",
 	Weak = [
@@ -5503,18 +5327,18 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_ice_axe_effect.nut
-::Mod_Sellswords.Strings.ssu_ice_axe_effect <- {
+::SSU.Strings.ssu_ice_axe_effect <- {
 	Log = "{1} is chilled"
 };
 
 // scripts\skills\perks\perk_ssu_meleeskill.nut
-::Mod_Sellswords.Strings.perk_ssu_meleeskill <- {
+::SSU.Strings.perk_ssu_meleeskill <- {
 	Log1 = "{1} uses a feinted {2} and hits {3} (Chance: {4}, Rolled: {5})",
 	Log2 = "{1} uses a feinted {2} and misses {3} (Chance: {4}, Rolled: {5})"
 };
 
 // scripts\skills\effects\ssu_necro_ghost_possessed_effect.nut
-::Mod_Sellswords.Strings.ssu_necro_ghost_possessed_effect <- {
+::SSU.Strings.ssu_necro_ghost_possessed_effect <- {
 	Text1 = "{1} by {2}",
 	Name = "Possessed",
 	Text2 = "This character has been possessed, and no longer has any control over their actions and is a puppet that has no choice but to obey a master. Wears off in [color=%negative%]{1}[/color] turn(s).",
@@ -5522,20 +5346,20 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_necro_lorekeeper_skull_spawn_effect.nut
-::Mod_Sellswords.Strings.ssu_necro_lorekeeper_skull_spawn_effect <- {
+::SSU.Strings.ssu_necro_lorekeeper_skull_spawn_effect <- {
 	Name = "Screaming Skulls",
 	Description = "Using the power of the Black Book, at the start of each turn, the user summons Screaming Skulls equal to a third of the %their% level up to a maximum of 4 skulls.",
 	Log = "{1} has summoned Screaming Skulls!"
 };
 
 // scripts\skills\effects\ssu_obsidian_dagger_effect.nut
-::Mod_Sellswords.Strings.ssu_obsidian_dagger_effect <- {
+::SSU.Strings.ssu_obsidian_dagger_effect <- {
 	Log1 = "{1} is withered",
 	Log2 = "{1} heals for {2} points"
 };
 
 // scripts\skills\effects\ssu_orc_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_orc_sequence_effect <- {
+::SSU.Strings.ssu_orc_sequence_effect <- {
 	Name = "Sequence: Orc",
 	Description = "This character has grown to the size of a greenskin, and hits and endures like one.",
 	Weak = [
@@ -5552,20 +5376,20 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_phantom_strike_effect.nut
-::Mod_Sellswords.Strings.ssu_phantom_strike_effect <- {
+::SSU.Strings.ssu_phantom_strike_effect <- {
 	Name = "Phantom Strike",
 	Text = "This charater has accumulated [color=%positive%]{1}[/color] charges for Phantom Strike",
 	Log = "{1} has connected with a phantom strike!"
 };
 
 // scripts\skills\effects\ssu_poisoned_arrows_effect.nut
-::Mod_Sellswords.Strings.ssu_poisoned_arrows_effect <- {
+::SSU.Strings.ssu_poisoned_arrows_effect <- {
 	Tooltip = "Inflicts a bleed on the target that does 10 damage per turn, for 2 turns",
 	Log = "{1} is poisoned"
 };
 
 // scripts\skills\effects\ssu_assistance_effect.nut
-::Mod_Sellswords.Strings.ssu_assistance_effect <- {
+::SSU.Strings.ssu_assistance_effect <- {
 	Name = "Assistance",
 	Description = "This character is ready to strike any enemy within attack range that gets hit by an ally.",
 	Tooltip = "Assisting attacks deal [color=%negative%]{1}%[/color] less damage",
@@ -5573,14 +5397,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} assists against {2}"
 };
 
-// scripts\skills\effects\ssu_reachadvantage_effect.nut
-::Mod_Sellswords.Strings.ssu_reachadvantage_effect <- {
-	Name = "Reach Advantage",
-	Text = "This character is using the superior reach of their weapon to keep nearby opponents at bay."
-};
-
 // scripts\skills\effects\ssu_schrat_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_schrat_sequence_effect <- {
+::SSU.Strings.ssu_schrat_sequence_effect <- {
 	Name = "Sequence: Schrat",
 	Description = "With the proper concoction, and implanting the heart of schrat into the body, the test subject can form a symbiosis with the heart, gaining the abilities and properties of a Schrat.",
 	Weak = [
@@ -5595,7 +5413,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_sequence_effect <- {
+::SSU.Strings.ssu_sequence_effect <- {
 	Warning = "Further mutations may cause this character\'s genes to spiral out of control, crippling them",
 	LogPoisoned = "{1} is poisoned",
 	LogHealed = "{1} heals for {2} points",
@@ -5605,7 +5423,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_serpent_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_serpent_sequence_effect <- {
+::SSU.Strings.ssu_serpent_sequence_effect <- {
 	Name = "Sequence: Snake",
 	Description = "This character has developed venom glands that allow them to produce poison strong enough to kill any man. Sadly they do not have the fangs of a snake or spider to deliver this venom and have to resort using piercing or cutting weapons to apply it.",
 	Weak = [
@@ -5616,12 +5434,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_smackdown_effect.nut
-::Mod_Sellswords.Strings.ssu_smackdown_effect <- {
+::SSU.Strings.ssu_smackdown_effect <- {
 	Name = "Smacked Down"
 };
 
 // scripts\skills\effects\ssu_spider_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_spider_sequence_effect <- {
+::SSU.Strings.ssu_spider_sequence_effect <- {
 	Name = "Sequence: Spider",
 	Description = "This character has grown the venom glands of a Webknecht, along with its indifference to poison and to the dark.",
 	Weak = [
@@ -5635,14 +5453,8 @@ Unleash an arcing barrage of lightning!
 	]
 };
 
-// scripts\skills\effects\ssu_steps_guided_temp.nut
-::Mod_Sellswords.Strings.ssu_steps_guided_temp <- {
-	Name = "Steps guided",
-	Description = "This character has been granted pathfinder by a talented ranger"
-};
-
 // scripts\skills\effects\ssu_unhold_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_unhold_sequence_effect <- {
+::SSU.Strings.ssu_unhold_sequence_effect <- {
 	Name = "Sequence: Unhold",
 	Description = "This character\'s body grows at an unnatural pace. Wounds close within moments, and the growths that come with it are best not asked about.",
 	Weak = [
@@ -5658,13 +5470,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_valor_effect.nut
-::Mod_Sellswords.Strings.ssu_valor_effect <- {
+::SSU.Strings.ssu_valor_effect <- {
 	Name = "Inspired",
 	Description = "I can do this for the company! This character has been inspired by just the right words, and is ready to go to his limits and beyond."
 };
 
 // scripts\skills\effects\ssu_vampire_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_vampire_sequence_effect <- {
+::SSU.Strings.ssu_vampire_sequence_effect <- {
 	Name = "Sequence: Vampyre",
 	Description = "This character\'s body takes in the blood of others and makes it its own, closing wounds as fast as it can open them in someone else.",
 	Weak = [
@@ -5681,7 +5493,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_whipped_effect.nut
-::Mod_Sellswords.Strings.ssu_whipped_effect <- {
+::SSU.Strings.ssu_whipped_effect <- {
 	Name = "Motivated!!!",
 	Text = "This character just received a hurtful reminder of what they need to do for their masters. It will last for another {1} round(s).",
 	Tooltip1 = "[color=%positive%]+5[/color] Melee Skill",
@@ -5693,7 +5505,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_wurm_sequence_effect.nut
-::Mod_Sellswords.Strings.ssu_wurm_sequence_effect <- {
+::SSU.Strings.ssu_wurm_sequence_effect <- {
 	Name = "Sequence: Lindwurm",
 	Description = "This character has the blood of Dragons coursing through them. It has perfected their physique, and it burns whoever spills it.",
 	Weak = [
@@ -5708,7 +5520,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects_world\ssu_oath_effect.nut
-::Mod_Sellswords.Strings.ssu_oath_effect <- {
+::SSU.Strings.ssu_oath_effect <- {
 	Name = "Determined",
 	Description = "You're now filled with DETERMINATION!",
 	Tooltip1 = "[color=%positive%]+15%[/color] Initiative",
@@ -5717,25 +5529,25 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\injury_permanent\ssu_missing_head_injury.nut
-::Mod_Sellswords.Strings.ssu_missing_head_injury <- {
+::SSU.Strings.ssu_missing_head_injury <- {
 	Name = "Missing Head",
 	Description = "Uh-oh! Looks like someone wasn't listening when we told the men of the company to 'keep their heads'. Missing a head will prevent this character from wearing helmets, biting... or speaking."
 };
 
 // scripts\skills\perks\perk_ssu_armor_mastery_cloth.nut
-::Mod_Sellswords.Strings.perk_ssu_armor_mastery_cloth <- {
+::SSU.Strings.perk_ssu_armor_mastery_cloth <- {
 	Log1 = "{1} sprints and is repelled",
 	Log2 = "{1} sprints"
 };
 
 // scripts\skills\perks\perk_ssu_armor_mastery_light.nut
-::Mod_Sellswords.Strings.perk_ssu_armor_mastery_light <- {
+::SSU.Strings.perk_ssu_armor_mastery_light <- {
 	Tooltip1 = "Builds up only [color=%positive%]{1}%[/color] fatigue",
 	Tooltip2 = "[color=%negative%]This character\'s body and head armor are too heavy[/color]"
 };
 
 // scripts\skills\perks\perk_ssu_armor_mastery_medium.nut
-::Mod_Sellswords.Strings.perk_ssu_armor_mastery_medium <- {
+::SSU.Strings.perk_ssu_armor_mastery_medium <- {
 	Tooltip1 = "additional [color=%positive%]+{1}[/color] Fatigue Recovery",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Ranged Defense",
 	Tooltip3 = "This character is not wearing any body armor and hence receives no bonus from this perk",
@@ -5743,88 +5555,81 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\perks\perk_ssu_battlerhaposdy.nut
-::Mod_Sellswords.Strings.perk_ssu_battlerhaposdy <- {
+::SSU.Strings.perk_ssu_battlerhaposdy <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Skill and Ranged Skill",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Initiative",
 	Tooltip3 = "[color=%positive%]+{1}[/color] Action Point(s)"
 };
 
 // scripts\skills\perks\perk_ssu_blockmaster.nut
-::Mod_Sellswords.Strings.perk_ssu_blockmaster <- {
+::SSU.Strings.perk_ssu_blockmaster <- {
 	Description = "You are poised to block enemies' melee attack",
 	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
 };
 
 // scripts\skills\perks\perk_ssu_blocknormal.nut
-::Mod_Sellswords.Strings.perk_ssu_blocknormal <- {
+::SSU.Strings.perk_ssu_blocknormal <- {
 	Description = "You are poised to block enemies' melee attack",
 	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
 };
 
 // scripts\skills\perks\perk_ssu_blockskilled.nut
-::Mod_Sellswords.Strings.perk_ssu_blockskilled <- {
+::SSU.Strings.perk_ssu_blockskilled <- {
 	Description = "You are poised to block enemies' melee attack",
 	Log = "{1} blocks the attack reducing [color=%negative%]{2}%[/color] damage!"
 };
 
 // scripts\skills\perks\perk_ssu_discipline.nut
-::Mod_Sellswords.Strings.perk_ssu_discipline <- {
+::SSU.Strings.perk_ssu_discipline <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Defense",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Ranged Defense"
 };
 
 // scripts\skills\perks\perk_ssu_hack_spm.nut
-::Mod_Sellswords.Strings.perk_ssu_hack_spm <- {
+::SSU.Strings.perk_ssu_hack_spm <- {
 	Log = "{1} culls the weak and regains {2} Action Points and {3} Fatigue"
 };
 
 // scripts\skills\perks\perk_ssu_hitpoints.nut
-::Mod_Sellswords.Strings.perk_ssu_hitpoints <- {
+::SSU.Strings.perk_ssu_hitpoints <- {
 	Tooltip = "Receives only [color=%positive%]{1}%[/color] of any damage"
 };
 
 // scripts\skills\perks\perk_ssu_honorheritage.nut
-::Mod_Sellswords.Strings.perk_ssu_honorheritage <- {
+::SSU.Strings.perk_ssu_honorheritage <- {
 	Description = "This character has not moved yet and can take %their% time to get a better aim for ranged attacks.",
 	Log = "{1}\'s increases morale due to Honor Heritage"
 };
 
 // scripts\skills\perks\perk_ssu_initiative.nut
-::Mod_Sellswords.Strings.perk_ssu_initiative <- {
+::SSU.Strings.perk_ssu_initiative <- {
 	Tooltip = "Use [color=%positive%]{1}[/color] Initiative for determining turn order"
 };
 
 // scripts\skills\perks\perk_ssu_ironsideweak.nut
-::Mod_Sellswords.Strings.perk_ssu_ironsideweak <- {
+::SSU.Strings.perk_ssu_ironsideweak <- {
 	Text = "This character gains [color=%positive%]{1}%[/color] damage reduction because of adjacent opponents."
 };
 
 // scripts\skills\perks\perk_ssu_necro_ghost_soul_eater.nut
-::Mod_Sellswords.Strings.perk_ssu_necro_ghost_soul_eater <- {
+::SSU.Strings.perk_ssu_necro_ghost_soul_eater <- {
 	Log = "{1} feasts on the soul of {2}"
 };
 
 // scripts\skills\perks\perk_ssu_necro_zombie_feasting.nut
-::Mod_Sellswords.Strings.perk_ssu_necro_zombie_feasting <- {
+::SSU.Strings.perk_ssu_necro_zombie_feasting <- {
 	Log = "{1} heals for {2} points"
 };
 
-// scripts\skills\perks\perk_ssu_reachadvantage.nut
-::Mod_Sellswords.Strings.perk_ssu_reachadvantage <- {
-	Description = "This character is using the superior reach of their melee weapon to keep opponents at bay.",
-	Tooltip1 = "Has a reach advantage",
-	Tooltip2 = "Gains [color=%positive%]+{1}[/color] melee defense against {2}"
-};
-
 // scripts\skills\perks\perk_ssu_signaturemove.nut
-::Mod_Sellswords.Strings.perk_ssu_signaturemove <- {
+::SSU.Strings.perk_ssu_signaturemove <- {
 	Tooltip1 = "Your next attack will build up less fatigue",
 	Tooltip2 = "Your next attack will deal more Melee Damage",
 	Tooltip3 = "Your next attack will deal more Melee Damage and has a higher hitchance"
 };
 
 // scripts\skills\perks\perk_ssu_tic.nut
-::Mod_Sellswords.Strings.perk_ssu_tic <- {
+::SSU.Strings.perk_ssu_tic <- {
 	Tooltip1 = "[color=%positive%]+{1}[/color] Melee Skill",
 	Tooltip2 = "[color=%positive%]+{1}[/color] Melee Defense",
 	Tooltip3 = "[color=%positive%]+{1}[/color] Ranged Defense",
@@ -5835,29 +5640,29 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\perks\perk_ssu_trumpcard.nut
-::Mod_Sellswords.Strings.perk_ssu_trumpcard <- {
+::SSU.Strings.perk_ssu_trumpcard <- {
 	Tooltip1 = "Distract them",
 	Tooltip2 = "Have already distracted {1}"
 };
 
 // scripts\skills\racial\ssu_necro_fallen_hero_racial.nut
-::Mod_Sellswords.Strings.ssu_necro_fallen_hero_racial <- {
+::SSU.Strings.ssu_necro_fallen_hero_racial <- {
 	Name = "Champion"
 };
 
 // scripts\skills\racial\ssu_necro_ghastly_touch_racial.nut
-::Mod_Sellswords.Strings.ssu_necro_ghastly_touch_racial <- {
+::SSU.Strings.ssu_necro_ghastly_touch_racial <- {
 	Log = "{1} withers"
 };
 
 // scripts\skills\traits\ssu_dryad_thorns_trait.nut
-::Mod_Sellswords.Strings.ssu_dryad_thorns_trait <- {
+::SSU.Strings.ssu_dryad_thorns_trait <- {
 	Name = "Thorns",
 	Log = "{1} reflected {2} damage back to {3} due to their thorns"
 };
 
 // scripts\skills\traits\ssu_gladiator_hornet_trait.nut
-::Mod_Sellswords.Strings.ssu_gladiator_hornet_trait <- {
+::SSU.Strings.ssu_gladiator_hornet_trait <- {
 	Name = "Glorious Agility",
 	Description = "Forged in the arenas of the south, this character has danced around man and beast alike, and is past an opponent before they can raise a hand. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Tooltip1 = "Ignores Zones of Control",
@@ -5866,7 +5671,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\traits\ssu_gladiator_kraken_trait.nut
-::Mod_Sellswords.Strings.ssu_gladiator_kraken_trait <- {
+::SSU.Strings.ssu_gladiator_kraken_trait <- {
 	Name = "Glorious Mastery",
 	Description = "Forged in the arenas of the south, this character has fought with every weapon the crowd ever called for, and wields each of them as if born to it. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Tooltip = "Knows Quick Hands and every Mastery on their perk tree, including Masteries that are added to the tree later",
@@ -5874,7 +5679,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\traits\ssu_gladiator_scorpion_trait.nut
-::Mod_Sellswords.Strings.ssu_gladiator_scorpion_trait <- {
+::SSU.Strings.ssu_gladiator_scorpion_trait <- {
 	Name = "Glorious Venom",
 	Description = "Forged in the arenas of the south, this character has survived every poison the pits had to offer, and learned to coat their own weapons in the worst of them. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Tooltip1 = "Immune to poison",
@@ -5884,7 +5689,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\traits\ssu_gladiator_wolf_trait.nut
-::Mod_Sellswords.Strings.ssu_gladiator_wolf_trait <- {
+::SSU.Strings.ssu_gladiator_wolf_trait <- {
 	Name = "Glorious Ferocity",
 	Description = "Forged in the arenas of the south, this character has fought many a battle, and strikes again before an opponent has recovered from the last blow. This fabulous lifestyle demands high pay, and should fewer than two gladiators remain in your company, your campaign ends.",
 	Tooltip = "Attacks cost [color=%positive%]1[/color] fewer Action Point, down to a minimum of 3",
@@ -5892,7 +5697,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\config\ssu_necro_perk_trees.nut
-::Mod_Sellswords.Strings.ssu_necro_perk_trees <- {
+::SSU.Strings.ssu_necro_perk_trees <- {
 	Name1 = "Wiederganger",
 	Descriptions1 = ["eating brains"],
 	Name2 = "Ancient Dead",
@@ -5904,13 +5709,13 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\special\ssu_necro_alchemy.nut
-::Mod_Sellswords.Strings.ssu_necro_alchemy <- {
+::SSU.Strings.ssu_necro_alchemy <- {
 	Name = "Necromantic Alchemy",
 	Description = "Someone in an undead company always knows how to brew the potions that bind the dead."
 };
 
 // mod_sellswords\config\ssu_z_cabal_perk_trees.nut
-::Mod_Sellswords.Strings.ssu_z_cabal_perk_trees <- {
+::SSU.Strings.ssu_z_cabal_perk_trees <- {
 	PreserverName = "Preservation",
 	PreserverDescriptions = ["preserving the dead"],
 	PuppetMasterName = "Puppetry",
@@ -5920,12 +5725,12 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\config\ssu_scenarios.nut
-::Mod_Sellswords.Strings.ssu_scenarios <- {
+::SSU.Strings.ssu_scenarios <- {
 	Group = "Sellswords Updated"
 };
 
 // mod_sellswords\config\ssu_firearms.nut
-::Mod_Sellswords.Strings.ssu_firearms <- {
+::SSU.Strings.ssu_firearms <- {
 	TreeName = "Firearm",
 	TreeDescriptions = [
 		"firearms"
@@ -5942,27 +5747,27 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\ambitions\ranged_mastery_ambition.nut
-::Mod_Sellswords.Strings.ranged_mastery_ambition <- {
+::SSU.Strings.ranged_mastery_ambition <- {
 	ButtonText = "The company lacks competent marksmen, limiting our tactical options.\nWe shall train three men to master bow, crossbow, sling or firearm and be deadly from afar!",
 	UIText = "Have 3 men with the bow, crossbow, sling or firearm mastery perk",
 	TooltipText = "Have 3 men with the bow, crossbow, sling or firearm mastery perk."
 };
 
 // mod_sellswords\hooks\skills\actives\fire_handgonne_skill.nut
-::Mod_Sellswords.Strings.fire_handgonne_skill <- {
+::SSU.Strings.fire_handgonne_skill <- {
 	Tooltip1 = "Can hit up to 6 targets",
 	TakeAim = "has [color=%positive%]+1[/color] maximum range"
 };
 
 // mod_sellswords\hooks\skills\actives\legend_line_them_up_skill.nut
-::Mod_Sellswords.Strings.legend_line_them_up_skill <- {
+::SSU.Strings.legend_line_them_up_skill <- {
 	Description = "Pack the barrel with loose powder and scrap and let it tear through everything in a straight line.",
 	Tooltip1 = "Can hit up to [color=%positive%]{1}[/color] targets in a straight line",
 	TakeAim = "passes by allies"
 };
 
 // mod_sellswords\hooks\items\ammo\large_powder_bag.nut
-::Mod_Sellswords.Strings.large_powder_bag <- {
+::SSU.Strings.large_powder_bag <- {
 	Name = "Dense Fragmentation Bag",
 	Description = "A heavy bag of black powder packed tight with jagged scrap, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltips = [
@@ -5973,14 +5778,14 @@ Unleash an arcing barrage of lightning!
 };
 
 // mod_sellswords\hooks\items\ammo\powder_bag.nut
-::Mod_Sellswords.Strings.powder_bag <- {
+::SSU.Strings.powder_bag <- {
 	Name = "Grapeshot Bag",
 	Description = "A bag of black powder and loose grapeshot, used for arming blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Handgonnes use [color=%skill%]Fire Handgonne[/color] and Arquebuses use [color=%skill%]Line Them Up[/color] while this is equipped"
 };
 
 // scripts\items\ammo\ssu_lead_shot.nut
-::Mod_Sellswords.Strings.ssu_lead_shot <- {
+::SSU.Strings.ssu_lead_shot <- {
 	Name = "Lead Shot",
 	Description = "A bag of lead shot and measured powder charges, used for blackpowder firearms. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains shot for [color=%positive%]{1}[/color] uses",
@@ -5989,7 +5794,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\ammo\ssu_tungsten_shot.nut
-::Mod_Sellswords.Strings.ssu_tungsten_shot <- {
+::SSU.Strings.ssu_tungsten_shot <- {
 	Name = "Tungsten Shot",
 	Description = "A bag of heavier tungsten shot, used for blackpowder firearms. Comes with an experimental blackpowder formula which allows the firearm to deliver more power. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltips = [
@@ -5998,13 +5803,13 @@ Unleash an arcing barrage of lightning!
 	]
 };
 
-// scripts\items\weapons\named\ssu_named_matchlock.nut
-::Mod_Sellswords.Strings.ssu_named_matchlock <- {
+// scripts\items\weapons\named\ssu_named_arquebus.nut
+::SSU.Strings.ssu_named_arquebus <- {
 	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. This model in particular was made with precision and care which befits a true master craftsman. Requires almost a full turn to reload."
 };
 
 // scripts\items\weapons\ssu_flintlock.nut
-::Mod_Sellswords.Strings.ssu_flintlock <- {
+::SSU.Strings.ssu_flintlock <- {
 	Name1 = "Flintlock Pistol",
 	Name2 = "Flintlock Pistol (Spent)",
 	Description = "A single light pistol that can be held in either hand. Able to propel a bullet over short distances and is effective even against heavily armored targets. With a pistol in each hand both are fired together. A spent pistol can be reloaded from a bag of grapeshot or shot, the main hand first, and is refilled after each battle if you have enough ammunition.",
@@ -6012,22 +5817,22 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\items\weapons\ssu_flintlocks.nut
-::Mod_Sellswords.Strings.ssu_flintlocks <- {
+::SSU.Strings.ssu_flintlocks <- {
 	Name1 = "Brace of Flintlocks",
 	Name2 = "Brace of Flintlocks (Spent)",
 	Description = "A full brace of five light pistols, each fired once and then holstered. Able to propel bullets over short distances and is effective even against heavily armored targets. Spent pistols can be reloaded one at a time from a bag of grapeshot or shot, and all of them are refilled after each battle if you have enough ammunition.",
 	Categories = "Firearm, One-Handed"
 };
 
-// scripts\items\weapons\ssu_matchlock.nut
-::Mod_Sellswords.Strings.ssu_matchlock <- {
+// scripts\items\weapons\ssu_arquebus.nut
+::SSU.Strings.ssu_arquebus <- {
 	Name = "Arquebus",
 	Description = "A heavy firearm able to propel bullets over long distances and is effective even against heavily armored targets. Loaded from a Grapeshot Bag it scatters shrapnel in a line instead. Requires almost a full turn to reload.",
 	Categories = "Firearm, Two-Handed"
 };
 
 // scripts\skills\actives\ssu_fire_shell.nut
-::Mod_Sellswords.Strings.ssu_fire_shell <- {
+::SSU.Strings.ssu_fire_shell <- {
 	Name = "Fire Shell",
 	Description = "Point the barrel to the sky and lob a shell at the enemy. It takes its time to come down, but nothing it lands on will be able to dodge it.",
 	Tooltip1 = "Hits the target tile and every tile around it, always hits and leaves those struck [color=%status%]Shellshocked[/color]",
@@ -6039,7 +5844,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_fire_shot.nut
-::Mod_Sellswords.Strings.ssu_fire_shot <- {
+::SSU.Strings.ssu_fire_shot <- {
 	Name = "Fire Shot",
 	BothPistols = "Fires the pistol in each hand at the same target",
 	Description = "A quick pull of the trigger to fire a single precise shot. Must be reloaded after each shot to be able to fire again.",
@@ -6047,7 +5852,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_rapid_shots.nut
-::Mod_Sellswords.Strings.ssu_rapid_shots <- {
+::SSU.Strings.ssu_rapid_shots <- {
 	Name = "Rapid Shots",
 	Description = "A rapid frenzy of trigger pulling that empties every pistol still loaded into a single target, one attack for each.",
 	Tooltip1 = "Fires all [color=%positive%]{1}[/color] loaded pistols, each as a separate attack",
@@ -6056,7 +5861,7 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\actives\ssu_take_aim.nut
-::Mod_Sellswords.Strings.ssu_take_aim <- {
+::SSU.Strings.ssu_take_aim <- {
 	Name = "Take Aim",
 	Description = "Steady your firearm and wait for the right moment. Makes you wait your turn, or ends it if you have already waited, and improves your next firearm attack.",
 	Bonuses = [
@@ -6071,18 +5876,18 @@ Unleash an arcing barrage of lightning!
 };
 
 // scripts\skills\effects\ssu_take_aim_effect.nut
-::Mod_Sellswords.Strings.ssu_take_aim_effect <- {
+::SSU.Strings.ssu_take_aim_effect <- {
 	Name = "Taking Aim",
 	Description = "This character is taking careful aim. The next firearm attack is improved, after which the effect is lost. It also wears off at the end of the turn."
 };
 
 // mod_sellswords\config\ssu_z_perks_tree_special.nut
-::Mod_Sellswords.Strings.ssu_z_perks_tree_special <- {
+::SSU.Strings.ssu_z_perks_tree_special <- {
 	Name = "Special Perks"
 };
 
 // scripts\!mods_preload\mod_sellswords.nut, the mod settings
-::Mod_Sellswords.Strings.mod_sellswords <- {
+::SSU.Strings.mod_sellswords <- {
 	SellswordsSpawn = {
 		Name = "Enable hostile Sellswords",
 		Description = "Enabled - there will be roaming groups of hostile Sellsword companies,\n\nEnabled until destroyed - there will be roaming groups of hostile Sellsword companies, but these parties will stop spawning once you defeat the Legendary Company Tower location,\n\nDisabled - standard non-hostile mercenary parties will spawn."

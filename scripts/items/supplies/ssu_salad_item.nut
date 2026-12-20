@@ -4,8 +4,8 @@ this.ssu_salad_item <- this.inherit("scripts/items/supplies/food_item", {
 	{
 		this.food_item.create();
 		this.m.ID = "supplies.ssu_salad";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_salad_item.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_salad_item.Description;
+		this.m.Name = ::SSU.Strings.ssu_salad_item.Name;
+		this.m.Description = ::SSU.Strings.ssu_salad_item.Description;
 		this.m.Icon = "supplies/inventory_provisions_08.png";
 		this.m.Value = 145;
 		this.m.Amount = 45.0;

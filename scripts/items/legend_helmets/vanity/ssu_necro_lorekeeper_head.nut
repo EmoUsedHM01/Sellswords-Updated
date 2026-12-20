@@ -6,8 +6,8 @@ this.ssu_necro_lorekeeper_head <- ::inherit("scripts/items/legend_helmets/legend
 		this.m.Type = ::Const.Items.HelmetUpgrades.Vanity;
 		this.m.ItemType = this.m.ItemType | ::Const.Items.ItemType.Legendary;
 		this.m.ID = "armor.head.ssu_necro_lorekeeper";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper_head.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_lorekeeper_head.Description;
 		this.m.ArmorDescription = "A Headpiece from ancient time offers both physical and mental protection.";
 		this.m.Sprite = "bust_helmet_skeleton_82";
 		this.m.SpriteDamaged = this.m.Sprite + "_damaged";
@@ -40,19 +40,19 @@ this.ssu_necro_lorekeeper_head <- ::inherit("scripts/items/legend_helmets/legend
 				id = 7,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head.Tooltip1
+				text = ::SSU.Strings.ssu_necro_lorekeeper_head.Tooltip1
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/chance_to_hit_head.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head.Tooltip2
+				text = ::SSU.Strings.ssu_necro_lorekeeper_head.Tooltip2
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_head.Tooltip3
+				text = ::SSU.Strings.ssu_necro_lorekeeper_head.Tooltip3
 			}
 		]);
 

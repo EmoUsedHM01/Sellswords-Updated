@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/adrenaline_effect", function ( q ) {	
+::SSU.HooksMod.hook("scripts/skills/effects/adrenaline_effect", function ( q ) {	
 
 	q.onTurnStart = @(__original) function()
 	{

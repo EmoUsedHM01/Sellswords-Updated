@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/defend_holy_site_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/defend_holy_site_contract", function(q)
 {
 	q.createStates = @( __original ) function()
 	{
@@ -55,7 +55,7 @@
 							party = cityState.spawnEntity(this.Contract.m.Destination.getTile(), "Regiment of " + cityState.getNameOnly(), true, this.Const.World.Spawn.SsuSouthernenhanced, this.Math.rand(90 + 0.1 * dc, 135 + 0.15 * dc) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
 						}					
 						party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + cityState.getBannerString());
-						party.setDescription(::Mod_Sellswords.Strings.defend_holy_site_contract.Description1);
+						party.setDescription(::SSU.Strings.defend_holy_site_contract.Description1);
 						party.getLoot().Money = this.Math.rand(100, 300);
 						party.getLoot().ArmorParts = this.Math.rand(10, 35);
 						party.getLoot().Medicine = this.Math.rand(5, 15);
@@ -314,7 +314,7 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/" + item.getIcon(),
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.defend_holy_site_contract.Tooltip1, item.getName())
+						text = ::SSU.text(::SSU.Strings.defend_holy_site_contract.Tooltip1, item.getName())
 					});
 				}
 
@@ -323,7 +323,7 @@
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_supplies.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.defend_holy_site_contract.Tooltip2, this.Const.UI.Color.PositiveEventValue, amount)
+					text = ::SSU.text(::SSU.Strings.defend_holy_site_contract.Tooltip2, this.Const.UI.Color.PositiveEventValue, amount)
 				});
 			}
 		}
@@ -417,7 +417,7 @@
 			party = f.spawnEntity(tiles[0].Tile, candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.SsuNobleenhanced, this.Math.rand(90 + 0.1 * dc, 135 + 0.15 * dc) * this.getDifficultyMult() * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-		party.setDescription(::Mod_Sellswords.Strings.defend_holy_site_contract.Description2);
+		party.setDescription(::SSU.Strings.defend_holy_site_contract.Description2);
 		party.getLoot().Money = this.Math.rand(50, 200);
 		party.getLoot().ArmorParts = this.Math.rand(0, 25);
 		party.getLoot().Medicine = this.Math.rand(0, 3);
@@ -532,7 +532,7 @@
 			party = f.spawnEntity(tiles[0].Tile, "Regiment of " + candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly(), true, this.Const.World.Spawn.SsuSouthernenhanced, (this.m.Flags.get("IsEnemyLuredAway") ? 155 : 190) * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-		party.setDescription(::Mod_Sellswords.Strings.defend_holy_site_contract.Description1);
+		party.setDescription(::SSU.Strings.defend_holy_site_contract.Description1);
 		party.setAttackableByAI(false);
 		party.setAlwaysAttackPlayer(true);
 		party.getLoot().Money = this.Math.rand(100, 300);

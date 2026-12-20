@@ -6,8 +6,8 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_assistance";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_assistance_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_assistance_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_assistance_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_assistance_effect.Description;
 		this.m.Icon = "ui/perks/ssu_assistance.png";
 		this.m.IconMini = "ssu_assistance_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;
@@ -25,7 +25,7 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 			id = 10,
 			type = "text",
 			icon = "ui/icons/damage_dealt.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_assistance_effect.Tooltip, this.m.DamageMalus)
+			text = ::SSU.text(::SSU.Strings.ssu_assistance_effect.Tooltip, this.m.DamageMalus)
 		});
 
 		if (!this.canAssist())
@@ -34,7 +34,7 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 				id = 12,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_assistance_effect.Warning
+				text = ::SSU.Strings.ssu_assistance_effect.Warning
 			});
 		}
 
@@ -109,7 +109,7 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 
 		if (!actor.isHiddenToPlayer() && _target.getTile().IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_assistance_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Const.UI.getColorizedEntityName(_target)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_assistance_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Const.UI.getColorizedEntityName(_target)));
 		}
 
 		local isVisibleTileNeeded = _attack.m.IsVisibleTileNeeded;

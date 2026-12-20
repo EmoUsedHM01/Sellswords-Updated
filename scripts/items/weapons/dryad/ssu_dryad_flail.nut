@@ -4,8 +4,8 @@ this.ssu_dryad_flail <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_dryad_flail";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_flail.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_flail.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_flail.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_flail.Description;
 		this.m.IconLarge = "weapons/melee/ssu_dryad_flail.png";
 		this.m.Icon = "weapons/melee/ssu_dryad_flail_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Flail;
@@ -37,7 +37,7 @@ this.ssu_dryad_flail <- this.inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_flail.Tooltip
+			text = ::SSU.Strings.ssu_dryad_flail.Tooltip
 		});
 		return result;
 	}

@@ -5,7 +5,7 @@ this.ssu_bandage_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_bandage";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_bandage_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_bandage_effect.Name;
 		this.m.Icon = "ui/perks/perk_55.png";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;

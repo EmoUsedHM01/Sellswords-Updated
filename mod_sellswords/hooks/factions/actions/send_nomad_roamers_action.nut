@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_nomad_roamers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_nomad_roamers_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -29,7 +29,7 @@
 			party = this.getFaction().spawnEntity(settlement.getTile(), "Manhunters", false, this.Const.World.Spawn.Manhunters, this.Math.min(settlement.getResources(), this.Math.rand(100, 160)));
 		}		
 		party.getSprite("banner").setBrush(settlement.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_nomad_roamers_action.Description);
+		party.setDescription(::SSU.Strings.send_nomad_roamers_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Nomads);
 		party.getFlags().set("IsRandomlySpawned", true);
 		party.getLoot().Money = this.Math.rand(0, 100);

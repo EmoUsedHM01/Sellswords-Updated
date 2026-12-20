@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/entity_manager", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/entity_manager", function ( q ) {
 
 	q.manageAIMercenaries = @( __original ) function()
 	{
@@ -49,7 +49,7 @@
 			local start = candidates[this.Math.rand(0, candidates.len() - 1)];
 			local party = this.World.spawnEntity("scripts/entity/world/party", start.getTile().Coords);
 			party.setPos(this.createVec(party.getPos().X - 50, party.getPos().Y - 50));
-			party.setDescription(::Mod_Sellswords.Strings.entity_manager.Description);
+			party.setDescription(::SSU.Strings.entity_manager.Description);
 			party.setFootprintType(this.Const.World.FootprintsType.Mercenaries);
 			party.getFlags().set("IsMercenaries", true);
 
@@ -209,7 +209,7 @@
 	{
 		local days = this.World.getTime().Days;
 		local r = this.Math.min(500 + days, 200 + 2 * days);
-		return r * ::Mod_Sellswords.SellswordStrengthMultiplier * 0.01;
+		return r * ::SSU.SellswordStrengthMultiplier * 0.01;
 	}
 
 	q.refreshSsuFreeCompany <- function( _party )
@@ -275,12 +275,12 @@
 	{
 		this.growSsuSellswordCamp();
 
-		if (!::Mod_Sellswords.EnableEnemySS) {
+		if (!::SSU.EnableEnemySS) {
 			__original();
 			return;
 		}
 
-		if (!::Mod_Sellswords.KeepSpawningEnemySS && this.World.Flags.get("crss_camp_Defeated") == true) {
+		if (!::SSU.KeepSpawningEnemySS && this.World.Flags.get("crss_camp_Defeated") == true) {
 			__original();
 			return;
 		}
@@ -365,7 +365,7 @@
 
 			local dc = this.Math.floor(days/60);
 			local r = this.Math.min(500 + this.World.getTime().Days, 200 + 2 * this.World.getTime().Days);
-			r = r * ::Mod_Sellswords.SellswordStrengthMultiplier * 0.01;
+			r = r * ::SSU.SellswordStrengthMultiplier * 0.01;
 			local resources = this.Math.rand(r * 0.8, r * 1.2);
 
 			this.Const.World.Common.assignTroops(party, this.Const.World.Spawn.SsuBountyHunterChasers, resources);

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/rally_the_troops", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/rally_the_troops", function ( q ) {
 
 	q.onUse = @(__original) function( _user, _targetTile )
 	{

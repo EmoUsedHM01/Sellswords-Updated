@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/player", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/player", function ( q ) {
 
 	// load all abilities related to the player in AC 
 	if (::Is_AC_Exist)
@@ -67,21 +67,21 @@
 
 	q.fillAttributeLevelUpValues = @(__original) function( _amount, _maxOnly = false, _minOnly = false )
 	{
-		::Mod_Sellswords.AutoLevelUp.sync(this);
+		::SSU.AutoLevelUp.sync(this);
 
-		if (_minOnly || !::Mod_Sellswords.AutoLevelUp.isActive(this))
+		if (_minOnly || !::SSU.AutoLevelUp.isActive(this))
 			return __original(_amount, _maxOnly, _minOnly);
 
-		::Mod_Sellswords.AutoLevelUp.fill(this, _amount, _maxOnly);
+		::SSU.AutoLevelUp.fill(this, _amount, _maxOnly);
 	}
 
 	q.getAttributeLevelUpValues = @(__original) function()
 	{
-		::Mod_Sellswords.AutoLevelUp.sync(this);
+		::SSU.AutoLevelUp.sync(this);
 
 		local ret = __original();
-		ret.ssuAutoLevel <- ::Mod_Sellswords.AutoLevelUp.isActive(this);
-		ret.ssuLevelUpPicks <- ::Mod_Sellswords.LevelUpPicks;
+		ret.ssuAutoLevel <- ::SSU.AutoLevelUp.isActive(this);
+		ret.ssuLevelUpPicks <- ::SSU.LevelUpPicks;
 		return ret;
 	}
 

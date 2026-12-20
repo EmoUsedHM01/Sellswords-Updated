@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_in_the_zone", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_in_the_zone", function ( q ) {
 
 	q.m.MaxStacks = 20;
 
@@ -23,7 +23,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/icons/melee_skill.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_in_the_zone.Tooltip1, crbonus)
+					text = ::SSU.text(::SSU.Strings.perk_legend_in_the_zone.Tooltip1, crbonus)
 				});
 			}
 
@@ -33,7 +33,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/icons/melee_defense.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_in_the_zone.Tooltip2, 0.5 * bonus)
+					text = ::SSU.text(::SSU.Strings.perk_legend_in_the_zone.Tooltip2, 0.5 * bonus)
 				});
 			}
 
@@ -41,7 +41,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_in_the_zone.Tooltip3, bonus)
+				text = ::SSU.text(::SSU.Strings.perk_legend_in_the_zone.Tooltip3, bonus)
 			});
 		}
 
@@ -51,7 +51,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_legend_in_the_zone.Tooltip4
+				text = ::SSU.Strings.perk_legend_in_the_zone.Tooltip4
 			});
 		}
 

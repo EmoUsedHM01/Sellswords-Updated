@@ -19,7 +19,7 @@ this.ssu_named_nordic_helmet <- this.inherit("scripts/items/legend_helmets/legen
 			"Engraved Nordic Helmet",
 			"Nordic Noble Helmet"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_nordic_helmet.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_nordic_helmet.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

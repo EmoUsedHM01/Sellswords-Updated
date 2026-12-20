@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/knock_out", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/knock_out", function ( q ) {
 	q.m.BonusPerNegativeStatusEffect <- 0.33;
 	q.m.Effects <- [
 		"effects.stunned",
@@ -29,7 +29,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.knock_out.Tooltip
+				text = ::SSU.Strings.knock_out.Tooltip
 			});
 		}
 
@@ -60,7 +60,7 @@
 					target.getSkills().add(this.new("scripts/skills/effects/stunned_effect"));					
 					if (!_user.isHiddenToPlayer() && _targetTile.IsVisibleForPlayer)
 					{
-						this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.knock_out.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
+						this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.knock_out.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
 					}
 				}
 			}

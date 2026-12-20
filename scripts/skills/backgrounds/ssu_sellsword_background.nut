@@ -6,11 +6,11 @@ this.ssu_sellsword_background <- this.inherit("scripts/skills/backgrounds/charac
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_sellsword";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_sellsword_background.Name;
+		this.m.Name = ::SSU.Strings.ssu_sellsword_background.Name;
 		this.m.Icon = "ui/backgrounds/ssu_veteran_sellsword_background.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_sellsword_background.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_sellsword_background.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_sellsword_background.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_sellsword_background.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_sellsword_background.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_sellsword_background.BadEnding;
 		this.m.HiringCost = 100;
 		this.m.DailyCost = 30;
 		this.m.Excluded = [
@@ -70,7 +70,7 @@ this.ssu_sellsword_background <- this.inherit("scripts/skills/backgrounds/charac
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_sellsword_background.Text;
+		return ::SSU.Strings.ssu_sellsword_background.Text;
 	}
 
 	function onSetAppearance()

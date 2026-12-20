@@ -12,7 +12,7 @@ ancient_weapons.extend([
 
 foreach (directory in ancient_weapons)
 {
-	::Mod_Sellswords.HooksMod.hook(directory, function( q ) {
+	::SSU.HooksMod.hook(directory, function( q ) {
 
 		q.create = @(__original) function()
 		{

@@ -3,7 +3,7 @@
 	local general_queryUIElementTooltipData = o.general_queryUIElementTooltipData;
 	o.general_queryUIElementTooltipData = function (_entityId, _elementId, _elementOwner )
 	{
-		if (_elementId == "character-stats.Fatigue" && ::Mod_Sellswords.FatigueRecoveryRework)
+		if (_elementId == "character-stats.Fatigue" && ::SSU.FatigueRecoveryRework)
 		{
 			local ret = general_queryUIElementTooltipData(_entityId, _elementId, _elementOwner);
 			if (ret == null)
@@ -12,7 +12,7 @@
 			foreach (entry in ret)
 			{
 				if (entry.id == 2)
-					entry.text = ::Mod_Sellswords.Strings.tooltip_events.FatigueRework;
+					entry.text = ::SSU.Strings.tooltip_events.FatigueRework;
 			}
 
 			local entity = _entityId != null ? ::Tactical.getEntityByID(_entityId) : null;
@@ -23,7 +23,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/icons/fatigue.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.tooltip_events.FatigueRecovery, recovery)
+					text = ::SSU.text(::SSU.Strings.tooltip_events.FatigueRecovery, recovery)
 				});
 			}
 
@@ -37,12 +37,12 @@
 				{
 					id = 1,
 					type = "title",
-					text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip1
+					text = ::SSU.Strings.tooltip_events.Tooltip1
 				},
 				{
 					id = 2,
 					type = "description",
-					text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip2
+					text = ::SSU.Strings.tooltip_events.Tooltip2
 				}
 			];
 
@@ -51,29 +51,29 @@
 				{
 					id = 1,
 					type = "title",
-					text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip3
+					text = ::SSU.Strings.tooltip_events.Tooltip3
 				},
 				{
 					id = 2,
 					type = "description",
-					text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip4
+					text = ::SSU.Strings.tooltip_events.Tooltip4
 				}
 			];
 
 		case "character-screen.left-panel-header-module.Reserves":
-			local text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip5;
+			local text = ::SSU.Strings.tooltip_events.Tooltip5;
 			local entity = _entityId != null ? this.Tactical.getEntityByID(_entityId) : null;
 
 			if (entity != null && entity.isInReserves())
 			{
-				text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip6;
+				text = ::SSU.Strings.tooltip_events.Tooltip6;
 			}
 
 			return [
 				{
 					id = 1,
 					type = "title",
-					text = ::Mod_Sellswords.Strings.tooltip_events.Tooltip7
+					text = ::SSU.Strings.tooltip_events.Tooltip7
 				},
 				{
 					id = 2,

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_melee_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/legends/scenario/lone_wolf/legend_lonewolf_companion_melee_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{

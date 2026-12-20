@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/disarm_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/disarm_skill", function ( q ) {
 
 	q.onAnySkillUsed = @( __original ) function( _skill, _targetEntity, _properties )
 	{

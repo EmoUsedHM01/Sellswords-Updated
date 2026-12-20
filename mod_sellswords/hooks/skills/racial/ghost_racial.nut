@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/racial/ghost_racial", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/racial/ghost_racial", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.ghost_racial.Description;
+		this.m.Description = ::SSU.Strings.ghost_racial.Description;
 		this.m.Icon = "ui/racial/ssu_racial_ghost.png";
 		this.m.IconMini = "racial_ghost_mini"
 	}
@@ -25,31 +25,31 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ghost_racial.Tooltip1
+				text = ::SSU.Strings.ghost_racial.Tooltip1
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/miniboss.png",
-				text = ::Mod_Sellswords.Strings.ghost_racial.Tooltip2
+				text = ::SSU.Strings.ghost_racial.Tooltip2
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.Strings.ghost_racial.Tooltip3
+				text = ::SSU.Strings.ghost_racial.Tooltip3
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/morale.png",
-				text = ::Mod_Sellswords.Strings.ghost_racial.Tooltip4
+				text = ::SSU.Strings.ghost_racial.Tooltip4
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/xp_received.png",
-				text = ::Mod_Sellswords.Strings.ghost_racial.Tooltip5
+				text = ::SSU.Strings.ghost_racial.Tooltip5
 			}
 		];
 	}

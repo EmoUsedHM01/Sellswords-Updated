@@ -14,13 +14,13 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 	{
 		this.m.Screens.push({
 			ID = "A",
-			Title = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Title,
-			Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text1,
+			Title = ::SSU.Strings.ssu_anatomist_recruit_encounter.Title,
+			Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text1,
 			Characters = [],
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text2,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text2,
 					function getResult( _event )
 					{
 						return "B";
@@ -28,7 +28,7 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text3,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text3,
 					function getResult( _event )
 					{
 						return "D";
@@ -42,7 +42,7 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 				_event.m.Dude.setStartValuesEx([
 					"anatomist_background"
 				]);
-				_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.RawDescription;
+				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_anatomist_recruit_encounter.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);
 
 				this.Characters.push(_event.m.Dude.getImagePath());
@@ -50,20 +50,20 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Title = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Title,
-			Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text4,
+			Title = ::SSU.Strings.ssu_anatomist_recruit_encounter.Title,
+			Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text4,
 			Characters = [],
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text5,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text5,
 					function getResult( _event )
 					{
 						return "C";
 					}
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text6,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text6,
 					function getResult( _event )
 					{
 						return "D";
@@ -77,13 +77,13 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Title = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Title,
-			Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text7,
+			Title = ::SSU.Strings.ssu_anatomist_recruit_encounter.Title,
+			Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text7,
 			Characters = [],
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text8,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text8,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -100,13 +100,13 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Title = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Title,
-			Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text9,
+			Title = ::SSU.Strings.ssu_anatomist_recruit_encounter.Title,
+			Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text9,
 			Characters = [],
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_anatomist_recruit_encounter.Text10,
+					Text = ::SSU.Strings.ssu_anatomist_recruit_encounter.Text10,
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();

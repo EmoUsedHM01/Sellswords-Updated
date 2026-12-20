@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/legend_puppet_master_background", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/legend_puppet_master_background", function( q ) {
 
 	q.create = @(__original) function()
 	{

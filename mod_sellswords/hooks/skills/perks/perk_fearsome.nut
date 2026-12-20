@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_fearsome", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_fearsome", function ( q ) {
 
 	q.onAfterUpdate = @( __original ) function ( _properties )
 	{

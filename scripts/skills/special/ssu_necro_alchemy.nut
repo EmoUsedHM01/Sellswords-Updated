@@ -4,8 +4,8 @@ this.ssu_necro_alchemy <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "special.ssu_necro_alchemy";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_alchemy.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_alchemy.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_alchemy.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_alchemy.Description;
 		this.m.Icon = "ui/perks/ssu_necro_summon_skeleton.png";
 		this.m.IconDisabled = "ui/perks/ssu_necro_summon_skeleton_bw.png";
 		this.m.Type = ::Const.SkillType.Special;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/indomitable", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/indomitable", function ( q ) {
 
 	q.m.Islow <- false;
 	
@@ -29,25 +29,25 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.indomitable.Tooltip1, (100 - 50 * smc))
+				text = ::SSU.text(::SSU.Strings.indomitable.Tooltip1, (100 - 50 * smc))
 			},				
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.indomitable.Tooltip2, 100 * smc)
+				text = ::SSU.text(::SSU.Strings.indomitable.Tooltip2, 100 * smc)
 			},				
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.indomitable.Tooltip3
+				text = ::SSU.Strings.indomitable.Tooltip3
 			},
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.indomitable.Tooltip4
+				text = ::SSU.Strings.indomitable.Tooltip4
 			}
 		];
 	};

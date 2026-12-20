@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/bleeding_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/bleeding_effect", function ( q ) {
 
 	q.m.bleed_type <- 2;
 
@@ -13,7 +13,7 @@
 		if (this.getContainer().getActor().getCurrentProperties().IsResistantToAnyStatuses && this.Math.rand(1, 100) <= 50 || crrd)
 		{
 			if (!this.getContainer().getActor().isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.bleeding_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.bleeding_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 
 			this.removeSelf();
 		}
@@ -31,7 +31,7 @@
 		__original(_properties);
 		if (this.m.bleed_type == 5)
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.bleeding_effect.Name;
+			this.m.Name = ::SSU.Strings.bleeding_effect.Name;
 			this.m.Icon = "ui/perks/graze_circle.png";
 			this.m.IconMini = "legend_grazed_effect_mini";
 			this.m.Overlay = "legend_grazed_effect";
@@ -46,7 +46,7 @@
 	q.getDescription = @(__original) function()
 	{
 		if (this.m.bleed_type == 5)
-			return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.bleeding_effect.Text2, this.m.Damage, this.m.TurnsLeft);
+			return ::SSU.text(::SSU.Strings.bleeding_effect.Text2, this.m.Damage, this.m.TurnsLeft);
 
 		return __original();
 	}

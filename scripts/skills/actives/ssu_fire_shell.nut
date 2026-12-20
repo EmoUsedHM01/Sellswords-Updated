@@ -7,8 +7,8 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_fire_shell";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_fire_shell.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_fire_shell.Description;
+		this.m.Name = ::SSU.Strings.ssu_fire_shell.Name;
+		this.m.Description = ::SSU.Strings.ssu_fire_shell.Description;
 		this.m.KilledString = "Blown to bits";
 		this.m.Icon = "skills/ssu_fire_shell.png";
 		this.m.IconDisabled = "skills/ssu_fire_shell_sw.png";
@@ -53,7 +53,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 	// handgonnes fire shells only while a bag of shot is equipped
 	function isAvailable()
 	{
-		return ::Mod_Sellswords.Firearms.usesShot(this.getContainer().getActor());
+		return ::SSU.Firearms.usesShot(this.getContainer().getActor());
 	}
 
 	// reports no range while the ammo rules this attack out, so the AI does not position for it
@@ -70,21 +70,21 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_fire_shell.Tooltip1
+			text = ::SSU.Strings.ssu_fire_shell.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Firearms.isSpecialized(actor.getCurrentProperties()) ? ::Mod_Sellswords.Strings.ssu_fire_shell.Tooltip3 : ::Mod_Sellswords.Strings.ssu_fire_shell.Tooltip2
+			text = ::SSU.Firearms.isSpecialized(actor.getCurrentProperties()) ? ::SSU.Strings.ssu_fire_shell.Tooltip3 : ::SSU.Strings.ssu_fire_shell.Tooltip2
 		});
-		ret.push(::Mod_Sellswords.Firearms.getAmmoTooltip(8, actor));
+		ret.push(::SSU.Firearms.getAmmoTooltip(8, actor));
 
 		if (!this.getItem().isLoaded())
-			ret.push(::Mod_Sellswords.Firearms.getReloadTooltip(9));
+			ret.push(::SSU.Firearms.getReloadTooltip(9));
 
-		if (::Mod_Sellswords.Firearms.hasTakeAim(actor))
-			ret.push(::Mod_Sellswords.Firearms.getTakeAimTooltip(10, ::Mod_Sellswords.Strings.ssu_fire_shell.TakeAim));
+		if (::SSU.Firearms.hasTakeAim(actor))
+			ret.push(::SSU.Firearms.getTakeAimTooltip(10, ::SSU.Strings.ssu_fire_shell.TakeAim));
 
 		return ret;
 	}
@@ -100,7 +100,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 			_targetTile
 		];
 
-		if (::Mod_Sellswords.Firearms.hasTakeAim(this.getContainer().getActor()))
+		if (::SSU.Firearms.hasTakeAim(this.getContainer().getActor()))
 			return ret;
 
 		for (local i = 0; i < 6; ++i)
@@ -126,10 +126,10 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 
 	function onAfterUpdate( _properties )
 	{
-		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
+		this.m.FatigueCostMult = ::SSU.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		// the AI does not back off to make room, so it may lob a shell one tile closer
 		this.m.MinRange = this.getContainer().getActor().isPlayerControlled() ? 3 : 2;
-		this.m.MaxRange = 8 + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
+		this.m.MaxRange = 8 + (::SSU.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	// read by the AI, a shell is worth less against someone free to walk out of it
@@ -150,7 +150,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		this.m.AffectedTiles = this.getAffectedTiles(_targetTile);
-		this.m.IsAimed = ::Mod_Sellswords.Firearms.consumeTakeAim(_user);
+		this.m.IsAimed = ::SSU.Firearms.consumeTakeAim(_user);
 		this.m.Prepared = true;
 
 		foreach (tile in this.m.AffectedTiles)
@@ -170,13 +170,13 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 		}
 
 		if (!_user.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_fire_shell.Log1, this.Const.UI.getColorizedEntityName(_user)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_fire_shell.Log1, this.Const.UI.getColorizedEntityName(_user)));
 
 		this.getItem().setLoaded(false);
 
 		if (_user.isPlayerControlled())
 		{
-			if (::Mod_Sellswords.Firearms.isSpecialized(_user.getCurrentProperties()) && this.Tactical.TurnSequenceBar.canEntityWait(_user))
+			if (::SSU.Firearms.isSpecialized(_user.getCurrentProperties()) && this.Tactical.TurnSequenceBar.canEntityWait(_user))
 				this.Tactical.TurnSequenceBar.entityWaitTurn(_user);
 			else
 				_user.m.IsTurnDone = true;
@@ -211,7 +211,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 
 		local properties = this.getContainer().buildPropertiesForUse(this, _target);
 		local damage = this.Math.rand(properties.DamageRegularMin, properties.DamageRegularMax) * properties.DamageRegularMult * properties.DamageTotalMult * properties.RangedDamageMult * _damageMult;
-		::Mod_Sellswords.Firearms.shellshock(_target);
+		::SSU.Firearms.shellshock(_target);
 
 		if (::Legends.S.isEntityNullOrDead(_target))
 			return;
@@ -239,7 +239,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 
 		local center = tiles[0];
 		this.Sound.play(this.m.SoundOnHit[this.Math.rand(0, this.m.SoundOnHit.len() - 1)], 1.0, center.Pos);
-		this.Tactical.EventLog.log(::Mod_Sellswords.Strings.ssu_fire_shell.Log2);
+		this.Tactical.EventLog.log(::SSU.Strings.ssu_fire_shell.Log2);
 
 		if (center.IsVisibleForPlayer)
 		{
@@ -272,7 +272,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 			local tile = center.getNextTile(i);
 
 			if (tile.IsOccupiedByActor)
-				::Mod_Sellswords.Firearms.shellshock(tile.getEntity());
+				::SSU.Firearms.shellshock(tile.getEntity());
 		}
 	}
 
@@ -286,7 +286,7 @@ this.ssu_fire_shell <- this.inherit("scripts/skills/skill", {
 	{
 		local actor = this.getContainer().getActor();
 
-		if (!this.m.Prepared || !::Mod_Sellswords.Firearms.isSpecialized(actor.getCurrentProperties()))
+		if (!this.m.Prepared || !::SSU.Firearms.isSpecialized(actor.getCurrentProperties()))
 			return;
 
 		this.onImpact();

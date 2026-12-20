@@ -3,8 +3,8 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_banner_wave";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_banner_wave.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_banner_wave.Description;
+		this.m.Name = ::SSU.Strings.ssu_banner_wave.Name;
+		this.m.Description = ::SSU.Strings.ssu_banner_wave.Description;
 		this.m.Icon = "skills/ssu_active_banner_wave.png";
 		this.m.IconDisabled = "skills/ssu_active_banner_wave_bw.png";
 		this.m.Overlay = "ssu_active_banner_wave";
@@ -49,7 +49,7 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_banner_wave.Tooltip1
+				text = ::SSU.Strings.ssu_banner_wave.Tooltip1
 			}
 		];
 		
@@ -59,7 +59,7 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 				id = 5,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_banner_wave.Tooltip2
+				text = ::SSU.Strings.ssu_banner_wave.Tooltip2
 			});
 		}
 		
@@ -81,7 +81,7 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 	{
 		local myTile = _user.getTile();
 
-		foreach( a in ::Mod_Sellswords.HookHelper.getAllies(_user) )
+		foreach( a in ::SSU.HookHelper.getAllies(_user) )
 		{
 			if (myTile.getDistanceTo(a.getTile()) <= 8)
 				a.getSkills().add(this.new("scripts/skills/effects/ssu_valor_effect"));

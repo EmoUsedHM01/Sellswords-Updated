@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_adrenalin", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_adrenalin", function ( q ) {
 
 	q.onAdded = @( __original ) function ()
 	{

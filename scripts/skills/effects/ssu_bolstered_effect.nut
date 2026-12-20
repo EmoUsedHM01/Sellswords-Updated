@@ -9,8 +9,8 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_bolstered";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_bolstered_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_bolstered_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_bolstered_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_bolstered_effect.Description;
 		this.m.Icon = "ui/perks/ssu_totalcover.png";
 		this.m.IconMini = "ssu_totalcover_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;
@@ -40,19 +40,19 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bolstered_effect.Tooltip1, this.m.crBonus)
+				text = ::SSU.text(::SSU.Strings.ssu_bolstered_effect.Tooltip1, this.m.crBonus)
 			});
 			ret.push({
 				id = 12,
 				type = "text",
 				icon = "ui/icons/melee_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bolstered_effect.Tooltip2, this.m.crBonus)
+				text = ::SSU.text(::SSU.Strings.ssu_bolstered_effect.Tooltip2, this.m.crBonus)
 			});
 			ret.push({
 				id = 13,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bolstered_effect.Tooltip3, this.m.crBonus)
+				text = ::SSU.text(::SSU.Strings.ssu_bolstered_effect.Tooltip3, this.m.crBonus)
 			});
 		}
 
@@ -62,7 +62,7 @@ this.ssu_bolstered_effect <- this.inherit("scripts/skills/skill", {
 				id = 14,
 				type = "text",
 				icon = "ui/icons/block.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bolstered_effect.Tooltip4, this.m.BlockBonus)
+				text = ::SSU.text(::SSU.Strings.ssu_bolstered_effect.Tooltip4, this.m.BlockBonus)
 			});
 		}
 

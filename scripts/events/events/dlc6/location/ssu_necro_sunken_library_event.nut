@@ -5,37 +5,37 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.location.ssu_necro_sunken_library";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_necro_sunken_library_event.Title;
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text1,
+			Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text2,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text2,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text3;
+						return ::SSU.Strings.ssu_necro_sunken_library_event.Text3;
 					}
 		
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text4,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text4,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text5;
+						return ::SSU.Strings.ssu_necro_sunken_library_event.Text5;
 					}
 		
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text6,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text6,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text7;
+						return ::SSU.Strings.ssu_necro_sunken_library_event.Text7;
 					}
 		
 				}
@@ -47,13 +47,13 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Scrolls",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text8,
+			Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text8,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text9,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text9,
 					function getResult( _event )
 					{
 						return 0;
@@ -68,43 +68,43 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 			}
 		});
 		this.m.Screens.push({
 			ID = "Gear",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text10,
+			Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text10,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text11,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text11,
 					function getResult( _event )
 					{
 						return 0;
@@ -119,7 +119,7 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				item = ::Legends.Items.pickArmor([
 					[
@@ -131,7 +131,7 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 				item = ::Legends.Items.pickHelmet([
 					[
@@ -143,19 +143,19 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_necro_sunken_library_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 			}
 		});
 		this.m.Screens.push({
 			ID = "Recruit",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text12,
+			Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text12,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_sunken_library_event.Text13,
+					Text = ::SSU.Strings.ssu_necro_sunken_library_event.Text13,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);

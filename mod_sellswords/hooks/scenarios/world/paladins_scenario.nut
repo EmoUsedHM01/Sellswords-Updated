@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/paladins_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/paladins_scenario", function ( q ) {
 	
 	q.onActorKilled = @(__original) function( _actor, _killer, _combatID )
 	{

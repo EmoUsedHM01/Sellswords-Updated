@@ -12,7 +12,7 @@ foreach (scenario in [
 	"scripts/scenarios/world/ssu_necro_lorekeeper_scenario"
 ])
 {
-	::Mod_Sellswords.HooksMod.hook(scenario, function ( q )
+	::SSU.HooksMod.hook(scenario, function ( q )
 	{
 		q.onSpawnAssets = @(__original) function()
 		{

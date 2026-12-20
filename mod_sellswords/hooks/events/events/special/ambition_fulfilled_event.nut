@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/special/ambition_fulfilled_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/special/ambition_fulfilled_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -50,7 +50,7 @@
 					this.List.insert(0, {
 						id = 10,
 						icon = "ui/icons/special.png",
-						text = ::Mod_Sellswords.Strings.ambition_fulfilled_event.Tooltip1
+						text = ::SSU.Strings.ambition_fulfilled_event.Tooltip1
 					});
 
 					if (isOath && bonusAchieved)
@@ -58,7 +58,7 @@
 						this.List.insert(1, {
 							id = 10,
 							icon = "ui/icons/special.png",
-							text = ::Mod_Sellswords.Strings.ambition_fulfilled_event.Tooltip2
+							text = ::SSU.Strings.ambition_fulfilled_event.Tooltip2
 						});
 						local brothers = this.World.getPlayerRoster().getAll();
 
@@ -86,7 +86,7 @@
 
 				if (isOath)
 				{
-					_event.m.Title = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ambition_fulfilled_event.Title, active.getOathName());
+					_event.m.Title = ::SSU.text(::SSU.Strings.ambition_fulfilled_event.Title, active.getOathName());
 				}
 			}
 		}

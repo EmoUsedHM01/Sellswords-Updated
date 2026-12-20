@@ -4,9 +4,9 @@ this.ssu_missing_head_injury <- this.inherit("scripts/skills/injury_permanent/pe
 	{
 		this.permanent_injury.create();
 		this.m.ID = "injury.ssu_missing_head";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_missing_head_injury.Name;
+		this.m.Name = ::SSU.Strings.ssu_missing_head_injury.Name;
 		this.m.Icon = "ui/injury/ssu_injury_permanent_icon_headless.png";
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_missing_head_injury.Description;
+		this.m.Description = ::SSU.Strings.ssu_missing_head_injury.Description;
 	}
 
 	function getTooltip()

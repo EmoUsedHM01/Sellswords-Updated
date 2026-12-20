@@ -131,7 +131,7 @@ this.ssu_baron02 <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_anchor"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 

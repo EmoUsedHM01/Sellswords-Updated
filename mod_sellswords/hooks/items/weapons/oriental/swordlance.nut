@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/oriental/swordlance", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/oriental/swordlance", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

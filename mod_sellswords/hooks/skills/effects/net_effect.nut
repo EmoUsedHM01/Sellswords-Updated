@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/net_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/net_effect", function ( q ) {
 
 	q.m.debuff <- 45;
 	q.m.DropNet <- false;
@@ -31,31 +31,31 @@
 				id = 9,
 				type = "text",
 				icon = "ui/icons/action_points.png",
-				text = ::Mod_Sellswords.Strings.net_effect.Tooltip1
+				text = ::SSU.Strings.net_effect.Tooltip1
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.net_effect.Tooltip2, debuff)
+				text = ::SSU.text(::SSU.Strings.net_effect.Tooltip2, debuff)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.net_effect.Tooltip3, debuff)
+				text = ::SSU.text(::SSU.Strings.net_effect.Tooltip3, debuff)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.net_effect.Tooltip4, debuff)
+				text = ::SSU.text(::SSU.Strings.net_effect.Tooltip4, debuff)
 			},
 			{
 				id = 14,
 				type = "text",
 				icon = "ui/icons/block.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.net_effect.Tooltip5, debuff)
+				text = ::SSU.text(::SSU.Strings.net_effect.Tooltip5, debuff)
 			}
 		];
 	}

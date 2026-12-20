@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_balance", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_balance", function ( q ) {
 
 	q.m.BonusMin <- 0;
 	q.m.BonusMax = 10;
@@ -16,7 +16,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_legend_balance.Tooltip4
+				text = ::SSU.Strings.perk_legend_balance.Tooltip4
 			});
 		}
 		else
@@ -27,7 +27,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/icons/melee_defense.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_balance.Tooltip1, bonus)
+					text = ::SSU.text(::SSU.Strings.perk_legend_balance.Tooltip1, bonus)
 				});
 			}
 
@@ -35,7 +35,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ranged >= 0 ? ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_balance.Tooltip2, ranged) : ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_balance.Tooltip3, -ranged)
+				text = ranged >= 0 ? ::SSU.text(::SSU.Strings.perk_legend_balance.Tooltip2, ranged) : ::SSU.text(::SSU.Strings.perk_legend_balance.Tooltip3, -ranged)
 			});
 
 			if (bonus <= 0 && this.m.Minus > 0)
@@ -44,7 +44,7 @@
 					id = 6,
 					type = "text",
 					icon = "ui/tooltips/warning.png",
-					text = ::Mod_Sellswords.Strings.perk_legend_balance.Tooltip5
+					text = ::SSU.Strings.perk_legend_balance.Tooltip5
 				});
 			}
 		}
@@ -53,7 +53,7 @@
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.perk_legend_balance.Tooltip6
+			text = ::SSU.Strings.perk_legend_balance.Tooltip6
 		});
 
 		return tooltip;
@@ -63,7 +63,7 @@
 	{
 		local bonus = this.getBonus();
 		local ranged = this.getRangedBonus(bonus);
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_legend_balance.Hover, bonus, (ranged >= 0 ? "+" : "") + ranged);
+		return ::SSU.text(::SSU.Strings.perk_legend_balance.Hover, bonus, (ranged >= 0 ? "+" : "") + ranged);
 	}
 
 	q.getBonus = @(__original) function()

@@ -29,7 +29,7 @@ this.ssu_necro_ghastly_touch_racial <- ::inherit("scripts/skills/skill", {
 		_targetEntity.getSkills().add(wither);
 
 		if (!this.getContainer().getActor().isHiddenToPlayer() && !_targetEntity.isHiddenToPlayer())
-			::Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghastly_touch_racial.Log, ::Const.UI.getColorizedEntityName(_targetEntity)));
+			::Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_ghastly_touch_racial.Log, ::Const.UI.getColorizedEntityName(_targetEntity)));
 	}
 
 });

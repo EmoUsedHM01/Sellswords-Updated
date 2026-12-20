@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/zombie_bite", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/zombie_bite", function( q ) {
 
 	q.m.SpawnedUndead <- [];
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.zombie_bite.Description;
+		this.m.Description = ::SSU.Strings.zombie_bite.Description;
 	}
 
 	q.getTooltip = @(__original) function()
@@ -16,7 +16,7 @@
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.zombie_bite.Tooltip1
+			text = ::SSU.Strings.zombie_bite.Tooltip1
 		});
 			
 		if (this.getContainer().hasSkill("perk.ssu_necro_zombie_infectious"))
@@ -25,7 +25,7 @@
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.zombie_bite.Tooltip2
+				text = ::SSU.Strings.zombie_bite.Tooltip2
 			});
 		}
 

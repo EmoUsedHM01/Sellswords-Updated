@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/horrified_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/horrified_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{
@@ -9,7 +9,7 @@
 		{
 			if (!this.getContainer().getActor().isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.horrified_effect.Log, this.Const.UI.getColorizedEntityName(this.actor)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.horrified_effect.Log, this.Const.UI.getColorizedEntityName(this.actor)));
 			}
 
 			this.removeSelf();

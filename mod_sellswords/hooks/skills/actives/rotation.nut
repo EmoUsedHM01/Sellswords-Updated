@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/rotation", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/rotation", function ( q ) {
 
 	q.onAfterUpdate = @(__original) function( _properties )
 	{

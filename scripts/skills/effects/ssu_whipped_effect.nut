@@ -5,7 +5,7 @@ this.ssu_whipped_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_whipped";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_whipped_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_whipped_effect.Name;
 		this.m.Icon = "skills/status_effect_121.png";
 		this.m.IconMini = "status_effect_121_mini";
 		this.m.Overlay = "status_effect_121";
@@ -18,7 +18,7 @@ this.ssu_whipped_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_whipped_effect.Text, this.m.TurnsLeft);
+		return ::SSU.text(::SSU.Strings.ssu_whipped_effect.Text, this.m.TurnsLeft);
 	}
 
 	function getTooltip()
@@ -38,37 +38,37 @@ this.ssu_whipped_effect <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip1
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip1
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/ranged_skill.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip2
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip2
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip3
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip3
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip4
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip4
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_defense.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip5
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip5
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.Strings.ssu_whipped_effect.Tooltip6
+				text = ::SSU.Strings.ssu_whipped_effect.Tooltip6
 			}
 		];
 	}

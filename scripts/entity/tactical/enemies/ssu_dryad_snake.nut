@@ -2,7 +2,7 @@ this.ssu_dryad_snake <- this.inherit("scripts/entity/tactical/actor", {
 	m = {
 		Variant = 1,
 		BonusArmor = -20,
-		Name = ::Mod_Sellswords.Strings.ssu_dryad_snake.Name
+		Name = ::SSU.Strings.ssu_dryad_snake.Name
 	},
 
 	function create()

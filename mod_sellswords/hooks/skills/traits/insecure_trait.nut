@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/insecure_trait", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/insecure_trait", function( q ) {
 
 	q.onUpdate = @(__original) function( _properties )
 	{

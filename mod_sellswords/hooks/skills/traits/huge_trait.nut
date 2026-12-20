@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/huge_trait", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/huge_trait", function( q ) {
 
 	q.getTooltip = @(__original) function()
 	{
@@ -9,7 +9,7 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.huge_trait.Tooltip1
+				text = ::SSU.Strings.huge_trait.Tooltip1
 			});
 		}
 		else
@@ -18,7 +18,7 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.huge_trait.Tooltip2
+				text = ::SSU.Strings.huge_trait.Tooltip2
 			});
 		}
 		

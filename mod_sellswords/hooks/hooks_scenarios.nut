@@ -7,7 +7,7 @@ foreach (script in [
 	"scripts/scenarios/world/trader_scenario",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook(script, function ( q ) {
+	::SSU.HooksMod.hook(script, function ( q ) {
 
 		q.create = @( __original ) function ()
 		{
@@ -29,7 +29,7 @@ foreach (script in [
 	"scripts/scenarios/world/tutorial_scenario",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook(script, function ( q ) {
+	::SSU.HooksMod.hook(script, function ( q ) {
 
 		q.create = @( __original ) function ()
 		{

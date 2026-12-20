@@ -4,8 +4,8 @@ this.ssu_necro_lorekeeper_book <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_necro_lorekeeper_book";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_book.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_book.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper_book.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_lorekeeper_book.Description;
 		this.m.IconLarge = "tools/ssu_ancient_lich_book.png";
 		this.m.Icon = "tools/ssu_ancient_lich_book_70x70.png";
 		this.m.WeaponType = ::Const.Items.WeaponType.MagicStaff;
@@ -30,7 +30,7 @@ this.ssu_necro_lorekeeper_book <- ::inherit("scripts/items/weapons/weapon", {
 			id = 64,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_book.Tooltip
+			text = ::SSU.Strings.ssu_necro_lorekeeper_book.Tooltip
 		});
 
 		foreach (i, a in result )

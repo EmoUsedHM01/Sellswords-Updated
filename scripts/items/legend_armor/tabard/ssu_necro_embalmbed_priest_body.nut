@@ -3,8 +3,8 @@ this.ssu_necro_embalmbed_priest_body <- this.inherit("scripts/items/legend_armor
 	{
 		this.legend_armor_tabard.create();
 		this.m.ID = "legend_armor.body.ssu_necro_embalmbed_priest_body";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest_body.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_embalmbed_priest_body.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_embalmbed_priest_body.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_embalmbed_priest_body.Description;
 		this.m.ArmorDescription = "An ancient dressing for the priests of a civilisation long past.";
 		this.m.ImpactSound = this.Const.Sound.ArmorChainmailImpact;
 		this.m.InventorySound = this.Const.Sound.ClothEquip;

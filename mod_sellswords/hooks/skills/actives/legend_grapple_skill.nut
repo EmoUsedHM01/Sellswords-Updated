@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_grapple_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_grapple_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{

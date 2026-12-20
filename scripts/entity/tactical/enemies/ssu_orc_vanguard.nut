@@ -240,7 +240,7 @@ this.ssu_orc_vanguard <- this.inherit("scripts/entity/tactical/actor", {
 
 			local chance = 1.25;
 			local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-			::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+			::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 		}
 
 		if (_tile != null && this.Math.rand(1, 100) <= 10)
@@ -472,7 +472,7 @@ this.ssu_orc_vanguard <- this.inherit("scripts/entity/tactical/actor", {
 		if (item != null)
 			this.m.Items.equip(item);
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 	function makeMiniboss()
@@ -498,7 +498,7 @@ this.ssu_orc_vanguard <- this.inherit("scripts/entity/tactical/actor", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));
 		this.m.Skills.add(this.new("scripts/skills/effects/berserker_mushrooms_effect"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		return true;
 	}

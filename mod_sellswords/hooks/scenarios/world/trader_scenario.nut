@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/trader_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/trader_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.trader_scenario.Description;
+		this.m.Description = ::SSU.Strings.trader_scenario.Description;
 		this.m.Difficulty = 2;
 	}
 
@@ -45,7 +45,7 @@
 			"caravan_hand_background"
 		]);
 		bros[1].setPlaceInFormation(5);
-		bros[1].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.trader_scenario.RawDescription;
+		bros[1].getBackground().m.RawDescription = ::SSU.Strings.trader_scenario.RawDescription;
 		bros[1].m.Talents = [];
 		local talents = bros[1].getTalents();
 		talents.resize(this.Const.Attributes.COUNT, 0);

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/siege_fortification_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/siege_fortification_contract", function(q)
 {
 	q.createStates = @( __original ) function()
 	{
@@ -127,7 +127,7 @@
 			switch(screen.ID)
 			{
 			case "AssaultTheGate":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
 				{
 					local tile = this.Contract.m.Origin.getTile();
 					this.World.State.getPlayer().setPos(tile.Pos);
@@ -159,7 +159,7 @@
 				break;
 
 			case "BurnTheCastle":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
 				{
 					local tile = this.Contract.m.Origin.getTile();
 					this.World.State.getPlayer().setPos(tile.Pos);
@@ -221,7 +221,7 @@
 				break;
 
 			case "AssaultTheCourtyard":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Charge!", screen).getResult = function()
 				{
 					local tile = this.Contract.m.Origin.getTile();
 					this.World.State.getPlayer().setPos(tile.Pos);
@@ -253,7 +253,7 @@
 				break;
 
 			case "NighttimeEncounter":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Get them!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Get them!", screen).getResult = function()
 				{
 					local tile = this.Contract.m.Origin.getTile();
 					this.World.State.getPlayer().setPos(tile.Pos);
@@ -284,7 +284,7 @@
 				break;
 
 			case "NighttimeEncounterFail":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Damn it!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Damn it!", screen).getResult = function()
 				{
 					this.Flags.set("IsNighttimeEncounter", false);
 					this.Flags.set("IsReliefAttack", true);
@@ -294,7 +294,7 @@
 				break;
 
 			case "DefendersSallyForth":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Let\'s end this!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Let\'s end this!", screen).getResult = function()
 				{
 					local tile = this.Contract.m.Origin.getTile();
 					this.World.State.getPlayer().setPos(tile.Pos);
@@ -402,7 +402,7 @@
 		}		
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + enemyFaction.getBannerString());
 		party.getSprite("banner").setBrush(enemyFaction.getBannerSmall());
-		party.setDescription(::Mod_Sellswords.Strings.siege_fortification_contract.Description1);
+		party.setDescription(::SSU.Strings.siege_fortification_contract.Description1);
 		party.setFootprintType(this.Const.World.FootprintsType.Nobles);
 		party.getLoot().Money = this.Math.rand(100, 300);
 		party.getLoot().ArmorParts = this.Math.rand(10, 35);
@@ -484,7 +484,7 @@
 		}		
 		party.getSprite("base").Visible = false;
 		party.setMirrored(true);
-		party.setDescription(::Mod_Sellswords.Strings.siege_fortification_contract.Description2);
+		party.setDescription(::SSU.Strings.siege_fortification_contract.Description2);
 		party.addToInventory("supplies/ground_grains_item");
 		party.addToInventory("supplies/ground_grains_item");
 		party.addToInventory("supplies/ground_grains_item");
@@ -584,7 +584,7 @@
 			{					
 				party = f.spawnEntity(tile, castles[this.Math.rand(0, castles.len() - 1)].getName() + " Company", true, this.Const.World.Spawn.SsuNobleenhanced, castles[this.Math.rand(0, castles.len() - 1)].getResources());
 			}			
-			party.setDescription(::Mod_Sellswords.Strings.siege_fortification_contract.Description1);
+			party.setDescription(::SSU.Strings.siege_fortification_contract.Description1);
 			party.setVisibilityMult(2.5);
 
 			if (i == 0)

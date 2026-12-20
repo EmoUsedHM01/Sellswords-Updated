@@ -4,8 +4,8 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_dagger";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_dagger.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_dagger.Description;
 		this.m.IconLarge = "weapons/melee/obsidian_dagger_01.png";
 		this.m.Icon = "weapons/melee/obsidian_dagger_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Dagger;
@@ -33,25 +33,25 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_dagger.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_dagger.Tooltip2
 		});
 		result.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Tooltip3
+			text = ::SSU.Strings.ssu_legendary_dagger.Tooltip3
 		});
 		result.push({
 			id = 9,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_dagger.Tooltip4
+			text = ::SSU.Strings.ssu_legendary_dagger.Tooltip4
 		});
 
 		return result;

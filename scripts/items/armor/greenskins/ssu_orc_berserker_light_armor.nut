@@ -5,7 +5,7 @@ this.ssu_orc_berserker_light_armor <- this.inherit("scripts/items/armor/armor", 
 		this.armor.create();
 		this.updateVariant();
 		this.m.ID = "armor.body.ssu_orc_berserker_light_armor";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_orc_berserker_light_armor.Name;
+		this.m.Name = ::SSU.Strings.ssu_orc_berserker_light_armor.Name;
 		this.m.Description = "";
 		this.m.IconLarge = "";
 		this.m.Icon = "";

@@ -5,8 +5,8 @@ this.ssu_dryad_pauldrons_warrior <- this.inherit("scripts/items/legend_armor/leg
 		this.legend_armor_upgrade.create();
 		this.m.Type = this.Const.Items.ArmorUpgrades.Attachment;
 		this.m.ID = "legend_armor_upgrade.ssu_dryad_pauldrons_warrior";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_pauldrons_warrior.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_pauldrons_warrior.Description;
 		this.m.ArmorDescription = "";
 		this.m.Variants = [
 			2
@@ -40,7 +40,7 @@ this.ssu_dryad_pauldrons_warrior <- this.inherit("scripts/items/legend_armor/leg
 			id = 6,
 			type = "text",
 			icon = "ui/icons/repair_item.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior.Tooltip
+			text = ::SSU.Strings.ssu_dryad_pauldrons_warrior.Tooltip
 		});
 		return result;
 	}
@@ -51,7 +51,7 @@ this.ssu_dryad_pauldrons_warrior <- this.inherit("scripts/items/legend_armor/leg
 			id = 6,
 			type = "text",
 			icon = "ui/icons/repair_item.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior.Tooltip
+			text = ::SSU.Strings.ssu_dryad_pauldrons_warrior.Tooltip
 		});
 	}
 
@@ -74,7 +74,7 @@ this.ssu_dryad_pauldrons_warrior <- this.inherit("scripts/items/legend_armor/leg
 		{
 			this.Tactical.spawnIconEffect("status_effect_79", actor.getTile(), this.Const.Tactical.Settings.SkillIconOffsetX, this.Const.Tactical.Settings.SkillIconOffsetY, this.Const.Tactical.Settings.SkillIconScale, this.Const.Tactical.Settings.SkillIconFadeInDuration, this.Const.Tactical.Settings.SkillIconStayDuration, this.Const.Tactical.Settings.SkillIconFadeOutDuration, this.Const.Tactical.Settings.SkillIconMovement);
 			this.Sound.play("sounds/enemies/dlc2/schrat_idle_05.wav", this.Const.Sound.Volume.RacialEffect * 2.0, actor.getPos());
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_pauldrons_warrior.Log, this.Const.UI.getColorized(this.m.Name, "#1e468f"), bodyAdded));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_dryad_pauldrons_warrior.Log, this.Const.UI.getColorized(this.m.Name, "#1e468f"), bodyAdded));
 		}
 	}
 	

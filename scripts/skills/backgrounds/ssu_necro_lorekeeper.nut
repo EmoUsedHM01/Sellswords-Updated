@@ -4,16 +4,16 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_lorekeeper";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper.Name;
 		this.m.Icon = "ui/backgrounds/ssu_necro_background_lorekeeper.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_lorekeeper.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_lorekeeper.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_lorekeeper.BadEnding;
 		this.m.HiringCost = 0;
 		this.m.DailyCost = 0;
 		
 		this.m.Names = this.Const.Strings.EmbalmedNames;
-		this.m.Titles = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Titles;
+		this.m.Titles = ::SSU.Strings.ssu_necro_lorekeeper.Titles;
 		
 		// Unit Visuals
 		this.m.Faces = this.Const.Faces.AllWhiteMale;
@@ -101,25 +101,25 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 				id = 10,
 				type = "text",
 				icon = "ui/icons/xp_received.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Tooltip1
+				text = ::SSU.Strings.ssu_necro_lorekeeper.Tooltip1
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Tooltip2
+				text = ::SSU.Strings.ssu_necro_lorekeeper.Tooltip2
 			},
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Tooltip3
+				text = ::SSU.Strings.ssu_necro_lorekeeper.Tooltip3
 			},
 			{
 				id = 13,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Tooltip4
+				text = ::SSU.Strings.ssu_necro_lorekeeper.Tooltip4
 			}
 		];
 		
@@ -132,7 +132,7 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_lorekeeper.Text;
+		return ::SSU.Strings.ssu_necro_lorekeeper.Text;
 	}
 
 	function onAdded()

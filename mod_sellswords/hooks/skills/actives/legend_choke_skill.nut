@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_choke_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_choke_skill", function ( q ) {
 
 	q.getHitChance = @( __original ) function ( _targetEntity )
 	{
@@ -68,7 +68,7 @@
 				id = 5,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.Strings.legend_choke_skill.Tooltip1
+				text = ::SSU.Strings.legend_choke_skill.Tooltip1
 			});
 		}
 
@@ -78,7 +78,7 @@
 				id = 5,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.Strings.legend_choke_skill.Tooltip2
+				text = ::SSU.Strings.legend_choke_skill.Tooltip2
 			});
 		}
 

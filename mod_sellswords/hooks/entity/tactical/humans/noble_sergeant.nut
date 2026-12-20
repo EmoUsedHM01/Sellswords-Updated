@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/noble_sergeant", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/noble_sergeant", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{
@@ -50,7 +50,7 @@
 			"weapons/legend_military_goedendag"				
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);	
 		if (dc <= 80)
 		{
 			this.m.Items.equip(::Legends.Items.pickArmor([

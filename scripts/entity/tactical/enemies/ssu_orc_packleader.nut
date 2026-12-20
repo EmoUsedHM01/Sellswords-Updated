@@ -197,7 +197,7 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 			_tile.Properties.set("Corpse", corpse);
 			this.Tactical.Entities.addCorpse(_tile);
 
-			if (::Mod_Sellswords.AllLootDrops || _killer == null || _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals)
+			if (::SSU.AllLootDrops || _killer == null || _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals)
 			{
 				if (this.Math.rand(1, 100) <= 1)
 				{
@@ -224,7 +224,7 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 
 		local chance = 2.5;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 	function onInit()
@@ -394,7 +394,7 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 			]));
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 	function makeMiniboss()
@@ -416,7 +416,7 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 		this.m.Items.unequip(this.m.Items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}
 

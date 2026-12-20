@@ -121,7 +121,7 @@ this.ssu_necro_ai_spawn_ghost_fragment <- ::inherit("scripts/ai/tactical/behavio
 			local num = _entity.getGhostFragmentNum();
 			local fragment = ::Tactical.spawnEntity("scripts/entity/tactical/enemies/ssu_necro_ghost_praetorian_boss_fragment", this.m.TargetTile.Coords);
 			fragment.setFaction(_entity.getFaction());
-			fragment.setName(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ai_spawn_ghost_fragment.Name, _entity.getName()));
+			fragment.setName(::SSU.text(::SSU.Strings.ssu_necro_ai_spawn_ghost_fragment.Name, _entity.getName()));
 			fragment.getFlags().set("return", this.getReturnCooldown(num));
 			fragment.spawnGhostEffect(this.m.TargetTile);
 			local b = fragment.m.BaseProperties;

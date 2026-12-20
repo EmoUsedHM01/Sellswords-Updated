@@ -3,8 +3,8 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_dryad_natural_regrowth";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_natural_regrowth.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_natural_regrowth.Description;
 		this.m.Icon = "skills/ssu_dryad_natural_regrowth.png";
 		this.m.IconDisabled = "skills/ssu_dryad_natural_regrowth_sw.png";
 		this.m.Overlay = "ssu_dryad_heal";
@@ -35,13 +35,13 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Tooltip1, this.m.MaxRange)
+			text = ::SSU.text(::SSU.Strings.ssu_dryad_natural_regrowth.Tooltip1, this.m.MaxRange)
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/health.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Tooltip2
+			text = ::SSU.Strings.ssu_dryad_natural_regrowth.Tooltip2
 		});
 		if (ammo > 0)
 		{
@@ -49,7 +49,7 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Tooltip3, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_natural_regrowth.Tooltip3, ammo)
 			});
 		}
 		else
@@ -58,7 +58,7 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Tooltip4
+				text = ::SSU.Strings.ssu_dryad_natural_regrowth.Tooltip4
 			});
 		}
 		if (this.Tactical.isActive() && this.getContainer().getActor().getTile().hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()))
@@ -67,7 +67,7 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_natural_regrowth.Tooltip5
+				text = ::SSU.Strings.ssu_dryad_natural_regrowth.Tooltip5
 			});
 		}
 		return ret;

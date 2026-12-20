@@ -48,7 +48,7 @@ this.ssu_sequence_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 		}
 
 		// the stronger Strain comes with everything of the weaker one
-		local strings = ::Mod_Sellswords.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
+		local strings = ::SSU.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
 		local texts = clone strings.Weak;
 
 		if (this.m.IsStrong)
@@ -67,27 +67,27 @@ this.ssu_sequence_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 		result.push({
 			id = 15,
 			type = "text",
-			text = ::Mod_Sellswords.Strings.ssu_sequence_item.Use
+			text = ::SSU.Strings.ssu_sequence_item.Use
 		});
 		result.push({
 			id = 16,
 			type = "hint",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_sequence_item.Sickness
+			text = ::SSU.Strings.ssu_sequence_item.Sickness
 		});
 		result.push({
 			id = 17,
 			type = "hint",
 			icon = "ui/tooltips/warning.png",
-			text = ::Mod_Sellswords.Strings.ssu_sequence_item.Warning
+			text = ::SSU.Strings.ssu_sequence_item.Warning
 		});
 		return result;
 	}
 
 	function onUse( _actor, _item = null )
 	{
-		::Mod_Sellswords.checkSequence(_actor, ::Mod_Sellswords.Sequences[this.m.Sequence].Flag);
-		::Mod_Sellswords.addSequence(_actor, this.m.Sequence, this.m.IsStrong);
+		::SSU.checkSequence(_actor, ::SSU.Sequences[this.m.Sequence].Flag);
+		::SSU.addSequence(_actor, this.m.Sequence, this.m.IsStrong);
 		return this.anatomist_potion_item.onUse(_actor, _item);
 	}
 

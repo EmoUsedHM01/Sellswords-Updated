@@ -11,7 +11,7 @@ this.ssu_unhold_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequ
 
 	function onStrainAdded()
 	{
-		::Mod_Sellswords.addSequencePerk(this.getContainer().getActor(), ::Legends.Perk.LegendMuscularity, 4);
+		::SSU.addSequencePerk(this.getContainer().getActor(), ::Legends.Perk.LegendMuscularity, 4);
 	}
 
 	function onUpdate( _properties )
@@ -51,8 +51,8 @@ this.ssu_unhold_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequ
 			return;
 
 		local logs = {
-			[this.Const.ItemSlot.Head] = ::Mod_Sellswords.Strings.ssu_sequence_effect.LogHeadArmor,
-			[this.Const.ItemSlot.Body] = ::Mod_Sellswords.Strings.ssu_sequence_effect.LogBodyArmor
+			[this.Const.ItemSlot.Head] = ::SSU.Strings.ssu_sequence_effect.LogHeadArmor,
+			[this.Const.ItemSlot.Body] = ::SSU.Strings.ssu_sequence_effect.LogBodyArmor
 		};
 
 		foreach (slot, log in logs)
@@ -67,7 +67,7 @@ this.ssu_unhold_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequ
 			actor.setDirty(true);
 
 			if (actor.isPlacedOnMap() && !actor.isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(log, this.Const.UI.getColorizedEntityName(actor), repaired));
+				this.Tactical.EventLog.log(::SSU.text(log, this.Const.UI.getColorizedEntityName(actor), repaired));
 		}
 	}
 

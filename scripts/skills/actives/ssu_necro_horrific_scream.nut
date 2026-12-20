@@ -3,8 +3,8 @@ this.ssu_necro_horrific_scream <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.horrific_scream";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_horrific_scream.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_horrific_scream.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_horrific_scream.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_horrific_scream.Description;
 		this.m.KilledString = "Frightened to death";
 		this.m.Icon = "skills/ssu_active_41.png";
 		this.m.IconDisabled = "skills/ssu_active_41_sw.png";
@@ -35,7 +35,7 @@ this.ssu_necro_horrific_scream <- this.inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_horrific_scream.Tooltip, this.getMaxRange())
+			text = ::SSU.text(::SSU.Strings.ssu_necro_horrific_scream.Tooltip, this.getMaxRange())
 		});
 		return ret;
 	}
@@ -43,7 +43,7 @@ this.ssu_necro_horrific_scream <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		if (!_user.isHiddenToPlayer() || _targetTile.IsVisibleForPlayer)
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_horrific_scream.Log, this.Const.UI.getColorizedEntityName(_user)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_horrific_scream.Log, this.Const.UI.getColorizedEntityName(_user)));
 
 		_targetTile.getEntity().checkMorale(-1, 0, this.Const.MoraleCheckType.MentalAttack);
 		_targetTile.getEntity().checkMorale(-1, -10, this.Const.MoraleCheckType.MentalAttack);

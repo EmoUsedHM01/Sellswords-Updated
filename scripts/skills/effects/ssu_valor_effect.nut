@@ -5,8 +5,8 @@ this.ssu_valor_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_inspired";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_valor_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_valor_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_valor_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_valor_effect.Description;
 		this.m.Icon = "skills/ssu_effect_banner_wave.png";
 		this.m.IconMini = "ssu_banner_wave_mini";
 		this.m.Overlay = "perk_28";

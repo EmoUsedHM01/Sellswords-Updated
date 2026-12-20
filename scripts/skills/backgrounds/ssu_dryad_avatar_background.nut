@@ -7,7 +7,7 @@ this.ssu_dryad_avatar_background <- ::inherit("scripts/skills/backgrounds/charac
 		this.character_background.create();
 		this.m.ID = "background.ssu_dryad_avatar";
 		this.m.Icon = "ui/backgrounds/ssu_dryad_avatar_background.png";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_avatar_background.Name;
+		this.m.Name = ::SSU.Strings.ssu_dryad_avatar_background.Name;
 		this.m.HiringCost = 999999;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -16,7 +16,7 @@ this.ssu_dryad_avatar_background <- ::inherit("scripts/skills/backgrounds/charac
 			"trait.cocky"
 		];
 		this.m.Names = this.Const.Strings.DryadNames;
-		this.m.Titles = ::Mod_Sellswords.Strings.ssu_dryad_avatar_background.Titles;
+		this.m.Titles = ::SSU.Strings.ssu_dryad_avatar_background.Titles;
 		this.m.Faces = ::Const.Dryad.Head;
 		this.m.Bodies = ::Const.Dryad.Body;
 		this.m.Hairs = null;

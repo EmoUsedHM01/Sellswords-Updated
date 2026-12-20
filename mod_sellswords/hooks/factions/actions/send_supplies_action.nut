@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_supplies_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_supplies_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -31,7 +31,7 @@
 		party.getSprite("body").setBrush(this.Const.World.Spawn.NobleCaravan.Body);
 		party.getSprite("base").Visible = false;
 		party.setMirrored(true);
-		party.setDescription(::Mod_Sellswords.Strings.send_supplies_action.Description);
+		party.setDescription(::SSU.Strings.send_supplies_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Caravan);
 		party.getFlags().set("IsCaravan", true);
 		party.getFlags().set("IsRandomlySpawned", true);

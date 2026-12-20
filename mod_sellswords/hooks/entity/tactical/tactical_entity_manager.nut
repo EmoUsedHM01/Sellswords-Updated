@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/tactical_entity_manager", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/tactical_entity_manager", function( q ) {
 
 	q.onResurrect = @(__original) function(_info, _force = false)
 	{
@@ -96,7 +96,7 @@
 		player.riseFromGround();
 
 		if (!player.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.tactical_entity_manager.Log, this.Const.UI.getColorizedEntityName(entity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.tactical_entity_manager.Log, this.Const.UI.getColorizedEntityName(entity)));
 
 		return player;
 	}

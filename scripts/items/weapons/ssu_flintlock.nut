@@ -4,9 +4,9 @@ this.ssu_flintlock <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_flintlock";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_flintlock.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_flintlock.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_flintlock.Categories;
+		this.m.Name = ::SSU.Strings.ssu_flintlock.Name1;
+		this.m.Description = ::SSU.Strings.ssu_flintlock.Description;
+		this.m.Categories = ::SSU.Strings.ssu_flintlock.Categories;
 		this.m.WeaponType = this.Const.Items.WeaponType.Firearm;
 		this.m.IconLarge = "weapons/ranged/ssu_flintlock.png";
 		this.m.Icon = "weapons/ranged/ssu_flintlock_70x70.png";
@@ -59,12 +59,12 @@ this.ssu_flintlock <- this.inherit("scripts/items/weapons/weapon", {
 
 		if (this.m.Ammo > 0)
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_flintlock.Name1;
+			this.m.Name = ::SSU.Strings.ssu_flintlock.Name1;
 			this.m.IconLarge = "weapons/ranged/ssu_flintlock.png";
 		}
 		else
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_flintlock.Name2;
+			this.m.Name = ::SSU.Strings.ssu_flintlock.Name2;
 			this.m.IconLarge = "weapons/ranged/ssu_flintlock_empty.png";
 		}
 	}

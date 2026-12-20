@@ -4,9 +4,9 @@ this.ssu_gladiator_wolf_trait <- this.inherit("scripts/skills/traits/character_t
 	{
 		this.character_trait.create();
 		this.m.ID = "trait.ssu_gladiator_wolf";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_gladiator_wolf_trait.Name;
+		this.m.Name = ::SSU.Strings.ssu_gladiator_wolf_trait.Name;
 		this.m.Icon = "ui/traits/ssu_gladiator_5.png";
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_gladiator_wolf_trait.Description;
+		this.m.Description = ::SSU.Strings.ssu_gladiator_wolf_trait.Description;
 		this.m.Order = this.Const.SkillOrder.VeryLast; // after the skills have set their own costs
 	}
 
@@ -27,13 +27,13 @@ this.ssu_gladiator_wolf_trait <- this.inherit("scripts/skills/traits/character_t
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_gladiator_wolf_trait.Tooltip
+				text = ::SSU.Strings.ssu_gladiator_wolf_trait.Tooltip
 			},
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/asset_daily_money.png",
-				text = ::Mod_Sellswords.Strings.ssu_gladiator_wolf_trait.Wage
+				text = ::SSU.Strings.ssu_gladiator_wolf_trait.Wage
 			}
 		];
 	}

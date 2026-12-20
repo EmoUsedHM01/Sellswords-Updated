@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/legend_stollwurm_tail", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/legend_stollwurm_tail", function(q)
 {
 	q.onInit = @( __original ) function()
 	{

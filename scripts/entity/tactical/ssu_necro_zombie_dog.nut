@@ -1,6 +1,6 @@
 this.ssu_necro_zombie_dog <- this.inherit("scripts/entity/tactical/wardog", {
 	m = {
-		Name = ::Mod_Sellswords.Strings.ssu_necro_zombie_dog.Name
+		Name = ::SSU.Strings.ssu_necro_zombie_dog.Name
 	},
 	function create()
 	{

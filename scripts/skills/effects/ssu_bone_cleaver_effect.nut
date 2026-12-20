@@ -24,7 +24,7 @@ this.ssu_bone_cleaver_effect <- this.inherit("scripts/skills/skill", {
 		local actor = this.m.Container.getActor().get();
 
 		// only the united twinblades heal, this also stops a copy left on a character by an older save
-		if (!::Mod_Sellswords.DualWield.hasUnitedTwinblades(actor))
+		if (!::SSU.DualWield.hasUnitedTwinblades(actor))
 			return;
 
 		if (_damageInflictedHitpoints <= 0)
@@ -42,7 +42,7 @@ this.ssu_bone_cleaver_effect <- this.inherit("scripts/skills/skill", {
 				if (this.m.SoundOnUse.len() != 0)
 					this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect, actor.getPos());
 
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bone_cleaver_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Math.min(actor.getHitpointsMax() - actor.getHitpoints(), this.Math.round(_damageInflictedHitpoints * 1.0))));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_bone_cleaver_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Math.min(actor.getHitpointsMax() - actor.getHitpoints(), this.Math.round(_damageInflictedHitpoints * 1.0))));
 			}
 
 			actor.setHitpoints(this.Math.min(actor.getHitpointsMax(), actor.getHitpoints() + this.Math.round(_damageInflictedHitpoints * 1.0)));

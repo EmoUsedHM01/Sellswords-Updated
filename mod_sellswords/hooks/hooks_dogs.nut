@@ -4,7 +4,7 @@ foreach(script in [
 	"wardog",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{

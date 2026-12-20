@@ -3,8 +3,8 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 	function create()
 	{
 		this.m.ID = "scenario.ssu_sellswords";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_sellswords_scenario.Name;
-		local perk = ::Mod_Sellswords.SellswordsPerk;
+		this.m.Name = ::SSU.Strings.ssu_sellswords_scenario.Name;
+		local perk = ::SSU.SellswordsPerk;
 		this.m.Description = format("[p=c][img]gfx/ui/events/event_113.png[/img][/p][p]Most sellswords were from the upper classes, third sons with little hope of marriage or a home. They were trained in arms, and given their first set of armor, but then sent out to earn their own way. The best became part of an established Lord's menie, the worst died, the in-betweens bounced from pillar to post with the occasional bout of outlawry or perils.\n[color=#bcad8c]Versatile and Circumspect:[/color] Everyone in your company begins with [color=#008060]%s[/color] (check mod config).\n[color=#bcad8c]Mercenary:[/color] All your recruits will have 20%% higher daily wages.\n[color=#bcad8c]Lifelong Allies:[/color] If all three of your starting men should die, the campaign ends.[/p]", perk);
 		this.m.Difficulty = 1;
 		this.m.Order = 710;
@@ -194,7 +194,7 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 
 	function onBuildPerkTree( _background )
 	{
-		switch (::Mod_Sellswords.SellswordsPerk)
+		switch (::SSU.SellswordsPerk)
 		{
 			case "Back to Basics":
 				this.addScenarioPerk(_background, this.Const.Perks.PerkDefs.LegendBackToBasics);

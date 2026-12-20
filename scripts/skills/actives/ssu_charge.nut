@@ -7,8 +7,8 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_charge";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_charge.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_charge.Description;
+		this.m.Name = ::SSU.Strings.ssu_charge.Name;
+		this.m.Description = ::SSU.Strings.ssu_charge.Description;
 		this.m.Icon = "skills/ssu_charge.png";
 		this.m.IconDisabled = "skills/ssu_charge_sw.png";
 		this.m.Overlay = "ssu_charge";
@@ -194,7 +194,7 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 			if (target.onAttackOfOpportunity(_entity, true))
 			{
 				if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_charge.Log1, this.Const.UI.getColorizedEntityName(_entity)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_charge.Log1, this.Const.UI.getColorizedEntityName(_entity)));
 
 				if (!_entity.isAlive() || _entity.isDying())
 					return;
@@ -261,7 +261,7 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 
 			if (!victim.isAlive() || victim.isDying())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_charge.Log2, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));	
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_charge.Log2, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));	
 				return;
 			}
 
@@ -276,19 +276,19 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 			{
 				victim.getSkills().add(this.new("scripts/skills/effects/stunned_effect"));
 				if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_charge.Log3, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_charge.Log3, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));
 			}
 			else
 			{
 				victim.getSkills().add(this.new("scripts/skills/effects/staggered_effect"));
 				if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
-					this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_charge.Log4, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));
+					this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_charge.Log4, this.Const.UI.getColorizedEntityName(_entity), this.Const.UI.getColorizedEntityName(victim)));
 			}
 
 			return;
 		}
 		if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_charge.Log5, this.Const.UI.getColorizedEntityName(_entity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_charge.Log5, this.Const.UI.getColorizedEntityName(_entity)));
 	}
 
 	function onAfterUpdate( _properties )

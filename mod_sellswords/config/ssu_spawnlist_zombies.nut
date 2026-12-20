@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Zombies, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Zombies, [
 	{
 		Weight = 10,
 		Types = [
@@ -11,7 +11,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.ZombiesAndGhouls, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.ZombiesAndGhouls, [
 	{
 		Weight = 15,
 		Types = [
@@ -34,7 +34,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.ZombiesOrZombiesAndGhouls, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.ZombiesOrZombiesAndGhouls, [
 	{
 		Weight = 15,
 		Types = [
@@ -57,7 +57,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.ZombiesAndGhosts, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.ZombiesAndGhosts, [
 	{
 		Weight = 15,
 		Types = [
@@ -80,7 +80,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.ZombiesOrZombiesAndGhosts, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.ZombiesOrZombiesAndGhosts, [
 	{
 		Weight = 15,
 		Types = [
@@ -103,7 +103,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Necromancer, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Necromancer, [
 	{
 		Weight = 20,
 		Types = [
@@ -136,7 +136,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.NecromancerSouthern, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.NecromancerSouthern, [
 	{
 		Weight = 10,
 		Types = [

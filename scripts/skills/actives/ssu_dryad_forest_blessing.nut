@@ -3,8 +3,8 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_dryad_forest_blessing";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_forest_blessing.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_forest_blessing.Description;
 		this.m.Icon = "skills/ssu_dryad_forest_blessing.png";
 		this.m.IconDisabled = "skills/ssu_dryad_forest_blessing_sw.png";
 		this.m.Overlay = "ssu_dryad_buff_active";
@@ -35,37 +35,37 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip1, this.m.MaxRange)
+			text = ::SSU.text(::SSU.Strings.ssu_dryad_forest_blessing.Tooltip1, this.m.MaxRange)
 		});
 		ret.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip2
+			text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip2
 		});
 		ret.push({
 			id = 9,
 			type = "text",
 			icon = "ui/icons/melee_skill.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip3
+			text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip3
 		});
 		ret.push({
 			id = 10,
 			type = "text",
 			icon = "ui/icons/ranged_skill.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip4
+			text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip4
 		});
 		ret.push({
 			id = 11,
 			type = "text",
 			icon = "ui/icons/melee_defense.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip5
+			text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip5
 		});
 		ret.push({
 			id = 12,
 			type = "text",
 			icon = "ui/icons/ranged_defense.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip6
+			text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip6
 		});
 
 		if (ammo > 0)
@@ -74,7 +74,7 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip7, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_forest_blessing.Tooltip7, ammo)
 			});
 		}
 		else
@@ -83,7 +83,7 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip8
+				text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip8
 			});
 		}
 
@@ -93,7 +93,7 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing.Tooltip9
+				text = ::SSU.Strings.ssu_dryad_forest_blessing.Tooltip9
 			});
 		}
 

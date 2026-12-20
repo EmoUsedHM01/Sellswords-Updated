@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/indomitable_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/indomitable_effect", function ( q ) {
 
 	q.m.Islow <- false;
 	q.getTooltip = @(__original) function()
@@ -9,14 +9,14 @@
 		foreach( line in ret )
 		{
 			if (("icon" in line) && line.icon == "ui/icons/damage_received.png")
-				line.text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.indomitable_effect.Tooltip1, 100 - 50 * smc);
+				line.text = ::SSU.text(::SSU.Strings.indomitable_effect.Tooltip1, 100 - 50 * smc);
 		}
 
 		ret.push({
 			id = 10,
 			type = "text",
 			icon = "ui/icons/bravery.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.indomitable_effect.Tooltip2, 100 * smc)
+			text = ::SSU.text(::SSU.Strings.indomitable_effect.Tooltip2, 100 * smc)
 		});
 		return ret;
 	}

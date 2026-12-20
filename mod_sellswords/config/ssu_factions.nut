@@ -20,5 +20,5 @@ while(::Const.FactionTrait.Actions.len() < lastTrait + 1)
 ]);
 
 // how many tiles a camp can be away from the town that offers the Recover Lost Treasures contract
-::Mod_Sellswords.TreasureCampDistance <- 25;
-::Mod_Sellswords.HazardPayMutations <- 2;
+::SSU.TreasureCampDistance <- 25;
+::SSU.HazardPayMutations <- 2;

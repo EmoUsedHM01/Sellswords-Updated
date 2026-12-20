@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/orc_flail_2h", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/orc_flail_2h", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

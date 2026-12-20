@@ -4,13 +4,13 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_cleaver";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_cleaver.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_cleaver.Description;
 		this.m.IconLarge = "weapons/melee/ssu_bone_cleaver.png";
 		this.m.Icon = "weapons/melee/ssu_bone_cleaver_70x70.png";
 		this.m.WeaponType = ::Const.Items.WeaponType.Cleaver;
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_cleaver.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.OneHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsDoubleGrippable = true;
 		this.m.AddGenericSkill = true;
@@ -33,7 +33,7 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 	// the two blades are united while the character holds one of them in each hand
 	function isUnited()
 	{
-		return this.isEquipped() && ::Mod_Sellswords.DualWield.hasUnitedTwinblades(this.getContainer().getActor());
+		return this.isEquipped() && ::SSU.DualWield.hasUnitedTwinblades(this.getContainer().getActor());
 	}
 
 	function getTooltip()
@@ -43,31 +43,31 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_cleaver.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Tooltip5
+			text = ::SSU.Strings.ssu_legendary_cleaver.Tooltip5
 		});
 		result.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_cleaver.Tooltip2
 		});
 		result.push({
 			id = 9,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Tooltip3
+			text = ::SSU.Strings.ssu_legendary_cleaver.Tooltip3
 		});
 		result.push({
 			id = 10,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_cleaver.Tooltip4
+			text = ::SSU.Strings.ssu_legendary_cleaver.Tooltip4
 		});
 
 		return result;

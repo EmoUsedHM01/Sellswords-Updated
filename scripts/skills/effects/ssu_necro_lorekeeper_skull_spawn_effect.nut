@@ -5,8 +5,8 @@ this.ssu_necro_lorekeeper_skull_spawn_effect <- this.inherit("scripts/skills/ski
 	function create()
 	{
 		this.m.ID = "effects.ssu_necro_lorekeeper_skull_spawn";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Description;
 		this.m.Icon = "skills/ssu_effect_skull_spawn.png";
 		this.m.SoundOnUse = [
 			"sounds/enemies/dlc6/mirror_image_01.wav",
@@ -69,7 +69,7 @@ this.ssu_necro_lorekeeper_skull_spawn_effect <- this.inherit("scripts/skills/ski
 			b.onExecute(actor);
 		}
 
-		::Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Log, ::Const.UI.getColorizedEntityName(actor)));
+		::Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_lorekeeper_skull_spawn_effect.Log, ::Const.UI.getColorizedEntityName(actor)));
 	}
 
 	function onCombatStarted()

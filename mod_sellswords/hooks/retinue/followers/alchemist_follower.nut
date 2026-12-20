@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/retinue/followers/alchemist_follower", function ( q ) {
+::SSU.HooksMod.hook("scripts/retinue/followers/alchemist_follower", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

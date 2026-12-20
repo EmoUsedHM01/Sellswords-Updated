@@ -6,9 +6,9 @@ this.ssu_gladiator_kraken_trait <- this.inherit("scripts/skills/traits/character
 	{
 		this.character_trait.create();
 		this.m.ID = "trait.ssu_gladiator_kraken";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_gladiator_kraken_trait.Name;
+		this.m.Name = ::SSU.Strings.ssu_gladiator_kraken_trait.Name;
 		this.m.Icon = "ui/traits/ssu_gladiator_4.png";
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_gladiator_kraken_trait.Description;
+		this.m.Description = ::SSU.Strings.ssu_gladiator_kraken_trait.Description;
 		this.m.Order = this.Const.SkillOrder.Trait - 1;
 	}
 
@@ -29,13 +29,13 @@ this.ssu_gladiator_kraken_trait <- this.inherit("scripts/skills/traits/character
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_gladiator_kraken_trait.Tooltip
+				text = ::SSU.Strings.ssu_gladiator_kraken_trait.Tooltip
 			},
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/asset_daily_money.png",
-				text = ::Mod_Sellswords.Strings.ssu_gladiator_kraken_trait.Wage
+				text = ::SSU.Strings.ssu_gladiator_kraken_trait.Wage
 			}
 		];
 	}

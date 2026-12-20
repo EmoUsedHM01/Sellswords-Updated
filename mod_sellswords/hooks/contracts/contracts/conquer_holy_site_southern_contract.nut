@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/conquer_holy_site_southern_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/conquer_holy_site_southern_contract", function(q)
 {
 	q.createStates = @( __original ) function()
 	{
@@ -313,7 +313,7 @@
 			party = f.spawnEntity(tiles[0].Tile, "Regiment of " + candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly(), true, this.Const.World.Spawn.SsuSouthernenhanced, (145 + 0.25 * dc) * this.getDifficultyMult() * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-		party.setDescription(::Mod_Sellswords.Strings.conquer_holy_site_southern_contract.Description1);
+		party.setDescription(::SSU.Strings.conquer_holy_site_southern_contract.Description1);
 		party.getLoot().Money = this.Math.rand(100, 300);
 		party.getLoot().ArmorParts = this.Math.rand(10, 35);
 		party.getLoot().Medicine = this.Math.rand(5, 15);
@@ -434,7 +434,7 @@
 
 		local party = f.spawnEntity(tiles[0].Tile, candidates[this.Math.rand(0, candidates.len() - 1)].getNameOnly() + " Company", true, this.Const.World.Spawn.Noble, this.Math.rand(100, 140) * this.getDifficultyMult() * this.getScaledDifficultyMult());
 		party.getSprite("body").setBrush(party.getSprite("body").getBrush().Name + "_" + f.getBannerString());
-		party.setDescription(::Mod_Sellswords.Strings.conquer_holy_site_southern_contract.Description2);
+		party.setDescription(::SSU.Strings.conquer_holy_site_southern_contract.Description2);
 		party.setAttackableByAI(false);
 		party.setAlwaysAttackPlayer(true);
 		party.getLoot().Money = this.Math.rand(100, 300);

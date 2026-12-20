@@ -3,8 +3,8 @@ this.ssu_bone_cleaver_flurry <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_bone_cleaver_flurry";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry.Description;	
+		this.m.Name = ::SSU.Strings.ssu_bone_cleaver_flurry.Name;
+		this.m.Description = ::SSU.Strings.ssu_bone_cleaver_flurry.Description;	
 		this.m.KilledString = "Cleaved";
 		this.m.Icon = "skills/active_182.png";
 		this.m.IconDisabled = "skills/active_182_sw.png";
@@ -51,20 +51,20 @@ this.ssu_bone_cleaver_flurry <- this.inherit("scripts/skills/skill", {
 				id = 7,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry.Tooltip1
+				text = ::SSU.Strings.ssu_bone_cleaver_flurry.Tooltip1
 			},
 			{
 				id = 8,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry.Tooltip2
+				text = ::SSU.Strings.ssu_bone_cleaver_flurry.Tooltip2
 			}
 		]);
 		ret.push({
 			id = 9,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bone_cleaver_flurry.Tooltip3, dmg)
+			text = ::SSU.text(::SSU.Strings.ssu_bone_cleaver_flurry.Tooltip3, dmg)
 		});
 
 		return ret;

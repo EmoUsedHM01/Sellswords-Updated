@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Southern, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.Southern, [
 	{
 		Weight = 100,
 		MinR = 325,
@@ -19,7 +19,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Southern, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Southern, [
 	{
 		Weight = 7,
 		Types = [
@@ -42,7 +42,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.CaravanSouthern, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.CaravanSouthern, [
 	{
 		Weight = 5,
 		Types = [

@@ -6,11 +6,11 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_banshee";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_banshee.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_banshee.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_banshee.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_banshee.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_banshee.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_banshee.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_banshee.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_banshee.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_banshee.BadEnding;
 		this.m.HiringCost = 4000;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -142,7 +142,7 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_banshee.Text;
+		return ::SSU.Strings.ssu_necro_banshee.Text;
 	}
 
 	function onChangeAttributes()

@@ -9,7 +9,7 @@ this.ssu_named_bastardsword <- this.inherit("scripts/items/weapons/named/named_w
 		this.updateVariant();
 		this.m.ID = "weapon.ssu_named_bastardsword";
 		this.m.NameList = this.Const.Strings.GreatswordNames;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_bastardsword.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_bastardsword.Description;
 		this.m.WeaponType = this.Const.Items.WeaponType.Sword;
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;

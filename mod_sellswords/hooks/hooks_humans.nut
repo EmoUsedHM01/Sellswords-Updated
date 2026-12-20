@@ -17,7 +17,7 @@ foreach(script in [
 	"vizier",
 	"legend_wildman"]) {
 
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/humans/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -43,7 +43,7 @@ foreach(script in [
 	"conscript",
 	"conscript_polearm"]) {
 
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/humans/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{

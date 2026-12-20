@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_undead_army_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_undead_army_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -103,7 +103,7 @@
 			party = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Undead).spawnEntity(myTile, "Undead", false, this.Const.World.Spawn.SsuUndeadScourgeenhanced, rand * this.getScaledDifficultyMult());
 		}		
 		party.getSprite("banner").setBrush(nearestUndead.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_undead_army_action.Description);
+		party.setDescription(::SSU.Strings.send_undead_army_action.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Undead);
 		party.setSlowerAtNight(false);
 		party.setUsingGlobalVision(false);

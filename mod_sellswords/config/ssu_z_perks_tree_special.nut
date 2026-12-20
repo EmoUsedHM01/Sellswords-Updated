@@ -21,7 +21,7 @@ function addSpecialPerk( _chance, _perk, _tier, _desc, _func = null )
 			::Const.Perks[name] <- {
 				ID = name,
 				Descriptions = [""],
-				Name = ::Mod_Sellswords.Strings.ssu_z_perks_tree_special.Name,
+				Name = ::SSU.Strings.ssu_z_perks_tree_special.Name,
 				Tree = [
 					[], [], [], [], [], [], []
 				]

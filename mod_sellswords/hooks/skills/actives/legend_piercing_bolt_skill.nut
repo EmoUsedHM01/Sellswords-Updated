@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_piercing_bolt_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_piercing_bolt_skill", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
 
-		this.m.Name = ::Mod_Sellswords.Strings.legend_piercing_bolt_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.legend_piercing_bolt_skill.Description;
+		this.m.Name = ::SSU.Strings.legend_piercing_bolt_skill.Name;
+		this.m.Description = ::SSU.Strings.legend_piercing_bolt_skill.Description;
 		this.m.KilledString = "Shot";
 		this.m.Icon = "skills/active_17.png";
 		this.m.IconDisabled = "skills/active_17_sw.png";

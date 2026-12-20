@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/slash_lightning", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/slash_lightning", function ( q ) {
 
 	q.getTooltip = @( __original ) function ()
 	{
@@ -8,13 +8,13 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.slash_lightning.Tooltip1
+				text = ::SSU.Strings.slash_lightning.Tooltip1
 			},
 			{
 				id = 7,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.slash_lightning.Tooltip2, this.m.HitChanceBonus)
+				text = ::SSU.text(::SSU.Strings.slash_lightning.Tooltip2, this.m.HitChanceBonus)
 			}
 		]);
 		return ret;

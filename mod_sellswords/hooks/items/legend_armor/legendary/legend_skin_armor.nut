@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/legend_armor/legendary/legend_skin_armor", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/legend_armor/legendary/legend_skin_armor", function ( q ) {
 
 	q.create = @(__original) function()
 	{

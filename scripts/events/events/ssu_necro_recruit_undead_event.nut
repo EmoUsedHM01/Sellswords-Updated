@@ -5,17 +5,17 @@ this.ssu_necro_recruit_undead_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.ssu_necro_recruit_undead";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_necro_recruit_undead_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_necro_recruit_undead_event.Title;
 		this.m.Cooldown = 20.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_recruit_undead_event.Text1,
+			Text = ::SSU.Strings.ssu_necro_recruit_undead_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_recruit_undead_event.Text2,
+					Text = ::SSU.Strings.ssu_necro_recruit_undead_event.Text2,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -26,7 +26,7 @@ this.ssu_necro_recruit_undead_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_recruit_undead_event.Text3,
+					Text = ::SSU.Strings.ssu_necro_recruit_undead_event.Text3,
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();

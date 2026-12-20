@@ -18,7 +18,7 @@ this.ssu_wurm_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequen
 			actor.getSkills().removeByID("trait." + trait);
 
 		foreach (trait in ["eagle_eyes", "tough", "strong", "quick", "dexterous", "iron_lungs", "athletic", "iron_jaw"])
-			::Mod_Sellswords.addSequenceSkill(actor, "trait." + trait, "scripts/skills/traits/" + trait + "_trait");
+			::SSU.addSequenceSkill(actor, "trait." + trait, "scripts/skills/traits/" + trait + "_trait");
 	}
 
 	function onUpdate( _properties )

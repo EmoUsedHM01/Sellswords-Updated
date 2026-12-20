@@ -1,5 +1,5 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/legend_named_longsword", function ( q ) {
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+::SSU.HooksMod.hook("scripts/items/weapons/named/legend_named_longsword", function ( q ) {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		this.m.Value = 3600;
 		this.m.Condition = 60.0;
 		this.m.ConditionMax = 60.0;

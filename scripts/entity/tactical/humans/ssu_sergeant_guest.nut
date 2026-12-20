@@ -33,7 +33,7 @@ this.ssu_sergeant_guest <- this.inherit("scripts/entity/tactical/player", {
 			0
 		]);
 		this.m.Name = this.Const.Strings.CharacterNames[this.Math.rand(0, this.Const.Strings.CharacterNames.len() - 1)];
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_sergeant_guest.Title;		
+		this.m.Title = ::SSU.Strings.ssu_sergeant_guest.Title;		
 		this.setAppearance();
 		this.getSprite("socket").setBrush("bust_base_military");
 		this.getSprite("accessory_special").setBrush("sergeant_trophy");
@@ -120,7 +120,7 @@ this.ssu_sergeant_guest <- this.inherit("scripts/entity/tactical/player", {
 		];
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 
 		if (dc <= 80)
 		{

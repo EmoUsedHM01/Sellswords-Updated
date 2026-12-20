@@ -4,7 +4,7 @@ this.ssu_dryad_thorns_trait <- this.inherit("scripts/skills/traits/character_tra
 	{
 		this.character_trait.create();
 		this.m.ID = "trait.ssu_dryad_thorns";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_thorns_trait.Name;
+		this.m.Name = ::SSU.Strings.ssu_dryad_thorns_trait.Name;
 		this.m.Description = "";
 		this.m.Icon = "";
 		this.m.Type = this.Const.SkillType.Special | this.Const.SkillType.Trait;
@@ -29,7 +29,7 @@ this.ssu_dryad_thorns_trait <- this.inherit("scripts/skills/traits/character_tra
 			hitInfo.FatalityChanceMult = 0.0;
 
 			if (!this.getContainer().getActor().isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_thorns_trait.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor()), reflectedDamage, this.Const.UI.getColorizedEntityName(_attacker)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_dryad_thorns_trait.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor()), reflectedDamage, this.Const.UI.getColorizedEntityName(_attacker)));
 
 			_attacker.onDamageReceived(this.getContainer().getActor(), null, hitInfo);
 		}

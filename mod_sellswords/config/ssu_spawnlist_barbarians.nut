@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.Barbarians, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.Barbarians, [
 	{
 		MinR = 650,
 		Weight = 100,
@@ -7,7 +7,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.Barbarians, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.Barbarians, [
 	{
 		Join = ::Const.World.Spawn.Troops.BarbarianThrall,
 		Weight = 50,

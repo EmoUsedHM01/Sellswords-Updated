@@ -6,8 +6,8 @@ this.ssu_kriegsmesser <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_kriegsmesser";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_kriegsmesser.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_kriegsmesser.Description;
+		this.m.Name = ::SSU.Strings.ssu_kriegsmesser.Name1;
+		this.m.Description = ::SSU.Strings.ssu_kriegsmesser.Description;
 		this.m.IconLarge = "weapons/melee/ssu_kriegsmesser.png";
 		this.m.Icon = "weapons/melee/ssu_kriegsmesser_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Sword;
@@ -40,7 +40,7 @@ this.ssu_kriegsmesser <- this.inherit("scripts/items/weapons/weapon", {
 		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
 		{
 			_skill.m.isBunt = true;
-			_skill.m.Name = ::Mod_Sellswords.Strings.ssu_kriegsmesser.Name2;
+			_skill.m.Name = ::SSU.Strings.ssu_kriegsmesser.Name2;
 			_skill.m.Icon = "skills/ssu_active_bunt.png";
 			_skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";
 			_skill.m.FatigueCost = 13;

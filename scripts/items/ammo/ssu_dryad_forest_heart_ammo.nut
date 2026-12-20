@@ -4,8 +4,8 @@ this.ssu_dryad_forest_heart_ammo <- this.inherit("scripts/items/ammo/ammo", {
 	{
 		this.ammo.create();
 		this.m.ID = "ammo.ssu_dryad_heart";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_forest_heart_ammo.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_forest_heart_ammo.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_forest_heart_ammo.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_forest_heart_ammo.Description;
 		this.m.Icon = "ammo/ssu_forest_heart_ammo.png";
 		this.m.IconEmpty = "ammo/ssu_forest_heart_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;
@@ -65,7 +65,7 @@ this.ssu_dryad_forest_heart_ammo <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_forest_heart_ammo.Tooltip1, this.m.Ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_forest_heart_ammo.Tooltip1, this.m.Ammo)
 			});
 		}
 		else
@@ -74,7 +74,7 @@ this.ssu_dryad_forest_heart_ammo <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_forest_heart_ammo.Tooltip2
+				text = ::SSU.Strings.ssu_dryad_forest_heart_ammo.Tooltip2
 			});
 		}
 

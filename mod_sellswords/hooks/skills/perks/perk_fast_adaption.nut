@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_fast_adaption", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_fast_adaption", function ( q ) {
 
 	q.onTargetMissed = @( __original ) function ( _skill, _targetEntity )
 	{

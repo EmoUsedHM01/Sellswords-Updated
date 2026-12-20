@@ -3,7 +3,7 @@ this.ssu_whip <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_whip";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_whip.Name;
+		this.m.Name = ::SSU.Strings.ssu_whip.Name;
 		this.m.Description = "";
 		this.m.Icon = "skills/active_214.png";
 		this.m.IconDisabled = "skills/active_214_sw.png";

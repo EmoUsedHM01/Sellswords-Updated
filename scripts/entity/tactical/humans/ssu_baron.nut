@@ -228,7 +228,7 @@ this.ssu_baron <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_anchor"));
 		this.m.Skills.removeByID("perk.underdog");
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		return true;
 	}

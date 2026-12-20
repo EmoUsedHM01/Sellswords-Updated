@@ -4,13 +4,13 @@ this.ssu_legendary_flail <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_flail";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_flail.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_flail.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_flail.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_flail.Description;
 		this.m.IconLarge = "weapons/melee/miasma_flail_01.png";
 		this.m.Icon = "weapons/melee/miasma_flail_01_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = ::Const.ItemSlot.Offhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_flail.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_flail.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.TwoHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAoE = true;
 		this.m.EquipSound = ::Const.Sound.ArmorLeatherImpact;
@@ -42,19 +42,19 @@ this.ssu_legendary_flail <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_flail.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_flail.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_flail.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_flail.Tooltip2
 		});
 		result.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_flail.Tooltip3
+			text = ::SSU.Strings.ssu_legendary_flail.Tooltip3
 		});
 
 		return result;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/release_falcon_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/release_falcon_skill", function ( q ) {
 	q.m.Turn <- 2;
 
 
@@ -6,7 +6,7 @@
 	{
 		__original();
 
-		this.m.Description = ::Mod_Sellswords.Strings.release_falcon_skill.Description;
+		this.m.Description = ::SSU.Strings.release_falcon_skill.Description;
 		this.m.ActionPointCost = 6;
 	}
 
@@ -18,7 +18,7 @@
 			id = 7,
 			type = "text",
 			icon = "ui/icons/asset_medicine.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.release_falcon_skill.Tooltip, ::World.Assets.getMedicine())
+			text = ::SSU.text(::SSU.Strings.release_falcon_skill.Tooltip, ::World.Assets.getMedicine())
 		});
 
 		return ret;

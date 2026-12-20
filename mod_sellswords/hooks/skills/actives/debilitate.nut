@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/debilitate", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/debilitate", function ( q ) {
 
 	q.create = @(__original) function()
 	{

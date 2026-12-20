@@ -4,7 +4,7 @@ this.perk_ssu_honorheritage <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "perk.ssu_honorheritage";
 		this.m.Name = this.Const.Strings.PerkName.SsuHonorheritage;
-		this.m.Description = ::Mod_Sellswords.Strings.perk_ssu_honorheritage.Description;
+		this.m.Description = ::SSU.Strings.perk_ssu_honorheritage.Description;
 		this.m.Icon = "ui/perks/ssu_honorheritage.png";
 		this.m.Type = this.Const.SkillType.Perk;
 		this.m.Order = this.Const.SkillOrder.Perk;
@@ -22,7 +22,7 @@ this.perk_ssu_honorheritage <- this.inherit("scripts/skills/skill", {
 			return;
 
 		if (!this.getContainer().getActor().isHiddenToPlayer() && this.getContainer().getActor().getTile().IsVisibleForPlayer)
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_honorheritage.Log, this.Const.UI.getColorizedEntityName(getContainer().getActor())));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_honorheritage.Log, this.Const.UI.getColorizedEntityName(getContainer().getActor())));
 
 		this.getContainer().getActor().setMoraleState(this.Math.min(4, this.getContainer().getActor().getMoraleState() + 1));		
 	}

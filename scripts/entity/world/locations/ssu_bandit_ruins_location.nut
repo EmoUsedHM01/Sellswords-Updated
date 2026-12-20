@@ -2,7 +2,7 @@ this.ssu_bandit_ruins_location <- this.inherit("scripts/entity/world/location", 
 	m = {},
 	function getDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_bandit_ruins_location.Text;
+		return ::SSU.Strings.ssu_bandit_ruins_location.Text;
 	}
 
 	function create()

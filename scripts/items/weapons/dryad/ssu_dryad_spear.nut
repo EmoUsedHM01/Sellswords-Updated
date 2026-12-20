@@ -4,8 +4,8 @@ this.ssu_dryad_spear <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_dryad_spear";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_spear.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_spear.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_spear.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_spear.Description;
 		this.m.IconLarge = "weapons/melee/ssu_dryad_spear.png";
 		this.m.Icon = "weapons/melee/ssu_dryad_spear_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Spear;
@@ -33,7 +33,7 @@ this.ssu_dryad_spear <- this.inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_spear.Tooltip
+			text = ::SSU.Strings.ssu_dryad_spear.Tooltip
 		});
 		return result;
 	}

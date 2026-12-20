@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ui/global/data_helper", function ( q ) {
+::SSU.HooksMod.hook("scripts/ui/global/data_helper", function ( q ) {
 
 	q.addCharacterToUIData = @(__original) function( _entity, _target )
 	{

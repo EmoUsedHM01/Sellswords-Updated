@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ui/screens/world/world_breditor_screen", function( q ) {
+::SSU.HooksMod.hook("scripts/ui/screens/world/world_breditor_screen", function( q ) {
 
 	q.gimmeperks = @(__original) function()
 	{

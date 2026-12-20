@@ -4,8 +4,8 @@ this.ssu_dryad_cloak_shaman <- this.inherit("scripts/items/legend_armor/legend_a
 	{
 		this.legend_armor_cloak.create();
 		this.m.ID = "legend_armor.body.ssu_dryad_cloak_shaman";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_cloak_shaman.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_cloak_shaman.Description;
 		this.m.ArmorDescription = "";
 		this.m.Variants = [
 			1
@@ -39,7 +39,7 @@ this.ssu_dryad_cloak_shaman <- this.inherit("scripts/items/legend_armor/legend_a
 			id = 6,
 			type = "text",
 			icon = "ui/icons/repair_item.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman.Tooltip
+			text = ::SSU.Strings.ssu_dryad_cloak_shaman.Tooltip
 		});
 		return result;
 	}
@@ -50,7 +50,7 @@ this.ssu_dryad_cloak_shaman <- this.inherit("scripts/items/legend_armor/legend_a
 			id = 6,
 			type = "text",
 			icon = "ui/icons/repair_item.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman.Tooltip
+			text = ::SSU.Strings.ssu_dryad_cloak_shaman.Tooltip
 		});
 	}
 
@@ -73,7 +73,7 @@ this.ssu_dryad_cloak_shaman <- this.inherit("scripts/items/legend_armor/legend_a
 		{
 			this.Tactical.spawnIconEffect("status_effect_79", actor.getTile(), this.Const.Tactical.Settings.SkillIconOffsetX, this.Const.Tactical.Settings.SkillIconOffsetY, this.Const.Tactical.Settings.SkillIconScale, this.Const.Tactical.Settings.SkillIconFadeInDuration, this.Const.Tactical.Settings.SkillIconStayDuration, this.Const.Tactical.Settings.SkillIconFadeOutDuration, this.Const.Tactical.Settings.SkillIconMovement);
 			this.Sound.play("sounds/enemies/dlc2/schrat_idle_05.wav", this.Const.Sound.Volume.RacialEffect * 2.0, actor.getPos());
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_cloak_shaman.Log, this.Const.UI.getColorized(this.m.Name, "#1e468f"), bodyAdded));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_dryad_cloak_shaman.Log, this.Const.UI.getColorized(this.m.Name, "#1e468f"), bodyAdded));
 		}
 	}
 	

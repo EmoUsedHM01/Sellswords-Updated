@@ -1,5 +1,5 @@
 // The three Cabal necromancers get dynamic trees instead of their small fixed ones, each with a magic tree of their own spells
-local S = ::Mod_Sellswords.Strings.ssu_z_cabal_perk_trees;
+local S = ::SSU.Strings.ssu_z_cabal_perk_trees;
 local P = ::Legends.Perk;
 local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 
@@ -133,7 +133,7 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 // without a fixed tree the background builds one from the trees above
 foreach (background in ["legend_preserver", "legend_puppet_master", "legend_reanimator"])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/" + background + "_background", function ( q )
+	::SSU.HooksMod.hook("scripts/skills/backgrounds/" + background + "_background", function ( q )
 	{
 		q.create = @(__original) function()
 		{

@@ -185,7 +185,7 @@ this.ssu_guardsman <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_nimble"));			
 			this.m.Skills.add(this.new("scripts/skills/effects/dodge_effect"));	
 			
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 		}
 		else if (rr > 6)
 		{		
@@ -257,7 +257,7 @@ this.ssu_guardsman <- this.inherit("scripts/entity/tactical/human", {
 
 			this.m.Items.equip(helmet);	
 			
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_lithe"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_balance"));			

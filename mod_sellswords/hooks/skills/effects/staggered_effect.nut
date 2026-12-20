@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/staggered_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/staggered_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{
@@ -7,7 +7,7 @@
 		if (actor.isPlacedOnMap() && (this.getContainer().hasSkill("perk.ssu_initiative") || this.getContainer().hasSkill("perk.ssu_rangeddefense") && this.Math.rand(1, 100) <= actor.getBaseProperties().RangedDefense))
 		{
 			if (!actor.isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.staggered_effect.Log, this.Const.UI.getColorizedEntityName(actor)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.staggered_effect.Log, this.Const.UI.getColorizedEntityName(actor)));
 
 			this.removeSelf();
 			return;

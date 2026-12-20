@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/legend_zombie", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/legend_zombie", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		this.zombie.create();
-		this.m.Name = ::Mod_Sellswords.Strings.legend_zombie.Name;
+		this.m.Name = ::SSU.Strings.legend_zombie.Name;
 		this.m.ResurrectWithScript = "";
 		this.m.IsSummoned = true;
 		this.m.IsActingImmediately = true;

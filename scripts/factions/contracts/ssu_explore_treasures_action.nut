@@ -32,7 +32,7 @@ this.ssu_explore_treasures_action <- this.inherit("scripts/factions/faction_acti
 		local homeTile = _faction.getSettlements()[0].getTile();
 		local camp = barbarians.getNearestSettlement(homeTile);
 
-		if (camp == null || homeTile.getDistanceTo(camp.getTile()) > ::Mod_Sellswords.TreasureCampDistance)
+		if (camp == null || homeTile.getDistanceTo(camp.getTile()) > ::SSU.TreasureCampDistance)
 		{
 			return;
 		}

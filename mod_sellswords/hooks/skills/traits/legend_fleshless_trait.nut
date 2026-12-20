@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/legend_fleshless_trait", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/legend_fleshless_trait", function( q ) {
 
 	q.create = @(__original) function()
 	{

@@ -4,11 +4,11 @@ this.ssu_necro_fallen_hero <- this.inherit("scripts/skills/backgrounds/character
 	{
 		this.character_background.create();
 		this.m.ID = "background.ssu_necro_zombie";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_fallen_hero.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_fallen_hero.Name;
 		this.m.Icon = "ui/backgrounds/ssu_background_fallen_hero.png";
-		this.m.BackgroundDescription = ::Mod_Sellswords.Strings.ssu_necro_fallen_hero.BackgroundDescription;
-		this.m.GoodEnding = ::Mod_Sellswords.Strings.ssu_necro_fallen_hero.GoodEnding;
-		this.m.BadEnding = ::Mod_Sellswords.Strings.ssu_necro_fallen_hero.BadEnding;
+		this.m.BackgroundDescription = ::SSU.Strings.ssu_necro_fallen_hero.BackgroundDescription;
+		this.m.GoodEnding = ::SSU.Strings.ssu_necro_fallen_hero.GoodEnding;
+		this.m.BadEnding = ::SSU.Strings.ssu_necro_fallen_hero.BadEnding;
 		this.m.HiringCost = 1000;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
@@ -132,7 +132,7 @@ this.ssu_necro_fallen_hero <- this.inherit("scripts/skills/backgrounds/character
 
 	function onBuildDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_fallen_hero.Text;
+		return ::SSU.Strings.ssu_necro_fallen_hero.Text;
 	}
 
 	function onChangeAttributes()

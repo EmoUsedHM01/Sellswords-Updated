@@ -7,7 +7,7 @@ this.ssu_phantom_strike_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_phantom_strike";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_phantom_strike_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_phantom_strike_effect.Name;
 		this.m.Icon = "skills/ssu_effect_phantom_strike.png";
 		this.m.Type = this.Const.SkillType.Special | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.VeryLast;
@@ -18,7 +18,7 @@ this.ssu_phantom_strike_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_phantom_strike_effect.Text, this.m.PhantomStacks);
+		return ::SSU.text(::SSU.Strings.ssu_phantom_strike_effect.Text, this.m.PhantomStacks);
 	}
 
 	function addPhantom( _r )
@@ -76,7 +76,7 @@ this.ssu_phantom_strike_effect <- this.inherit("scripts/skills/skill", {
 				local prop = actor.getCurrentProperties();
 				prop.DamageTotalMult *= (0.1*(stacks)+ 0.3);
 				prop.RangedAttackBlockedChanceMult *= 0;
-				this.m.Name = ::Mod_Sellswords.Strings.ssu_phantom_strike_effect.Name;
+				this.m.Name = ::SSU.Strings.ssu_phantom_strike_effect.Name;
 				this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectChop);
 				this.attackEntity(actor, _targetEntity);
 				this.m.ProjectileType = this.Const.ProjectileType.Arrow;
@@ -92,7 +92,7 @@ this.ssu_phantom_strike_effect <- this.inherit("scripts/skills/skill", {
 				local prop = actor.getCurrentProperties();
 				prop.DamageTotalMult *= (0.1*(stacks)+ 0.3);
 				prop.RangedAttackBlockedChanceMult *= 0;
-				this.m.Name = ::Mod_Sellswords.Strings.ssu_phantom_strike_effect.Name;
+				this.m.Name = ::SSU.Strings.ssu_phantom_strike_effect.Name;
 				this.spawnAttackEffect(_targetTile, this.Const.Tactical.AttackEffectChop);
 				this.attackEntity(actor, _targetEntity);
 				this.m.ProjectileType = this.Const.ProjectileType.Arrow;
@@ -126,7 +126,7 @@ this.ssu_phantom_strike_effect <- this.inherit("scripts/skills/skill", {
 
 		this.m.skillCount = this.Const.SkillCounter;
 		this.m.LastTargetID = _targetEntity.getID();
-		this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_phantom_strike_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+		this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_phantom_strike_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 		this.addPhantom(1);
 	}
 

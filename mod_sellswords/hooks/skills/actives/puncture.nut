@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/puncture", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/puncture", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -97,13 +97,13 @@
 				id = 8,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.puncture.Tooltip1
+				text = ::SSU.Strings.puncture.Tooltip1
 			},
 			{
 				id = 9,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.puncture.Tooltip2
+				text = ::SSU.Strings.puncture.Tooltip2
 			}
 		]);
 		return ret;

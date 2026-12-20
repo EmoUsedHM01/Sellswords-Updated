@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.NomadRaiders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.NomadRaiders, [
 	{
 		Weight = 100,
 		MinR = 350,
@@ -13,7 +13,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addFixed(::Const.World.Spawn.NomadDefenders, [
+::SSU.HookHelper.addFixed(::Const.World.Spawn.NomadDefenders, [
 	{
 		Weight = 100,
 		MinR = 350,

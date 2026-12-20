@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/named_handgonne", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/named_handgonne", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		local baseWeapon = this.new("scripts/items/weapons/oriental/handgonne");
 		this.m.RegularDamage = baseWeapon.m.RegularDamage;
 		this.m.RegularDamageMax = baseWeapon.m.RegularDamageMax;

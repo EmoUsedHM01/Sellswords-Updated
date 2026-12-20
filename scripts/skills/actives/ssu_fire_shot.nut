@@ -14,8 +14,8 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_fire_shot";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_fire_shot.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_fire_shot.Description;
+		this.m.Name = ::SSU.Strings.ssu_fire_shot.Name;
+		this.m.Description = ::SSU.Strings.ssu_fire_shot.Description;
 		this.m.KilledString = "Shot";
 		this.m.Icon = "skills/active_203.png";
 		this.m.IconDisabled = "skills/active_203_sw.png";
@@ -63,13 +63,13 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 
 	function isAimed()
 	{
-		return this.m.IsAimed || ::Mod_Sellswords.Firearms.hasTakeAim(this.getContainer().getActor());
+		return this.m.IsAimed || ::SSU.Firearms.hasTakeAim(this.getContainer().getActor());
 	}
 
 	// matchlocks loaded with a powder bag use Line Them Up instead
 	function isAvailable()
 	{
-		return !::Mod_Sellswords.Firearms.isMatchlock(this.getItem()) || !::Mod_Sellswords.Firearms.usesPowder(this.getContainer().getActor());
+		return !::SSU.Firearms.isArquebus(this.getItem()) || !::SSU.Firearms.usesPowder(this.getContainer().getActor());
 	}
 
 	// reports no range while the ammo rules this attack out, so the AI does not position for it
@@ -87,16 +87,16 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/vision.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.Range, this.getMaxRange())
+			text = ::SSU.text(::SSU.Strings.ssu_firearms.Range, this.getMaxRange())
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
+			text = ::SSU.text(::SSU.Strings.ssu_firearms.HitChance, accuracy >= 0 ? "%positive%" : "%negative%", accuracy >= 0 ? "+" + accuracy : accuracy, -3 + this.m.AdditionalHitChance)
 		});
 
-		if (::Mod_Sellswords.Firearms.isLoadedByShot(this.getItem()))
+		if (::SSU.Firearms.isLoadedByShot(this.getItem()))
 		{
 			local shots = 0;
 
@@ -107,7 +107,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_firearms.PistolsLeft, shots)
+				text = ::SSU.text(::SSU.Strings.ssu_firearms.PistolsLeft, shots)
 			});
 
 			if (this.getLoadedGuns().len() > 1)
@@ -116,23 +116,23 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 					id = 9,
 					type = "text",
 					icon = "ui/icons/special.png",
-					text = ::Mod_Sellswords.Strings.ssu_fire_shot.BothPistols
+					text = ::SSU.Strings.ssu_fire_shot.BothPistols
 				});
 			}
 		}
 		else
 		{
-			ret.push(::Mod_Sellswords.Firearms.getAmmoTooltip(8, actor));
+			ret.push(::SSU.Firearms.getAmmoTooltip(8, actor));
 
 			if (!this.getItem().isLoaded())
-				ret.push(::Mod_Sellswords.Firearms.getReloadTooltip(9));
+				ret.push(::SSU.Firearms.getReloadTooltip(9));
 		}
 
-		if (::Mod_Sellswords.Firearms.hasTakeAim(actor))
-			ret.push(::Mod_Sellswords.Firearms.getTakeAimTooltip(10, ::Mod_Sellswords.Strings.ssu_fire_shot.TakeAim));
+		if (::SSU.Firearms.hasTakeAim(actor))
+			ret.push(::SSU.Firearms.getTakeAimTooltip(10, ::SSU.Strings.ssu_fire_shot.TakeAim));
 
 		if (this.getContainer().hasPerk(::Legends.Perk.LegendBarrage))
-			ret.push(::Mod_Sellswords.Firearms.getBarrageTooltip(11));
+			ret.push(::SSU.Firearms.getBarrageTooltip(11));
 
 		return ret;
 	}
@@ -148,7 +148,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 	function getLoadedGuns()
 	{
 		local item = this.getItem();
-		local guns = ::Mod_Sellswords.Firearms.isPistol(item) ? ::Mod_Sellswords.Firearms.getPistols(this.getContainer().getActor()) : [item];
+		local guns = ::SSU.Firearms.isPistol(item) ? ::SSU.Firearms.getPistols(this.getContainer().getActor()) : [item];
 		return guns.filter(@(_idx, _gun) _gun.isLoaded());
 	}
 
@@ -170,17 +170,17 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 
 	function onAfterUpdate( _properties )
 	{
-		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
+		this.m.FatigueCostMult = ::SSU.Firearms.isSpecialized(_properties) ? this.Const.Combat.WeaponSpecFatigueMult : 1.0;
 		this.m.AdditionalAccuracy = this.m.Item.getAdditionalAccuracy();
-		this.m.MaxRange = this.m.Item.getRangeMax() + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
+		this.m.MaxRange = this.m.Item.getRangeMax() + (::SSU.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	function onUse( _user, _targetTile )
 	{
-		local aimed = ::Mod_Sellswords.Firearms.hasTakeAim(_user);
+		local aimed = ::SSU.Firearms.hasTakeAim(_user);
 		this.m.IsAimed = aimed;
 		local target = _targetTile.getEntity();
-		local hits = ::Mod_Sellswords.Firearms.getHits(_user);
+		local hits = ::SSU.Firearms.getHits(_user);
 		local ret = false;
 
 		foreach (gun in this.getLoadedGuns())
@@ -193,7 +193,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 					ret = this.attackEntity(_user, target, !aimed) || ret;
 			}
 
-			if (::Mod_Sellswords.Firearms.isLoadedByShot(gun))
+			if (::SSU.Firearms.isLoadedByShot(gun))
 				gun.consumeAmmo();
 			else
 				gun.setLoaded(false);
@@ -203,7 +203,7 @@ this.ssu_fire_shot <- this.inherit("scripts/skills/skill", {
 		this.m.IsAimed = false;
 
 		if (aimed)
-			::Mod_Sellswords.Firearms.consumeTakeAim(_user);
+			::SSU.Firearms.consumeTakeAim(_user);
 
 		return ret;
 	}

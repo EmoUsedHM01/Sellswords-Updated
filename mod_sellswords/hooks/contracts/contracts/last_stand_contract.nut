@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/last_stand_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/last_stand_contract", function(q)
 {
 	q.spawnWave = @( __original ) function()
 	{
@@ -52,7 +52,7 @@
 		this.m.UnitsSpawned.push(party.getID());
 		party.getLoot().ArmorParts = this.Math.rand(0, 15);
 		party.getSprite("banner").setBrush(undeadBase.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.last_stand_contract.Description);
+		party.setDescription(::SSU.Strings.last_stand_contract.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Undead);
 		party.setSlowerAtNight(false);
 		party.setUsingGlobalVision(false);
@@ -93,7 +93,7 @@
 		this.m.UnitsSpawned.push(party.getID());
 		party.getLoot().ArmorParts = this.Math.rand(0, 15);
 		party.getSprite("banner").setBrush(undeadBase.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.last_stand_contract.Description);
+		party.setDescription(::SSU.Strings.last_stand_contract.Description);
 		party.setFootprintType(this.Const.World.FootprintsType.Undead);
 		party.setSlowerAtNight(false);
 		party.setUsingGlobalVision(false);

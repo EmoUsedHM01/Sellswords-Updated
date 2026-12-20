@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc8/oathtakers_all_oaths_complete_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc8/oathtakers_all_oaths_complete_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -36,7 +36,7 @@
 					this.List.push({
 						id = 16,
 						icon = "ui/icons/bravery.png",
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.oathtakers_all_oaths_complete_event.Tooltip, bro.getName(), this.Const.UI.Color.PositiveEventValue)
+						text = ::SSU.text(::SSU.Strings.oathtakers_all_oaths_complete_event.Tooltip, bro.getName(), this.Const.UI.Color.PositiveEventValue)
 					});
 				}
 			}

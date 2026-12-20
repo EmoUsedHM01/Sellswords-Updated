@@ -8,7 +8,7 @@ this.ssu_named_orc_sword_2h <- this.inherit("scripts/items/weapons/named/named_w
 		this.m.ID = "weapon.ssu_named_orc_sword_2h";
 		this.m.NameList = this.Const.Strings.CleaverNames;
 		this.m.UseRandomName = false;		
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_orc_sword_2h.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_orc_sword_2h.Description;
 		this.m.IconLarge = "weapons/melee/ssu_named_orc_cleaver_2h.png";
 		this.m.Icon = "weapons/melee/ssu_named_orc_cleaver_2h_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Sword;
@@ -44,7 +44,7 @@ this.ssu_named_orc_sword_2h <- this.inherit("scripts/items/weapons/named/named_w
 		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
 		{
 			_skill.m.isBunt = true;			
-			_skill.m.Name = ::Mod_Sellswords.Strings.ssu_named_orc_sword_2h.Name;		
+			_skill.m.Name = ::SSU.Strings.ssu_named_orc_sword_2h.Name;		
 			_skill.m.Icon = "skills/ssu_active_bunt.png";
 			_skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";		
 			_skill.m.Overlay = "ssu_bunt";

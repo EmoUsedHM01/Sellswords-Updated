@@ -270,14 +270,14 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 			if (this.m.IsReallyDead)
 			{
 				if (_killer.getID() != this.getID())
-					this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_undead_player.Log1, this.Const.UI.getColorizedEntityName(_killer), this.Const.UI.getColorizedEntityName(this)));
+					this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_undead_player.Log1, this.Const.UI.getColorizedEntityName(_killer), this.Const.UI.getColorizedEntityName(this)));
 				else
-					this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_undead_player.Log2, this.Const.UI.getColorizedEntityName(this)));
+					this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_undead_player.Log2, this.Const.UI.getColorizedEntityName(this)));
 			}
 			else if (_killer.getID() != this.getID())
-				this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_undead_player.Log3, this.Const.UI.getColorizedEntityName(_killer), this.Const.UI.getColorizedEntityName(this)));
+				this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_undead_player.Log3, this.Const.UI.getColorizedEntityName(_killer), this.Const.UI.getColorizedEntityName(this)));
 			else
-				this.Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_undead_player.Log4, this.Const.UI.getColorizedEntityName(this)));
+				this.Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_undead_player.Log4, this.Const.UI.getColorizedEntityName(this)));
 		}
 
 		if (!this.Tactical.State.isFleeing() && myTile != null)

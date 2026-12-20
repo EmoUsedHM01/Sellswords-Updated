@@ -1,4 +1,4 @@
-delete */scripts/skills/effects/ssu_meleeskill_effect.nut
+Waiting on Legends 20.1 (the local Legends is still the 20.0 release branch, which has both of these):
 
 Legends 20.1 removes all peasant enemies, remove the SSU ones with it:
 delete */scripts/entity/tactical/humans/ssu_peasantblacksmith.nut
@@ -20,25 +20,8 @@ clean up their references in:
   */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
   */mod_sellswords/strings.nut
 
-Matchlock is now called Arquebus in game, the scripts still carry the old name:
-rename */scripts/items/weapons/ssu_matchlock.nut -> ssu_arquebus.nut (and its ID "weapon.ssu_matchlock")
-rename */scripts/items/weapons/named/ssu_named_matchlock.nut -> ssu_named_arquebus.nut
-rename the string tables ssu_matchlock / ssu_named_matchlock and the MatchlockIDs, isMatchlock, addMatchlockSkills helpers
-update their references in:
-  */mod_sellswords/config/ssu_firearms.nut
-  */mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut
-  */mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut
-  */mod_sellswords/strings.nut
-  */scripts/entity/tactical/humans/ssu_arquebusier.nut
-
-The Rifleman is now called Arquebusier in game, two scripts still carry the old name because 9.0.10 shipped with them:
-rename */scripts/entity/tactical/humans/ssu_rifleman.nut -> ssu_arquebusier.nut (its Script path in */mod_sellswords/config/ssu_a_spawn_troops.nut)
-rename */scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut -> ssu_arquebusiers_cap.nut (and its ID "armor.head.ssu_riflemans_cap", used in ssu_rifleman.nut)
-
-Change all ::Mod_Sellswords to ::SSU
-
 Escape Artist is merged into Freedom of Movement, gotta delete the perk from SSU:
-move ::Mod_Sellswords.autoBreakFree from */mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut into */mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut, then delete the Escape Artist hook file
+move ::SSU.autoBreakFree from */mod_sellswords/hooks/skills/perks/perk_legend_escape_artist.nut into */mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut, then delete the Escape Artist hook file
 swap perk_legend_escape_artist for perk_legend_freedom_of_movement on the enemies that still have it:
   */scripts/entity/tactical/humans/ssu_hashshashin.nut
   */scripts/entity/tactical/humans/ssu_hashshashin_high.nut
@@ -52,25 +35,5 @@ remove the Escape Artist strings:
   */mod_sellswords/strings.nut (PerkDescription.LegendEscapeArtist, LegendEscapeArtist in PerkDescriptions, rename the perk_legend_escape_artist log table)
   */mod_sellswords/hooks/config/strings.nut (LegendEscapeArtist tooltip line)
 
-The SSU Reach Advantage is replaced by the Legends one:
-delete */scripts/skills/perks/perk_ssu_reachadvantage.nut
-delete */scripts/skills/effects/ssu_reachadvantage_effect.nut
-remove the SsuReachadvantage swap from buildPerkTree in */mod_sellswords/hooks/skills/backgrounds/character_background.nut
-remove SsuReachadvantage from */mod_sellswords/config/ssu_y_perk_defs.nut
-remove the perk.ssu_reachadvantage checks in */mod_sellswords/hooks/entity/tactical/actor.nut
-remove its strings in */mod_sellswords/strings.nut (PerkName/PerkDescription.SsuReachadvantage, SsuReachadvantage in PerkDescriptions, ssu_reachadvantage_effect and perk_ssu_reachadvantage tables)
-
-The knight faction helmet items (now layered sets in ssu_helmets.nut) and the orc helmets are no longer given out:
-delete */scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_*.nut (15 files)
-delete */scripts/items/legend_helmets/helmets/ssu_femaleknight_helmet.nut (now the ssu_faction_femaleknight_helmet set)
-delete */scripts/items/helmets/ssu_helmet_orc_*.nut (5 files)
-delete */scripts/items/legend_helmets/helm/ssu_helmet_orc_*.nut (5 files)
-remove their string tables in */mod_sellswords/strings.nut (ssu_knight_faction_helm_*, ssu_helmet_orc_*)
-remove the ssu_bust_orc_* helmet sprites from the brushes if nothing else uses them
-
-Navigator is no longer in the Fast tree (Furinkazan took its place):
-delete */scripts/skills/perks/perk_ssu_navigator.nut
-delete */scripts/skills/effects/ssu_steps_guided_temp.nut
-delete */gfx/ui/perks/ssu_navigator.png and ssu_navigator_bw.png
-remove SsuNavigator from */mod_sellswords/config/ssu_y_perk_defs.nut
-remove its strings in */mod_sellswords/strings.nut (PerkName/PerkDescription.SsuNavigator, SsuNavigator in PerkDescriptions, ssu_steps_guided_temp table)
+Leftover from the 10.0 clean-up:
+rebuild the ssu_orcs brush, 15 unused orc helmet sprites were taken out of */unpacked_brushes/ssu_orcs/metadata.xml

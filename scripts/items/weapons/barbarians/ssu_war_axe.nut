@@ -4,9 +4,9 @@ this.ssu_war_axe <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_war_axe";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_war_axe.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_war_axe.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_war_axe.Categories;
+		this.m.Name = ::SSU.Strings.ssu_war_axe.Name;
+		this.m.Description = ::SSU.Strings.ssu_war_axe.Description;
+		this.m.Categories = ::SSU.Strings.ssu_war_axe.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_war_axe.png";
 		this.m.Icon = "weapons/melee/ssu_war_axe_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Axe;

@@ -5,8 +5,8 @@ this.ssu_helmet_barbarian_berserker <- this.inherit("scripts/items/legend_helmet
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Top; // Layer 2
 		this.m.ID = "armor.head.ssu_helmet_barbarian_berserker";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_helmet_barbarian_berserker.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_helmet_barbarian_berserker.Description;
+		this.m.Name = ::SSU.Strings.ssu_helmet_barbarian_berserker.Name;
+		this.m.Description = ::SSU.Strings.ssu_helmet_barbarian_berserker.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variant = 1;
 		this.updateVariant();

@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/glorious_quickness_trait", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/glorious_quickness_trait", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
 		this.m.ID = "trait.glorious_quickness";
 		this.m.Icon = "ui/traits/ssu_gladiator_2.png";
-		this.m.Description = ::Mod_Sellswords.Strings.glorious_quickness_trait.Description;
+		this.m.Description = ::SSU.Strings.glorious_quickness_trait.Description;
 	}
 
 	q.getTooltip = @(__original) function()
@@ -15,7 +15,7 @@
 			id = 12,
 			type = "text",
 			icon = "ui/icons/asset_daily_money.png",
-			text = ::Mod_Sellswords.Strings.glorious_quickness_trait.Wage
+			text = ::SSU.Strings.glorious_quickness_trait.Wage
 		});
 		return ret;
 	}

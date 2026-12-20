@@ -2,13 +2,13 @@ this.ssu_necro_kriegsgeist_location <- ::inherit("scripts/entity/world/location"
 	m = {},
 	function getDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_location.Text;
+		return ::SSU.Strings.ssu_necro_kriegsgeist_location.Text;
 	}
 
 	function create()
 	{
 		this.location.create();
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_location.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_kriegsgeist_location.Name;
 		this.m.TypeID = "location.kriegsgeist_castle";
 		this.m.LocationType = ::Const.World.LocationType.Lair | ::Const.World.LocationType.Unique;
 		this.m.IsShowingDefenders = false;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/legend_helmets/legend_helmet_upgrade", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/legend_helmets/legend_helmet_upgrade", function ( q ) {
 
 	q.m.InitiativeModifier <- 0;
 

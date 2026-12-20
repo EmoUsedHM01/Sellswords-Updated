@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/misc/anatomist/anatomist_potion_item", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/misc/anatomist/anatomist_potion_item", function ( q ) {
 
 	q.create = @(__original) function()
 	{

@@ -16,7 +16,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 			this.m.DifficultyMult = this.Math.rand(145, 165) * 0.01;
 
 		this.m.Type = "contract.explore_treasures";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Name;
+		this.m.Name = ::SSU.Strings.ssu_explore_treasures_contract.Name;
 		this.m.TimeOut = this.Time.getVirtualTimeF() + this.World.getTime().SecondsPerDay * 7.0;
 		this.m.DescriptionTemplates = [
 			"Barbarians have made off with a relic sacred to %s. A famed prize awaits whoever brings it home.",
@@ -115,7 +115,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 			if (b.isLocationType(this.Const.World.LocationType.Unique))
 				continue;
 
-			if (homeTile.getDistanceTo(b.getTile()) <= ::Mod_Sellswords.TreasureCampDistance)
+			if (homeTile.getDistanceTo(b.getTile()) <= ::SSU.TreasureCampDistance)
 				camps.push(b);
 		}
 
@@ -124,7 +124,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 
 		this.m.Destination = this.WeakTableRef(best);
 		this.m.Flags.set("DestinationName", this.m.Destination.getName());
-		this.m.Flags.set("ItemName", ::MSU.Array.rand(::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Relics));
+		this.m.Flags.set("ItemName", ::MSU.Array.rand(::SSU.Strings.ssu_explore_treasures_contract.Relics));
 		this.m.Payment.Pool = 1200 * this.getPaymentMult() * this.Math.pow(this.getDifficultyMult(), this.Const.World.Assets.ContractRewardPOW) * this.getReputationToPaymentMult();
 
 		this.m.Payment.Completion = 0.2;
@@ -236,23 +236,23 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		this.importScreens(this.Const.Contracts.Overview);
 		this.m.Screens.push({
 			ID = "Task",
-			Title = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Title1,
-			Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text1,
+			Title = ::SSU.Strings.ssu_explore_treasures_contract.Title1,
+			Text = ::SSU.Strings.ssu_explore_treasures_contract.Text1,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			ShowDifficulty = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text2,
+					Text = ::SSU.Strings.ssu_explore_treasures_contract.Text2,
 					function getResult()
 					{
-						return ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text3;
+						return ::SSU.Strings.ssu_explore_treasures_contract.Text3;
 					}
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text4,
+					Text = ::SSU.Strings.ssu_explore_treasures_contract.Text4,
 					function getResult()
 					{
 						this.World.Contracts.removeContract(this.Contract);
@@ -268,13 +268,13 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		});
 		this.m.Screens.push({
 			ID = "Approaching",
-			Title = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Title2,
-			Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text5,
+			Title = ::SSU.Strings.ssu_explore_treasures_contract.Title2,
+			Text = ::SSU.Strings.ssu_explore_treasures_contract.Text5,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text6,
+					Text = ::SSU.Strings.ssu_explore_treasures_contract.Text6,
 					function getResult()
 					{
 						this.Contract.getActiveState().onDestinationAttacked(this.Contract.m.Destination);
@@ -290,13 +290,13 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		});
 		this.m.Screens.push({
 			ID = "ItemObtained",
-			Title = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Title3,
-			Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text7,
+			Title = ::SSU.Strings.ssu_explore_treasures_contract.Title3,
+			Text = ::SSU.Strings.ssu_explore_treasures_contract.Text7,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text8,
+					Text = ::SSU.Strings.ssu_explore_treasures_contract.Text8,
 					function getResult()
 					{
 						this.Contract.setState("Return");
@@ -314,22 +314,22 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 				this.List.push({
 					id = 12,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Tooltip1, item.getName())
+					text = ::SSU.text(::SSU.Strings.ssu_explore_treasures_contract.Tooltip1, item.getName())
 				});				
 			}
 
 		});		
 		this.m.Screens.push({
 			ID = "Success1",
-			Title = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text9,
+			Title = ::SSU.Strings.ssu_explore_treasures_contract.Title4,
+			Text = ::SSU.Strings.ssu_explore_treasures_contract.Text9,
 			Image = "",
 			Characters = [],
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Text10,
+					Text = ::SSU.Strings.ssu_explore_treasures_contract.Text10,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractSuccess);
@@ -347,7 +347,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Tooltip2, this.Const.UI.Color.PositiveEventValue, reward)
+					text = ::SSU.text(::SSU.Strings.ssu_explore_treasures_contract.Tooltip2, this.Const.UI.Color.PositiveEventValue, reward)
 				});
 				this.Contract.addSituation(this.new("scripts/entity/world/settlements/situations/high_spirits_situation"), 3, this.Contract.m.Home, this.List);
 			}			
@@ -371,7 +371,7 @@ this.ssu_explore_treasures_contract <- this.inherit("scripts/contracts/contract"
 		]);	
 		_vars.push([
 			"item",
-			this.m.Flags.has("ItemName") ? this.m.Flags.get("ItemName") : ::Mod_Sellswords.Strings.ssu_explore_treasures_contract.Relics[0] // contracts taken before the relic had a name
+			this.m.Flags.has("ItemName") ? this.m.Flags.get("ItemName") : ::SSU.Strings.ssu_explore_treasures_contract.Relics[0] // contracts taken before the relic had a name
 		]);		
 		_vars.push([
 			"direction",

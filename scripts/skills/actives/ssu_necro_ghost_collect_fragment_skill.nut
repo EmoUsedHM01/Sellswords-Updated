@@ -45,7 +45,7 @@ this.ssu_necro_ghost_collect_fragment_skill <- ::inherit("scripts/skills/skill",
 	function onUse( _user, _targetTile )
 	{
 		if (!_user.isHiddenToPlayer())
-			::Tactical.EventLog.logEx(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_ghost_collect_fragment_skill.Log, ::Const.UI.getColorizedEntityName(_user)));
+			::Tactical.EventLog.logEx(::SSU.text(::SSU.Strings.ssu_necro_ghost_collect_fragment_skill.Log, ::Const.UI.getColorizedEntityName(_user)));
 
 		local totalHP = 0;
 		local time = ::Time.getRound();

@@ -6,17 +6,17 @@ this.ssu_volunteer_event <- this.inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.ssu_volunteer";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_volunteer_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_volunteer_event.Title;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "Nobles",
-			Text = ::Mod_Sellswords.Strings.ssu_volunteer_event.Text1,
+			Text = ::SSU.Strings.ssu_volunteer_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_volunteer_event.Text2,
+					Text = ::SSU.Strings.ssu_volunteer_event.Text2,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -30,7 +30,7 @@ this.ssu_volunteer_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_volunteer_event.Text3,
+					Text = ::SSU.Strings.ssu_volunteer_event.Text3,
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();
@@ -47,7 +47,7 @@ this.ssu_volunteer_event <- this.inherit("scripts/events/event", {
 				_event.m.Dude.setStartValuesEx([
 					"slave_background"
 				]);
-				_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.ssu_volunteer_event.RawDescription;
+				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_volunteer_event.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);
 				
 				local brothers = this.World.getPlayerRoster().getAll();

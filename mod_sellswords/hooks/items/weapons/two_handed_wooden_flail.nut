@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/two_handed_wooden_flail", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/two_handed_wooden_flail", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

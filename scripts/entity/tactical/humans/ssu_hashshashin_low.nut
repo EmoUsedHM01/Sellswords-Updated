@@ -88,18 +88,18 @@ this.ssu_hashshashin_low <- this.inherit("scripts/entity/tactical/human", {
 			this.m.BaseProperties.Hitpoints += 2 * dca;	
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 15.0)
-				::Mod_Sellswords.add_serpent(this.actor, true);
+				::SSU.add_serpent(this.actor, true);
 		}	
 	}
 
 	function onDeath(_killer, _skill, _tile, _fatalityType)
 	{
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 		this.human.onDeath(_killer, _skill, _tile, _fatalityType);
 	}
 		
@@ -135,7 +135,7 @@ this.ssu_hashshashin_low <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Items.equip(this.new("scripts/items/weapons/scramasax"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 
 		local spares = [
 			"weapons/oriental/qatal_dagger",
@@ -143,7 +143,7 @@ this.ssu_hashshashin_low <- this.inherit("scripts/entity/tactical/human", {
 			"weapons/legend_katar",
 			"weapons/scramasax"
 		];
-		::Mod_Sellswords.DualWield.equipPotAndSpare(this, spares[this.Math.rand(0, spares.len() - 1)]);
+		::SSU.DualWield.equipPotAndSpare(this, spares[this.Math.rand(0, spares.len() - 1)]);
 
 		this.m.Items.equip(::Legends.Items.pickArmor([
 			[3, "ssu_hashshashin_armor_low"], 		

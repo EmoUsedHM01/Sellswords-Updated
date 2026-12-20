@@ -13,7 +13,7 @@ this.ssu_schrat_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequ
 	{
 		local actor = this.getContainer().getActor();
 		actor.getSkills().removeByID("trait.dumb");
-		::Mod_Sellswords.addSequenceSkill(actor, "trait.bright", "scripts/skills/traits/bright_trait");
+		::SSU.addSequenceSkill(actor, "trait.bright", "scripts/skills/traits/bright_trait");
 	}
 
 	function onUpdate( _properties )

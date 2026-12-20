@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_free_company_leader", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_free_company_leader", function( q ) {
 	
 	q.onInit = @( __original ) function()
 	{
@@ -23,7 +23,7 @@
 	{
 		__original();
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 7);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 7);
 	}
 
 });

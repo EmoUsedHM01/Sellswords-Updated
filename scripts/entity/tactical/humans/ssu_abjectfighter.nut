@@ -122,7 +122,7 @@ this.ssu_abjectfighter <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Items.equip(this.new("scripts/items/weapons/pickaxe"));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 3);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 3);	
 
 		if (this.Math.rand(1, 100) <= 66)
 		{

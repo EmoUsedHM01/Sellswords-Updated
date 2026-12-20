@@ -6,8 +6,8 @@ this.ssu_overwhelm_attack <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_overwhelm_attack";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_overwhelm_attack.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_overwhelm_attack.Description;
+		this.m.Name = ::SSU.Strings.ssu_overwhelm_attack.Name;
+		this.m.Description = ::SSU.Strings.ssu_overwhelm_attack.Description;
 		this.m.Icon = "skills/legend_stupefy.png";
 		this.m.IconDisabled = "skills/legend_stupefy_bw.png";
 		this.m.Overlay = "legend_stupefy";
@@ -60,14 +60,14 @@ this.ssu_overwhelm_attack <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_overwhelm_attack.Tooltip1
+			text = ::SSU.Strings.ssu_overwhelm_attack.Tooltip1
 		});
 
 		ret.push({
 			id = 6,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = ::Mod_Sellswords.Strings.ssu_overwhelm_attack.Tooltip2
+			text = ::SSU.Strings.ssu_overwhelm_attack.Tooltip2
 		});
 
 		return ret;

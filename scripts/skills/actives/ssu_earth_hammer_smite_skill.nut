@@ -3,8 +3,8 @@ this.ssu_earth_hammer_smite_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_earth_hammer_smite";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill.Description;
+		this.m.Name = ::SSU.Strings.ssu_earth_hammer_smite_skill.Name;
+		this.m.Description = ::SSU.Strings.ssu_earth_hammer_smite_skill.Description;
 		this.m.KilledString = "Crushed";
 		this.m.Icon = "skills/ssu_earth_hammer_smite.png";
 		this.m.IconDisabled = "skills/ssu_earth_hammer_smite_bw.png";
@@ -49,13 +49,13 @@ this.ssu_earth_hammer_smite_skill <- this.inherit("scripts/skills/skill", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill.Tooltip1
+			text = ::SSU.Strings.ssu_earth_hammer_smite_skill.Tooltip1
 		});
 		ret.push({
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill.Tooltip2
+			text = ::SSU.Strings.ssu_earth_hammer_smite_skill.Tooltip2
 		});
 
 		return ret;
@@ -80,7 +80,7 @@ this.ssu_earth_hammer_smite_skill <- this.inherit("scripts/skills/skill", {
 			target.getSkills().add(this.new("scripts/skills/effects/staggered_effect"));
 
 			if (!_user.isHiddenToPlayer() && _targetTile.IsVisibleForPlayer)
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_earth_hammer_smite_skill.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_earth_hammer_smite_skill.Log, this.Const.UI.getColorizedEntityName(_user), this.Const.UI.getColorizedEntityName(target)));
 		}
 
 		for (local i = 0; i < this.Const.Tactical.DustParticles.len(); i = ++i)

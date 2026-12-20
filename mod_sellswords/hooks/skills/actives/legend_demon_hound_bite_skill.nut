@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_demon_hound_bite_skill", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_demon_hound_bite_skill", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.legend_demon_hound_bite_skill.Description;
+		this.m.Description = ::SSU.Strings.legend_demon_hound_bite_skill.Description;
 		this.m.IconDisabled = "skills/legend_demon_hound_bite_bw.png";
 		this.m.SoundOnHitHitpoints = [
 			"sounds/enemies/werewolf_claw_hit_01.wav",

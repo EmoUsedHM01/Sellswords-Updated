@@ -5,25 +5,25 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 	function create()
 	{
 		this.m.ID = "event.location.ssu_dryad_tree_enter";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title1;
+		this.m.Title = ::SSU.Strings.ssu_dryad_tree_enter_event.Title1;
 		this.m.Cooldown = 999999.0 * ::World.getTime().SecondsPerDay;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text1,
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text2,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text2,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text3;
+						return ::SSU.Strings.ssu_dryad_tree_enter_event.Text3;
 					}
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text4,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text4,
 					function getResult( _event )
 					{
 						if (::World.State.getLastLocation() != null)
@@ -43,13 +43,13 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Enter",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text5
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text5
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text6,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text6,
 					function getResult( _event )
 					{
 						if (::World.State.getLastLocation() != null)
@@ -223,31 +223,31 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Victory",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text7,
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text7,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text8,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text8,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text9;
+						return ::SSU.Strings.ssu_dryad_tree_enter_event.Text9;
 					}
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text10,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text10,
 					function getResult( _event )
 					{
-						return ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text11;
+						return ::SSU.Strings.ssu_dryad_tree_enter_event.Text11;
 					}
 
 				}
 			],
 			function start( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title2;
+				_event.m.Title = ::SSU.Strings.ssu_dryad_tree_enter_event.Title2;
 
 				if (::World.State.getLastLocation() != null)
 					::World.State.getLastLocation().die();
@@ -256,13 +256,13 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Defeat",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Defeat,
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Defeat,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text12,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text12,
 					function getResult( _event )
 					{
 						return 0;
@@ -272,7 +272,7 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title2;
+				_event.m.Title = ::SSU.Strings.ssu_dryad_tree_enter_event.Title2;
 
 				if (::World.State.getLastLocation() != null)
 					::World.State.getLastLocation().setVisited(false);
@@ -281,13 +281,13 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Recruit",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text13,
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text13,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text14,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text14,
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -304,13 +304,13 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 				local roster = this.World.getTemporaryRoster();
 				_event.m.Dude = roster.create("scripts/entity/tactical/player");
 				_event.m.Dude.setStartValuesEx(["ssu_dryad_warrior_background"]);
-				_event.m.Dude.setTitle(::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title3);
-				_event.m.Dude.getBackground().m.RawDescription = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.RawDescription;
+				_event.m.Dude.setTitle(::SSU.Strings.ssu_dryad_tree_enter_event.Title3);
+				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_dryad_tree_enter_event.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);
 
 				this.Characters.push(_event.m.Dude.getImagePath());
 
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title4;
+				_event.m.Title = ::SSU.Strings.ssu_dryad_tree_enter_event.Title4;
 				if (::World.State.getLastLocation() != null)
 					::World.State.getLastLocation().die();
 			}
@@ -318,13 +318,13 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Deny",
-			Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text15,
+			Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text15,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Text16,
+					Text = ::SSU.Strings.ssu_dryad_tree_enter_event.Text16,
 					function getResult( _event )
 					{
 						return 0;
@@ -334,7 +334,7 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_dryad_tree_enter_event.Title4;
+				_event.m.Title = ::SSU.Strings.ssu_dryad_tree_enter_event.Title4;
 				if (::World.State.getLastLocation() != null)
 					::World.State.getLastLocation().die();
 			}

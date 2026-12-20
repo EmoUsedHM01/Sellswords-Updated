@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_net_casting", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_net_casting", function ( q ) {
 
 	q.onAdded <- function ()
 	{

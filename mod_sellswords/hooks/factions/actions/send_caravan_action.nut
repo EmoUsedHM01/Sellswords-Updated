@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_caravan_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_caravan_action", function ( q ) {
 
 	q.onExecute = @(__original) function( _faction )
 	{
@@ -60,7 +60,7 @@
 		party.getSprite("banner").Visible = false;
 		party.getSprite("base").Visible = false;
 		party.setMirrored(true);
-		party.setDescription(::Mod_Sellswords.text(::Mod_Sellswords.Strings.send_caravan_action.Description, this.m.Start.getName()));
+		party.setDescription(::SSU.text(::SSU.Strings.send_caravan_action.Description, this.m.Start.getName()));
 		party.setFootprintType(this.Const.World.FootprintsType.Caravan);
 		party.getFlags().set("IsCaravan", true);
 		party.getFlags().set("IsRandomlySpawned", true);

@@ -2,7 +2,7 @@ this.ssu_orc_fortress_location <- this.inherit("scripts/entity/world/location", 
 	m = {},
 	function getDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_orc_fortress_location.Text;
+		return ::SSU.Strings.ssu_orc_fortress_location.Text;
 	}
 
 	function create()
@@ -21,7 +21,7 @@ this.ssu_orc_fortress_location <- this.inherit("scripts/entity/world/location", 
 
 	function onSpawned()
 	{
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_orc_fortress_location.Name;
+		this.m.Name = ::SSU.Strings.ssu_orc_fortress_location.Name;
 		::logInfo("Built Legendary Orc location");
 		this.location.onSpawned();		
 		for( local i = 0; i < 10; i = i )

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/escort_envoy_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/escort_envoy_contract", function(q)
 {
 	q.createScreens = @(__original) function()
 	{
@@ -8,7 +8,7 @@
 		{
 			if (screen.ID != "ShadyCharacter4") continue;
 			
-			::Mod_Sellswords.HookHelper.getOptionInEventScreen("To arms!", screen).getResult = function()
+			::SSU.HookHelper.getOptionInEventScreen("To arms!", screen).getResult = function()
 			{
 				local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
 				p.CombatID = "Mercs";

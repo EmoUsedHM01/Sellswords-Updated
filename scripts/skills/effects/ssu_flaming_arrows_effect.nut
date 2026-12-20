@@ -23,7 +23,7 @@ this.ssu_flaming_arrows_effect <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_flaming_arrows_effect.Tooltip
+				text = ::SSU.Strings.ssu_flaming_arrows_effect.Tooltip
 			}
 		]);
 		return ret;

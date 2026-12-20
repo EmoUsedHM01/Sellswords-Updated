@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/return_item_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/return_item_contract", function(q)
 {
 	q.start = @() function()
 	{
@@ -59,7 +59,7 @@
 				local crstrength = this.World.State.getPlayer().getStrength();
 				crstrength = this.Math.min(5 * crstrength, 80);
 				party = this.World.FactionManager.getFactionOfType(this.Const.FactionType.Bandits).spawnEntity(tile, "Thieves", false, this.Const.World.Spawn.Ssucrthieves, crstrength * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
-				party.setDescription(::Mod_Sellswords.Strings.return_item_contract.Description);
+				party.setDescription(::SSU.Strings.return_item_contract.Description);
 				party.setFootprintType(this.Const.World.FootprintsType.Brigands);
 				party.setAttackableByAI(false);
 				party.getController().getBehavior(this.Const.World.AI.Behavior.ID.Attack).setEnabled(false);

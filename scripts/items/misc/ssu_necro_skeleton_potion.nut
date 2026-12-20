@@ -4,8 +4,8 @@ this.ssu_necro_skeleton_potion <- this.inherit("scripts/items/item", {
 	{
 		this.item.create();
 		this.m.ID = "misc.ssu_necro_skeleton_potion";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_skeleton_potion.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_skeleton_potion.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_skeleton_potion.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_skeleton_potion.Description;
 		this.m.Icon = "consumables/potion_18.png";
 		this.m.IconLarge = "";
 		this.m.SlotType = this.Const.ItemSlot.None;
@@ -58,12 +58,12 @@ this.ssu_necro_skeleton_potion <- this.inherit("scripts/items/item", {
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_skeleton_potion.Tooltip1
+			text = ::SSU.Strings.ssu_necro_skeleton_potion.Tooltip1
 		});
 		result.push({
 			id = 65,
 			type = "text",
-			text = ::Mod_Sellswords.Strings.ssu_necro_skeleton_potion.Tooltip2
+			text = ::SSU.Strings.ssu_necro_skeleton_potion.Tooltip2
 		});
 		return result;
 	}

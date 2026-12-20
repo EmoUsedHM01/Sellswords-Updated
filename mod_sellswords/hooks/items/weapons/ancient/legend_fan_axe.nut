@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/ancient/legend_fan_axe", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/ancient/legend_fan_axe", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

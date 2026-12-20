@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc4/location/tundra_elk_destroyed_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc4/location/tundra_elk_destroyed_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -8,7 +8,7 @@
 		{
 			if (screen.ID != "A") continue;
 
-			screen.Text += ::Mod_Sellswords.Strings.tundra_elk_destroyed_event.Hint;
+			screen.Text += ::SSU.Strings.tundra_elk_destroyed_event.Hint;
 			local start = screen.start;
 			screen.start = function( _event )
 			{

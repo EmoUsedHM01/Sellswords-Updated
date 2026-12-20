@@ -16,7 +16,7 @@ this.ssu_named_sellswords_armor <- this.inherit("scripts/items/legend_armor/lege
 			"Layered Armor",
 			"Plated Coat"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_sellswords_armor.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_sellswords_armor.Description;
 		this.m.ArmorDescription = "This piece of layered armor belonged to a famed mercenary once. Its high resilience and flexibility make it a remarkable piece of craftsmanship. And it even comes with extra pockets!";
 		this.m.Variant = 101;
 		this.updateVariant();

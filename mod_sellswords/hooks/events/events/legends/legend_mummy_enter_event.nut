@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/legends/location/legend_mummy_enter_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/legends/location/legend_mummy_enter_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -10,7 +10,7 @@
 
 			screen.start = function( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.legend_mummy_enter_event.Title;
+				_event.m.Title = ::SSU.Strings.legend_mummy_enter_event.Title;
 
 				if (this.World.State.getLastLocation() != null)
 				{
@@ -27,7 +27,7 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/items/" + item.getIcon(),
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_mummy_enter_event.Tooltip, item.getName())
+						text = ::SSU.text(::SSU.Strings.legend_mummy_enter_event.Tooltip, item.getName())
 					});
 				}
 				this.World.Flags.set("IsMastabaDefeated", true);

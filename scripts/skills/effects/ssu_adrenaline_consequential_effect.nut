@@ -5,7 +5,7 @@ this.ssu_adrenaline_consequential_effect <- this.inherit("scripts/skills/skill",
 	function create()
 	{
 		this.m.ID = "effects.ssu_adrenaline_consequntial";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_adrenaline_consequential_effect.Name;
 		this.m.Icon = "ui/perks/perk_36.png";
 		this.m.IconMini = "perk_36_mini";
 		this.m.Overlay = "perk_36";
@@ -18,7 +18,7 @@ this.ssu_adrenaline_consequential_effect <- this.inherit("scripts/skills/skill",
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Text;
+		return ::SSU.Strings.ssu_adrenaline_consequential_effect.Text;
 	}
 	
 	function getTooltip()
@@ -38,25 +38,25 @@ this.ssu_adrenaline_consequential_effect <- this.inherit("scripts/skills/skill",
 				id = 9,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Tooltip1
+				text = ::SSU.Strings.ssu_adrenaline_consequential_effect.Tooltip1
 			},			
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/damage_dealt.png",
-				text = ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Tooltip2
+				text = ::SSU.Strings.ssu_adrenaline_consequential_effect.Tooltip2
 			},			
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Tooltip3
+				text = ::SSU.Strings.ssu_adrenaline_consequential_effect.Tooltip3
 			},			
 			{
 				id = 12,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_adrenaline_consequential_effect.Tooltip4
+				text = ::SSU.Strings.ssu_adrenaline_consequential_effect.Tooltip4
 			}
 
 		];

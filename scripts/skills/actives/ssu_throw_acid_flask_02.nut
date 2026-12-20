@@ -11,8 +11,8 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_throw_acid_flask_02";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Description;
+		this.m.Name = ::SSU.Strings.ssu_throw_acid_flask_02.Name;
+		this.m.Description = ::SSU.Strings.ssu_throw_acid_flask_02.Description;
 		this.m.Icon = "skills/ssu_active_03.png";
 		this.m.IconDisabled = "skills/active_106_sw.png";
 		this.m.Overlay = "ssu_throw_acid_flask_02";
@@ -60,19 +60,19 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Tooltip1
+			text = ::SSU.Strings.ssu_throw_acid_flask_02.Tooltip1
 		});
 		ret.push({
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Tooltip2
+			text = ::SSU.Strings.ssu_throw_acid_flask_02.Tooltip2
 		});
 		ret.push({
 			id = 5,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Tooltip3, 2)
+			text = ::SSU.text(::SSU.Strings.ssu_throw_acid_flask_02.Tooltip3, 2)
 		});
 		if (ammo > 0)
 		{
@@ -80,7 +80,7 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Tooltip4, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_throw_acid_flask_02.Tooltip4, ammo)
 			});
 		}
 		else
@@ -89,7 +89,7 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_throw_acid_flask_02.Tooltip5
+				text = ::SSU.Strings.ssu_throw_acid_flask_02.Tooltip5
 			});
 		}
 		return ret;

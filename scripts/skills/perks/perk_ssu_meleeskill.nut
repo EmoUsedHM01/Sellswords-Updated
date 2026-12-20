@@ -62,8 +62,8 @@ this.perk_ssu_meleeskill <- this.inherit("scripts/skills/skill", {
 		_tag.Properties.DamageTotalMult *= 0.2;
 		local chance_to_hit = _tag.Skill.getHitchance(target);
 		local rolled = ::Math.rand(1, 100);
-		local log = rolled <= chance_to_hit ? ::Mod_Sellswords.Strings.perk_ssu_meleeskill.Log1 : ::Mod_Sellswords.Strings.perk_ssu_meleeskill.Log2;
-		::Tactical.EventLog.logEx(::Mod_Sellswords.text(log, ::Const.UI.getColorizedEntityName(actor), _tag.Skill.getName(), ::Const.UI.getColorizedEntityName(target), ::Math.min(95, ::Math.max(5, chance_to_hit)), rolled));
+		local log = rolled <= chance_to_hit ? ::SSU.Strings.perk_ssu_meleeskill.Log1 : ::SSU.Strings.perk_ssu_meleeskill.Log2;
+		::Tactical.EventLog.logEx(::SSU.text(log, ::Const.UI.getColorizedEntityName(actor), _tag.Skill.getName(), ::Const.UI.getColorizedEntityName(target), ::Math.min(95, ::Math.max(5, chance_to_hit)), rolled));
 
 		if (rolled > chance_to_hit)
 			return;

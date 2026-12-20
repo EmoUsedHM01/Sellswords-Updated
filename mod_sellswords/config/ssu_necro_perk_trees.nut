@@ -2,8 +2,8 @@
 // Undead perk groups
 ::Const.Perks.ZombieClassTree <- {
 	ID = "ZombieClassTree",
-	Name = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Name1,
-	Descriptions = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Descriptions1,
+	Name = ::SSU.Strings.ssu_necro_perk_trees.Name1,
+	Descriptions = ::SSU.Strings.ssu_necro_perk_trees.Descriptions1,
 	Tree = [
 		[
 			::Const.Perks.PerkDefs.SsuNecroZombieUndying
@@ -27,8 +27,8 @@
 
 ::Const.Perks.SkeletonClassTree <- {
 	ID = "SkeletonClassTree",
-	Name = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Name2,
-	Descriptions = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Descriptions2,
+	Name = ::SSU.Strings.ssu_necro_perk_trees.Name2,
+	Descriptions = ::SSU.Strings.ssu_necro_perk_trees.Descriptions2,
 	Tree = [
 		[],
 		[],
@@ -50,8 +50,8 @@
 
 ::Const.Perks.MummyClassTree <- {
 	ID = "MummyClassTree",
-	Name = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Name3,
-	Descriptions = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Descriptions3,
+	Name = ::SSU.Strings.ssu_necro_perk_trees.Name3,
+	Descriptions = ::SSU.Strings.ssu_necro_perk_trees.Descriptions3,
 	Tree = [
 		[],
 		[],
@@ -73,8 +73,8 @@
 
 ::Const.Perks.GhostClassTree <- {
 	ID = "GhostClassTree",
-	Name = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Name4,
-	Descriptions = ::Mod_Sellswords.Strings.ssu_necro_perk_trees.Descriptions4,
+	Name = ::SSU.Strings.ssu_necro_perk_trees.Name4,
+	Descriptions = ::SSU.Strings.ssu_necro_perk_trees.Descriptions4,
 	Tree = [
 		[],
 		[

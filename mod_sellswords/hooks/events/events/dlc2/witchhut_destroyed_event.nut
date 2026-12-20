@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/events/events/dlc2/location/witchhut_destroyed_event", function ( q ) {
+::SSU.HooksMod.hook("scripts/events/events/dlc2/location/witchhut_destroyed_event", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -16,7 +16,7 @@
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.witchhut_destroyed_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
+					text = ::SSU.text(::SSU.Strings.witchhut_destroyed_event.Tooltip, this.Const.Strings.getArticle(item.getName()), item.getName())
 				});
 			}
 		}

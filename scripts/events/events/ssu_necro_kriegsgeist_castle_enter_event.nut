@@ -3,25 +3,25 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 	function create()
 	{
 		this.m.ID = "event.location.ssu_necro_kriegsgeist_castle_enter";
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title1;
+		this.m.Title = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title1;
 		this.m.Cooldown = 999999.0 * ::World.getTime().SecondsPerDay;
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text1,
+			Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text1,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text2,
+					Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text2,
 					function getResult( _event )
 					{
 						return "B";
 					}
 				}
 				,{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text3,
+					Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text3,
 					function getResult( _event )
 					{
 						if (::World.State.getLastLocation() != null)
@@ -40,13 +40,13 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text4
+			Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text4
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text5,
+					Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text5,
 					function getResult( _event )
 					{
 						if (::World.State.getLastLocation() != null)
@@ -78,13 +78,13 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 		});
 		this.m.Screens.push({
 			ID = "Victory",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text6,
+			Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text6,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text7,
+					Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text7,
 					function getResult( _event )
 					{
 						return 0;
@@ -94,12 +94,12 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 			],
 			function start( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title2;
+				_event.m.Title = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title2;
 
 				this.List.push({
 					id = 10,
 					icon = "ui/items/weapons/melee/ssu_ghost_spear_70x70.png",
-					text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Tooltip
+					text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Tooltip
 				});
 
 				if (::World.State.getLastLocation() != null)
@@ -108,13 +108,13 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 		});
 		this.m.Screens.push({
 			ID = "Defeat",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text8,
+			Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text8,
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text9,
+					Text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Text9,
 					function getResult( _event )
 					{
 						return 0;
@@ -124,7 +124,7 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 			],
 			function start( _event )
 			{
-				_event.m.Title = ::Mod_Sellswords.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title2;
+				_event.m.Title = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Title2;
 
 				if (::World.State.getLastLocation() != null)
 				{

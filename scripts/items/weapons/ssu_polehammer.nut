@@ -4,9 +4,9 @@ this.ssu_polehammer <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_polehammer";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_polehammer.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_polehammer.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_polehammer.Categories;
+		this.m.Name = ::SSU.Strings.ssu_polehammer.Name;
+		this.m.Description = ::SSU.Strings.ssu_polehammer.Description;
+		this.m.Categories = ::SSU.Strings.ssu_polehammer.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_refined_polehammer_01.png";
 		this.m.Icon = "weapons/melee/ssu_refined_polehammer_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;

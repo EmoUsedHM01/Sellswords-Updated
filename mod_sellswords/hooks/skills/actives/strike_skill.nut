@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/strike_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/strike_skill", function ( q ) {
 
 	q.m.ApplyBonusToBodyPart <- -1;
 
@@ -12,7 +12,7 @@
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.strike_skill.Tooltip3
+				text = ::SSU.Strings.strike_skill.Tooltip3
 			});
 		}
 

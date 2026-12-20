@@ -3,7 +3,7 @@ this.ssu_barbarian_madman_frozen <- this.inherit("scripts/entity/tactical/humans
 	function create()
 	{
 		this.barbarian_madman.create();
-		this.m.Name = ::Mod_Sellswords.Strings.Entity.SsuFrozenMadman;
+		this.m.Name = ::SSU.Strings.Entity.SsuFrozenMadman;
 		this.m.XP = this.m.XP * 2;
 	}
 

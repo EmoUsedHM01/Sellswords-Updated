@@ -129,7 +129,7 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 		if (!_info.IsHeadAttached)
 		{
 			this.m.IsHeadless = true;
-			this.m.Name = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_zombieswordmaster.Name, this.Const.Strings.EntityName[this.m.Type]);
+			this.m.Name = ::SSU.text(::SSU.Strings.ssu_zombieswordmaster.Name, this.Const.Strings.EntityName[this.m.Type]);
 			this.m.Items.unequip(this.m.Items.getItemAtSlot(this.Const.ItemSlot.Head));
 			this.m.Sound[this.Const.Sound.ActorEvent.DamageReceived] = [];
 			this.m.Sound[this.Const.Sound.ActorEvent.Death] = [];
@@ -207,7 +207,7 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 			
 		this.m.Items.equip(h);
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 	}
 
 	function makeMiniboss()
@@ -229,7 +229,7 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);	
 		return true;
 	}
 

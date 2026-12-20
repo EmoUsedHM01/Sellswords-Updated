@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/named_warbrand", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/named_warbrand", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		this.m.Value = 4800;
 		this.m.StaminaModifier = -8;
 		this.m.ChanceToHitHead = 0;
@@ -12,11 +12,11 @@
 	{
 		__original();
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.split", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.split", function(_skill) {
 			_skill.m.FatigueCost = 25;
 		});
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.swing", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.swing", function(_skill) {
 			_skill.m.FatigueCost = 25;
 		});
 	}

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ai/tactical/behaviors/ai_warcry", function ( q ) {
+::SSU.HooksMod.hook("scripts/ai/tactical/behaviors/ai_warcry", function ( q ) {
 
 	q.m.PossibleSkills.extend([
 		"actives.ssu_berserker_roar",

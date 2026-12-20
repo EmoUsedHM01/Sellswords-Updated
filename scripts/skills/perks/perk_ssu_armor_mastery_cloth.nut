@@ -166,7 +166,7 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 
 							if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
 							{
-								this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_cloth.Log1, this.Const.UI.getColorizedEntityName(_entity)));
+								this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_cloth.Log1, this.Const.UI.getColorizedEntityName(_entity)));
 							}
 
 							return;
@@ -192,7 +192,7 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 
 								if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
 								{
-									this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_cloth.Log1, this.Const.UI.getColorizedEntityName(_entity)));
+									this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_cloth.Log1, this.Const.UI.getColorizedEntityName(_entity)));
 								}
 
 								return;
@@ -212,7 +212,7 @@ this.perk_ssu_armor_mastery_cloth <- this.inherit("scripts/skills/skill", {
 
 		if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_cloth.Log2, this.Const.UI.getColorizedEntityName(_entity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_cloth.Log2, this.Const.UI.getColorizedEntityName(_entity)));
 		}
 	}
 

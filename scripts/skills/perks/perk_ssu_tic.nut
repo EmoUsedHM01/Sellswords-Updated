@@ -49,7 +49,7 @@ this.perk_ssu_tic <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip1, 5 * count)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip1, 5 * count)
 			});
 		}
 		if (InjuriesNum > 0)
@@ -58,13 +58,13 @@ this.perk_ssu_tic <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip2, 5 * InjuriesNum)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip2, 5 * InjuriesNum)
 			});
 			tooltip.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip3, 5 * InjuriesNum)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip3, 5 * InjuriesNum)
 			});			
 		}		
 		if (currentHPPercent > 0)
@@ -73,7 +73,7 @@ this.perk_ssu_tic <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip4, 5 * currentHPPercent)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip4, 5 * currentHPPercent)
 			});
 		}
 		if (currentFATPercent > 0)
@@ -82,7 +82,7 @@ this.perk_ssu_tic <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip5, 5 * currentFATPercent)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip5, 5 * currentFATPercent)
 			});
 		}
 		if (InjuriesNum >= 1 && count >= 1 && currentHPPercent >= 1 && currentFATPercent >= 1)
@@ -91,13 +91,13 @@ this.perk_ssu_tic <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip6, 15)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip6, 15)
 			});
 			tooltip.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/sturdiness.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_tic.Tooltip7, 15)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_tic.Tooltip7, 15)
 			});			
 		}		
 		

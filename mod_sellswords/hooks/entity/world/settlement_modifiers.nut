@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/settlement_modifiers", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/settlement_modifiers", function ( q ) {
 
 	q.reset = @( __original ) function()
 	{

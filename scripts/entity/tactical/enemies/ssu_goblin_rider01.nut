@@ -313,7 +313,7 @@ this.ssu_goblin_rider01 <- this.inherit("scripts/entity/tactical/goblin", {
 			entity.getItems().clear();
 			this.m.Items.transferTo(entity.getItems());
 
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(entity);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(entity);
 					
 			entity.setMoraleState(_info.Morale);
 			entity.setHitpoints(entity.getHitpointsMax() * 0.45);
@@ -372,7 +372,7 @@ this.ssu_goblin_rider01 <- this.inherit("scripts/entity/tactical/goblin", {
 			this.m.Items.equip(item);
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		
 	}
 

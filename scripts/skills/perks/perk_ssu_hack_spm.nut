@@ -52,7 +52,7 @@ this.perk_ssu_hack_spm <- this.inherit("scripts/skills/skill", {
 		actor.setFatigue(this.Math.max(0, actor.getFatigue() - fatigue));
 
 		if (!actor.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_hack_spm.Log, this.Const.UI.getColorizedEntityName(actor), ap, fatigue));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_hack_spm.Log, this.Const.UI.getColorizedEntityName(actor), ap, fatigue));
 	}
 
 });

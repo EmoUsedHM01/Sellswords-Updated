@@ -17,7 +17,7 @@ this.ssu_armor_hauberk_sleevless_named <- this.inherit("scripts/items/legend_arm
 			"Layered Armor",
 			"Plated Coat"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_armor_hauberk_sleevless_named.Description;
+		this.m.Description = ::SSU.Strings.ssu_armor_hauberk_sleevless_named.Description;
 		this.m.ArmorDescription = "Includes a sleevless mail hauberk made from the highest quality materials and boasts precious decorations and ornaments.";
 		this.m.Variants = [
 			0

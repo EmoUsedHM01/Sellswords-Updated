@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/barbarian_champion", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/barbarian_champion", function ( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -43,19 +43,19 @@
 			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 20.0)
-				::Mod_Sellswords.add_unhold(this.actor, false);
+				::SSU.add_unhold(this.actor, false);
 		}
 	}
 
 	q.onDeath = @(__original) function(_killer, _skill, _tile, _fatalityType)
 	{
 		__original(_killer, _skill, _tile, _fatalityType);
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 	}
 
 	q.assignRandomEquipment = @( __original ) function()
@@ -70,7 +70,7 @@
 				"weapons/barbarians/rusty_warblade",
 				"weapons/barbarians/heavy_rusty_axe"
 			];
-			::Mod_Sellswords.HookHelper.equipWeapon(this, weapons[this.Math.rand(0, weapons.len() - 1)]);
+			::SSU.HookHelper.equipWeapon(this, weapons[this.Math.rand(0, weapons.len() - 1)]);
 		}
 
 		if (this.getIdealRange() == 1 && this.Math.rand(1, 100) <= 50)

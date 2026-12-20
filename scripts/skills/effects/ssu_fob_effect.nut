@@ -6,7 +6,7 @@ this.ssu_fob_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_fob";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_fob_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_fob_effect.Name;
 		this.m.Icon = "skills/status_effect_01.png";
 		this.m.IconMini = "status_effect_01_mini";
 		this.m.Overlay = "status_effect_01";
@@ -40,19 +40,19 @@ this.ssu_fob_effect <- this.inherit("scripts/skills/skill", {
 			{
 				id = 2,
 				type = "description",
-				text = ::Mod_Sellswords.Strings.ssu_fob_effect.Tooltip1
+				text = ::SSU.Strings.ssu_fob_effect.Tooltip1
 			},
 			{
 				id = 10,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_fob_effect.Tooltip2, this.m.Count * 7)
+				text = ::SSU.text(::SSU.Strings.ssu_fob_effect.Tooltip2, this.m.Count * 7)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_fob_effect.Tooltip3, this.m.Count * 7)
+				text = ::SSU.text(::SSU.Strings.ssu_fob_effect.Tooltip3, this.m.Count * 7)
 			}
 		];
 	}
@@ -65,7 +65,7 @@ this.ssu_fob_effect <- this.inherit("scripts/skills/skill", {
 		if ((this.getContainer().getActor().getCurrentProperties().IsResistantToAnyStatuses && this.Math.rand(1, 100) <= 50) || crrd)
 		{
 			if (!this.getContainer().getActor().isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_fob_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_fob_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 
 			return;
 		}

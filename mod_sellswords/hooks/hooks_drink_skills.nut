@@ -5,7 +5,7 @@ foreach (skill in [
 	"legend_drink_liquor_skill"
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/" + skill, function ( q ) {
+	::SSU.HooksMod.hook("scripts/skills/actives/" + skill, function ( q ) {
 	
 		q.create = @(__original) function()
 		{

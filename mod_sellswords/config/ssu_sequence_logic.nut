@@ -1,6 +1,6 @@
 // Flag marks a character as having the Sequence, StrongFlag as having its stronger Strain.
-// The effect of a Sequence is scripts/skills/effects/ssu_<key>_sequence_effect, its texts are ::Mod_Sellswords.Strings.ssu_<key>_sequence_effect
-::Mod_Sellswords.Sequences <- {
+// The effect of a Sequence is scripts/skills/effects/ssu_<key>_sequence_effect, its texts are ::SSU.Strings.ssu_<key>_sequence_effect
+::SSU.Sequences <- {
 	alp = {
 		Flag = "alp",
 		StrongFlag = "alp_d"
@@ -56,9 +56,9 @@
 };
 
 // gives _actor the Sequence, or its stronger Strain. The stronger Strain always comes with everything of the weaker one
-::Mod_Sellswords.addSequence <- function (_actor, _sequence, _isStrong) {
+::SSU.addSequence <- function (_actor, _sequence, _isStrong) {
 
-	local def = ::Mod_Sellswords.Sequences[_sequence];
+	local def = ::SSU.Sequences[_sequence];
 	_actor.getFlags().add(def.Flag);
 
 	if (_isStrong && def.StrongFlag != null)
@@ -77,7 +77,7 @@
 };
 
 // adds the skill at _script unless the character already has the one with _id
-::Mod_Sellswords.addSequenceSkill <- function (_actor, _id, _script) {
+::SSU.addSequenceSkill <- function (_actor, _id, _script) {
 
 	if (!_actor.getSkills().hasSkill(_id))
 		_actor.getSkills().add(::new(_script));
@@ -85,7 +85,7 @@
 
 // perks of a Sequence are free. Brothers also get them shown in their perk tree
 // a brother who already bought the perk gets the perk point back, the perk is then marked as not refundable so this happens only once
-::Mod_Sellswords.addSequencePerk <- function (_actor, _perk, _row) {
+::SSU.addSequencePerk <- function (_actor, _perk, _row) {
 
 	if (typeof _actor == "instance")
 		_actor = _actor.get();
@@ -115,7 +115,7 @@
 	::Legends.Perks.grant(_actor, _perk);
 };
 
-::Mod_Sellswords.checkSequence <- function (_actor, _flag) {
+::SSU.checkSequence <- function (_actor, _flag) {
 
 	local time = 0.0;
 	if (("State" in this.World) && this.World.State != null && this.World.State.getCombatStartTime() != 0)
@@ -157,9 +157,9 @@
 	}
 };
 
-::Mod_Sellswords.doPotionDrop <- function (_killer, _skill, _tile, _fatalityType, chance, item) {
+::SSU.doPotionDrop <- function (_killer, _skill, _tile, _fatalityType, chance, item) {
 
-	if ((_tile != null && (_killer == null || ::Mod_Sellswords.AllLootDrops)) || (_killer != null && _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals))
+	if ((_tile != null && (_killer == null || ::SSU.AllLootDrops)) || (_killer != null && _killer.getFaction() == this.Const.Faction.Player || _killer.getFaction() == this.Const.Faction.PlayerAnimals))
 	{
 		local count = 0.0;
 		local roster = ::World.getPlayerRoster().getAll();
@@ -186,7 +186,7 @@
 	}
 };
 
-::Mod_Sellswords.doHostileSequencePotionDrop <- function(_killer, _skill, _tile, _fatalityType, _actor) {
+::SSU.doHostileSequencePotionDrop <- function(_killer, _skill, _tile, _fatalityType, _actor) {
 	local drops = [
 		["serpent", 5, "serpent"],
 		["direwolf", 5, "direwolf"],
@@ -205,20 +205,20 @@
 		if (!_actor.getFlags().has(drop[0]))
 			continue;
 
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, drop[1], "scripts/items/misc/anatomist/ssu_" + drop[2] + "_sequence_item");
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, drop[1], "scripts/items/misc/anatomist/ssu_" + drop[2] + "_sequence_item");
 		return;
 	}
 }
 
 // Sequences of hostile humans. Besides the Sequence itself they get a few perks in place of what a brother would have picked
-::Mod_Sellswords.add_serpent <- function (_actor, complete) {
+::SSU.add_serpent <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "serpent", false);
+	::SSU.addSequence(_actor, "serpent", false);
 };
 
-::Mod_Sellswords.add_direwolf <- function (_actor, complete) {
+::SSU.add_direwolf <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "direwolf", complete);
+	::SSU.addSequence(_actor, "direwolf", complete);
 
 	if (complete)
 	{
@@ -227,52 +227,52 @@
 	}
 };
 
-::Mod_Sellswords.add_ghoul <- function (_actor, complete) {
+::SSU.add_ghoul <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "ghoul", complete);
+	::SSU.addSequence(_actor, "ghoul", complete);
 	_actor.getSkills().add(this.new("scripts/skills/perks/perk_legend_alert"));
 	_actor.getSkills().add(this.new("scripts/skills/perks/perk_killing_frenzy"));
 };
 
-::Mod_Sellswords.add_spider <- function (_actor, complete) {
+::SSU.add_spider <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "spider", complete);
+	::SSU.addSequence(_actor, "spider", complete);
 
 	if (complete)
 		_actor.getSkills().add(this.new("scripts/skills/perks/perk_nimble"));
 };
 
-::Mod_Sellswords.add_unhold <- function (_actor, complete) {
+::SSU.add_unhold <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "unhold", complete);
+	::SSU.addSequence(_actor, "unhold", complete);
 	_actor.getSkills().add(this.new("scripts/skills/perks/perk_colossus"));
 };
 
-::Mod_Sellswords.add_orc <- function (_actor, complete) {
+::SSU.add_orc <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "orc", complete);
+	::SSU.addSequence(_actor, "orc", complete);
 };
 
-::Mod_Sellswords.add_necrosavant <- function (_actor, complete) {
+::SSU.add_necrosavant <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "vampire", complete);
+	::SSU.addSequence(_actor, "vampire", complete);
 
 	if (complete)
 		_actor.getSkills().add(this.new("scripts/skills/actives/darkflight"));
 };
 
-::Mod_Sellswords.add_goblin <- function (_actor, complete) {
+::SSU.add_goblin <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "goblin", false);
+	::SSU.addSequence(_actor, "goblin", false);
 	_actor.getSkills().add(this.new("scripts/skills/perks/perk_footwork"));
 };
 
-::Mod_Sellswords.add_basilisk <- function (_actor, complete) {
+::SSU.add_basilisk <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "basilisk", complete);
+	::SSU.addSequence(_actor, "basilisk", complete);
 };
 
-::Mod_Sellswords.add_hyena <- function (_actor, complete) {
+::SSU.add_hyena <- function (_actor, complete) {
 
-	::Mod_Sellswords.addSequence(_actor, "hyena", complete);
+	::SSU.addSequence(_actor, "hyena", complete);
 };

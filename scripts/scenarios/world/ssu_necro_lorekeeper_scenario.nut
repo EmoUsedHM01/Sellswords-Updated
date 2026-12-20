@@ -3,8 +3,8 @@ this.ssu_necro_lorekeeper_scenario <- this.inherit("scripts/scenarios/world/star
 	function create()
 	{
 		this.m.ID = "scenario.ssu_necro_lorekeeper";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_scenario.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_scenario.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_lorekeeper_scenario.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_lorekeeper_scenario.Description;
 		this.m.Difficulty = 4;
 		this.m.Order = 312;
 		this.m.IsFixedLook = true;
@@ -44,7 +44,7 @@ this.ssu_necro_lorekeeper_scenario <- this.inherit("scripts/scenarios/world/star
 		bro.getSkills().add(this.new("scripts/skills/traits/legend_fleshless_trait"));
 		bro.getSkills().add(this.new("scripts/skills/perks/perk_legend_possession"));
 		bro.getSkills().add(this.new("scripts/skills/perks/perk_ssu_necro_summon_skeleton"));
-		bro.setTitle(::Mod_Sellswords.Strings.ssu_necro_lorekeeper_scenario.Title);
+		bro.setTitle(::SSU.Strings.ssu_necro_lorekeeper_scenario.Title);
 
 		bro = roster.create("scripts/entity/tactical/ssu_necro_undead_player");
 		bro.setStartValuesEx(this.Const.Necro.CommonUndeadBackgrounds);

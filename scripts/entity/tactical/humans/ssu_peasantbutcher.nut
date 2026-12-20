@@ -142,7 +142,7 @@ this.ssu_peasantbutcher <- this.inherit("scripts/entity/tactical/human", {
 			}
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);	
 		
 		if (dc <= 25)
 		{

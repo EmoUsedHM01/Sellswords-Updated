@@ -6,8 +6,8 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 	{
 		this.legend_spawn_skill.create();
 		this.m.ID = "actives.ssu_necro_summon_skeleton_skill";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_summon_skeleton.Name1;
+		this.m.Description = ::SSU.Strings.ssu_necro_summon_skeleton.Description;
 		this.m.Icon = "skills/ssu_active_summon_skeleton.png";
 		this.m.IconDisabled = "skills/ssu_active_summon_skeleton_sw.png";
 		this.m.Overlay = "ssu_active_summon_skeleton";
@@ -39,19 +39,19 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip1
+			text = ::SSU.Strings.ssu_necro_summon_skeleton.Tooltip1
 		}]);
 		ret.extend([{
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip2
+			text = ::SSU.Strings.ssu_necro_summon_skeleton.Tooltip2
 		}]);
 		ret.extend([{
 			id = 8,
 			type = "text",
 			icon = "ui/icons/miniboss.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip3, this.getNumberOfSpawnsAvailable())
+			text = ::SSU.text(::SSU.Strings.ssu_necro_summon_skeleton.Tooltip3, this.getNumberOfSpawnsAvailable())
 		}]);
 		if (resolve >= 120)
 		{
@@ -59,7 +59,7 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 				id = 9,
 				type = "text",
 				icon = "ui/icons/miniboss.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip4
+				text = ::SSU.Strings.ssu_necro_summon_skeleton.Tooltip4
 			}]);
 		}
 		else if (resolve >= 60)
@@ -68,7 +68,7 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 				id = 10,
 				type = "text",
 				icon = "ui/icons/miniboss.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip5
+				text = ::SSU.Strings.ssu_necro_summon_skeleton.Tooltip5
 			}]);
 		}
 		else 
@@ -77,7 +77,7 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 				id = 11,
 				type = "text",
 				icon = "ui/icons/miniboss.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Tooltip6
+				text = ::SSU.Strings.ssu_necro_summon_skeleton.Tooltip6
 			}]);
 		}
 		
@@ -128,7 +128,7 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 			entity.setFaction(this.Const.Faction.PlayerAnimals);
 
 		entity.setItem(spawnItem);
-		entity.setName(::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Name2);
+		entity.setName(::SSU.Strings.ssu_necro_summon_skeleton.Name2);
 		entity.assignRandomEquipment();
 		entity.riseFromGround();
 		entity.getFlags().add("IsSummoned", true);
@@ -145,7 +145,7 @@ this.ssu_necro_summon_skeleton <- this.inherit("scripts/skills/actives/legend_sp
 		for (local i = 0; i < this.m.Casts; ++i)
 		{
 			actor.checkMorale(-1, 0, this.Const.MoraleCheckType.MentalAttack);
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_summon_skeleton.Log, this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_summon_skeleton.Log, this.Const.UI.getColorizedEntityName(actor)));
 		}
 		
 		this.Sound.play("sounds/enemies/horrific_scream_01.wav", this.Const.Sound.Volume.RacialEffect * 0.5, actor.getPos());

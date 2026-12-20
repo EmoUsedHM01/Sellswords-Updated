@@ -5,8 +5,8 @@ this.ssu_knightly_fullhelm <- this.inherit("scripts/items/legend_helmets/legend_
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Helm;
 		this.m.ID = "armor.head.ssu_knightly_fullhelm";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_knightly_fullhelm.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_knightly_fullhelm.Description;
+		this.m.Name = ::SSU.Strings.ssu_knightly_fullhelm.Name;
+		this.m.Description = ::SSU.Strings.ssu_knightly_fullhelm.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			0
@@ -50,7 +50,7 @@ this.ssu_knightly_fullhelm <- this.inherit("scripts/items/legend_helmets/legend_
 			id = 6,
 			type = "text",
 			icon = "ui/icons/health.png",
-			text = ::Mod_Sellswords.Strings.ssu_knightly_fullhelm.Tooltip
+			text = ::SSU.Strings.ssu_knightly_fullhelm.Tooltip
 		});
 	}
 	

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/legend_stollwurm", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/legend_stollwurm", function ( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -32,7 +32,7 @@
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 5.0;
 		local item = "scripts/items/misc/anatomist/ssu_stollwurm_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

@@ -6,8 +6,8 @@ this.ssu_orc_sword <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_orc_sword";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_orc_sword.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_orc_sword.Description;
+		this.m.Name = ::SSU.Strings.ssu_orc_sword.Name;
+		this.m.Description = ::SSU.Strings.ssu_orc_sword.Description;
 		this.m.IconLarge = "weapons/melee/ssu_orc_sword.png";
 		this.m.Icon = "weapons/melee/ssu_orc_sword_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Sword;

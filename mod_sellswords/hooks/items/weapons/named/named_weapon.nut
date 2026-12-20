@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/named_weapon", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/named_weapon", function ( q ) {
 	q.m.IsAllowedRandomizeValues <- true;
 
 	q.randomizeValues = @(__original) function()

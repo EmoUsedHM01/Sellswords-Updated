@@ -10,7 +10,7 @@ this.ssu_dryad_lindy <- this.inherit("scripts/entity/tactical/actor", {
 		DistortAnimationStartTimeA = 0,
 		IsFlipping = false,
 		Tail = null,
-		Name = ::Mod_Sellswords.Strings.ssu_dryad_lindy.Name1
+		Name = ::SSU.Strings.ssu_dryad_lindy.Name1
 	},
 	function create()
 	{
@@ -254,7 +254,7 @@ this.ssu_dryad_lindy <- this.inherit("scripts/entity/tactical/actor", {
 		if (this.m.Tail != null && !this.m.Tail.isNull() && this.m.Tail.isAlive())
 		{
 			this.m.Tail.setFaction(_f);
-			this.m.Tail.m.Name = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_lindy.Name2, this.m.Name);
+			this.m.Tail.m.Name = ::SSU.text(::SSU.Strings.ssu_dryad_lindy.Name2, this.m.Name);
 		}
 	}
 

@@ -1,8 +1,8 @@
 // Blueprint definitions, each blueprint script reads its own with ::Legends.Blueprints.onCreate
-::Mod_Sellswords.Blueprint <- {};
+::SSU.Blueprint <- {};
 
 // lets a blueprint require a skill that has no Legends definition
-::Mod_Sellswords.ScriptRequirement <- {
+::SSU.ScriptRequirement <- {
 	function new( _script )
 	{
 		return ::new(_script);
@@ -214,8 +214,8 @@
 		],
 		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
-			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement],
-			["scripts/skills/special/ssu_necro_alchemy", ::Mod_Sellswords.ScriptRequirement]
+			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::SSU.ScriptRequirement],
+			["scripts/skills/special/ssu_necro_alchemy", ::SSU.ScriptRequirement]
 		]
 	},
 	SsuNecroZombiePotion = {
@@ -231,8 +231,8 @@
 		],
 		Category = ::Legends.Profession.LegendAlchemy,
 		AlternativeRequirements = [
-			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::Mod_Sellswords.ScriptRequirement],
-			["scripts/skills/special/ssu_necro_alchemy", ::Mod_Sellswords.ScriptRequirement]
+			["scripts/skills/backgrounds/ssu_necro_lorekeeper", ::SSU.ScriptRequirement],
+			["scripts/skills/special/ssu_necro_alchemy", ::SSU.ScriptRequirement]
 		]
 	},
 	SsuSalad = {
@@ -279,4 +279,4 @@
 		Category = ::Legends.Profession.LegendLeatherworking,
 		ProfessionRequired = true
 	}
-}, ::Mod_Sellswords.Blueprint);
+}, ::SSU.Blueprint);

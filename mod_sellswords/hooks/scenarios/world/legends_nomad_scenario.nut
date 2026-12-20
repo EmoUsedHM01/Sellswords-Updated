@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/legends_nomad_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/legends_nomad_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		local S = ::Mod_Sellswords.Strings.legends_nomad_scenario;
+		local S = ::SSU.Strings.legends_nomad_scenario;
 		local desc = ::MSU.String.replace(this.m.Description, S.InterloperOld, S.InterloperNew);
 		if (desc.len() >= 4 && desc.slice(-4) == "[/p]")
 			desc = desc.slice(0, -4) + "\n" + S.DirtyFighters + "[/p]";

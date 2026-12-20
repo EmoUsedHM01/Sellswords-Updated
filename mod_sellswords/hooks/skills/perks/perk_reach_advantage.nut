@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_reach_advantage", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_reach_advantage", function ( q ) {
 
 	q.onTurnStart = @( __original ) function ()
 	{

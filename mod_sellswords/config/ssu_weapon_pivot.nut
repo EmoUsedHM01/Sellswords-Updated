@@ -1,4 +1,4 @@
-::Mod_Sellswords.WeaponPivot <- {
+::SSU.WeaponPivot <- {
 	// the point a lowered weapon turns around when its brush has none, measured from the middle of the weapon sprite
 	// this is the point the vanilla spears use
 	X = 20,		// pixels towards where the unit is facing
@@ -54,14 +54,14 @@
 	}
 };
 
-::Mod_Sellswords.WeaponPivot.getName <- function( _brush )
+::SSU.WeaponPivot.getName <- function( _brush )
 {
 	local i = _brush.find("_bloodied");
 	return i == null ? _brush : _brush.slice(0, i);
 }
 
 // null when the brush turns the weapon around the right point by itself
-::Mod_Sellswords.WeaponPivot.get <- function( _brush )
+::SSU.WeaponPivot.get <- function( _brush )
 {
 	local name = this.getName(_brush);
 
@@ -74,7 +74,7 @@
 	return [this.X, this.Y];
 }
 
-::Mod_Sellswords.WeaponPivot.getOffset <- function( _pivot, _degrees )
+::SSU.WeaponPivot.getOffset <- function( _pivot, _degrees )
 {
 	local a = _degrees * 0.0174533;
 	local a2 = a * a;

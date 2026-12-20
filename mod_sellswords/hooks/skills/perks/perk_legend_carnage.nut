@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_legend_carnage", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_legend_carnage", function ( q ) {
 	// todo
 	q.getBleeders <- function()
 	{

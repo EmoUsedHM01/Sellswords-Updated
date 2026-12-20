@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/desert_stalker", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/desert_stalker", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -44,7 +44,7 @@
 				this.m.Items.equip(this.new("scripts/items/ammo/quiver_of_arrows"));
 				break;
 		}
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 6);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 6);
 	}
 
 	q.makeMiniboss = @(__original) function()

@@ -6,14 +6,14 @@ this.ssu_necro_lorekeeper_intro_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_intro_event.Text1,
+			Text = ::SSU.Strings.ssu_necro_lorekeeper_intro_event.Text1,
 			Image = "",
 			Banner = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_intro_event.Text2,
+					Text = ::SSU.Strings.ssu_necro_lorekeeper_intro_event.Text2,
 					function getResult( _event )
 					{
 						return 0;
@@ -35,7 +35,7 @@ this.ssu_necro_lorekeeper_intro_event <- this.inherit("scripts/events/event", {
 
 	function onPrepare()
 	{
-		this.m.Title = ::Mod_Sellswords.Strings.ssu_necro_lorekeeper_intro_event.Title;
+		this.m.Title = ::SSU.Strings.ssu_necro_lorekeeper_intro_event.Title;
 	}
 
 	function onPrepareVariables( _vars )

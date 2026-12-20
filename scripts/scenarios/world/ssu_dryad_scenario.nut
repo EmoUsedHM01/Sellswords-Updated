@@ -3,8 +3,8 @@ this.ssu_dryad_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 	function create()
 	{
 		this.m.ID = "scenario.ssu_dryad";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_scenario.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_scenario.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_scenario.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_scenario.Description;
 		this.m.Difficulty = 2;
 		this.m.Order = 712;
 		this.m.IsFixedLook = true;
@@ -41,7 +41,7 @@ this.ssu_dryad_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		bros[0].setStartValuesEx([
 			"ssu_dryad_avatar_background"
 		]);
-		bros[0].getBackground().m.RawDescription = ::Mod_Sellswords.Strings.ssu_dryad_scenario.RawDescription;
+		bros[0].getBackground().m.RawDescription = ::SSU.Strings.ssu_dryad_scenario.RawDescription;
 		bros[0].getSkills().add(this.new("scripts/skills/traits/player_character_trait"));
 		bros[0].getSkills().add(this.new("scripts/skills/perks/perk_pathfinder"));
 		bros[0].getSprite("socket").setBrush("ssu_bust_base_dryad");

@@ -3,8 +3,8 @@ this.ssu_necro_banshee_scream <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.legend_banshee_scream";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_banshee_scream.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_banshee_scream.Description;
 		this.m.KilledString = "Frightened to death";
 		this.m.Icon = "skills/ssu_active_banshee.png";
 		this.m.IconDisabled = "skills/ssu_active_banshee_sw.png";
@@ -42,25 +42,25 @@ this.ssu_necro_banshee_scream <- this.inherit("scripts/skills/skill", {
 				id = 4,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Tooltip1, damage_regular_min, damage_regular_max)
+				text = ::SSU.text(::SSU.Strings.ssu_necro_banshee_scream.Tooltip1, damage_regular_min, damage_regular_max)
 			},
 			{
 				id = 5,
 				type = "text",
 				icon = "ui/icons/vision.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Tooltip2, this.getMaxRange())
+				text = ::SSU.text(::SSU.Strings.ssu_necro_banshee_scream.Tooltip2, this.getMaxRange())
 			},
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Tooltip3
+				text = ::SSU.Strings.ssu_necro_banshee_scream.Tooltip3
 			},
 			{
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Tooltip4
+				text = ::SSU.Strings.ssu_necro_banshee_scream.Tooltip4
 			}
 		]);
 
@@ -70,7 +70,7 @@ this.ssu_necro_banshee_scream <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		if (!_user.isHiddenToPlayer() || _targetTile.IsVisibleForPlayer)
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Log1, this.Const.UI.getColorizedEntityName(_user)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_banshee_scream.Log1, this.Const.UI.getColorizedEntityName(_user)));
 
 		local target = _targetTile.getEntity();
 		local hit = false;
@@ -103,7 +103,7 @@ this.ssu_necro_banshee_scream <- this.inherit("scripts/skills/skill", {
 			target.getSkills().add(this.new("scripts/skills/effects/horrified_effect"));
 
 			if (!_user.isHiddenToPlayer() && !target.isHiddenToPlayer())
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_necro_banshee_scream.Log2, this.Const.UI.getColorizedEntityName(target)));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_necro_banshee_scream.Log2, this.Const.UI.getColorizedEntityName(target)));
 		}
 
 		return true;

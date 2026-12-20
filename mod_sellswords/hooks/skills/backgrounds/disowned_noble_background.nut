@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/disowned_noble_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/disowned_noble_background", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{

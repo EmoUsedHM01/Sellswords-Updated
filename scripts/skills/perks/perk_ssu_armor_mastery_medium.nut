@@ -24,13 +24,13 @@ this.perk_ssu_armor_mastery_medium <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_medium.Tooltip1, bonus)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_medium.Tooltip1, bonus)
 			});
 			tooltip.push({
 				id = 6,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_armor_mastery_medium.Tooltip2, bonus)
+				text = ::SSU.text(::SSU.Strings.perk_ssu_armor_mastery_medium.Tooltip2, bonus)
 			});
 		}
 		else if (this.getContainer().getActor().getBodyItem() == null)
@@ -39,7 +39,7 @@ this.perk_ssu_armor_mastery_medium <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_armor_mastery_medium.Tooltip3
+				text = ::SSU.Strings.perk_ssu_armor_mastery_medium.Tooltip3
 			});
 		}
 		else
@@ -48,7 +48,7 @@ this.perk_ssu_armor_mastery_medium <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_armor_mastery_medium.Tooltip4
+				text = ::SSU.Strings.perk_ssu_armor_mastery_medium.Tooltip4
 			});
 		}
 

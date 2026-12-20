@@ -16,7 +16,7 @@ this.ssu_named_noble_mail_armor <- this.inherit("scripts/items/legend_armor/lege
 			"Noble Mail",
 			"Fencing Mail"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_noble_mail_armor.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_noble_mail_armor.Description;
 		this.m.ArmorDescription = "This piece of light mail armor was once the personal item of a well known fencing master. It is as light as a tunic, but protects all vital body parts.";
 		this.m.Variant = 100;
 		this.updateVariant();

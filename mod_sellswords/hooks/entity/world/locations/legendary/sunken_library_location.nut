@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/world/locations/legendary/sunken_library_location", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/world/locations/legendary/sunken_library_location", function( q ) {
 
 	q.onEnter = @(__original) function()
 	{

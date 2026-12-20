@@ -31,7 +31,7 @@ this.perk_ssu_hitpoints <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_hitpoints.Tooltip, currentPercent)
+			text = ::SSU.text(::SSU.Strings.perk_ssu_hitpoints.Tooltip, currentPercent)
 		});
 
 		return tooltip;

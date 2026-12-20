@@ -1,22 +1,22 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/legend_line_them_up_skill", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/legend_line_them_up_skill", function ( q ) {
 
 	q.m.IsSsuAimed <- false;
 
 	// only matchlocks loaded with a powder bag line them up
 	q.isSsuAvailable <- function()
 	{
-		return ::Mod_Sellswords.Firearms.isMatchlock(this.getItem()) && ::Mod_Sellswords.Firearms.usesPowder(this.getContainer().getActor());
+		return ::SSU.Firearms.isArquebus(this.getItem()) && ::SSU.Firearms.usesPowder(this.getContainer().getActor());
 	}
 
 	q.getSsuTargets <- function()
 	{
-		return ::Mod_Sellswords.Firearms.isSpecialized(this.getContainer().getActor().getCurrentProperties()) ? 4 : 3;
+		return ::SSU.Firearms.isSpecialized(this.getContainer().getActor().getCurrentProperties()) ? 4 : 3;
 	}
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.legend_line_them_up_skill.Description;
+		this.m.Description = ::SSU.Strings.legend_line_them_up_skill.Description;
 	}
 
 	q.getTooltip = @(__original) function()
@@ -27,18 +27,18 @@
 			id = 10,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_line_them_up_skill.Tooltip1, this.getSsuTargets())
+			text = ::SSU.text(::SSU.Strings.legend_line_them_up_skill.Tooltip1, this.getSsuTargets())
 		});
-		tooltip.push(::Mod_Sellswords.Firearms.getAmmoTooltip(8, actor));
+		tooltip.push(::SSU.Firearms.getAmmoTooltip(8, actor));
 
 		if (!this.getItem().isLoaded())
-			tooltip.push(::Mod_Sellswords.Firearms.getReloadTooltip(9));
+			tooltip.push(::SSU.Firearms.getReloadTooltip(9));
 
-		if (::Mod_Sellswords.Firearms.hasTakeAim(actor))
-			tooltip.push(::Mod_Sellswords.Firearms.getTakeAimTooltip(6, ::Mod_Sellswords.Strings.legend_line_them_up_skill.TakeAim));
+		if (::SSU.Firearms.hasTakeAim(actor))
+			tooltip.push(::SSU.Firearms.getTakeAimTooltip(6, ::SSU.Strings.legend_line_them_up_skill.TakeAim));
 
 		if (this.getContainer().hasPerk(::Legends.Perk.LegendBarrage))
-			tooltip.push(::Mod_Sellswords.Firearms.getBarrageTooltip(7));
+			tooltip.push(::SSU.Firearms.getBarrageTooltip(7));
 
 		return tooltip;
 	}
@@ -58,11 +58,11 @@
 	q.onAfterUpdate = @(__original) function( _properties )
 	{
 		__original(_properties);
-		this.m.FatigueCostMult = ::Mod_Sellswords.Firearms.isSpecialized(_properties) ? ::Const.Combat.WeaponSpecFatigueMult : 1.0;
+		this.m.FatigueCostMult = ::SSU.Firearms.isSpecialized(_properties) ? ::Const.Combat.WeaponSpecFatigueMult : 1.0;
 
 		// the scatter falls 2 tiles short of a single shot
 		if (this.getItem() != null)
-			this.m.MaxRange = ::Math.max(2, this.getItem().getRangeMax() - 2) + (::Mod_Sellswords.Firearms.isSpecialized(_properties) ? 1 : 0);
+			this.m.MaxRange = ::Math.max(2, this.getItem().getRangeMax() - 2) + (::SSU.Firearms.isSpecialized(_properties) ? 1 : 0);
 	}
 
 	q.getAffectedTiles = @(__original) function( _targetTile )
@@ -88,7 +88,7 @@
 
 	q.onUse = @(__original) function( _user, _targetTile )
 	{
-		this.m.IsSsuAimed = ::Mod_Sellswords.Firearms.consumeTakeAim(_user);
+		this.m.IsSsuAimed = ::SSU.Firearms.consumeTakeAim(_user);
 		return __original(_user, _targetTile);
 	}
 
@@ -99,7 +99,7 @@
 			_tag.Targets = _tag.Targets.filter(@(_idx, _tile) !_tile.IsOccupiedByActor || !_tile.getEntity().isAlliedWith(_tag.User));
 
 		this.m.IsSsuAimed = false;
-		local hits = ::Legends.S.isEntityNullOrDead(_tag.User) ? 1 : ::Mod_Sellswords.Firearms.getHits(_tag.User);
+		local hits = ::Legends.S.isEntityNullOrDead(_tag.User) ? 1 : ::SSU.Firearms.getHits(_tag.User);
 
 		for (local i = 0; i < hits; ++i)
 			__original(_tag);

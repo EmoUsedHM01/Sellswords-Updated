@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/skill_container", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/skill_container", function ( q ) {
 
 	q.m.SsuAssistanceSkillCount <- 0;
 

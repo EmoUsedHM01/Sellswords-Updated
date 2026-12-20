@@ -6,7 +6,7 @@ this.ssu_distracted_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_distracted";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_distracted_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_distracted_effect.Name;
 		this.m.Icon = "skills/status_effect_122.png";
 		this.m.IconMini = "status_effect_122_mini";
 		this.m.Overlay = "status_effect_122";
@@ -18,7 +18,7 @@ this.ssu_distracted_effect <- this.inherit("scripts/skills/skill", {
 	
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_distracted_effect.Text, this.m.Count);
+		return ::SSU.text(::SSU.Strings.ssu_distracted_effect.Text, this.m.Count);
 	}	
 
 	function getName()
@@ -50,13 +50,13 @@ this.ssu_distracted_effect <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_distracted_effect.Tooltip1, this.m.ValidStack)
+				text = ::SSU.text(::SSU.Strings.ssu_distracted_effect.Tooltip1, this.m.ValidStack)
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/ranged_skill.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_distracted_effect.Tooltip2, this.m.ValidStack)
+				text = ::SSU.text(::SSU.Strings.ssu_distracted_effect.Tooltip2, this.m.ValidStack)
 			}
 		];
 	}
@@ -68,7 +68,7 @@ this.ssu_distracted_effect <- this.inherit("scripts/skills/skill", {
 		{
 			if (!this.getContainer().getActor().isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_distracted_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_distracted_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 			}
 
 			return;

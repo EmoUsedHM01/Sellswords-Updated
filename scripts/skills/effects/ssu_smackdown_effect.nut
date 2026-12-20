@@ -5,7 +5,7 @@ this.ssu_smackdown_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_smackdown";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_smackdown_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_smackdown_effect.Name;
 		this.m.Icon = "ui/perks/legend_vala_trance_mastery.png";
 		this.m.IconMini = "ssu_smackdown_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;

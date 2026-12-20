@@ -4,13 +4,13 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_legendary_spear";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_legendary_spear.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_legendary_spear.Description;
+		this.m.Name = ::SSU.Strings.ssu_legendary_spear.Name;
+		this.m.Description = ::SSU.Strings.ssu_legendary_spear.Description;
 		this.m.IconLarge = "weapons/melee/ssu_ghost_spear.png";
 		this.m.Icon = "weapons/melee/ssu_ghost_spear_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_legendary_spear.Categories;
+		this.m.Categories = ::SSU.Strings.ssu_legendary_spear.Categories;
 		this.m.ItemType = this.Const.Items.ItemType.Weapon | this.Const.Items.ItemType.MeleeWeapon | this.Const.Items.ItemType.TwoHanded | ::Const.Items.ItemType.Legendary;
 		this.m.IsAoE = true;
 		this.m.AddGenericSkill = true;
@@ -40,13 +40,13 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/ssu_legendary_weapon.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_spear.Tooltip1
+			text = ::SSU.Strings.ssu_legendary_spear.Tooltip1
 		});
 		result.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_legendary_spear.Tooltip2
+			text = ::SSU.Strings.ssu_legendary_spear.Tooltip2
 		});
 
 		return result;

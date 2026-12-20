@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/split_axe", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/split_axe", function ( q ) {
 
 	q.create = @(__original) function()
 	{

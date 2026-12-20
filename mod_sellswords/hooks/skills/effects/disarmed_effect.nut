@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/disarmed_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/disarmed_effect", function ( q ) {
 
 	q.onAdded = @(__original) function()
 	{
@@ -8,7 +8,7 @@
 		{
 			if (!this.getContainer().getActor().isHiddenToPlayer())
 			{
-				this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.disarmed_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.disarmed_effect.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor())));
 			}
 
 			this.removeSelf();

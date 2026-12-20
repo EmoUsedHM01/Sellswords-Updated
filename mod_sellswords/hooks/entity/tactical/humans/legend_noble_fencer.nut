@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/humans/legend_noble_fencer", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_noble_fencer", function( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -64,7 +64,7 @@
 		{
 			this.m.Items.equip(this.new("scripts/items/weapons/fencing_sword"));
 		}
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);		
 		
 		if (dc <= 60)
 		{

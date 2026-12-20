@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/spider_poison_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/spider_poison_effect", function ( q ) {
 
 	q.getDamage = @(__original) function()
 	{

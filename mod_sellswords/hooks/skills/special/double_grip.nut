@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/special/double_grip", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/special/double_grip", function ( q ) {
 
 	q.getTooltip = @(__original) function ()
 	{
@@ -13,7 +13,7 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.double_grip.Tooltip, cof)
+				text = ::SSU.text(::SSU.Strings.double_grip.Tooltip, cof)
 			});
 		}
 		return ret;

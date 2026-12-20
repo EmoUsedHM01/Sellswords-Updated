@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/actives/throw_smoke_bomb_skill", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/actives/throw_smoke_bomb_skill", function( q ) {
 	q.onAfterUpdate = @( __original ) function( _properties )
 	{
 		__original(_properties);

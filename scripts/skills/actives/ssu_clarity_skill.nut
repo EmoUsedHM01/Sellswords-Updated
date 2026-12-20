@@ -5,8 +5,8 @@ this.ssu_clarity_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_clarity";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_clarity_skill.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_clarity_skill.Description;
+		this.m.Name = ::SSU.Strings.ssu_clarity_skill.Name;
+		this.m.Description = ::SSU.Strings.ssu_clarity_skill.Description;
 		this.m.Icon = "skills/ssu_clarity_skill.png";
 		this.m.IconDisabled = "skills/ssu_clarity_skill_bw.png";
 		this.m.Overlay = "ssu_clarity";

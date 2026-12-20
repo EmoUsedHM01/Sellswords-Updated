@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/companion_ranged_southern_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/companion_ranged_southern_background", function ( q ) {
 
 	q.onAddEquipment = @(__original) function()
 	{

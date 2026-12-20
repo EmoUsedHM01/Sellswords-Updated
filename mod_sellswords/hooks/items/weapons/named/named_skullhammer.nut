@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/named_skullhammer", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/named_skullhammer", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		this.m.IsAgainstShields = true;
 		this.m.IsAoE = true;
 		this.m.ShieldDamage = 30;

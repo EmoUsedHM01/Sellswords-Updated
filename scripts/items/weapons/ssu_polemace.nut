@@ -4,9 +4,9 @@ this.ssu_polemace <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_polemace";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_polemace.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_polemace.Description;
-		this.m.Categories = ::Mod_Sellswords.Strings.ssu_polemace.Categories;
+		this.m.Name = ::SSU.Strings.ssu_polemace.Name;
+		this.m.Description = ::SSU.Strings.ssu_polemace.Description;
+		this.m.Categories = ::SSU.Strings.ssu_polemace.Categories;
 		this.m.IconLarge = "weapons/melee/ssu_refined_polemace_01.png";
 		this.m.Icon = "weapons/melee/ssu_refined_polemace_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;

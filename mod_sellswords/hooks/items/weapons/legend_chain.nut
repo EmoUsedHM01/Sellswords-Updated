@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/legend_chain", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/legend_chain", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

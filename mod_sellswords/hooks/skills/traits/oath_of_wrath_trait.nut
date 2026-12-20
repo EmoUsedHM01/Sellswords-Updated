@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/traits/oath_of_wrath_trait", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/traits/oath_of_wrath_trait", function( q ) {
 	
 	q.getTooltip = @(__original) function()
 	{
@@ -8,7 +8,7 @@
 		{
 			if (tooltip.id == 10) continue;
 
-			tooltip.text = ::Mod_Sellswords.Strings.oath_of_wrath_trait.Tooltip;
+			tooltip.text = ::SSU.Strings.oath_of_wrath_trait.Tooltip;
 			break;
 		}
 

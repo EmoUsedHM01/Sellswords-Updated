@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/free_greenskin_prisoners_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/free_greenskin_prisoners_contract", function(q)
 {
 	q.createScreens = @( __original ) function()
 	{
@@ -9,7 +9,7 @@
 			switch(screen.ID)
 			{
 			case "Battlesite2":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Let\'s get moving!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Let\'s get moving!", screen).getResult = function()
 				{
 					this.Contract.m.Destination.die();
 					this.Contract.m.Destination = null;
@@ -42,7 +42,7 @@
 							party = this.World.FactionManager.getFaction(camp.getFaction()).spawnEntity(tile, "Greenskin Horde", false, this.Const.World.Spawn.SsuGreenskinHordeenhanced, (105 + 0.15 * dc) * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
 						}							
 						party.getSprite("banner").setBrush(camp.getBanner());
-						party.setDescription(::Mod_Sellswords.Strings.free_greenskin_prisoners_contract.Description);
+						party.setDescription(::SSU.Strings.free_greenskin_prisoners_contract.Description);
 						party.setFootprintType(this.Const.World.FootprintsType.Orcs);
 						this.Contract.m.UnitsSpawned.push(party);
 						party.getLoot().ArmorParts = this.Math.rand(0, 25);
@@ -106,7 +106,7 @@
 				break;
 
 			case "Scouts":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("To arms!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("To arms!", screen).getResult = function()
 				{
 					local tile = this.World.State.getPlayer().getTile();
 					local p = this.Const.Tactical.CombatInfo.getClone();

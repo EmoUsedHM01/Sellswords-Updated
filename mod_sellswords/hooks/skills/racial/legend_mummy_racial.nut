@@ -1,10 +1,10 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/racial/legend_mummy_racial", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/racial/legend_mummy_racial", function( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Name = ::Mod_Sellswords.Strings.legend_mummy_racial.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.legend_mummy_racial.Description;
+		this.m.Name = ::SSU.Strings.legend_mummy_racial.Name;
+		this.m.Description = ::SSU.Strings.legend_mummy_racial.Description;
 		this.m.Icon = "skills/legend_curse_of_the_mummy_effect.png";
 		this.m.IconMini = "legend_curse_of_the_mummy_effect_mini";
 		this.m.Overlay = "legend_curse_of_the_mummy_effect";
@@ -33,7 +33,7 @@
 				id = 3,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.legend_mummy_racial.Tooltip
+				text = ::SSU.Strings.legend_mummy_racial.Tooltip
 			}
 		]);
 		return ret;

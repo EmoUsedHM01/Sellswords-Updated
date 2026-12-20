@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ai/tactical/behaviors/ai_engage_ranged", function ( q ) {
+::SSU.HooksMod.hook("scripts/ai/tactical/behaviors/ai_engage_ranged", function ( q ) {
 
 	// lets gunners close to the range of whichever attack their ammo gives them
 	q.m.PossibleSkills.extend([
@@ -11,7 +11,7 @@
 	{
 		local gun = _entity.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
 
-		if (!::Mod_Sellswords.Firearms.isFirearm(gun))
+		if (!::SSU.Firearms.isFirearm(gun))
 			return false;
 
 		foreach (id in ["actives.ssu_fire_shot", "actives.ssu_rapid_shots", ::Legends.Actives.getID(::Legends.Active.LegendLineThemUp)])

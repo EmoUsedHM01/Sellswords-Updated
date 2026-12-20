@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/ai/tactical/agents/military_melee_agent", function ( q ) {
+::SSU.HooksMod.hook("scripts/ai/tactical/agents/military_melee_agent", function ( q ) {
 
 	q.onAddBehaviors = @(__original) function()
 	{

@@ -24,7 +24,7 @@ foreach(script in [
 	"unhold_frost",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -59,7 +59,7 @@ foreach(script in [
 	"zombie_yeoman",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -85,7 +85,7 @@ foreach(script in [
 	"hyena_high",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -113,7 +113,7 @@ foreach(script in [
 	"lindwurm_tail",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -140,7 +140,7 @@ foreach(script in [
 	"legend_white_direwolf",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onInit = @( __original ) function()
 		{
@@ -167,7 +167,7 @@ foreach(script in [
 	"unhold_frost_armored",
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
+	::SSU.HooksMod.hook("scripts/entity/tactical/enemies/" + script, function ( q ) {
 
 		q.onTurnStart = @( __original ) function()
 		{

@@ -78,7 +78,7 @@ this.ssu_skeleton_pol <- this.inherit("scripts/entity/tactical/skeleton", {
 			this.m.Items.equip(this.new("scripts/items/weapons/ancient/warscythe"));
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 
 		if (this.m.Items.hasEmptySlot(this.Const.ItemSlot.Body))
 		{

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/flying_skull", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/flying_skull", function( q ) {
 
 	q.onActorKilled = @(__original) function(_actor, _tile, _skill)
 	{

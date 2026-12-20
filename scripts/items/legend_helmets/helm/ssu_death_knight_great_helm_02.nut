@@ -5,8 +5,8 @@ this.ssu_death_knight_great_helm_02 <- this.inherit("scripts/items/legend_helmet
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Helm;
 		this.m.ID = "armor.head.ssu_death_knight_great_helm_02";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_death_knight_great_helm_02.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_death_knight_great_helm_02.Description;
+		this.m.Name = ::SSU.Strings.ssu_death_knight_great_helm_02.Name;
+		this.m.Description = ::SSU.Strings.ssu_death_knight_great_helm_02.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

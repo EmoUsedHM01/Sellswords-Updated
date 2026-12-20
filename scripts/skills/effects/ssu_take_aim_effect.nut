@@ -5,8 +5,8 @@ this.ssu_take_aim_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_take_aim";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_take_aim_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_take_aim_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_take_aim_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_take_aim_effect.Description;
 		this.m.Icon = "ui/perks/ssu_take_aim.png";
 		this.m.IconMini = "ssu_take_aim_mini";
 		this.m.Overlay = "ssu_take_aim";
@@ -31,7 +31,7 @@ this.ssu_take_aim_effect <- this.inherit("scripts/skills/skill", {
 			}
 		];
 
-		foreach (i, text in ::Mod_Sellswords.Strings.ssu_take_aim.Bonuses)
+		foreach (i, text in ::SSU.Strings.ssu_take_aim.Bonuses)
 		{
 			ret.push({
 				id = 6 + i,

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/legend_orc_behemoth", function ( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/legend_orc_behemoth", function ( q ) {
 
 	q.onInit = @( __original ) function()
 	{
@@ -75,7 +75,7 @@
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 		}
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 
 		local helmet;
 		helmet = [
@@ -130,7 +130,7 @@
 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_true_believer"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 5);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 5);
 
 		return true;
 	}
@@ -140,7 +140,7 @@
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 2.5;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

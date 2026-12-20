@@ -2,6 +2,9 @@
 
 ## 9.1.0
 
+- The global table is now `::SSU`, `::Mod_Sellswords` still points at it for other mods
+  - every script under `mod_sellswords/` and `scripts/`
+
 - Changed the mechanics behind the roster for the hostile Sellsword company
   - `mod_sellswords/hooks/entity/world/entity_manager.nut`
 
@@ -43,6 +46,72 @@
   - `scripts/skills/perks/perk_ssu_rangeddefense.nut`
   - `scripts/skills/perks/perk_ssu_rangedskill.nut`
   - `scripts/skills/perks/perk_ssu_stamina.nut`
+
+- Renamed the Matchlock scripts and IDs to Arquebus
+  - `scripts/items/weapons/ssu_matchlock.nut` -> `scripts/items/weapons/ssu_arquebus.nut`
+  - `scripts/items/weapons/named/ssu_named_matchlock.nut` -> `scripts/items/weapons/named/ssu_named_arquebus.nut`
+  - `mod_sellswords/config/ssu_firearms.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/alchemist_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/entity/tactical/humans/ssu_arquebusier.nut`
+
+- Renamed the Rifleman and his cap to Arquebusier
+  - `scripts/entity/tactical/humans/ssu_rifleman.nut` -> `scripts/entity/tactical/humans/ssu_arquebusier.nut`
+  - `scripts/items/legend_helmets/vanity/ssu_riflemans_cap.nut` -> `scripts/items/legend_helmets/vanity/ssu_arquebusiers_cap.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+
+- Removed the SSU Reach Advantage perk and its effect, the Legends one is used instead
+  - `scripts/skills/perks/perk_ssu_reachadvantage.nut` (deleted)
+  - `scripts/skills/effects/ssu_reachadvantage_effect.nut` (deleted)
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/hooks/entity/tactical/actor.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+  - `mod_sellswords/strings.nut`
+
+- Removed the Navigator perk and its Guided Steps effect
+  - `scripts/skills/perks/perk_ssu_navigator.nut` (deleted)
+  - `scripts/skills/effects/ssu_steps_guided_temp.nut` (deleted)
+  - `gfx/ui/perks/ssu_navigator.png` (deleted)
+  - `gfx/ui/perks/ssu_navigator_bw.png` (deleted)
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/strings.nut`
+
+- Removed the old knight faction helmet items and the female knight helmet item, the layered sets replaced them
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_armet.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_bascinet.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_great_helm_late.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_enclave_venitian_bascinet.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_frogmouth_faceplate.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_armet.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_armet_heavy.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_01.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_02.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_heavy_01.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_faceplate_heavy_02.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_frogmouth.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_frogmouth_heavy.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_knight_faction_helm_great_helm_heavy.nut` (deleted)
+  - `scripts/items/legend_helmets/helmets/ssu_femaleknight_helmet.nut` (deleted)
+  - `mod_sellswords/strings.nut`
+
+- Removed the orc helmet items and their unused sprites
+  - `scripts/items/helmets/ssu_helmet_orc_bear_head_helm.nut` (deleted)
+  - `scripts/items/helmets/ssu_helmet_orc_bone_helm.nut` (deleted)
+  - `scripts/items/helmets/ssu_helmet_orc_faceplate_helm.nut` (deleted)
+  - `scripts/items/helmets/ssu_helmet_orc_packleader_heavy_helm.nut` (deleted)
+  - `scripts/items/helmets/ssu_helmet_orc_packleader_medium_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helm/ssu_helmet_orc_bear_head_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helm/ssu_helmet_orc_bone_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helm/ssu_helmet_orc_faceplate_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helm/ssu_helmet_orc_packleader_heavy_helm.nut` (deleted)
+  - `scripts/items/legend_helmets/helm/ssu_helmet_orc_packleader_medium_helm.nut` (deleted)
+  - `mod_sellswords/strings.nut`
+  - `unpacked_brushes/ssu_orcs/metadata.xml`
+
+- Removed the unused melee skill effect
+  - `scripts/skills/effects/ssu_meleeskill_effect.nut` (deleted)
 
 
 -----------------------------------------------------------------------------------------------------

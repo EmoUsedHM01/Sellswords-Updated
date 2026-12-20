@@ -1,6 +1,6 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/named/legend_named_glaive", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/named/legend_named_glaive", function ( q ) {
 
-	::Mod_Sellswords.HookHelper.hookNamedItemToChangeStats(q, function() {
+	::SSU.HookHelper.hookNamedItemToChangeStats(q, function() {
 		this.m.Value = 4000;
 		this.m.StaminaModifier = -10;
 		this.m.RegularDamage = 55;

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/factions/actions/send_undead_ambushers_action", function ( q ) {
+::SSU.HooksMod.hook("scripts/factions/actions/send_undead_ambushers_action", function ( q ) {
 
 	q.onExecute = @() function( _faction )
 	{
@@ -24,7 +24,7 @@
 		local difficulty = ::Math.rand(75, 120) * this.getScaledDifficultyMult() * ::Const.World.Scaling.getDistanceScaling(settlement.getTile(), true) * (::World.FactionManager.isUndeadScourge() ? (::Legends.isLegendaryDifficulty() ? 1.2 : 1.1) : 1.0);
 		local party = _faction.spawnEntity(settlement.getTile(), "Undead", false, ::World.getTime().Days >= 150 ? ::Const.World.Spawn.SsuUndeadScourgeenhanced : ::Const.World.Spawn.UndeadScourge, difficulty);
 		party.getSprite("banner").setBrush(settlement.getBanner());
-		party.setDescription(::Mod_Sellswords.Strings.send_undead_ambushers_action.Description);
+		party.setDescription(::SSU.Strings.send_undead_ambushers_action.Description);
 		party.setFootprintType(::Const.World.FootprintsType.Undead);
 		party.setSlowerAtNight(false);
 		party.setUsingGlobalVision(false);

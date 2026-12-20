@@ -31,7 +31,7 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 			this.m.DifficultyMult = this.Math.rand(145, 165) * 0.01;
 
 		this.m.Type = "contract.purge_infection";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Name;
+		this.m.Name = ::SSU.Strings.ssu_purge_infection_contract.Name;
 		this.m.TimeOut = this.Time.getVirtualTimeF() + this.World.getTime().SecondsPerDay * 7.0;
 		local s = this.World.EntityManager.getSettlements()[this.Math.rand(0, this.World.EntityManager.getSettlements().len() - 1)];
 
@@ -251,23 +251,23 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		this.importScreens(this.Const.Contracts.Overview);
 		this.m.Screens.push({
 			ID = "Task",
-			Title = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Title1,
-			Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text1,
+			Title = ::SSU.Strings.ssu_purge_infection_contract.Title1,
+			Text = ::SSU.Strings.ssu_purge_infection_contract.Text1,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			ShowDifficulty = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text2,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text2,
 					function getResult()
 					{
-						return ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text3;
+						return ::SSU.Strings.ssu_purge_infection_contract.Text3;
 					}
 
 				},
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text4,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text4,
 					function getResult()
 					{
 						this.World.Contracts.removeContract(this.Contract);
@@ -283,13 +283,13 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		});
 		this.m.Screens.push({
 			ID = "DefaultAttack",
-			Title = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Title2,
-			Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text5,
+			Title = ::SSU.Strings.ssu_purge_infection_contract.Title2,
+			Text = ::SSU.Strings.ssu_purge_infection_contract.Text5,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text6,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text6,
 					function getResult()
 					{
 						this.Contract.getActiveState().onDestinationAttacked(this.Contract.m.Destination);
@@ -312,13 +312,13 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		});
 		this.m.Screens.push({
 			ID = "Done",
-			Title = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Title3,
-			Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text7,
+			Title = ::SSU.Strings.ssu_purge_infection_contract.Title3,
+			Text = ::SSU.Strings.ssu_purge_infection_contract.Text7,
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text8,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text8,
 					function getResult()
 					{
 						this.World.Assets.addMoralReputation(-5);
@@ -331,15 +331,15 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		});
 		this.m.Screens.push({
 			ID = "Success1",
-			Title = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text9,
+			Title = ::SSU.Strings.ssu_purge_infection_contract.Title4,
+			Text = ::SSU.Strings.ssu_purge_infection_contract.Text9,
 			Image = "",
 			Characters = [],
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text10,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text10,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractSuccess);
@@ -356,7 +356,7 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_purge_infection_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Payment.getOnCompletion())
+					text = ::SSU.text(::SSU.Strings.ssu_purge_infection_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Payment.getOnCompletion())
 				});
 				this.Contract.addSituation(this.new("scripts/entity/world/settlements/situations/terrified_villagers_situation"), 3, this.Contract.m.Settlement, this.List);	
 			}
@@ -364,14 +364,14 @@ this.ssu_purge_infection_contract <- this.inherit("scripts/contracts/contract", 
 		});
 		this.m.Screens.push({
 			ID = "Failure1",
-			Title = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Title4,
-			Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text11,
+			Title = ::SSU.Strings.ssu_purge_infection_contract.Title4,
+			Text = ::SSU.Strings.ssu_purge_infection_contract.Text11,
 			Image = "",
 			List = [],
 			ShowEmployer = true,
 			Options = [
 				{
-					Text = ::Mod_Sellswords.Strings.ssu_purge_infection_contract.Text12,
+					Text = ::SSU.Strings.ssu_purge_infection_contract.Text12,
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractFail);

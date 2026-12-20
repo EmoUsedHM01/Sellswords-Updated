@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/legend_husk_background", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/backgrounds/legend_husk_background", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -13,7 +13,7 @@
 			id = 13,
 			type = "text",
 			icon = "ui/icons/campfire.png",
-			text = ::Mod_Sellswords.Strings.legend_husk_background.Tooltip
+			text = ::SSU.Strings.legend_husk_background.Tooltip
 		});
 		return ret;
 	}

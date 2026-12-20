@@ -8,7 +8,7 @@ foreach (background in [
 	"sellsword_background"
 ])
 {
-	::Mod_Sellswords.HooksMod.hook("scripts/skills/backgrounds/" + background, function ( q ) {
+	::SSU.HooksMod.hook("scripts/skills/backgrounds/" + background, function ( q ) {
 
 		q.create = @(__original) function()
 		{

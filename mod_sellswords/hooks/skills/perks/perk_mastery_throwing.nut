@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_mastery_throwing", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_mastery_throwing", function ( q ) {
 
 	q.onAnySkillUsed = @( __original ) function( _skill, _targetEntity, _properties )
 	{

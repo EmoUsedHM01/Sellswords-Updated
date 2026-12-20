@@ -1,4 +1,4 @@
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GoblinRoamers, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GoblinRoamers, [
 	{
 		Weight = 10,
 		Types = [
@@ -11,7 +11,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GoblinScouts, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GoblinScouts, [
 	{
 		Weight = 10,
 		Types = [
@@ -24,7 +24,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GoblinRaiders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GoblinRaiders, [
 	{
 		Weight = 10,
 		Types = [
@@ -37,7 +37,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GoblinDefenders, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GoblinDefenders, [
 	{
 		Weight = 10,
 		Types = [
@@ -50,7 +50,7 @@
 	}
 ]);
 
-::Mod_Sellswords.HookHelper.addTroops(::Const.World.Spawn.GoblinBoss, [
+::SSU.HookHelper.addTroops(::Const.World.Spawn.GoblinBoss, [
 	{
 		Weight = 8,
 		Types = [

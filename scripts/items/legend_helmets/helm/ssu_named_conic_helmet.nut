@@ -18,7 +18,7 @@ this.ssu_named_conic_helmet <- this.inherit("scripts/items/legend_helmets/legend
 			"Iron Visage",
 			"Steel Countenance"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_conic_helmet.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_conic_helmet.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

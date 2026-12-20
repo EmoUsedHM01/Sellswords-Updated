@@ -5,8 +5,8 @@ this.ssu_helmet_ancient_mask <- this.inherit("scripts/items/legend_helmets/legen
 		this.legend_helmet_upgrade.create();
 		this.m.Type = this.Const.Items.HelmetUpgrades.Top;
 		this.m.ID = "armor.head.ssu_helmet_ancient_mask";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_helmet_ancient_mask.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_helmet_ancient_mask.Description;
+		this.m.Name = ::SSU.Strings.ssu_helmet_ancient_mask.Name;
+		this.m.Description = ::SSU.Strings.ssu_helmet_ancient_mask.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

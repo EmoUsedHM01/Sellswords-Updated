@@ -12,8 +12,8 @@ this.ssu_necro_zombie_dog <- this.inherit("scripts/items/spawns/legend_spawn_ite
 		this.m.Variant = 1;
 		this.updateVariant();
 		this.m.ID = "spawns.ssu_necro_zombie_dog";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_zombie_dog_spawns.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_necro_zombie_dog_spawns.Description;
+		this.m.Name = ::SSU.Strings.ssu_necro_zombie_dog_spawns.Name;
+		this.m.Description = ::SSU.Strings.ssu_necro_zombie_dog_spawns.Description;
 		this.m.IsDroppedAsLoot = false;
 		this.m.ShowOnCharacter = false;
 		this.m.IsChangeableInBattle = false;

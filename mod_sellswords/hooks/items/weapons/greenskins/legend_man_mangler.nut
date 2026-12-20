@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/legend_man_mangler", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/legend_man_mangler", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
@@ -22,7 +22,7 @@
 		}.bindenv(this));
 		::Legends.Actives.grant(this, ::Legends.Active.Slash, function ( _skill )
 		{
-			_skill.m.Name = ::Mod_Sellswords.Strings.legend_man_mangler.Name;		
+			_skill.m.Name = ::SSU.Strings.legend_man_mangler.Name;		
 			_skill.m.isBunt = true;			
 			_skill.m.Icon = "skills/ssu_active_bunt.png";
 			_skill.m.IconDisabled = "skills/ssu_active_bunt_sw.png";		

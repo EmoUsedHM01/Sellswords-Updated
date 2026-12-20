@@ -2,7 +2,7 @@ this.ssu_hyena_helmet_layered_blueprint <- this.inherit("scripts/crafting/bluepr
 	m = {},
 	function create()
 	{
-		::Legends.Blueprints.onCreate(this, ::Mod_Sellswords.Blueprint.SsuHyenaHelmet);
+		::Legends.Blueprints.onCreate(this, ::SSU.Blueprint.SsuHyenaHelmet);
 		this.blueprint.create();
 	}
 

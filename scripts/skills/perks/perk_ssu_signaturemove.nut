@@ -31,7 +31,7 @@ this.perk_ssu_signaturemove <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/hitchance.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_signaturemove.Tooltip1
+				text = ::SSU.Strings.perk_ssu_signaturemove.Tooltip1
 			});
 		}
 
@@ -41,7 +41,7 @@ this.perk_ssu_signaturemove <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/damage_dealt.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_signaturemove.Tooltip2
+				text = ::SSU.Strings.perk_ssu_signaturemove.Tooltip2
 			});
 		}
 		
@@ -51,7 +51,7 @@ this.perk_ssu_signaturemove <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/damage_dealt.png",
-				text = ::Mod_Sellswords.Strings.perk_ssu_signaturemove.Tooltip3
+				text = ::SSU.Strings.perk_ssu_signaturemove.Tooltip3
 			});
 		}		
 		

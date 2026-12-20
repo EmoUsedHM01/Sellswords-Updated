@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/greenskins/goblin_falchion", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/greenskins/goblin_falchion", function ( q ) {
 	
 	q.create = @(__original) function()
 	{

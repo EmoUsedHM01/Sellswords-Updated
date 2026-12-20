@@ -4,8 +4,8 @@ this.ssu_dryad_cleaver <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_dryad_cleaver";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_cleaver.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_cleaver.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_cleaver.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_cleaver.Description;
 		this.m.IconLarge = "weapons/melee/ssu_dryad_cleaver.png";
 		this.m.Icon = "weapons/melee/ssu_dryad_cleaver_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Cleaver | this.Const.Items.WeaponType.Whip;
@@ -34,7 +34,7 @@ this.ssu_dryad_cleaver <- this.inherit("scripts/items/weapons/weapon", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_cleaver.Tooltip
+			text = ::SSU.Strings.ssu_dryad_cleaver.Tooltip
 		});
 		return result;
 	}

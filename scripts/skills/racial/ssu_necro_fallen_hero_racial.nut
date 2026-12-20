@@ -3,7 +3,7 @@ this.ssu_necro_fallen_hero_racial <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "racial.ssu_necro_fallen_hero";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_necro_fallen_hero_racial.Name;
+		this.m.Name = ::SSU.Strings.ssu_necro_fallen_hero_racial.Name;
 		this.m.Description = "";
 		this.m.Icon = "skills/status_effect_108.png";
 		this.m.IconMini = "status_effect_108_mini";

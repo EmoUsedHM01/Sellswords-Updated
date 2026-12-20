@@ -15,8 +15,8 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.create();
 		this.m.ID = "weapon.ssu_advancedfirelance";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name1;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Description;
+		this.m.Name = ::SSU.Strings.ssu_advancedfirelance.Name1;
+		this.m.Description = ::SSU.Strings.ssu_advancedfirelance.Description;
 		this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
 		this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Spear | this.Const.Items.WeaponType.Firearm;
@@ -62,14 +62,14 @@ this.ssu_advancedfirelance <- this.inherit("scripts/items/weapons/weapon", {
 
 		if (this.m.Ammo > 0)
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name1;
+			this.m.Name = ::SSU.Strings.ssu_advancedfirelance.Name1;
 			this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
 			this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
 			this.m.ArmamentIcon = "ssu_icon_advanced_firelance_01_empty";
 		}
 		else
 		{
-			this.m.Name = ::Mod_Sellswords.Strings.ssu_advancedfirelance.Name2;
+			this.m.Name = ::SSU.Strings.ssu_advancedfirelance.Name2;
 			this.m.IconLarge = "weapons/ranged/ssu_advanced_firelance_01.png";
 			this.m.Icon = "weapons/ranged/ssu_advanced_firelance_01_70x70.png";
 			this.m.ArmamentIcon = "ssu_icon_advanced_firelance_01_loaded";

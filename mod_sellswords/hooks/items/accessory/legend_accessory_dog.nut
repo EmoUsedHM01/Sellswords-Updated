@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/accessory/legend_accessory_dog", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/accessory/legend_accessory_dog", function ( q ) {
 
 	// a dog that is let loose when its handler dies gets the SSU hound bonuses as well
 	q.onActorDied = @(__original) function( _onTile )
@@ -10,7 +10,7 @@
 
 		if (this.m.Entity != null && this.m.Entity != before)
 		{
-			::Mod_Sellswords.HookHelper.addHoundBonuses(actor, this.m.Entity);
+			::SSU.HookHelper.addHoundBonuses(actor, this.m.Entity);
 		}
 	}
 });

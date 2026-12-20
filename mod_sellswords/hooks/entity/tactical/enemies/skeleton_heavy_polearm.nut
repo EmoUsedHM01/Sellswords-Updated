@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/skeleton_heavy_polearm", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/skeleton_heavy_polearm", function(q)
 {
 	q.onInit = @( __original ) function()
 	{

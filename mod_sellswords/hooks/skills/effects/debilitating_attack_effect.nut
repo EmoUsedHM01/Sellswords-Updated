@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/debilitating_attack_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/debilitating_attack_effect", function ( q ) {
 
 	q.m.AttacksLeft <- 0;
 	q.m.SpecialAttacksLeft <- 3;
@@ -7,7 +7,7 @@
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.debilitating_attack_effect.Description;
+		this.m.Description = ::SSU.Strings.debilitating_attack_effect.Description;
 	}
 
 	q.onAdded <- function()

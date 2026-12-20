@@ -21,7 +21,7 @@ this.ssu_bleeding_arrows_effect <- this.inherit("scripts/skills/skill", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = ::Mod_Sellswords.Strings.ssu_bleeding_arrows_effect.Tooltip
+				text = ::SSU.Strings.ssu_bleeding_arrows_effect.Tooltip
 			}
 		]);
 		return ret;
@@ -58,6 +58,6 @@ this.ssu_bleeding_arrows_effect <- this.inherit("scripts/skills/skill", {
 		_targetEntity.getSkills().add(effect);
 
 		if (!_targetEntity.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_bleeding_arrows_effect.Log, this.Const.UI.getColorizedEntityName(_targetEntity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_bleeding_arrows_effect.Log, this.Const.UI.getColorizedEntityName(_targetEntity)));
 	}
 });

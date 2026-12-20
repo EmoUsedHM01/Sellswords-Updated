@@ -1,9 +1,9 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/beast_hunters_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/beast_hunters_scenario", function ( q ) {
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.beast_hunters_scenario.Description;
+		this.m.Description = ::SSU.Strings.beast_hunters_scenario.Description;
 	}
 
 	q.onInit = @(__original) function()

@@ -4,7 +4,7 @@ this.perk_ssu_blockmaster <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "perk.ssu_blockmaster";
 		this.m.Name = this.Const.Strings.PerkName.SsuBlockmaster;
-		this.m.Description = ::Mod_Sellswords.Strings.perk_ssu_blockmaster.Description;
+		this.m.Description = ::SSU.Strings.perk_ssu_blockmaster.Description;
 		this.m.Icon = "ui/perks/ssu_block.png";			
 		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.Perk;
@@ -38,7 +38,7 @@ this.perk_ssu_blockmaster <- this.inherit("scripts/skills/skill", {
 		
 		if (bonus >= 10)
 		{
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.perk_ssu_blockmaster.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor()), bonus));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.perk_ssu_blockmaster.Log, this.Const.UI.getColorizedEntityName(this.getContainer().getActor()), bonus));
 		}
 	}
 

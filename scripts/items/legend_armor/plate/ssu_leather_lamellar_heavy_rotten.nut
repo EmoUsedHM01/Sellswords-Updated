@@ -5,8 +5,8 @@ this.ssu_leather_lamellar_heavy_rotten <- this.inherit("scripts/items/legend_arm
 		this.legend_armor_upgrade.create();
 		this.m.Type = this.Const.Items.ArmorUpgrades.Plate;
 		this.m.ID = "legend_armor.body.ssu_leather_lamellar_heavy_rotten";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_leather_lamellar_heavy_rotten.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_leather_lamellar_heavy_rotten.Description;
+		this.m.Name = ::SSU.Strings.ssu_leather_lamellar_heavy_rotten.Name;
+		this.m.Description = ::SSU.Strings.ssu_leather_lamellar_heavy_rotten.Description;
 		this.m.ArmorDescription = "Includes a heavy lamellar armor of decaying plated steel.";
 		this.m.Variants = [
 			0

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/entity/tactical/enemies/orc_young", function(q)
+::SSU.HooksMod.hook("scripts/entity/tactical/enemies/orc_young", function(q)
 {
 	q.onInit = @( __original ) function()
 	{
@@ -78,7 +78,7 @@
 		if (this.Math.rand(1, 100) <= 50)
 			this.m.Items.equip(this.new("scripts/items/shields/greenskins/orc_light_shield"));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this, 4);	
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this, 4);	
 
 		local armor;
 		armor = [
@@ -153,7 +153,7 @@
 		__original(_killer, _skill, _tile, _fatalityType);
 		local chance = 1.25;
 		local item = "scripts/items/misc/anatomist/ssu_orc_sequence_item";
-		::Mod_Sellswords.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
+		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
 });

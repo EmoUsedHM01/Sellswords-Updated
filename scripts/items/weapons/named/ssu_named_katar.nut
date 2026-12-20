@@ -13,7 +13,7 @@ this.ssu_named_katar <- this.inherit("scripts/items/weapons/named/named_weapon",
 		this.m.NameList = this.Const.Strings.DaggerNames;
 		this.m.PrefixList = this.Const.Strings.SouthernPrefix;
 		this.m.SuffixList = this.Const.Strings.SouthernSuffix;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_katar.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_katar.Description;
 		this.m.WeaponType = this.Const.Items.WeaponType.Dagger;
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.ItemType = this.Const.Items.ItemType.Named | this.Const.Items.ItemType.Weapon | this.Const.Items.ItemType.MeleeWeapon | this.Const.Items.ItemType.OneHanded;

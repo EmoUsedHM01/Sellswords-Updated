@@ -4,8 +4,8 @@ this.ssu_lead_shot <- this.inherit("scripts/items/ammo/ammo", {
 	{
 		this.ammo.create();
 		this.m.ID = "ammo.powder";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_lead_shot.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_lead_shot.Description;
+		this.m.Name = ::SSU.Strings.ssu_lead_shot.Name;
+		this.m.Description = ::SSU.Strings.ssu_lead_shot.Description;
 		this.m.Icon = "ammo/ssu_lead_shot.png";
 		this.m.IconEmpty = "ammo/ssu_lead_shot_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;
@@ -70,7 +70,7 @@ this.ssu_lead_shot <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_lead_shot.Tooltip1, this.m.Ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_lead_shot.Tooltip1, this.m.Ammo)
 			});
 		}
 		else
@@ -79,7 +79,7 @@ this.ssu_lead_shot <- this.inherit("scripts/items/ammo/ammo", {
 				id = 6,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_lead_shot.Tooltip2
+				text = ::SSU.Strings.ssu_lead_shot.Tooltip2
 			});
 		}
 
@@ -87,7 +87,7 @@ this.ssu_lead_shot <- this.inherit("scripts/items/ammo/ammo", {
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_lead_shot.Tooltip3
+			text = ::SSU.Strings.ssu_lead_shot.Tooltip3
 		});
 		return result;
 	}

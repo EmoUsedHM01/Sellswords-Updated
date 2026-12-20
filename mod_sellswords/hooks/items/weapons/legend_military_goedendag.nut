@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/legend_military_goedendag", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/legend_military_goedendag", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
@@ -17,7 +17,7 @@
 	{
 		__original();
 
-		::Mod_Sellswords.HookHelper.hookSpecificItemSkill.call(this, "actives.thrust", function(_skill) {
+		::SSU.HookHelper.hookSpecificItemSkill.call(this, "actives.thrust", function(_skill) {
 			_skill.m.DirectDamageMult = this.m.DirectDamageMult;
 		});
 	}

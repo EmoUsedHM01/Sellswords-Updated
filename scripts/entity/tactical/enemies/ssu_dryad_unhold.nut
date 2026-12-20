@@ -2,7 +2,7 @@ this.ssu_dryad_unhold <- this.inherit("scripts/entity/tactical/actor", {
 	m = {
 		Variant = 1,
 		BonusArmor = 160,
-		Name = ::Mod_Sellswords.Strings.ssu_dryad_unhold.Name
+		Name = ::SSU.Strings.ssu_dryad_unhold.Name
 	},
 
 	function create()

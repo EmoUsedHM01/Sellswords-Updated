@@ -5,7 +5,7 @@ this.ssu_orc_packleader_medium_armor <- this.inherit("scripts/items/armor/armor"
 		this.armor.create();
 		this.updateVariant();
 		this.m.ID = "armor.body.ssu_orc_packleader_medium_armor";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_orc_packleader_medium_armor.Name;
+		this.m.Name = ::SSU.Strings.ssu_orc_packleader_medium_armor.Name;
 		this.m.Description = "";
 		this.m.IconLarge = "";
 		this.m.Icon = "";

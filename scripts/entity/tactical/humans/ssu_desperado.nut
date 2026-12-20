@@ -136,18 +136,18 @@ this.ssu_desperado <- this.inherit("scripts/entity/tactical/human", {
 			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 15.0)
-				::Mod_Sellswords.add_direwolf(this.actor, false);
+				::SSU.add_direwolf(this.actor, false);
 		}
 	}
 
 	function onDeath(_killer, _skill, _tile, _fatalityType)
 	{
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 		this.human.onDeath(_killer, _skill, _tile, _fatalityType);
 	}
 
@@ -166,7 +166,7 @@ this.ssu_desperado <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));			
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);		
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);		
 
 		local armor = [
 			[
@@ -208,7 +208,7 @@ this.ssu_desperado <- this.inherit("scripts/entity/tactical/human", {
 		
 		this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_fearsome"));
 		this.m.BaseProperties.DamageDirectMult *= 1.2;		
 		return true;

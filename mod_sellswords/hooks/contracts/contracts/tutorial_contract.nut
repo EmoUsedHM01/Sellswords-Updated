@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/tutorial_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/tutorial_contract", function(q)
 {
 	q.createStates = @( __original ) function()
 	{
@@ -23,7 +23,7 @@
 				{
 					party = f.spawnEntity(nearest_base.getTile(), "Barbarian King", false, this.Const.World.Spawn.SsuBarbarianswithKing, 125 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult());
 				}				
-				party.setDescription(::Mod_Sellswords.Strings.tutorial_contract.Description);
+				party.setDescription(::SSU.Strings.tutorial_contract.Description);
 				party.getSprite("body").setBrush("figure_wildman_04");
 				party.setVisibilityMult(2.0);
 				this.Contract.addUnitsToEntity(party, this.Const.World.Spawn.BarbarianKing, 100);

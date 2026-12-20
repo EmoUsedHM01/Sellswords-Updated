@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/contracts/contracts/legend_deliver_money_contract", function(q)
+::SSU.HooksMod.hook("scripts/contracts/contracts/legend_deliver_money_contract", function(q)
 {
 	q.setup = @( __original ) function()
 	{
@@ -181,7 +181,7 @@
 			switch(screen.ID)
 			{
 			case "Mercenaries1":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("If you want it, come and take it!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("If you want it, come and take it!", screen).getResult = function()
 				{
 					local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
 					p.CombatID = "Mercs";
@@ -195,7 +195,7 @@
 				break;
 
 			case "BountyHunters1":
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("If you want it, come and take it!", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("If you want it, come and take it!", screen).getResult = function()
 				{
 					local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
 					p.CombatID = "Mercs";
@@ -216,11 +216,11 @@
 					this.List.push({
 						id = 10,
 						icon = "ui/icons/asset_money.png",
-						text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_deliver_money_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Payment.getOnCompletion(), this.Const.UI.Color.PositiveEventValue, xpGained)
+						text = ::SSU.text(::SSU.Strings.legend_deliver_money_contract.Tooltip, this.Const.UI.Color.PositiveEventValue, this.Contract.m.Payment.getOnCompletion(), this.Const.UI.Color.PositiveEventValue, xpGained)
 					});
 				}
 
-				::Mod_Sellswords.HookHelper.getOptionInEventScreen("Crowns well deserved.", screen).getResult = function()
+				::SSU.HookHelper.getOptionInEventScreen("Crowns well deserved.", screen).getResult = function()
 				{
 					this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractSuccess);
 					local contractValue = this.Contract.m.Payment.getOnCompletion() + this.Contract.m.Payment.getInAdvance();

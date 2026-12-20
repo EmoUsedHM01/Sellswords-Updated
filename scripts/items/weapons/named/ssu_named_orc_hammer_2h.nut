@@ -6,7 +6,7 @@ this.ssu_named_orc_hammer_2h <- this.inherit("scripts/items/weapons/named/named_
 		this.m.ID = "weapon.ssu_named_orc_hammer_2h";
 		this.m.NameList = this.Const.Strings.HammerNames;
 		this.m.UseRandomName = false;		
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_orc_hammer_2h.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_orc_hammer_2h.Description;
 		this.m.IconLarge = "weapons/melee/ssu_named_orc_hammer_2h.png";
 		this.m.Icon = "weapons/melee/ssu_named_orc_hammer_2h_70x70.png";
 		this.m.WeaponType = this.Const.Items.WeaponType.Hammer;

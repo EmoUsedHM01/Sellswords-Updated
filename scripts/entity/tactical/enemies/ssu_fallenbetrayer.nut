@@ -138,7 +138,7 @@ this.ssu_fallenbetrayer <- this.inherit("scripts/entity/tactical/enemies/zombie"
 		if (!_info.IsHeadAttached)
 		{
 			this.m.IsHeadless = true;
-			this.m.Name = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_fallenbetrayer.Name, this.Const.Strings.EntityName[this.m.Type]);
+			this.m.Name = ::SSU.text(::SSU.Strings.ssu_fallenbetrayer.Name, this.Const.Strings.EntityName[this.m.Type]);
 			this.m.Items.unequip(this.m.Items.getItemAtSlot(this.Const.ItemSlot.Head));
 			this.m.Sound[this.Const.Sound.ActorEvent.DamageReceived] = [];
 			this.m.Sound[this.Const.Sound.ActorEvent.Death] = [];
@@ -196,7 +196,7 @@ this.ssu_fallenbetrayer <- this.inherit("scripts/entity/tactical/enemies/zombie"
 
 			this.m.Items.equip(this.new("scripts/items/" + weapons[this.Math.rand(0, weapons.len() - 1)]));
 
-			::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+			::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		}
 
 		if (this.m.Items.getItemAtSlot(this.Const.ItemSlot.Offhand) == null)
@@ -294,7 +294,7 @@ this.ssu_fallenbetrayer <- this.inherit("scripts/entity/tactical/enemies/zombie"
 			this.m.Items.equip(this.new("scripts/items/" + shields[this.Math.rand(0, shields.len() - 1)]));
 		}
 		
-		::Mod_Sellswords.HookHelper.addTreeOfEquippedWeapon(this);
+		::SSU.HookHelper.addTreeOfEquippedWeapon(this);
 		return true;
 	}
 

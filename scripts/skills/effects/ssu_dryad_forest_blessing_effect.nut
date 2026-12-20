@@ -5,7 +5,7 @@ this.ssu_dryad_forest_blessing_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_dryad_forest_blessing_effect";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_forest_blessing_effect.Name;
+		this.m.Name = ::SSU.Strings.ssu_dryad_forest_blessing_effect.Name;
 		this.m.Icon = "ui/perks/ssu_dryad_forest_blessing.png";
 		this.m.IconMini = "ssu_dryad_buff_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;
@@ -15,7 +15,7 @@ this.ssu_dryad_forest_blessing_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_forest_blessing_effect.Text, this.m.TurnsLeft);
+		return ::SSU.text(::SSU.Strings.ssu_dryad_forest_blessing_effect.Text, this.m.TurnsLeft);
 	}
 
 	function onUpdate( _properties )

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/items/weapons/legendary/lightbringer_sword", function ( q ) {
+::SSU.HooksMod.hook("scripts/items/weapons/legendary/lightbringer_sword", function ( q ) {
 	
 	q.create = @(__original) function()
 	{
@@ -16,7 +16,7 @@
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.lightbringer_sword.Tooltip
+			text = ::SSU.Strings.lightbringer_sword.Tooltip
 		});
 		return result;
 	}		

@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_dual_wielding_effect", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_dual_wielding_effect", function ( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -14,9 +14,9 @@
 
 	q.onAnySkillExecuted = @(__original) function( _skill, _targetTile, _targetEntity, _forFree )
 	{
-		::Mod_Sellswords.DualWield.MatchSkillID = _skill.getID();
+		::SSU.DualWield.MatchSkillID = _skill.getID();
 		__original(_skill, _targetTile, _targetEntity, _forFree);
-		::Mod_Sellswords.DualWield.MatchSkillID = null;
+		::SSU.DualWield.MatchSkillID = null;
 	}
 
 });

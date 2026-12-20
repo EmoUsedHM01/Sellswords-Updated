@@ -3,8 +3,8 @@ this.ssu_horn_tabard <- this.inherit("scripts/items/legend_armor/legend_armor_ta
 	{
 		this.legend_armor_tabard.create();
 		this.m.ID = "legend_armor.body.ssu_horn_tabard";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_horn_tabard.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_horn_tabard.Description;
+		this.m.Name = ::SSU.Strings.ssu_horn_tabard.Name;
+		this.m.Description = ::SSU.Strings.ssu_horn_tabard.Description;
 		this.m.ArmorDescription = "Segments of horn plate provide additional protection.";
 		this.m.ImpactSound = this.Const.Sound.ArmorLeatherImpact;
 		this.m.InventorySound = this.Const.Sound.ClothEquip;
@@ -31,7 +31,7 @@ this.ssu_horn_tabard <- this.inherit("scripts/items/legend_armor/legend_armor_ta
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_horn_tabard.Tooltip
+			text = ::SSU.Strings.ssu_horn_tabard.Tooltip
 		});
 	}
 

@@ -53,18 +53,18 @@ this.ssu_bandit_zweihander <- this.inherit("scripts/entity/tactical/human", {
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_battle_flow"));
 		}
 
-		if (::Mod_Sellswords.EnableHostileSequences)
+		if (::SSU.EnableHostileSequences)
 		{
 			local roll = this.Math.rand(1.0, 100.0);
 			if (roll <= 15.0)
-				::Mod_Sellswords.add_direwolf(this.actor, true);
+				::SSU.add_direwolf(this.actor, true);
 		}
 	}
 
 	function onDeath(_killer, _skill, _tile, _fatalityType)
 	{
-		if (::Mod_Sellswords.EnableHostileSequences)
-			::Mod_Sellswords.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
+		if (::SSU.EnableHostileSequences)
+			::SSU.doHostileSequencePotionDrop(_killer, _skill, _tile, _fatalityType, this.actor);
 		this.human.onDeath(_killer, _skill, _tile, _fatalityType);
 	}
 

@@ -43,8 +43,8 @@ this.ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.ssu_dryad_summon_wolf";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Description;
+		this.m.Name = ::SSU.Strings.ssu_dryad_summon_wolf.Name;
+		this.m.Description = ::SSU.Strings.ssu_dryad_summon_wolf.Description;
 		this.m.Icon = "skills/ssu_dryad_summon_wolf.png";
 		this.m.IconDisabled = "skills/ssu_dryad_summon_wolf_sw.png";
 		this.m.Overlay = "ssu_dryad_summon_wolf";
@@ -95,13 +95,13 @@ this.ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Tooltip1
+			text = ::SSU.Strings.ssu_dryad_summon_wolf.Tooltip1
 		});
 		ret.push({
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Tooltip2
+			text = ::SSU.Strings.ssu_dryad_summon_wolf.Tooltip2
 		});
 		if (ammo > 0)
 		{
@@ -109,7 +109,7 @@ this.ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/ammo.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Tooltip3, ammo)
+				text = ::SSU.text(::SSU.Strings.ssu_dryad_summon_wolf.Tooltip3, ammo)
 			});
 		}
 		else
@@ -118,7 +118,7 @@ this.ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 				id = 8,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Tooltip4
+				text = ::SSU.Strings.ssu_dryad_summon_wolf.Tooltip4
 			});
 		}
 		if (this.Tactical.isActive() && this.getContainer().getActor().getTile().hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()))
@@ -127,7 +127,7 @@ this.ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/tooltips/warning.png",
-				text = ::Mod_Sellswords.Strings.ssu_dryad_summon_wolf.Tooltip5
+				text = ::SSU.Strings.ssu_dryad_summon_wolf.Tooltip5
 			});
 		}
 		return ret;

@@ -19,7 +19,7 @@ this.ssu_named_red_and_gold_band_helmet <- this.inherit("scripts/items/legend_he
 			"Nomad\'s Crown",
 			"Splinted Feathered Helmet"
 		];
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_named_red_and_gold_band_helmet.Description;
+		this.m.Description = ::SSU.Strings.ssu_named_red_and_gold_band_helmet.Description;
 		this.m.ArmorDescription = this.m.Description;
 		this.m.Variants = [
 			1

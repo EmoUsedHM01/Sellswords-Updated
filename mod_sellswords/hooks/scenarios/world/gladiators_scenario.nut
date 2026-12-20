@@ -1,11 +1,11 @@
-::Mod_Sellswords.HooksMod.hook("scripts/scenarios/world/gladiators_scenario", function ( q ) {
+::SSU.HooksMod.hook("scripts/scenarios/world/gladiators_scenario", function ( q ) {
 
 	q.m.IsEndEventDone <- false;
 
 	q.create = @(__original) function()
 	{
 		__original();
-		this.m.Description = ::Mod_Sellswords.Strings.gladiators_scenario.Description;
+		this.m.Description = ::SSU.Strings.gladiators_scenario.Description;
 	}
 	
 	q.addGladiatorTrait <- function( _bro )

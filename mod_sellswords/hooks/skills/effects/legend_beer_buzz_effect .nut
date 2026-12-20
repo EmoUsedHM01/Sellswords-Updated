@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/effects/legend_beer_buzz_effect", function( q ) {
+::SSU.HooksMod.hook("scripts/skills/effects/legend_beer_buzz_effect", function( q ) {
 
 	q.create = @(__original) function()
 	{
@@ -12,7 +12,7 @@
 
 	q.getDescription = @(__original) function()
 	{
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.legend_beer_buzz_effect .Text, this.m.TurnsLeft);
+		return ::SSU.text(::SSU.Strings.legend_beer_buzz_effect .Text, this.m.TurnsLeft);
 	}
 
 	q.getTooltip = @(__original) function()
@@ -32,37 +32,37 @@
 				id = 11,
 				type = "text",
 				icon = "ui/icons/regular_damage.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip1
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip1
 			},	
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/sturdiness.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip2
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip2
 			},			
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/bravery.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip3
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip3
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip4
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip4
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/ranged_skill.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip5
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip5
 			},
 			{
 				id = 11,
 				type = "text",
 				icon = "ui/icons/initiative.png",
-				text = ::Mod_Sellswords.Strings.legend_beer_buzz_effect .Tooltip6
+				text = ::SSU.Strings.legend_beer_buzz_effect .Tooltip6
 			}
 		]
 	}

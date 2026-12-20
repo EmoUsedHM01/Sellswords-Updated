@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_bullseye", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_bullseye", function ( q ) {
 
 	q.onUpdate = @( __original ) function ( _properties )
 	{

@@ -7,8 +7,8 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.ssu_ptr_armor_fatigue_recovery";
-		this.m.Name = ::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Name;
-		this.m.Description = ::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Description;
+		this.m.Name = ::SSU.Strings.ssu_armor_fatigue_recovery_effect.Name;
+		this.m.Description = ::SSU.Strings.ssu_armor_fatigue_recovery_effect.Description;
 		this.m.Icon = "skills/ssu_effect_armor_fatigue_recovery.png";
 		this.m.Type = this.Const.SkillType.StatusEffect;
 		this.m.IsActive = false;
@@ -19,7 +19,7 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 	function getName()
 	{
 		local idt = this.Math.floor(this.m.Afterwait);
-		return ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Text, this.m.Name, (this.getCrweight() * (-1)), idt);
+		return ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Text, this.m.Name, (this.getCrweight() * (-1)), idt);
 	}
 
 	function isHidden()
@@ -51,7 +51,7 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 				id = 15,
 				type = "text",
 				icon = "ui/icons/direct_damage.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip1, dr)
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip1, dr)
 			}
 		];
 		if (fc != 0)
@@ -60,31 +60,31 @@ this.ssu_armor_fatigue_recovery_effect <- this.inherit("scripts/skills/skill", {
 				id = 10,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip2, fc)
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip2, fc)
 			});
 			ret.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip3, fc)
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip3, fc)
 			});
 			ret.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/ranged_skill.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip4, (3 * fc))
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip4, (3 * fc))
 			});
 			ret.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/melee_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip5, fc)
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip5, fc)
 			});
 			ret.push({
 				id = 10,
 				type = "text",
 				icon = "ui/icons/ranged_defense.png",
-				text = ::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_armor_fatigue_recovery_effect.Tooltip6, (3 * fc))
+				text = ::SSU.text(::SSU.Strings.ssu_armor_fatigue_recovery_effect.Tooltip6, (3 * fc))
 			});
 		}
 		return ret;

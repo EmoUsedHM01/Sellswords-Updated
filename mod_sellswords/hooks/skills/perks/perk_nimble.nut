@@ -1,4 +1,4 @@
-::Mod_Sellswords.HooksMod.hook("scripts/skills/perks/perk_nimble", function ( q ) {
+::SSU.HooksMod.hook("scripts/skills/perks/perk_nimble", function ( q ) {
 
 	q.getChance = @(__original) function( _actor = null )
 	{

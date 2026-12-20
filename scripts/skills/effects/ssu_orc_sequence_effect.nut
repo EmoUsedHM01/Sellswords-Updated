@@ -21,8 +21,8 @@ this.ssu_orc_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequenc
 	{
 		local actor = this.getContainer().getActor();
 		actor.getSkills().removeByID("trait.tiny");
-		::Mod_Sellswords.addSequenceSkill(actor, "trait.huge", "scripts/skills/traits/huge_trait");
-		::Mod_Sellswords.addSequencePerk(actor, ::Legends.Perk.Colossus, 0);
+		::SSU.addSequenceSkill(actor, "trait.huge", "scripts/skills/traits/huge_trait");
+		::SSU.addSequencePerk(actor, ::Legends.Perk.Colossus, 0);
 		this.refreshOrcWeapons();
 	}
 
@@ -84,7 +84,7 @@ this.ssu_orc_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequenc
 		if (!actor.isHiddenToPlayer())
 		{
 			this.spawnIcon("status_effect_143", actor.getTile());
-			this.Tactical.EventLog.log(::Mod_Sellswords.text(::Mod_Sellswords.Strings.ssu_sequence_effect.LogRage, this.Const.UI.getColorizedEntityName(actor)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_sequence_effect.LogRage, this.Const.UI.getColorizedEntityName(actor)));
 		}
 	}
 
