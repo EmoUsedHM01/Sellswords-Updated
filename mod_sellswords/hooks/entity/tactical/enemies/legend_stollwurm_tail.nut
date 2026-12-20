@@ -11,7 +11,7 @@
 		this.m.BaseProperties.MeleeSkill += 5;			
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_fast_adaption"));	
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));
 		
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getEconomicDifficulty() == this.Const.Difficulty.Legendary)
 		{

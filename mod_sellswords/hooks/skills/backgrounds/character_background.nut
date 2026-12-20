@@ -184,9 +184,6 @@
 					case this.m.CustomPerkTree[i][j] == ::Legends.Perk.LegendBackToBasics:
 						this.m.CustomPerkTree[5].push(::Legends.Perk.SsuBattlerhaposdy);
 						continue;
-					case this.m.CustomPerkTree[i][j] == ::Legends.Perk.LegendClarity:
-						this.m.CustomPerkTree[1].push(::Legends.Perk.SsuClarity);
-						continue;
 				}
 			}
 		}

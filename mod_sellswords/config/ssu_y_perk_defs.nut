@@ -10,7 +10,6 @@ local perks = {
 	SsuArmorMasteryLight = {},
 	SsuArmorMasteryMedium = {},
 	SsuArmorMasteryHeavy = {},
-	SsuClarity = {},
 	SsuSignaturemove = {},
 	SsuSpecialResolve = {},
 	SsuSpecialInitiative = {},

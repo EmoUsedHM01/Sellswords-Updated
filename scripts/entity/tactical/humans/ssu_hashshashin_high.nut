@@ -62,7 +62,7 @@ this.ssu_hashshashin_high <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_onslaught"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_flux"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));		
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));		
 
 		if("Assets" in this.World && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{

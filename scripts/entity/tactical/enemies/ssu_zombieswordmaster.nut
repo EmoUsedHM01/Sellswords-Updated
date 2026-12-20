@@ -32,6 +32,7 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 		b.IsAffectedByNight = false;
 		b.IsAffectedByInjuries = false;
 		b.IsImmuneToBleeding = true;
+		b.IsImmuneToPoison = true;
 		b.FatigueDealtPerHitMult = 1.25;
 		b.IsSpecializedInSwords = true;
 		b.IsSpecializedInAxes = true;
@@ -55,30 +56,28 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_coup_de_grace"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_hold_out"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_push_the_advantage"));
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_nine_lives"));		
-		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));	
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_nine_lives"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_fob"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_fearsome"));
-		this.m.BaseProperties.IsImmuneToPoison = true;
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_backstabber"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_lithe"));
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_colossus"));		
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_last_stand"));			
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_onslaught"));			
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_colossus"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_last_stand"));
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_onslaught"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_overwhelm"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_colossus"));
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_underdog"));
 		}
-		
+
 		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 150)
 		{
 			b.MeleeSkill += 1;
-			b.RangedSkill += 1;			
+			b.RangedSkill += 1;
 			b.Bravery += 2;
-			this.m.Skills.add(this.new("scripts/skills/perks/perk_battle_forged"));			
+			this.m.Skills.add(this.new("scripts/skills/perks/perk_battle_forged"));
 			b.DamageTotalMult += 0.05;
 			if (this.World.getTime().Days >= 200)
 			{
@@ -86,24 +85,24 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 				b.RangedDefense += 1;
 
 				if (this.World.getTime().Days >= 250)
-				{					
-					b.MeleeSkill += 1;			
-					b.RangedDefense += 1;			
+				{
+					b.MeleeSkill += 1;
+					b.RangedDefense += 1;
 					b.Bravery += 2;
 					if (this.World.getTime().Days >= 300)
 					{
 						b.MeleeSkill += 1;
-						b.RangedSkill += 1;							
+						b.RangedSkill += 1;
 						b.Initiative += 5;
-													
+
 						if (this.World.getTime().Days >= 350)
 						{
 							b.MeleeDefense += 1;
-							b.RangedDefense += 1;							
+							b.RangedDefense += 1;
 							b.Initiative += 5;
-							b.Bravery += 1;							
-						}						
-					}		
+							b.Bravery += 1;
+						}
+					}
 				}
 			}
 		}
@@ -112,13 +111,13 @@ this.ssu_zombieswordmaster <- this.inherit("scripts/entity/tactical/enemies/zomb
 		{
 			local dc = this.World.getTime().Days;
 			local dca = this.Math.floor(dc/50) + this.Math.floor(dc/100) + this.Math.floor(dc/150) + this.Math.floor(dc/200);
-			dca = this.Math.min(dca, 8 + this.Math.floor(dc/100));				
+			dca = this.Math.min(dca, 8 + this.Math.floor(dc/100));
 			this.m.BaseProperties.MeleeSkill += dca;
 			this.m.BaseProperties.MeleeDefense += 0.5 * dca;
-			this.m.BaseProperties.RangedSkill += dca;	
-			this.m.BaseProperties.RangedDefense += 0.5 * dca;				
+			this.m.BaseProperties.RangedSkill += dca;
+			this.m.BaseProperties.RangedDefense += 0.5 * dca;
 			this.m.BaseProperties.Bravery += dca;
-			this.m.BaseProperties.Hitpoints += 2 * dca;	
+			this.m.BaseProperties.Hitpoints += 2 * dca;
 		}	
 	}
 

@@ -1219,19 +1219,6 @@ You've learnt how to shift the substantial weight that your Armor has from a hin
 • Removes the penalties and [color=%positive%]doubles[/color] the Hitpoint mitigation effect applied by Heavy Armor [color=%status%]Encumbrance[/color].
 ";
 
-::Const.Strings.PerkName.SsuClarity <- "Stoic Focus";
-
-::Const.Strings.PerkDescription.SsuClarity <- @"
-Patience is the key to understanding the world around you.
-
-[color=%passive%][u]Active:[/u][/color]
-• Unlocks the [color=%skill%]Clarity[/color] skill which grants [color=%positive%]+2[/color] Action Points the following turn and [color=%positive%]+1[/color] action point the turn after that.
-
-• Does not work if you are [color=%status%]Dazed[/color], [color=%status%]Drunk[/color], [color=%status%]Hungover[/color], [color=%status%]Taunted[/color], [color=%status%]Staggered[/color], [color=%status%]Horrified[/color], [color=%status%]Concussed[/color], [color=%status%]Fleeing[/color], or over [color=%negative%]50%[/color] Fatigued.
-
-• Costs [color=%negative%]0[/color] AP and [color=%negative%]5[/color] Fatigue.
-";
-
 ::Const.Strings.PerkName.SsuSignaturemove <- "Signature Move";
 
 ::Const.Strings.PerkDescription.SsuSignaturemove <- @"
@@ -1296,6 +1283,8 @@ Master your breath so that no moment of rest is wasted.
 • When you end your turn, any Action Points you have left are spent to recover, reducing Fatigue by [color=%positive%]8%[/color] of your maximum Fatigue for each point.
 
 • Does not trigger on a turn in which you used the [color=%skill%]Recover[/color] skill.
+
+• Gain [color=%positive%]+1[/color] Action Point on every turn you start at [color=%negative%]25%[/color] Fatigue or less.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialMeleeskill <- "Unpredictible Attacker";
@@ -1408,25 +1397,6 @@ Learn to persevere in the face of adversity.
 • If an attack triggers over [color=%negative%]20%[/color] damage reduction, half of the damage that was ignored will be converted to a [color=%status%]Bleed[/color] that will last for two turns.
 
 • Damage reduction calculation: For every [color=%positive%]5[/color] points of damage exceeding 25, gain one iteration that increments damage reduction by [color=%positive%]+0.5%[/color], capping at [color=%positive%]3.0%[/color]. Final damage reduction is equal to the sum percentage of all increments.
-";
-
-::Const.Strings.PerkDescription.LegendNearDeathExperience = @"
-Once you experience near-death you simply know what to expect, and learn to master the chaos of battle.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Confers an experience point bonus based on Hitpoints lost and [color=%status%]Injuries[/color] gained during combat. Gain [color=%positive%]1[/color] XP per Hitpoint and [color=%positive%]10[/color] per [color=%status%]Injuries[/color]. Experience gain is reduced by [color=%negative%]90%[/color] at level 12 and above.
-
-• Hitpoint damage taken is reduced by [color=%negative%]5%[/color] and Resolve is increased by [color=%positive%]3[/color] for each [color=%status%]Injury[/color] you have up to a maximum of [color=%negative%]30%[/color] and [color=%positive%]15[/color] achieved at 6 [color=%status%]Injuries[/color]. Counts both regular and permanent [color=%status%]Injuries[/color].
-
-• Gain [color=%positive%]+5[/color] Melee Defense for every [color=%status%]Injury[/color] you have, including permanent ones.
-
-• Gain [color=%positive%]+5[/color] Melee Skill for each negative status effect you have, such as [color=%status%]Dazed[/color], [color=%status%]Staggered[/color], [color=%status%]Poisoned[/color], [color=%status%]Debilitated[/color] and [color=%status%]Bleeding[/color].
-
-• Gain [color=%positive%]+5[/color] Resolve for every [color=%negative%]33%[/color] of missing Hitpoints.
-
-• Gain [color=%positive%]+5[/color] Initiative for every [color=%negative%]33%[/color] of accumulated Fatigue.
-
-• If all four of the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
 ";
 
 ::Const.Strings.PerkName.SsuBruiser <- "Bruiser";
@@ -1553,58 +1523,6 @@ Master the art of black powder, be it shot, shrapnel or shell.
 • [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a firearm.
 ";
 
-::Const.Strings.PerkName.SpecCrossbow = "Crossbow Mastery";
-
-::Const.Strings.PerkDescription.SpecCrossbow = @"
-Master crossbows, and learn where to aim best.
-
-[color=%passive%][u]Passive:[/u][/color]
-• Skills build up [color=%negative%]25%[/color] less Fatigue.
-
-• An additional [color=%positive%]10%[/color] of damage inflicted with crossbows ignores armor.
-
-• [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a crossbow.
-";
-
-::Const.Strings.PerkDescription.LegendSpecialistInventor = @"
-Using your wits and tools, you've managed to create aids, which help you use unwieldy mechanical weapons with skill and dexterity.
-
-[color=%passive%][u]Specialist Weapon Perk:[/u][/color]
-• Gain [color=%positive%]+12[/color] chance to hit while using a Firearm.
-
-• Reduce AP cost for firearm [color=%skill%]Reload[/color] by [color=%negative%]1[/color] and [color=%positive%]10%[/color] bonus damage when taking [color=%perk%]Firearm Mastery[/color].
-
-• Gain [color=%positive%]+12[/color] chance to hit while using a Firelance.
-
-• When taking [color=%perk%]Spear Mastery[/color] you will also gain [color=%positive%]10%[/color] bonus damage.
-
-• For other weapons classified as Firearms, you can get a scaling percentage of these bonuses, starting from 25% and increasing gradually to 100% by 5% for each level with the maximum bonus gained at level 15.
-";
-
-::Const.Strings.PerkDescription.LegendBallistics = @"
-Be it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.
-
-[color=%passive%][u]Passive:[/u][/color]
-• An additional [color=%positive%]5%[/color] of damage inflicted with crossbows ignores armor and an additional [color=%positive%]15%[/color] if the target is 3 or less tiles away.
-
-• Gain [color=%positive%]2[/color] Ranged Damage per tile of distance between you and your target.
-";
-
-::Const.Strings.PerkDescription.LegendBarrage = @"
-Make them fight in the shade.
-
-[color=%passive%][u]Passive:[/u][/color]
-• [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.
-
-• [color=%skill%]Fire Shot[/color], [color=%skill%]Rapid Shots[/color], [color=%skill%]Fire Handgonne[/color], [color=%skill%]Fire Shell[/color] and [color=%skill%]Line Them Up[/color] will apply [color=%status%]Shellshocked[/color] on headshots.
-
-• [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.
-
-• [color=%skill%]Volley[/color] will fire an additional shot.
-
-• [color=%skill%]Shoot Bolt[/color], [color=%skill%]Piercing Bolt[/color] and [color=%skill%]Shoot Stake[/color] headshots reduces the cost of [color=%skill%]Reload Bolt[/color] to [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.
-";
-
 ::Const.Strings.PerkName.SsuDryadSummonWolf <- "Call Verdant Hound";
 
 ::Const.Strings.PerkDescription.SsuDryadSummonWolf <- @"
@@ -1722,6 +1640,77 @@ Use your size and strength to bully your way into a prime position.
 • Gain [color=%positive%]+1[/color] additional Action Points for every [color=%negative%]20%[/color] of missing Hitpoints.
 
 • When below [color=%negative%]44%[/color] Hitpoints this character becomes immune to the effects of subsequent injuries, and morale is no longer affected by health loss.
+";
+
+::Const.Strings.PerkDescription.LegendSpecialistInventor = @"
+Using your wits and tools, you've managed to create aids, which help you use unwieldy mechanical weapons with skill and dexterity.
+
+[color=%passive%][u]Specialist Weapon Perk:[/u][/color]
+• Gain [color=%positive%]+12[/color] chance to hit while using a Firearm.
+
+• Reduce AP cost for firearm [color=%skill%]Reload[/color] by [color=%negative%]1[/color] and [color=%positive%]10%[/color] bonus damage when taking [color=%perk%]Firearm Mastery[/color].
+
+• Gain [color=%positive%]+12[/color] chance to hit while using a Firelance.
+
+• When taking [color=%perk%]Spear Mastery[/color] you will also gain [color=%positive%]10%[/color] bonus damage.
+
+• For other weapons classified as Firearms, you can get a scaling percentage of these bonuses, starting from 25% and increasing gradually to 100% by 5% for each level with the maximum bonus gained at level 15.
+";
+
+::Const.Strings.PerkDescription.LegendBallistics = @"
+Be it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.
+
+[color=%passive%][u]Passive:[/u][/color]
+• An additional [color=%positive%]5%[/color] of damage inflicted with crossbows ignores armor and an additional [color=%positive%]15%[/color] if the target is 3 or less tiles away.
+
+• Gain [color=%positive%]2[/color] Ranged Damage per tile of distance between you and your target.
+";
+
+::Const.Strings.PerkDescription.LegendBarrage = @"
+Make them fight in the shade.
+
+[color=%passive%][u]Passive:[/u][/color]
+• [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.
+
+• [color=%skill%]Fire Shot[/color], [color=%skill%]Rapid Shots[/color], [color=%skill%]Fire Handgonne[/color], [color=%skill%]Fire Shell[/color] and [color=%skill%]Line Them Up[/color] will apply [color=%status%]Shellshocked[/color] on headshots.
+
+• [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.
+
+• [color=%skill%]Volley[/color] will fire an additional shot.
+
+• [color=%skill%]Shoot Bolt[/color], [color=%skill%]Piercing Bolt[/color] and [color=%skill%]Shoot Stake[/color] headshots reduces the cost of [color=%skill%]Reload Bolt[/color] to [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.
+";
+
+::Const.Strings.PerkDescription.LegendNearDeathExperience = @"
+Once you experience near-death you simply know what to expect, and learn to master the chaos of battle.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Confers an experience point bonus based on Hitpoints lost and [color=%status%]Injuries[/color] gained during combat. Gain [color=%positive%]1[/color] XP per Hitpoint and [color=%positive%]10[/color] per [color=%status%]Injuries[/color]. Experience gain is reduced by [color=%negative%]90%[/color] at level 12 and above.
+
+• Hitpoint damage taken is reduced by [color=%negative%]5%[/color] and Resolve is increased by [color=%positive%]3[/color] for each [color=%status%]Injury[/color] you have up to a maximum of [color=%negative%]30%[/color] and [color=%positive%]15[/color] achieved at 6 [color=%status%]Injuries[/color]. Counts both regular and permanent [color=%status%]Injuries[/color].
+
+• Gain [color=%positive%]+5[/color] Melee Defense for every [color=%status%]Injury[/color] you have, including permanent ones.
+
+• Gain [color=%positive%]+5[/color] Melee Skill for each negative status effect you have, such as [color=%status%]Dazed[/color], [color=%status%]Staggered[/color], [color=%status%]Poisoned[/color], [color=%status%]Debilitated[/color] and [color=%status%]Bleeding[/color].
+
+• Gain [color=%positive%]+5[/color] Resolve for every [color=%negative%]33%[/color] of missing Hitpoints.
+
+• Gain [color=%positive%]+5[/color] Initiative for every [color=%negative%]33%[/color] of accumulated Fatigue.
+
+• If all four of the above conditions are met at least once, gain an additional [color=%positive%]+15%[/color] total damage and damage reduction.
+";
+
+::Const.Strings.PerkName.SpecCrossbow = "Crossbow Mastery";
+
+::Const.Strings.PerkDescription.SpecCrossbow = @"
+Master crossbows, and learn where to aim best.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Skills build up [color=%negative%]25%[/color] less Fatigue.
+
+• An additional [color=%positive%]10%[/color] of damage inflicted with crossbows ignores armor.
+
+• [color=%skill%]Improvised Strike[/color] is twice as likely to daze or stagger when used with a crossbow.
 ";
 
 ::Const.Strings.PerkDescription.HoldOut = @"
@@ -2160,7 +2149,6 @@ Unleash an arcing barrage of lightning!
 	SsuArmorMasteryLight = true,
 	SsuArmorMasteryMedium = true,
 	SsuArmorMasteryHeavy = true,
-	SsuClarity = true,
 	SsuSignaturemove = true,
 	SsuSpecialResolve = true,
 	SsuSpecialInitiative = true,
@@ -4612,12 +4600,6 @@ Unleash an arcing barrage of lightning!
 	Log5 = "{1} charges"
 };
 
-// scripts\skills\actives\ssu_clarity_skill.nut
-::SSU.Strings.ssu_clarity_skill <- {
-	Name = "Clarify",
-	Description = "A well honed mind can perceive more in each instant, making time appear slower in key instants of need."
-};
-
 // scripts\skills\actives\ssu_dryad_forest_blessing.nut
 ::SSU.Strings.ssu_dryad_forest_blessing <- {
 	Name = "Blessings of the Forest",
@@ -4862,6 +4844,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\perks\perk_ssu_special_fatigue.nut
 ::SSU.Strings.perk_ssu_special_fatigue <- {
+	Tooltip = "[color=%positive%]+{1}[/color] Action Point",
 	Log = "{1} catches their breath and recovers {2} Fatigue"
 };
 
@@ -5145,19 +5128,6 @@ Unleash an arcing barrage of lightning!
 // scripts\skills\effects\ssu_bone_cleaver_effect.nut
 ::SSU.Strings.ssu_bone_cleaver_effect <- {
 	Log = "{1} heals for {2} points"
-};
-
-// scripts\skills\effects\ssu_clarity_effect.nut
-::SSU.Strings.ssu_clarity_effect <- {
-	Name = "Clarity",
-	Tooltip1 = "[color=%positive%]+{1}[/color] Action Points",
-	Tooltip2 = "[color=%positive%]+{1}[/color] Action Point"
-};
-
-// scripts\skills\effects\ssu_clarity_effect_permanent.nut
-::SSU.Strings.ssu_clarity_effect_permanent <- {
-	Name = "Clarity",
-	Tooltip = "[color=%positive%]+{1}[/color] Action Point"
 };
 
 // scripts\skills\effects\ssu_consecrated_effect.nut

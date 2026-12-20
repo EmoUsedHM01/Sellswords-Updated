@@ -293,7 +293,7 @@
 
 		if (::Legends.Perks.has(_actor, ::Legends.Perk.LegendDogWhisperer))
 		{
-			_entity.getSkills().add(::new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+			_entity.getSkills().add(::new("scripts/skills/perks/perk_ssu_special_fatigue"));
 		}
 
 		if (::Legends.Professions.has(_actor, ::Legends.Profession.LegendDogBreeder))

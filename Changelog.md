@@ -287,6 +287,27 @@
   - `scripts/skills/perks/perk_ssu_special_meleeskill.nut`
   - `mod_sellswords/strings.nut`
 
+- Removed SSU Clarity
+  - `scripts/skills/perks/perk_ssu_clarity.nut` (deleted)
+  - `scripts/skills/effects/ssu_clarity_effect.nut` (deleted)
+  - `scripts/skills/effects/ssu_clarity_effect_permanent.nut` (deleted)
+  - `scripts/skills/actives/ssu_clarity_skill.nut` (deleted)
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/strings.nut`
+  - `mod_sellswords/hook_helper.nut`
+  - `mod_sellswords/hooks/config/z_perks_tree_traits.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_stollwurm.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/legend_stollwurm_tail.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/zombie_boss.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
+  - `scripts/entity/tactical/enemies/ssu_fallenbetrayer.nut`
+  - `scripts/entity/tactical/enemies/ssu_zombieswordmaster.nut`
+  - `scripts/entity/tactical/humans/ssu_baron.nut`
+  - `scripts/entity/tactical/humans/ssu_baron02.nut`
+  - `scripts/entity/tactical/humans/ssu_hashshashin_high.nut`
+  - `scripts/entity/tactical/humans/ssu_paladin_guest.nut`
+  - `scripts/entity/tactical/humans/ssu_sellsword_elite.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

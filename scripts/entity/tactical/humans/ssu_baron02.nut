@@ -128,7 +128,7 @@ this.ssu_baron02 <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_perfect_fit"));
 		this.m.Skills.add(this.new("scripts/skills/effects/dodge_effect"));			
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_steel_brow"));
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_anchor"));
 
 		::SSU.HookHelper.addTreeOfEquippedWeapon(this);

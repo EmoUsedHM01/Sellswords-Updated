@@ -197,7 +197,7 @@ this.ssu_sellsword_elite <- this.inherit("scripts/entity/tactical/human", {
 		this.m.BaseProperties.Armor[this.Const.BodyPart.Body] += 50;
 		this.m.BaseProperties.ArmorMax[this.Const.BodyPart.Body] += 50;
 		this.m.BaseProperties.DamageDirectMult *= 1.2;
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));		
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));		
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_nine_lives"));
 		::SSU.HookHelper.addBlock(this, 2);
 		return true;

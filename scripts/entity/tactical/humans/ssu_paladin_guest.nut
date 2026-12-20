@@ -53,7 +53,7 @@ this.ssu_paladin_guest <- this.inherit("scripts/entity/tactical/player", {
 		this.m.Skills.add(this.new("scripts/skills/actives/legend_holy_flame_skill"));
 		this.m.Skills.add(this.new("scripts/skills/actives/legend_prayer_of_hope_skill"));
 		this.m.Skills.add(this.new("scripts/skills/actives/legend_prayer_of_faith_skill"));	
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));
 
 		local dc = this.World.getTime().Days;
 		local dca = this.Math.floor(dc/50) + this.Math.floor(dc/100) + this.Math.floor(dc/150) + this.Math.floor(dc/200);

@@ -224,7 +224,7 @@ this.ssu_baron <- this.inherit("scripts/entity/tactical/human", {
 		this.m.Skills.add(this.new("scripts/skills/effects/dodge_effect"));			
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_battleheart"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_steel_brow"));
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_clarity_effect_permanent"));
+		this.m.Skills.add(this.new("scripts/skills/perks/perk_ssu_special_fatigue"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_anchor"));
 		this.m.Skills.removeByID("perk.underdog");
 
