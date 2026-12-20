@@ -51,7 +51,8 @@ this.perk_ssu_special_meleeskill <- this.inherit("scripts/skills/skill", {
 		if (::Legends.S.isEntityNullOrDead(actor, target) || !actor.isPlacedOnMap() || !target.isPlacedOnMap())
 			return;
 
-		_tag.Properties.DamageTotalMult *= 0.2;
+		// the follow-up deals half of the current Melee Skill as a percentage of the damage
+		_tag.Properties.DamageTotalMult *= ::Math.max(0, actor.getCurrentProperties().getMeleeSkill()) * 0.005;
 		local chance_to_hit = _tag.Skill.getHitchance(target);
 		local rolled = ::Math.rand(1, 100);
 		local log = rolled <= chance_to_hit ? ::SSU.Strings.perk_ssu_special_meleeskill.Log1 : ::SSU.Strings.perk_ssu_special_meleeskill.Log2;

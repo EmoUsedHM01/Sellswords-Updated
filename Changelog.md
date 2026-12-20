@@ -283,6 +283,10 @@
   - `scripts/entity/tactical/humans/ssu_sellswordveteran_tank.nut`
   - `scripts/skills/effects/ssu_bolstered_effect.nut`
 
+- Reworked the Special Melee Skill Perk
+  - `scripts/skills/perks/perk_ssu_special_meleeskill.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

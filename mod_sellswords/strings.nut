@@ -1304,7 +1304,7 @@ Master your breath so that no moment of rest is wasted.
 Confound your foes with deceptive strikes.
 
 [color=%passive%][u]Passive:[/u][/color]
-• When attacking a target, you follow-up with a quick attack that deals [color=%positive%]20%[/color] total damage of the initial attack.
+• When attacking a target, you follow-up with a quick attack that deals a percentage of the initial attack's damage equal to [color=%positive%]50%[/color] of your Melee Skill.
 ";
 
 ::Const.Strings.PerkName.SsuSpecialMeleedefense <- "Total Cover";
