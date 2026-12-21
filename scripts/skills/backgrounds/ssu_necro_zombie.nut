@@ -126,7 +126,6 @@ this.ssu_necro_zombie <- this.inherit("scripts/skills/backgrounds/character_back
 				this.Const.Perks.LargeTree,
 				this.Const.Perks.IndestructibleTree
 			],
-			Enemy = [],
 			Class = [
 				this.Const.Perks.ZombieClassTree
 			],

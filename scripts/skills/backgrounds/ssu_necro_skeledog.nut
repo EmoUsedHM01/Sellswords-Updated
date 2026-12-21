@@ -128,7 +128,6 @@ this.ssu_necro_skeledog <- this.inherit("scripts/skills/backgrounds/character_ba
 					this.Const.Perks.MartyrTree,
 					this.Const.Perks.TrainedTree
 				],
-				Enemy = [],
 				Class = [
 					this.Const.Perks.SkeletonClassTree
 				],

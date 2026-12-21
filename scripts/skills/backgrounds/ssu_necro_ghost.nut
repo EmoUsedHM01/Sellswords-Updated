@@ -205,8 +205,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 					this.Const.Perks.SturdyTree,
 					this.Const.Perks.LargeTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -227,8 +225,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 				Traits = [
 					this.Const.Perks.FitTree,
 					this.Const.Perks.ViciousTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree
@@ -251,8 +247,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 					this.Const.Perks.IndestructibleTree,
 					this.Const.Perks.CalmTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -272,8 +266,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 				Traits = [
 					this.Const.Perks.ViciousTree,
 					this.Const.Perks.FastTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree
@@ -296,8 +288,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 					this.Const.Perks.FitTree,
 					this.Const.Perks.FastTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -319,8 +309,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 					this.Const.Perks.InspirationalTree,
 					this.Const.Perks.DeviousTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -340,8 +328,6 @@ this.ssu_necro_ghost <- this.inherit("scripts/skills/backgrounds/character_backg
 				Traits = [
 					this.Const.Perks.LargeTree,
 					this.Const.Perks.IndestructibleTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree

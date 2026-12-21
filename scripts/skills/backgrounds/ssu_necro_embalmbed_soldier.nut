@@ -103,8 +103,6 @@ this.ssu_necro_embalmbed_soldier <- this.inherit("scripts/skills/backgrounds/cha
 				this.Const.Perks.IndestructibleTree,
 				this.Const.Perks.TrainedTree
 			],
-			Enemy = [
-			],
 			Class = [
 				this.Const.Perks.MummyClassTree
 			],

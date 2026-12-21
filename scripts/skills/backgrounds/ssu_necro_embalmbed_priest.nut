@@ -96,8 +96,6 @@ this.ssu_necro_embalmbed_priest <- this.inherit("scripts/skills/backgrounds/char
 				this.Const.Perks.CalmTree,
 				this.Const.Perks.InspirationalTree
 			],
-			Enemy = [
-			],
 			Class = [
 				this.Const.Perks.MummyClassTree
 			],

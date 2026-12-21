@@ -66,7 +66,6 @@ this.ssu_dryad_tamer_background <- ::inherit("scripts/skills/backgrounds/charact
 				this.Const.Perks.TrainedTree,
 				this.Const.Perks.IndestructibleTree
 			],
-			Enemy = [],
 			Class = [],
 			Magic = []
 		};

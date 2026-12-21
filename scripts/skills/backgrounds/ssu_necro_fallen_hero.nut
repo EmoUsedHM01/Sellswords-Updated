@@ -100,7 +100,6 @@ this.ssu_necro_fallen_hero <- this.inherit("scripts/skills/backgrounds/character
 				this.Const.Perks.MartyrTree,
 				this.Const.Perks.FitTree
 			],
-			Enemy = [],
 			Class = [
 				this.Const.Perks.ZombieClassTree
 			],

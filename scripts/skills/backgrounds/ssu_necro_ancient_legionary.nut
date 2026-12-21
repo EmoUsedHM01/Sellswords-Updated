@@ -99,8 +99,6 @@ this.ssu_necro_ancient_legionary <- this.inherit("scripts/skills/backgrounds/cha
 				this.Const.Perks.FastTree,
 				this.Const.Perks.TrainedTree
 			],
-			Enemy = [
-			],
 			Class = [
 				this.Const.Perks.SkeletonClassTree
 			],

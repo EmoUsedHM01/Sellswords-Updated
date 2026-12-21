@@ -84,7 +84,6 @@ this.ssu_necro_necrosavant <- this.inherit("scripts/skills/backgrounds/character
 				this.Const.Perks.FastTree,
 				this.Const.Perks.ViciousTree
 			],
-			Enemy = [],
 			Class = [
 				this.Const.Perks.VampireMagicTree
 			],

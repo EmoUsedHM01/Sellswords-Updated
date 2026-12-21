@@ -95,7 +95,6 @@ this.ssu_dryad_warrior_background <- ::inherit("scripts/skills/backgrounds/chara
 				this.Const.Perks.MartyrTree,
 				this.Const.Perks.FitTree
 			],
-			Enemy = [],
 			Class = [],
 			Magic = []
 		};

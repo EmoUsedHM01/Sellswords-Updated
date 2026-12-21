@@ -71,8 +71,6 @@ this.ssu_dryad_archer_background <- ::inherit("scripts/skills/backgrounds/charac
 				this.Const.Perks.FitTree,
 				this.Const.Perks.DeviousTree
 			],
-			Enemy = [
-			],
 			Class = [],
 			Magic = []
 		};

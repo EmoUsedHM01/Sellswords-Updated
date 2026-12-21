@@ -74,7 +74,6 @@ this.ssu_dryad_grunt_background <- ::inherit("scripts/skills/backgrounds/charact
 				this.Const.Perks.IntelligentTree,
 				this.Const.Perks.FastTree
 			],
-			Enemy = [],
 			Class = [
 			],
 			Magic = []

@@ -67,7 +67,6 @@ this.ssu_dryad_shaman_background <- ::inherit("scripts/skills/backgrounds/charac
 				this.Const.Perks.LargeTree,
 				this.Const.Perks.FitTree
 			],
-			Enemy = [],
 			Class = [],
 			Magic = [
 				this.Const.Perks.StavesMagicTree

@@ -62,7 +62,6 @@ this.ssu_sellsword_background <- this.inherit("scripts/skills/backgrounds/charac
 				this.Const.Perks.LightArmorTree
 			],
 			Traits = [],
-			Enemy = [],
 			Class = [],
 			Magic = [],
 		};

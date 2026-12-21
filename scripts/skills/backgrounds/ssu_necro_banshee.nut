@@ -206,8 +206,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 					this.Const.Perks.SturdyTree,
 					this.Const.Perks.LargeTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -228,8 +226,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 				Traits = [
 					this.Const.Perks.FitTree,
 					this.Const.Perks.ViciousTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree
@@ -252,8 +248,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 					this.Const.Perks.IndestructibleTree,
 					this.Const.Perks.CalmTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -273,8 +267,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 				Traits = [
 					this.Const.Perks.ViciousTree,
 					this.Const.Perks.FastTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree
@@ -297,8 +289,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 					this.Const.Perks.FitTree,
 					this.Const.Perks.FastTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -320,8 +310,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 					this.Const.Perks.InspirationalTree,
 					this.Const.Perks.DeviousTree
 				],
-				Enemy = [
-				],
 				Class = [
 					this.Const.Perks.GhostClassTree
 				],
@@ -341,8 +329,6 @@ this.ssu_necro_banshee <- this.inherit("scripts/skills/backgrounds/character_bac
 				Traits = [
 					this.Const.Perks.LargeTree,
 					this.Const.Perks.IndestructibleTree
-				],
-				Enemy = [
 				],
 				Class = [
 					this.Const.Perks.GhostClassTree
