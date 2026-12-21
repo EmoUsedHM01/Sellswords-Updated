@@ -63,26 +63,6 @@
 			return;
 		}
 		
-		actor.m.MoraleState = this.Const.MoraleState.Ignore;
-		actor.m.ExcludedInjuries = [
-			"injury.cut_artery",
-			"injury.cut_throat",
-			"injury.deep_abdominal_cut",
-			"injury.deep_chest_cut",
-			"injury.exposed_ribs",
-			"injury.grazed_kidney",
-			"injury.grazed_neck",
-			"injury.infected_wound",
-			"injury.sickness",
-			"injury.stabbed_guts",
-			"injury.broken_nose",
-			"injury.crushed_windpipe",
-			"injury.inhaled_flames",
-			"injury.pierced_chest",
-			"injury.pierced_lung",
-			"injury.pierced_side"
-		];
-		
 		this.m.Type = this.Const.SkillType.Racial | this.Const.SkillType.StatusEffect;
 		this.m.Order = this.Const.SkillOrder.First + 1;
 		this.m.IsActive = false;
@@ -92,22 +72,23 @@
 	
 	q.onUpdate = @(__original) function( _properties )
 	{
-		_properties.IsImmuneToBleeding = true;
-		_properties.IsImmuneToPoison = true;
+		__original(_properties);
+		local actor = this.getContainer().getActor();
+		if (!actor.isPlayerControlled())
+		{
+			return;
+		}
+
 		_properties.IsImmuneToKnockBackAndGrab = true;
 		_properties.IsImmuneToStun = true;
 		_properties.IsImmuneToRoot = true;
 		_properties.IsImmuneToDisarm = true;
-		_properties.IsAffectedByRain = false;
-		_properties.IsAffectedByNight = false;
-		_properties.IsAffectedByInjuries = false;
 		_properties.IsMovable = false;
 		_properties.MoraleCheckBraveryMult[this.Const.MoraleCheckType.MentalAttack] *= 1000.0;
-		_properties.Hitpoints == 1;
-		_properties.RangedDefense == 999;
+		_properties.Hitpoints = 1;
+		_properties.RangedDefense = 999;
 		_properties.XPGainMult *= 0.5;
-		
-		local actor = this.getContainer().getActor();
+
 		actor.m.ActionPointCosts = this.Const.LegendFlightMovementAPCost;
 		actor.m.FatigueCosts = this.Const.LegendFlightMovementFatigueCost;
 		actor.m.LevelActionPointCost = 0;

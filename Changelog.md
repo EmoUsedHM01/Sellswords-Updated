@@ -377,6 +377,9 @@
 - Fixed the legendary Sellsword tower staying on the map after it was beaten
   - `scripts/entity/world/locations/ssu_ss_camp_location.nut`
 
+- Fixed the Ghost racial hook overwriting the Legends ghost effects (used by Wichts)
+  - `mod_sellswords/hooks/skills/racial/ghost_racial.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
