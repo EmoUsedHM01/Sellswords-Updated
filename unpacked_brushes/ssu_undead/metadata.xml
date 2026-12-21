@@ -1,4 +1,4 @@
-<brush name="gfx/ssu_necro_entities.png" version="17" b1="2" b5="0">
+<brush name="gfx/ssu_undead.png" version="17" b1="2" b5="0">
 
 	<sprite id="figure_player_ssu_necro_lorekeeper" offsetY="20" ic="FF384556" width="68" height="106" img="entity\figure_player_lorekeeper.png" left="-25" right="27" top="-40" bottom="12" />
 

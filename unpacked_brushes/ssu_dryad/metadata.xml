@@ -1,4 +1,4 @@
-<brush name="gfx/ssu_dryad_entities.png" version="17">
+<brush name="gfx/ssu_dryad.png" version="17">
 
 	<sprite id="ssu_dryad_buff_mini" offsetY="35" ic="FF344955" img="skills\dryad_buff_mini.png" />
 	<sprite id="ssu_dryad_buff" ic="FF0D0D46" img="skills\dryad_buff.png" />

@@ -194,6 +194,10 @@
 	::Const.EntityType.addNew("gladiator_orientation", ::SSU.Strings.Entity.SsuAbjectgladiator02[0], ::SSU.Strings.Entity.SsuAbjectgladiator02[1]);	  //263
 ::Const.EntityType.SsuNomadScavenger <-
 	::Const.EntityType.addNew("gladiator_orientation", ::SSU.Strings.Entity.SsuNomadScavenger[0], ::SSU.Strings.Entity.SsuNomadScavenger[1]);
+::Const.EntityType.SsuAfaritIfrit <-
+	::Const.EntityType.addNew("sand_golem_orientation", ::SSU.Strings.Entity.SsuAfaritIfrit[0], ::SSU.Strings.Entity.SsuAfaritIfrit[1]);
+::Const.EntityType.SsuGoblinKing <-
+	::Const.EntityType.addNew("ssu_king_gob", ::SSU.Strings.Entity.SsuGoblinKing[0], ::SSU.Strings.Entity.SsuGoblinKing[1], ::Const.FactionType.Goblins);
 ::Const.EntityType.SsuBaron02 <-
 	::Const.EntityType.addNew("ssu_baron_orientation", ::SSU.Strings.Entity.SsuBaron02[0], ::SSU.Strings.Entity.SsuBaron02[1]);
 ::Const.EntityType.SsuGoblinRider01 <-

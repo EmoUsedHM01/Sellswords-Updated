@@ -398,6 +398,44 @@
   - `unpacked_brushes/ssu_weapons/weapon/icon_staff_01.png` (deleted)
   - `unpacked_brushes/ssu_weapons/weapon/icon_staff_01_bloodied.png` (deleted)
 
+- Added two Legendary Weapons, the Crossbow and Sling
+  - `mod_sellswords/strings.nut`
+  - `scripts/items/weapons/special/ssu_legendary_crossbow.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sling.nut`
+  - `scripts/skills/actives/ssu_afarit_stone_skill.nut`
+  - `scripts/skills/actives/ssu_reload_bolas_skill.nut`
+  - `scripts/skills/actives/ssu_shoot_bolas_skill.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `scripts/ai/tactical/agents/ssu_afarit_ifrit_agent.nut`
+  - `scripts/ai/tactical/behaviors/ssu_afarit_ai_merge.nut`
+  - `scripts/ai/tactical/behaviors/ssu_afarit_ai_move_to_merge.nut`
+  - `scripts/entity/tactical/enemies/ssu_afarit_ifrit.nut`
+  - `scripts/entity/tactical/enemies/ssu_afarit_ifrit_medium.nut`
+  - `scripts/skills/actives/ssu_afarit_merge_skill.nut`
+  - `scripts/skills/actives/ssu_afarit_throw_skill.nut`
+
+- Added King Gob to the Goblin City
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_attack_bow.nut`
+  - `mod_sellswords/hooks/entity/world/locations/legendary/unique_goblin_city_location.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/entity/tactical/enemies/ssu_goblin_king.nut`
+
+- Gave King Gob his own gfx and slower movement (+2 AP per tile), and renamed the Dryad and Undead brushes
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `scripts/entity/tactical/enemies/ssu_goblin_king.nut`
+  - `unpacked_brushes/ssu_dryad/metadata.xml`
+  - `unpacked_brushes/ssu_goblin/metadata.xml`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_king_gob.png`
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+  - `unpacked_brushes/ssu_undead/metadata.xml`
+  - `brushes/ssu_dryad_entities.brush` (deleted)
+  - `brushes/ssu_necro_entities.brush` (deleted)
+  - `gfx/ssu_dryad_entities.png` (deleted)
+  - `gfx/ssu_necro_entities.png` (deleted)
+
 
 -----------------------------------------------------------------------------------------------------
 

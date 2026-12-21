@@ -44,6 +44,8 @@
 // Enemy names, singular then plural
 // ---------------------------------------------------------------------------
 ::SSU.Strings.Entity <- {
+	SsuGoblinKing = ["King Gob", "King Gobs"],
+	SsuAfaritIfrit = ["Blessed Ifrit", "Blessed Ifrits"],
 	SsuSellswordRanger = ["Sellsword Ranger", "Sellsword Rangers"],
 	SsuSellsword = ["Sellsword", "Sellswords"],
 	SsuSellswordElite = ["Sellsword Elite", "Sellsword Elites"],
@@ -4435,6 +4437,28 @@ Unleash an arcing barrage of lightning!
 	Tooltip2 = "Attacks from this weapon [color=%negative%]ignore[/color] armor."
 };
 
+// scripts\items\weapons\special\ssu_legendary_crossbow.nut
+::SSU.Strings.ssu_legendary_crossbow <- {
+	Name = "[color=#456ca0]King Gob\'s Big Chukka[/color]",
+	Description = "The Crossbow of Legend,\n[color=#456ca0]King Gob\'s Big Chukka[/color] is an oversized goblin contraption of wood, sinew, and spite. Instead of bolts, its cradle hurls spiked bolas slick with poison, tangling the legs of whatever is unlucky enough to be in front of it.",
+	Categories = "Crossbow, Two-Handed",
+	Tooltip1 = "The Crossbow of [color=#456ca0]Legend[/color].",
+	Tooltip2 = "Shoots poisoned bolas that inflict [color=%negative%]Goblin Poison[/color] and [color=%negative%]Constrained[/color].",
+	Tooltip3 = "Holds [color=%positive%]5[/color] bolas of its own, and also uses any Spiked Bolas carried in the bag.",
+	NotLoaded = "[color=%negative%]Must be reloaded before firing again[/color]"
+};
+
+// scripts\items\weapons\special\ssu_legendary_sling.nut
+::SSU.Strings.ssu_legendary_sling <- {
+	Name = "[color=#456ca0]Blessings of Afarit[/color]",
+	Description = "The Sling of Legend,\n[color=#456ca0]Blessings of Afarit[/color] is a plain nomad sling, worn smooth by generations of hands. The desert itself answers its stones. Where they land, the sand rises and takes shape.",
+	Categories = "Sling, One-Handed",
+	Tooltip1 = "The Sling of [color=#456ca0]Legend[/color].",
+	Tooltip2 = "Stones ignore all hit chance penalties from range and cover.",
+	Tooltip3 = "Every stone summons an allied [color=%positive%]Ifrit[/color] where it lands.",
+	Tooltip4 = "The wielder starts every battle guarded by a larger [color=%positive%]Ifrit[/color]."
+};
+
 // scripts\items\weapons\special\ssu_legendary_sword.nut
 ::SSU.Strings.ssu_legendary_sword <- {
 	Name = "[color=#456ca0]Reproach of the Old Gods[/color]",
@@ -5962,4 +5986,29 @@ Let the blows run off your blade.
 	Option = "May old soldiers never die.",
 	Resolve = "Resolve",
 	Mood = "Inspired by {1}"
+};
+
+// scripts\skills\actives\ssu_afarit_stone_skill.nut
+::SSU.Strings.ssu_afarit_stone_skill <- {
+	Description = "Propel a blessed stone towards a target with your sling. Neither distance nor cover will turn it aside, and the desert rises wherever it lands. Can not be used while engaged in melee.",
+	Tooltip1 = "Ignores all hit chance penalties from range and cover",
+	Tooltip2 = "Summons an allied [color=%positive%]Ifrit[/color] next to the target on a hit, or within 2 tiles of it on a miss",
+	Log = "{1} rises from the ground"
+};
+
+// scripts\skills\actives\ssu_reload_bolas_skill.nut
+::SSU.Strings.ssu_reload_bolas_skill <- {
+	Description = "Ready another bundle of bolas to be fired. Can not be used while engaged in melee.",
+	Engaged = "[color=%negative%]Can not be used because this character is engaged in melee[/color]"
+};
+
+// scripts\skills\actives\ssu_shoot_bolas_skill.nut
+::SSU.Strings.ssu_shoot_bolas_skill <- {
+	Name = "Shoot Bolas",
+	Description = "A quick pull of the trigger to launch poisoned bolas. Must be reloaded after each shot to be able to fire again.",
+	Tooltip1 = "Inflicts [color=%negative%]Goblin Poison[/color] if it deals damage to Hitpoints",
+	Tooltip2 = "Applies [color=%negative%]Constrained[/color] on a hit to the body",
+	Ammo = "Has [color=%positive%]{1}[/color] bolas left",
+	NoAmmo = "[color=%negative%]No bolas left[/color]",
+	Log = "{1} is poisoned"
 };

@@ -1372,3 +1372,13 @@
 	NameList = this.Const.Strings.BanditLeaderNames,
 	TitleList = null
 }
+
+::Const.World.Spawn.Troops.SsuGoblinKing <-
+{
+	ID = this.Const.EntityType.SsuGoblinKing,
+	Variant = 0,
+	Strength = 120,
+	Cost = 120,
+	Row = 2,
+	Script = "scripts/entity/tactical/enemies/ssu_goblin_king"
+}
