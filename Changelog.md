@@ -422,14 +422,12 @@
   - `mod_sellswords/hooks/entity/world/locations/legendary/unique_goblin_city_location.nut`
   - `mod_sellswords/strings.nut`
   - `scripts/entity/tactical/enemies/ssu_goblin_king.nut`
-
-- Gave King Gob his own gfx and slower movement (+2 AP per tile), and renamed the Dryad and Undead brushes
-  - `mod_sellswords/config/ssu_a_global.nut`
-  - `scripts/entity/tactical/enemies/ssu_goblin_king.nut`
-  - `unpacked_brushes/ssu_dryad/metadata.xml`
   - `unpacked_brushes/ssu_goblin/metadata.xml`
   - `unpacked_brushes/ssu_orientation/enemy_icons/ss_king_gob.png`
   - `unpacked_brushes/ssu_orientation/metadata.xml`
+
+- Renamed the Dryad and Undead brushes
+  - `unpacked_brushes/ssu_dryad/metadata.xml`
   - `unpacked_brushes/ssu_undead/metadata.xml`
   - `brushes/ssu_dryad_entities.brush` (deleted)
   - `brushes/ssu_necro_entities.brush` (deleted)
