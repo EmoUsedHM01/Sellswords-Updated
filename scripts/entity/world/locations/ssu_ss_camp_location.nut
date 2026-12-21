@@ -361,8 +361,10 @@ this.ssu_ss_camp_location <- this.inherit("scripts/entity/world/location", {
 		body.setBrush("legend_ranger_tower");
 	}
 
-	function onCombatLost() {
+	function onCombatLost()
+	{
 		this.World.Flags.set("crss_camp_Defeated", true);
+		this.location.onCombatLost();
 	}
 
 });

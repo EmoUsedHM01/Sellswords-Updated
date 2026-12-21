@@ -374,6 +374,9 @@
   - `scripts/skills/effects/ssu_distracted_effect.nut` (deleted)
   - `mod_sellswords/strings.nut`
 
+- Fixed the legendary Sellsword tower staying on the map after it was beaten
+  - `scripts/entity/world/locations/ssu_ss_camp_location.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
