@@ -37,12 +37,13 @@ this.ssu_the_blade_background <- this.inherit("scripts/skills/backgrounds/charac
 		this.m.Bodies = this.Const.Bodies.Muscular;
 
 		this.m.Level = 1;
-		this.m.BackgroundType = this.Const.BackgroundType.Combat;
 		this.m.ProfessionTreeBranches = ::Legends.BackgroundProfessionTrees.Swordmaster.Profession;
-		this.m.AlignmentMin = this.Const.LegendMod.Alignment.Dreaded;
-		this.m.AlignmentMax = this.Const.LegendMod.Alignment.Kind;
+		this.m.BackgroundType = ::Const.BackgroundType.Combat | ::Const.BackgroundType.Ranger | ::Const.BackgroundType.Crusader | ::Const.BackgroundType.Educated;
+		this.m.AlignmentMin = ::Const.LegendMod.Alignment.Cruel;
+		this.m.AlignmentMax = ::Const.LegendMod.Alignment.Chivalrous;
 
 		this.m.Modifiers.Training = this.Const.LegendMod.ResourceModifiers.Training[3];
+		this.m.Modifiers.Repair = this.Const.LegendMod.ResourceModifiers.Repair[1];
 
 		this.m.PerkTreeDynamicMins.Weapon = 3;
 		this.m.PerkTreeDynamic = {
@@ -87,6 +88,24 @@ this.ssu_the_blade_background <- this.inherit("scripts/skills/backgrounds/charac
 
 		if (_gender)
 			this.m.Names = ::Const.Strings.LadyNames;
+	}
+
+	function getTooltip()
+	{
+		local ret = this.character_background.getTooltip();
+		ret.push({
+			id = 13,
+			type = "text",
+			icon = "ui/icons/regular_damage.png",
+			text = ::SSU.Strings.ssu_the_blade_background.Tooltip
+		});
+		return ret;
+	}
+
+	function onUpdate( _properties )
+	{
+		this.character_background.onUpdate(_properties);
+		_properties.FatigueToInitiativeRate *= 0.5;
 	}
 
 	function onBuildDescription()
