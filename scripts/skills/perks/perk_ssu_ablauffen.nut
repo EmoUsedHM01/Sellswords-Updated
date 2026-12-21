@@ -1,6 +1,7 @@
 this.perk_ssu_ablauffen <- this.inherit("scripts/skills/skill", {
 	m = {
-		HasMoved = false
+		HasMoved = false,
+		StartTile = null
 	},
 	function create()
 	{
@@ -9,20 +10,34 @@ this.perk_ssu_ablauffen <- this.inherit("scripts/skills/skill", {
 
 	function onTurnStart()
 	{
+		local actor = this.getContainer().getActor();
+		this.m.StartTile = actor.isPlacedOnMap() ? actor.getTile().ID : null;
 		this.m.HasMoved = false;
 	}
 
-	function onMovementFinished()
+	function onMovementStarted( _tile, _numTiles )
 	{
-		if (::Tactical.TurnSequenceBar.isActiveEntity(this.getContainer().getActor()))
-			this.m.HasMoved = true;
+		this.m.HasMoved = true;
+	}
+
+	function onMovementStep( _tile, _levelDifference )
+	{
+		this.m.HasMoved = true;
+	}
+
+	function onMovementFinished( _tile = null )
+	{
+		this.m.HasMoved = true;
 	}
 
 	function onTurnEnd()
 	{
 		local actor = this.getContainer().getActor();
 
-		if (this.m.HasMoved || !::SSU.Blade.isHoldingBlade(actor) || this.getContainer().hasSkill("effects.riposte"))
+		if (this.m.HasMoved || this.m.StartTile == null || !actor.isPlacedOnMap() || actor.getTile().ID != this.m.StartTile)
+			return;
+
+		if (!::SSU.Blade.isHoldingBlade(actor) || this.getContainer().hasSkill("effects.riposte"))
 			return;
 
 		this.getContainer().add(::new("scripts/skills/effects/riposte_effect"));
@@ -30,6 +45,7 @@ this.perk_ssu_ablauffen <- this.inherit("scripts/skills/skill", {
 
 	function onCombatFinished()
 	{
+		this.m.StartTile = null;
 		this.m.HasMoved = false;
 	}
 

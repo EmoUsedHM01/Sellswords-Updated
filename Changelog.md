@@ -351,9 +351,12 @@
   - `mod_sellswords/hooks/events/events/legends/legend_swordmaster_fav_enemy_event.nut`
   - `mod_sellswords/hooks/events/events/swordmaster_teaches_event.nut`
   - `mod_sellswords/hooks/states/asset_manager.nut`
+  - `scripts/events/events/ssu_blade_cheers_retired_soldier_event.nut`
   - `scripts/events/events/ssu_blade_duel_event.nut`
   - `scripts/events/events/ssu_blade_intro_event.nut`
   - `scripts/events/events/ssu_blade_leaves_event.nut`
+  - `scripts/events/events/ssu_blade_mocks_hedge_knight_event.nut`
+  - `scripts/events/events/ssu_blade_north_and_south_event.nut`
   - `scripts/events/events/ssu_blade_old_age_event.nut`
   - `scripts/events/events/ssu_blade_returns_event.nut`
   - `scripts/events/events/ssu_blade_teaches_perk_event.nut`

@@ -36,7 +36,7 @@ this.ssu_blade_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		local talents = bro.getTalents();
 		talents.resize(::Const.Attributes.COUNT, 0);
 		talents[::Const.Attributes.MeleeSkill] = 3;
-		talents[::Const.Attributes.MeleeDefense] = 3;
+		talents[::Const.Attributes.MeleeDefense] = 2;
 		talents[::Const.Attributes.Initiative] = 3;
 		bro.fillAttributeLevelUpValues(::Const.XP.MaxLevelWithPerkpoints - 1);
 		bro.improveMood(2.5, ::SSU.Strings.ssu_blade_scenario.IntroMood);

@@ -12,19 +12,22 @@
 ::SSU.SpecialPerkStars <- 3;
 ::SSU.SpecialPerkRow <- 6;
 
-// the same perks just as a tree for cheaty Breditor users
-::Const.Perks.SsuSpecialTree <- {
-	ID = "SsuSpecialTree",
-	Descriptions = [""],
-	Name = ::SSU.Strings.ssu_z_perks_tree_special.Name,
-	Tree = [
-		[], [], [], [], [], [],
-		::SSU.SpecialPerks.map(@(_special) _special.Perk)
-	]
+// the same perks as trees for cheaty Breditor users
+::Const.Perks.SpecialTrees <- {
+	Tree = []
 };
 
-::Const.Perks.SpecialTrees <- {
-	Tree = [
-		::Const.Perks.SsuSpecialTree
-	]
-};
+for (local page = 0; page * 4 < ::SSU.SpecialPerks.len(); ++page)
+{
+	local id = "SsuSpecialTree" + (page + 1);
+	::Const.Perks[id] <- {
+		ID = id,
+		Descriptions = [""],
+		Name = ::SSU.Strings.ssu_z_perks_tree_special.Name + " " + (page + 1),
+		Tree = [
+			[], [], [], [], [], [],
+			::SSU.SpecialPerks.slice(page * 4, ::Math.min(::SSU.SpecialPerks.len(), page * 4 + 4)).map(@(_special) _special.Perk)
+		]
+	};
+	::Const.Perks.SpecialTrees.Tree.push(::Const.Perks[id]);
+}

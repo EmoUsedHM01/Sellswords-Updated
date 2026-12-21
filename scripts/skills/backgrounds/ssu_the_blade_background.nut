@@ -52,9 +52,9 @@ this.ssu_the_blade_background <- this.inherit("scripts/skills/backgrounds/charac
 				this.Const.Perks.CleaverTree
 			],
 			Defense = [
-				this.Const.Perks.ClothArmorTree,
+				this.Const.Perks.MediumArmorTree,
 				this.Const.Perks.LightArmorTree,
-				this.Const.Perks.MediumArmorTree
+				this.Const.Perks.ClothArmorTree
 			],
 			Traits = [
 				this.Const.Perks.TrainedTree,
@@ -63,7 +63,9 @@ this.ssu_the_blade_background <- this.inherit("scripts/skills/backgrounds/charac
 				this.Const.Perks.FastTree
 			],
 			Class = [],
-			Magic = []
+			Magic = [
+				this.Const.Perks.ImmortalMagicTree
+			]
 		};
 	}
 

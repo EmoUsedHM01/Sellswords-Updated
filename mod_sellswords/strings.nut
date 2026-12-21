@@ -5855,7 +5855,7 @@ Let the blows run off your blade.
 // scripts\scenarios\world\ssu_blade_scenario.nut
 ::SSU.Strings.ssu_blade_scenario <- {
 	Name = "The Old Swordmaster",
-	Description = "[p=c][img]gfx/ui/events/event_17.png[/img][/p][p]You've spent forty years chasing the rumor of a tree that weeps the water of life. Old and alone, you finally found it, and you drank. The years have left your body, but not your memory. Are there others out there with one more campaign left in them?\n\n[color=#bcad8c]The Blade:[/color] Start with a single rejuvenated swordmaster next to the grotesque tree.\n[color=#bcad8c]Old Friends:[/color] Swordmasters and Blade Dancers are found more often and cost half as much to hire, but all of them are Old. Swordmasters only have the Sword, Dagger, and Cleaver weapon trees, but can learn Boxstep, Zornhau, and Ablauffen.\n[color=#bcad8c]Fighting Men:[/color] Combat backgrounds are found more often and cost 10% less to hire.\n[color=#bcad8c]A Coward's Weapon:[/color] Anyone carrying a ranged weapon is shunned and loses mood rapidly.\n[color=#bcad8c]Avatar:[/color] If your swordmaster dies, the campaign ends.[/p]",
+	Description = "[p=c][img]gfx/ui/events/event_17.png[/img][/p][p]You've spent forty years chasing the rumor of a tree that weeps the water of life. Old and alone, you finally found it, and you drank. The years have left your body, but not your memory. Are there others out there with one more campaign left in them?\n\n[color=#bcad8c]The Blade:[/color] Start with a single rejuvenated swordmaster next to the grotesque tree.\n[color=#bcad8c]Old Friends:[/color] Swordmasters and Blade Dancers are found more often and cost half as much to hire, but all of them are Old. Old Blades only have the Sword, Dagger, and Cleaver weapon trees, but can learn Boxstep, Zornhau, and Ablauffen.\n[color=#bcad8c]Fighting Men:[/color] Combat backgrounds are found more often and cost 10% less to hire.\n[color=#bcad8c]A Coward's Weapon:[/color] Anyone carrying a ranged weapon is shunned and loses mood rapidly.\n[color=#bcad8c]Avatar:[/color] If your swordmaster dies, the campaign ends.[/p]",
 	Title = "the Blade",
 	IntroMood = "Drank the water of life",
 	RangedMood = "Was made to carry a coward's weapon",
@@ -5950,4 +5950,30 @@ Let the blows run off your blade.
 ::SSU.Strings.fountain_of_youth_event <- {
 	Text = "[img]gfx/ui/events/event_114.png[/img]{You stand at the edge of the clearing once more. The grotesque tree is right where you left it, its heads swaying idly from side to side. A few of them turn to look at you. Most don't bother.%SPEECH_ON%Him. Again. Old. No. Not. Old.%SPEECH_OFF%You crouch beneath the earthen overhang. The puddle is gone, and the dirt where it sat is cracked and dry. You wait a good while for a drop to fall. None does.%SPEECH_ON%Drank. All. Yes. None. Left. None.%SPEECH_OFF%The faces ripple from pity to boredom to something that might be amusement. Whatever the tree had to give, it has already given it to you.}",
 	Option = "Nothing left to take."
+};
+
+// scripts\events\events\ssu_blade_mocks_hedge_knight_event.nut
+::SSU.Strings.ssu_blade_mocks_hedge_knight_event <- {
+	Title = "During camp...",
+	Text = "[img]gfx/ui/events/event_05.png[/img]{%hedgeknight% the hedge knight is hammering away at a practice post, each blow heavy enough to make the thing lean. %swordmaster% watches from a tree stump, chewing on a heel of bread.%SPEECH_ON%Remarkable. All that steel on your back, and it's still not as thick as your skull.%SPEECH_OFF%The hedge knight stops mid-swing. %swordmaster% carries on.%SPEECH_ON%No, go on, don't let me stop you. It's a fine way to fight. Stand there like a fencepost and let them hit you until they get tired. I knew a cow that fought the same way. Delicious, he was.%SPEECH_OFF%A few of the others snicker. %hedgeknight% turns, slowly, a full head taller than the old %swordsman_swordmaster% and twice as wide.%SPEECH_ON%Say that again, old-%person_swordmaster%.%SPEECH_OFF%%swordmaster% stands, dusts off the crumbs, and taps the hedge knight on the breastplate with one finger. Once at the armpit. Once at the throat. Once below the belt.%SPEECH_ON%That's three times I'd have killed you while you were still winding up. Against anyone worth their salt, that armor doesn't make you harder to kill, it just makes you slow to die. You need to move your damn feet.%SPEECH_OFF%%hedgeknight% doesn't say a word for the rest of the day, and is in a foul temper besides. But the next time %they_hedgeknight% takes to the practice post, you notice that %their_hedgeknight% feet are moving.}",
+	Option = "The old-timer's not wrong.",
+	MeleeDefense = "Melee Defense",
+	Mood = "Was humiliated in front of the company"
+};
+
+// scripts\events\events\ssu_blade_north_and_south_event.nut
+::SSU.Strings.ssu_blade_north_and_south_event <- {
+	Title = "During camp...",
+	Text = "[img]gfx/ui/events/event_26.png[/img]{You find %swordmaster% and %bladedancer% sharing a wineskin by the fire, an unlikely pair if ever there was one.%SPEECH_ON%Snow. Up to here, six months of the year. You'd train in a barn with your breath freezing in front of your face, and if your fingers stuck to the hilt, well, that was one way to keep a grip.%SPEECH_OFF%The blade dancer shudders at the very thought.%SPEECH_ON%I learned on sand so hot it'd blister your feet through your boots. We danced because standing still would cook you. My group moved with the seasons, and whoever couldn't keep up was left for the birds.%SPEECH_OFF%%swordmaster% nods and passes the skin.%SPEECH_ON%Did my fighting for a count, mostly. Fat little man. Never held a sword in his life, but he had a great many opinions on how I ought to hold mine.%SPEECH_OFF%%bladedancer% laughs so hard that the wine nearly comes back up.%SPEECH_ON%Mine was a vizier! Perfumed like a brothel, and he paid in promises. So, snow or sand, it makes no difference?%SPEECH_OFF%The old %swordsman_swordmaster% takes the skin back and raises it.%SPEECH_ON%None at all. Pricks, the lot of them.%SPEECH_OFF%They drink to that, and then to a few other things. North and south, it turns out, have more in common than either of them would've guessed.}",
+	Option = "To absent employers.",
+	Mood = "Bonded with {1}"
+};
+
+// scripts\events\events\ssu_blade_cheers_retired_soldier_event.nut
+::SSU.Strings.ssu_blade_cheers_retired_soldier_event <- {
+	Title = "During camp...",
+	Text = "[img]gfx/ui/events/event_26.png[/img]{%soldier% the retired soldier has been staring into the fire for the better part of an hour. When %swordmaster% sits down beside %them_soldier%, %they_soldier% doesn't look up.%SPEECH_ON%Twenty years in the line. I had a pension, a cot, and a dog. What in the hells am I doing out here? I'm too old for this shite. Took me half the farkin' morning just to get my boots on.%SPEECH_OFF%%swordmaster% snorts.%SPEECH_ON%Too old. I've got scars older than you. I've got a toothache older than you.%SPEECH_OFF%The soldier scoffs but the old %swordsman_swordmaster% leans in.%SPEECH_ON%Listen. You know what the young ones have got that we don't? Knees. That's all. Everything else, we've got more of. You've stood in more shieldwalls than this lot have had hot dinners, and you walked away from every one of them. That's not luck. Nobody's that lucky for twenty years.%SPEECH_OFF%%soldier% is quiet for a moment before letting out a sigh.%SPEECH_ON%The dog was a real bastard, to be fair.%SPEECH_OFF%%swordmaster% claps %them_soldier% on the shoulder.%SPEECH_ON%There you go.%SPEECH_OFF%By the time the fire burns low, the two of them are trading stories about sergeants they've hated. The soldier laces %their_soldier% boots the next morning without a word of complaint.}",
+	Option = "May old soldiers never die.",
+	Resolve = "Resolve",
+	Mood = "Inspired by {1}"
 };
