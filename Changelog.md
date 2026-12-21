@@ -369,6 +369,11 @@
   - `mod_sellswords/config/ssu_y_perk_defs.nut`
   - `mod_sellswords/strings.nut`
 
+- Trump Card now applies the regular Distracted effect
+  - `scripts/skills/perks/perk_ssu_trumpcard.nut`
+  - `scripts/skills/effects/ssu_distracted_effect.nut` (deleted)
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

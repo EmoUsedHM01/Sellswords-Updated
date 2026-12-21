@@ -4,7 +4,7 @@
 ::Const.Perks.AgileTree.Tree[1].push(::Const.Perks.PerkDefs.SsuBackswing);
 
 // Devious tree
-::Const.Perks.DeviousTree.Tree[3].push(::Const.Perks.PerkDefs.SsuTrumpcard);
+::Const.Perks.DeviousTree.Tree[2].push(::Const.Perks.PerkDefs.SsuTrumpcard);
 
 // Fast tree
 ::Const.Perks.FastTree.Tree[4].push(::Const.Perks.PerkDefs.SsuFurinkazan);

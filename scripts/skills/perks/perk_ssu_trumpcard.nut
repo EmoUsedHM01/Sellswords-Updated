@@ -111,7 +111,7 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 			local opponentEntry = this.getOpponentEntry(_targetEntity.getID());
 			if (opponentEntry == null)
 			{
-				_targetEntity.getSkills().add(this.new("scripts/skills/effects/ssu_distracted_effect"));
+				_targetEntity.getSkills().add(this.new("scripts/skills/effects/distracted_effect"));
 			}
 		}			
 
@@ -131,7 +131,7 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 			local opponentEntry = this.getOpponentEntry(_targetEntity.getID());
 			if (opponentEntry == null)
 			{
-				_targetEntity.getSkills().add(this.new("scripts/skills/effects/ssu_distracted_effect"));
+				_targetEntity.getSkills().add(this.new("scripts/skills/effects/distracted_effect"));
 			}
 		}	
 		this.procIfApplicable(_targetEntity, _skill);		

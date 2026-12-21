@@ -1414,9 +1414,9 @@ Learn to beat down your opponents.
 This character is quick to understand the fighting style of their opponents, getting better at fighting them as the combat draws on.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Your first melee attack against each enemy, hit or miss, applies a stack of [color=%status%]Distracted[/color] to them.
+• Your first melee attack against each enemy, hit or miss, leaves them [color=%status%]Distracted[/color]. This can only happen once per enemy in each battle.
 
-• [color=%status%]Distracted[/color] enemies have their Melee Skill and Ranged Skill reduced by [color=%negative%]5%[/color], [color=%negative%]15%[/color], [color=%negative%]30%[/color] or [color=%negative%]50%[/color] with one, two, three or four stacks, and lose a stack at the start of each of their turns.
+• [color=%status%]Distracted[/color] enemies have their damage, Initiative, and Block reduced by [color=%negative%]35%[/color] for one turn.
 ";
 
 ::Const.Strings.PerkName.SsuBlock <- "Block Training";
@@ -5127,15 +5127,6 @@ Unleash an arcing barrage of lightning!
 		"White Wolf: [color=%positive%]+10[/color] Hitpoints\n[color=%positive%]+10[/color] Fatigue\n[color=%positive%]+10[/color] Initiative\n[color=%positive%]+5[/color] Melee Skill\n[color=%positive%]+5[/color] Melee Defense",
 		"Howl: Can let loose a howl that boosts the morale of all allies with the Direwolf Sequence within 6 tiles"
 	]
-};
-
-// scripts\skills\effects\ssu_distracted_effect.nut
-::SSU.Strings.ssu_distracted_effect <- {
-	Name = "Distracted",
-	Text = "This character was on the receiving end of a dirty trick. Distracted for [color=%negative%]{1}[/color] stack(s), they have a harder time landing their attacks.",
-	Tooltip1 = "[color=%negative%]-{1}%[/color] Melee Skill",
-	Tooltip2 = "[color=%negative%]-{1}%[/color] Ranged Skill",
-	Log = "{1} regained his focus thanks to his unnatural physiology"
 };
 
 // scripts\skills\effects\ssu_dryad_forest_blessing_effect.nut
