@@ -388,6 +388,16 @@
   - `scripts\items\weapons\special\ssu_legendary_spear.nut`
   - `scripts\items\weapons\special\ssu_legendary_sword.nut`
 
+- Removed Grimwar's Staff (`ssu_named_staff`)
+  - `mod_sellswords/config/ssu_items.nut`
+  - `mod_sellswords/strings.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+  - `gfx/ui/items/weapons/melee/ssu_staff_01.png` (deleted)
+  - `gfx/ui/items/weapons/melee/ssu_staff_01_70x70.png` (deleted)
+  - `scripts/items/weapons/named/ssu_named_staff.nut` (deleted)
+  - `unpacked_brushes/ssu_weapons/weapon/icon_staff_01.png` (deleted)
+  - `unpacked_brushes/ssu_weapons/weapon/icon_staff_01_bloodied.png` (deleted)
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -36,5 +36,4 @@
 ::Const.Items.NamedOrcWeapons.push("weapons/named/ssu_named_orc_sword_2h");
 
 ::Const.Items.NamedMeleeWeapons.push("weapons/named/ssu_named_katar");
-::Const.Items.NamedMeleeWeapons.push("weapons/named/ssu_named_staff");
 

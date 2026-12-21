@@ -4374,12 +4374,6 @@ Unleash an arcing barrage of lightning!
 	Name = "Great Bunt"
 };
 
-// scripts\items\weapons\named\ssu_named_staff.nut
-::SSU.Strings.ssu_named_staff <- {
-	Name = "Grimwar's Staff",
-	Description = "A sturdy staff with a crystal ball on its tip, it catches the light in mysterious ways."
-};
-
 // scripts\items\weapons\special\ssu_legendary_axe.nut
 ::SSU.Strings.ssu_legendary_axe <- {
 	Name = "[color=#456ca0]Winter\'s Touch, the Ijirok\'s Remembrance[/color]",
