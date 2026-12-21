@@ -6,8 +6,8 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_legendary_spear";
 		this.m.Name = ::SSU.Strings.ssu_legendary_spear.Name;
 		this.m.Description = ::SSU.Strings.ssu_legendary_spear.Description;
-		this.m.IconLarge = "weapons/melee/ssu_ghost_spear.png";
-		this.m.Icon = "weapons/melee/ssu_ghost_spear_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_legendary_spear.png";
+		this.m.Icon = "weapons/melee/ssu_legendary_spear_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.Categories = ::SSU.Strings.ssu_legendary_spear.Categories;
@@ -18,7 +18,7 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ShowArmamentIcon = true;
 		this.m.IsIndestructible = true;
 		this.m.IsDroppedAsLoot = true;
-		this.m.ArmamentIcon = "ssu_ghost_spear";
+		this.m.ArmamentIcon = "ssu_legendary_spear";
 		this.m.Value = 15000;
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 2;
@@ -79,9 +79,9 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 		this.weapon.onUpdateProperties(_properties);
 
 		if (this.getContainer().getActor().getSkills().getSkillByID("racial.ssu_necro_ghost_boss"))
-			this.m.ArmamentIcon = "ssu_ghost_spear_boss";
+			this.m.ArmamentIcon = "ssu_legendary_spear_boss";
 		else
-			this.m.ArmamentIcon = "ssu_ghost_spear";
+			this.m.ArmamentIcon = "ssu_legendary_spear";
 	}
 
 	function onUnequip()

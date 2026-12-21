@@ -6,8 +6,8 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_legendary_cleaver";
 		this.m.Name = ::SSU.Strings.ssu_legendary_cleaver.Name;
 		this.m.Description = ::SSU.Strings.ssu_legendary_cleaver.Description;
-		this.m.IconLarge = "weapons/melee/ssu_bone_cleaver.png";
-		this.m.Icon = "weapons/melee/ssu_bone_cleaver_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_legendary_cleaver.png";
+		this.m.Icon = "weapons/melee/ssu_legendary_cleaver_70x70.png";
 		this.m.WeaponType = ::Const.Items.WeaponType.Cleaver;
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.Categories = ::SSU.Strings.ssu_legendary_cleaver.Categories;
@@ -18,7 +18,7 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ShowArmamentIcon = true;
 		this.m.IsIndestructible = true;
 		this.m.IsDroppedAsLoot = true;
-		this.m.ArmamentIcon = "ssu_bone_cleaver";
+		this.m.ArmamentIcon = "ssu_legendary_cleaver";
 		this.m.Value = 7500;
 		this.m.Condition = 1.0;
 		this.m.ConditionMax = 1.0;
@@ -76,7 +76,7 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		// the united blades have their own brush, it is the one with the red lightning when bloodied
-		this.m.ArmamentIcon = this.isUnited() ? "ssu_bone_cleaver_united" : "ssu_bone_cleaver";
+		this.m.ArmamentIcon = this.isUnited() ? "ssu_legendary_cleaver_united" : "ssu_legendary_cleaver";
 		this.weapon.onEquip();
 
 		// a single blade is a normal cleaver

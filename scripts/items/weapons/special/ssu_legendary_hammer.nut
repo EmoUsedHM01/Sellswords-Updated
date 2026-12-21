@@ -6,8 +6,8 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_legendary_hammer";
 		this.m.Name = ::SSU.Strings.ssu_legendary_hammer.Name;
 		this.m.Description = ::SSU.Strings.ssu_legendary_hammer.Description;
-		this.m.IconLarge = "weapons/melee/ssu_earth_hammer.png"; 
-		this.m.Icon = "weapons/melee/ssu_earth_hammer_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_legendary_hammer.png"; 
+		this.m.Icon = "weapons/melee/ssu_legendary_hammer_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.Categories = ::SSU.Strings.ssu_legendary_hammer.Categories;
@@ -19,7 +19,7 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ShowArmamentIcon = true;
 		this.m.IsIndestructible = true;
 		this.m.IsDroppedAsLoot = true;
-		this.m.ArmamentIcon = "ssu_earth_hammer";
+		this.m.ArmamentIcon = "ssu_legendary_hammer";
 		this.m.Value = 15000;
 		this.m.ShieldDamage = 32;
 		this.m.Condition = 1.0;

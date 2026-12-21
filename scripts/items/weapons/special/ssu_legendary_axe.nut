@@ -6,8 +6,8 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_legendary_axe";
 		this.m.Name = ::SSU.Strings.ssu_legendary_axe.Name;
 		this.m.Description = ::SSU.Strings.ssu_legendary_axe.Description;
-		this.m.IconLarge = "weapons/melee/ssu_ice_axe.png"; 
-		this.m.Icon = "weapons/melee/ssu_ice_axe_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_legendary_axe.png"; 
+		this.m.Icon = "weapons/melee/ssu_legendary_axe_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.Categories = ::SSU.Strings.ssu_legendary_axe.Categories;
 		this.m.ItemType = ::Const.Items.ItemType.Weapon | ::Const.Items.ItemType.MeleeWeapon | ::Const.Items.ItemType.OneHanded | ::Const.Items.ItemType.Legendary;
@@ -18,7 +18,7 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ShowArmamentIcon = true;
 		this.m.IsIndestructible = true;
 		this.m.IsDroppedAsLoot = true;
-		this.m.ArmamentIcon = "ssu_ice_axe";
+		this.m.ArmamentIcon = "ssu_legendary_axe";
 		this.m.Value = 15000;
 		this.m.Condition = 1.0;
 		this.m.ConditionMax = 1.0;

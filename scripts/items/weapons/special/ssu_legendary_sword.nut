@@ -8,8 +8,8 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ID = "weapon.ssu_legendary_sword";
 		this.m.Name = ::SSU.Strings.ssu_legendary_sword.Name;
 		this.m.Description = ::SSU.Strings.ssu_legendary_sword.Description;
-		this.m.IconLarge = "weapons/melee/ssu_lightning_sword.png";
-		this.m.Icon = "weapons/melee/ssu_lightning_sword_70x70.png";
+		this.m.IconLarge = "weapons/melee/ssu_legendary_sword.png";
+		this.m.Icon = "weapons/melee/ssu_legendary_sword_70x70.png";
 		this.m.SlotType = ::Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;
 		this.m.Categories = ::SSU.Strings.ssu_legendary_sword.Categories;
@@ -21,7 +21,7 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 		this.m.ShowArmamentIcon = true;
 		this.m.IsIndestructible = true;
 		this.m.IsDroppedAsLoot = true;
-		this.m.ArmamentIcon = "ssu_lightning_sword";
+		this.m.ArmamentIcon = "ssu_legendary_sword";
 		this.m.Value = 15000;
 		this.m.Condition = 1.0;
 		this.m.ConditionMax = 1.0;

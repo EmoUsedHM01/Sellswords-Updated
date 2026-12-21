@@ -380,6 +380,14 @@
 - Fixed the Ghost racial hook overwriting the Legends ghost effects (used by Wichts)
   - `mod_sellswords/hooks/skills/racial/ghost_racial.nut`
 
+- Renamed some icons to match the item name
+  - `scripts\items\weapons\greenskins\ssu_orc_staff.nut`
+  - `scripts\items\weapons\special\ssu_legendary_axe.nut`
+  - `scripts\items\weapons\special\ssu_legendary_cleaver.nut`
+  - `scripts\items\weapons\special\ssu_legendary_hammer.nut`
+  - `scripts\items\weapons\special\ssu_legendary_spear.nut`
+  - `scripts\items\weapons\special\ssu_legendary_sword.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
