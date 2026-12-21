@@ -347,6 +347,7 @@
   - `mod_sellswords/hook_helper.nut`
 
 - Added the Old Swordmaster Origin
+  - `mod_sellswords/hooks/events/events/dlc2/location/fountain_of_youth_event.nut`
   - `mod_sellswords/hooks/events/events/legends/legend_swordmaster_fav_enemy_event.nut`
   - `mod_sellswords/hooks/events/events/swordmaster_teaches_event.nut`
   - `mod_sellswords/hooks/states/asset_manager.nut`

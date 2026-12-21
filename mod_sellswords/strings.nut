@@ -5945,3 +5945,9 @@ Let the blows run off your blade.
 	Healed = "{1} is healed of all injuries",
 	Mood = "Drank the water of life"
 };
+
+// mod_sellswords\hooks\events\events\dlc2\location\fountain_of_youth_event.nut
+::SSU.Strings.fountain_of_youth_event <- {
+	Text = "[img]gfx/ui/events/event_114.png[/img]{You stand at the edge of the clearing once more. The grotesque tree is right where you left it, its heads swaying idly from side to side. A few of them turn to look at you. Most don't bother.%SPEECH_ON%Him. Again. Old. No. Not. Old.%SPEECH_OFF%You crouch beneath the earthen overhang. The puddle is gone, and the dirt where it sat is cracked and dry. You wait a good while for a drop to fall. None does.%SPEECH_ON%Drank. All. Yes. None. Left. None.%SPEECH_OFF%The faces ripple from pity to boredom to something that might be amusement. Whatever the tree had to give, it has already given it to you.}",
+	Option = "Nothing left to take."
+};
