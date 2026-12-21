@@ -23,7 +23,7 @@ for (local page = 0; page * 4 < ::SSU.SpecialPerks.len(); ++page)
 	::Const.Perks[id] <- {
 		ID = id,
 		Descriptions = [""],
-		Name = ::SSU.Strings.ssu_z_perks_tree_special.Name + " " + (page + 1),
+		Name = ::SSU.Strings.ssu_z_perks_tree_special.Name,
 		Tree = [
 			[], [], [], [], [], [],
 			::SSU.SpecialPerks.slice(page * 4, ::Math.min(::SSU.SpecialPerks.len(), page * 4 + 4)).map(@(_special) _special.Perk)

@@ -5766,7 +5766,7 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\config\ssu_z_perks_tree_special.nut
 ::SSU.Strings.ssu_z_perks_tree_special <- {
-	Name = "Special Perks"
+	Name = "Special"
 };
 
 // scripts\!mods_preload\mod_sellswords.nut, the mod settings
@@ -5866,6 +5866,7 @@ Let the blows run off your blade.
 // scripts\skills\backgrounds\ssu_the_blade_background.nut
 ::SSU.Strings.ssu_the_blade_background <- {
 	Name = "The Blade",
+	Tooltip = "At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it. Stacks with [color=%perk%]Relentless[/color]",
 	BackgroundDescription = "The Blade excels in melee combat like no other. The water of the grotesque tree has washed away the toll that age had taken on %their% body.",
 	GoodEnding = "The finest blade the %companyname% had ever seen, %name% never did grow old a second time. With the company at the height of its fame, the swordmaster handed the banner on, walked back into the forest where it all began, and was not seen again. In the fencing halls they still argue over whether The Blade was one %person% or three of the same name.",
 	BadEnding = "A shame that %name% had to spend %their% second youth in a declining mercenary company. With the %companyname% coming apart, the swordmaster left it without a word. Some say %they% went looking for the tree again and found nothing at all. Last anyone heard, a grey-haired stranger was teaching farm children how to hold a stick properly, though %they% would not give a name.",
