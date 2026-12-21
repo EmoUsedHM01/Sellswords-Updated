@@ -3,11 +3,13 @@
 	q.getFreeMoveSkills = @( __original ) function ( _activeEntity )
 	{
 		local ret = __original(_activeEntity);
-		local perk = ::Legends.Perks.get(_activeEntity, ::Legends.Perk.SsuParthianshot);
 
-		if (perk != null && perk.isFreeMoveReady())
+		foreach (def in [::Legends.Perk.SsuParthianshot, ::Legends.Perk.SsuBoxstep])
 		{
-			ret.IsActive = true;
+			local perk = ::Legends.Perks.get(_activeEntity, def);
+
+			if (perk != null && perk.isFreeMoveReady())
+				ret.IsActive = true;
 		}
 
 		return ret;
@@ -16,11 +18,13 @@
 	q.disableAllFreeMoveSkills = @( __original ) function ( _activeEntity )
 	{
 		__original(_activeEntity);
-		local perk = ::Legends.Perks.get(_activeEntity, ::Legends.Perk.SsuParthianshot);
 
-		if (perk != null)
+		foreach (def in [::Legends.Perk.SsuParthianshot, ::Legends.Perk.SsuBoxstep])
 		{
-			perk.m.HasMoved = true;
+			local perk = ::Legends.Perks.get(_activeEntity, def);
+
+			if (perk != null)
+				perk.m.HasMoved = true;
 		}
 	}
 

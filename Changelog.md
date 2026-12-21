@@ -346,6 +346,25 @@
 - Removed the unused helpers from the hook helper
   - `mod_sellswords/hook_helper.nut`
 
+- Added the Old Swordmaster Origin
+  - `mod_sellswords/hooks/events/events/legends/legend_swordmaster_fav_enemy_event.nut`
+  - `mod_sellswords/hooks/events/events/swordmaster_teaches_event.nut`
+  - `mod_sellswords/hooks/states/asset_manager.nut`
+  - `scripts/events/events/ssu_blade_duel_event.nut`
+  - `scripts/events/events/ssu_blade_intro_event.nut`
+  - `scripts/events/events/ssu_blade_leaves_event.nut`
+  - `scripts/events/events/ssu_blade_old_age_event.nut`
+  - `scripts/events/events/ssu_blade_returns_event.nut`
+  - `scripts/events/events/ssu_blade_teaches_perk_event.nut`
+  - `scripts/scenarios/world/ssu_blade_scenario.nut`
+  - `scripts/skills/backgrounds/ssu_the_blade_background.nut`
+  - `scripts/skills/perks/perk_ssu_ablauffen.nut`
+  - `scripts/skills/perks/perk_ssu_boxstep.nut`
+  - `scripts/skills/perks/perk_ssu_zornhau.nut`
+  - `mod_sellswords/config/ssu_scenarios.nut`
+  - `mod_sellswords/config/ssu_y_perk_defs.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

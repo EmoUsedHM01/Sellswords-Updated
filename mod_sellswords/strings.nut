@@ -2107,6 +2107,9 @@ Unleash an arcing barrage of lightning!
 
 // perks whose description SSU sets, read by refreshStrings
 ::SSU.Strings.PerkDescriptions <- {
+	SsuBoxstep = true,
+	SsuZornhau = true,
+	SsuAblauffen = true,
 	SsuNecroZombieUndying = true,
 	SsuNecroZombieFeasting = true,
 	SsuNecroZombieInfectious = true,
@@ -5804,4 +5807,141 @@ Unleash an arcing barrage of lightning!
 		Name = "Fatigue Recovery Rework",
 		Description = "When enabled, every character recovers 5 less Fatigue each turn than usual, plus 1 for every 10 points of their current Maximum Fatigue (after armor, weapons and other penalties). For a normal brother that is 10 plus 1 per 10 instead of a flat 15, while enemies with a higher recovery rate keep the difference. Traits, injuries, perks and effects that change Fatigue recovery still apply.\n\nEnabled by default."
 	}
+};
+
+// ---------------------------------------------------------------------------
+// The Old Swordmaster origin
+// ---------------------------------------------------------------------------
+
+::Const.Strings.PerkName.SsuBoxstep <- "Boxstep";
+
+::Const.Strings.PerkDescription.SsuBoxstep <- @"
+[color=%negative%][u]Requires:[/u] Sword, Cleaver, or Two-Handed Dagger[/color]
+Strike to be somewhere else before the answer comes.
+
+[color=%passive%][u]Passive:[/u][/color]
+• After you hit with a melee attack on your turn, the next tile you move costs no Action Points and refunds the Fatigue spent on it.
+
+• The step ignores Zones of Control and is lost if it is not taken by the end of the turn.
+";
+
+::Const.Strings.PerkName.SsuZornhau <- "Zornhau";
+
+::Const.Strings.PerkDescription.SsuZornhau <- @"
+[color=%negative%][u]Requires:[/u] Sword, Cleaver, or Two-Handed Dagger[/color]
+The forme of wrath, thrown from the shoulder with everything behind it.
+
+[color=%passive%][u]Passive:[/u][/color]
+• Melee attacks that only hit a single target cost [color=%negative%]+2[/color] Action Points and deal [color=%positive%]double[/color] damage.
+
+• The damage is only doubled during your own turn.
+";
+
+::Const.Strings.PerkName.SsuAblauffen <- "Ablauffen";
+
+::Const.Strings.PerkDescription.SsuAblauffen <- @"
+[color=%negative%][u]Requires:[/u] Sword, Cleaver, or Two-Handed Dagger[/color]
+Let the blows run off your blade.
+
+[color=%passive%][u]Passive:[/u][/color]
+• If you did not move during your turn, gain [color=%status%]Riposte[/color] when the turn ends.
+";
+
+// scripts\skills\perks\perk_ssu_boxstep.nut
+::SSU.Strings.perk_ssu_boxstep <- {
+	Tooltip = "The next tile of movement this turn costs no Action Points and ignores Zones of Control"
+};
+
+// scripts\scenarios\world\ssu_blade_scenario.nut
+::SSU.Strings.ssu_blade_scenario <- {
+	Name = "The Old Swordmaster",
+	Description = "[p=c][img]gfx/ui/events/event_17.png[/img][/p][p]You've spent forty years chasing the rumor of a tree that weeps the water of life. Old and alone, you finally found it, and you drank. The years have left your body, but not your memory. Are there others out there with one more campaign left in them?\n\n[color=#bcad8c]The Blade:[/color] Start with a single rejuvenated swordmaster next to the grotesque tree.\n[color=#bcad8c]Old Friends:[/color] Swordmasters and Blade Dancers are found more often and cost half as much to hire, but all of them are Old. Swordmasters only have the Sword, Dagger, and Cleaver weapon trees, but can learn Boxstep, Zornhau, and Ablauffen.\n[color=#bcad8c]Fighting Men:[/color] Combat backgrounds are found more often and cost 10% less to hire.\n[color=#bcad8c]A Coward's Weapon:[/color] Anyone carrying a ranged weapon is shunned and loses mood rapidly.\n[color=#bcad8c]Avatar:[/color] If your swordmaster dies, the campaign ends.[/p]",
+	Title = "the Blade",
+	IntroMood = "Drank the water of life",
+	RangedMood = "Was made to carry a coward's weapon",
+	Gains = "{1} gains [color={2}]+{3}[/color] {4}",
+	Loses = "{1} loses [color={2}]-{3}[/color] {4}"
+};
+
+// scripts\skills\backgrounds\ssu_the_blade_background.nut
+::SSU.Strings.ssu_the_blade_background <- {
+	Name = "The Blade",
+	BackgroundDescription = "The Blade excels in melee combat like no other. The water of the grotesque tree has washed away the toll that age had taken on %their% body.",
+	GoodEnding = "The finest blade the %companyname% had ever seen, %name% never did grow old a second time. With the company at the height of its fame, the swordmaster handed the banner on, walked back into the forest where it all began, and was not seen again. In the fencing halls they still argue over whether The Blade was one %person% or three of the same name.",
+	BadEnding = "A shame that %name% had to spend %their% second youth in a declining mercenary company. With the %companyname% coming apart, the swordmaster left it without a word. Some say %they% went looking for the tree again and found nothing at all. Last anyone heard, a grey-haired stranger was teaching farm children how to hold a stick properly, though %they% would not give a name.",
+	Text = "{%name% fought for forty years and outlived every rival worth the name. | Forty years of duels left %name% with more scars than teeth and a name that fencing halls still whisper. | To hear the old sellswords tell it, %name% was already a legend back when they were still learning which end of the sword to hold.} {When %their% hands began to shake, the old swordmaster went looking for a story about a tree that weeps the water of life, and against all sense found it. | Too stubborn to die in a bed, %they% followed a rumor into the deep forest and came out of it without a wrinkle.} {Now %name% wants one more campaign, and the company of others who remember how it used to be done. | With steady hands and a head full of old tricks, %name% is looking for a few old friends to share one last campaign with.}"
+};
+
+// scripts\events\events\ssu_blade_intro_event.nut
+::SSU.Strings.ssu_blade_intro_event <- {
+	Title = "The Old Swordmaster",
+	Text1 = "[img]gfx/ui/events/event_114.png[/img]{Forty years. Forty years of maps bought from liars, of guides who took your crowns and left in the night, of forests that all looked the same. Your knees gave out somewhere around the thirtieth. Your sword hand started to shake not long after, and a swordmaster whose hand shakes is just an old fool holding a blade.\n\nBut here it is, and it is uglier than the stories made it. A trunk of a human body runs up out of the earth like a slender tree, and where a crown should be there is a bunch of heads instead, their faces twisting from one shape to the next as if a whole crowd had been swallowed mid-scream. Whispers sift in from the trees and scratch at your ears.%SPEECH_ON%Old. Yes. Old. Here. Drink. Little. Heal. All.%SPEECH_OFF%Beneath an earthen overhang, water drips into a puddle the size of a plate. The tree, it seems, is weeping.\n\nYou take the waterskin from your belt. It has been empty since the day you bought it, kept for this and nothing else.}",
+	Option1 = "Fill it. Drink it.",
+	Text2 = "[img]gfx/ui/events/event_114.png[/img]{It takes most of an hour to fill, drop by drop, until the tree stops crying. The heads lean in close to watch, and you pay them no mind. The water is cold and tastes of iron and leaf rot, yet you drink until the skin is flat.\n\nNothing happens. You laugh, because of course nothing happens, and then you sit down in the dirt and weep until darkness claims you.\n\nWhen you wake, your hands are still. You hold them out in front of you for a long time. Then you stand, and your knees don't complain, and you draw your sword and cut a falling leaf in two without thinking about it, the way you did when you were thirty.\n\nThe faces above have not changed, but you bow to them anyway.\n\nThere are others like you out there. Old swordmasters put out to pasture, drinking in taverns and telling stories nobody believes. They can't have the water, for there is none left for you to take. But maybe they still have some fight in them.}",
+	Option2 = "Time to hit the road."
+};
+
+// scripts\events\events\ssu_blade_old_age_event.nut
+::SSU.Strings.ssu_blade_old_age_event <- {
+	Title = "During camp...",
+	Text1 = "[img]gfx/ui/events/event_26.png[/img]{You find %first% and %second% sitting by the fire, comparing ailments. Knees first, then backs, then a long argument over which of them has the worse shoulder and who gave it to them.%SPEECH_ON%Some whelp with a flail. Twenty years ago, that was. I was faster then.%SPEECH_OFF%%first% says it without bitterness. %second% snorts.%SPEECH_ON%We were all faster then. I couldn't do now what I did back then if you paid my weight in gold. But I do know I'd have died in half the fights I've walked out of since. I hardly knew a damn thing.%SPEECH_OFF%The two go quiet for a moment. It's the sort of quiet that could turn sour, or into something better.}",
+	Option1 = "Let the old-timers talk.",
+	Option2 = "Did I ever tell you about the tree?",
+	Text2 = "[img]gfx/ui/events/event_26.png[/img]{You leave them to it. When you pass by again an hour later they're still talking, but the complaints have turned into stories. Every fight either of them should have lost gets told, and every one ends with the teller still here to tell it.\n\nBy the time the fire burns low, both of them are sitting a little straighter. There's not much left to fear for an old sellsword who's already counted up all the times death should have come.}",
+	Text3 = "[img]gfx/ui/events/event_26.png[/img]{You sit down with them and tell it properly. The long, hard years, the liars, and the tree with all its faces. They've heard that you drank. They hadn't heard what it cost to get there.\n\n%second% looks at your steady hands for a while.%SPEECH_ON%And there was none left.%SPEECH_OFF%You shake your head. %first% laughs first, and then all three of you are laughing.%SPEECH_ON%Good. I'd only have wasted it. Give me another few years of this and a quick end. That'll do.%SPEECH_OFF%The two are in fine spirits for days afterwards.}",
+	Option3 = "Old, and still here.",
+	Resolve = "Resolve",
+	Mood = "Bonded with {1}"
+};
+
+// scripts\events\events\ssu_blade_duel_event.nut
+::SSU.Strings.ssu_blade_duel_event <- {
+	Title = "During camp...",
+	Text1 = "[img]gfx/ui/events/event_05.png[/img]{The company has made a ring out of packs and bedrolls, and %master% is standing in the middle of it with a sword in hand, rolling a stiff shoulder. %other% stands across from %them_master%, looking a good deal less relaxed.%SPEECH_ON%Captain! Tell this one I won't break. We've been arguing about a parry for two days now, and there's only one way to settle a thing like that.%SPEECH_OFF%The rest of the company is already placing bets. They look to you to see what sort of duel this is going to be.}",
+	Option1 = "Blunted blades only.",
+	Option2 = "First blood, and not a drop more.",
+	Option3 = "Save it for the enemy.",
+	Text2 = "[img]gfx/ui/events/event_05.png[/img]{They go at it with blunted practice blades until the light is gone. Nobody keeps score after the first dozen touches. %master% stops the bout again and again to show how a guard was opened, and %other% gives back a few surprises that make the old %swordsman_master% grunt and nod.\n\nBoth are bruised and both are grinning by the end of it, and both will fight a little better for it.}",
+	Text3 = "[img]gfx/ui/events/event_05.png[/img]{Sharp steel makes for a short duel. The two circle for a long while, test each other twice, and then it's over in a single exchange that most of the company doesn't even see.\n\n%winner% steps back with a lowered blade. %loser% is looking at a line of red and swearing, more at the mistake than at the pain.%SPEECH_ON%There. You saw it? Good. You won't do that again.%SPEECH_OFF%%winner% learned that the old tricks still work. %loser% learned where %their_loser% guard was open, and will carry the cut and the doubt for a while.}",
+	Option4 = "Well fought.",
+	MeleeSkill = "Melee Skill",
+	MeleeDefense = "Melee Defense",
+	Resolve = "Resolve",
+	Wounded = " suffers light wounds"
+};
+
+// mod_sellswords\hooks\events\events\legends\legend_swordmaster_fav_enemy_event.nut
+::SSU.Strings.legend_swordmaster_fav_enemy_event <- {
+	Text = "[img]gfx/ui/events/event_134.png[/img]{Word of the company has gotten around. A lean, young, and eager looking %child_enemy% is waiting in the road with a sword already drawn.%SPEECH_ON%So it's true. A whole company of relics.%SPEECH_OFF%%They_enemy% looks your swordmasters over one by one, like a buyer at a horse market. %randombrother% spits.%SPEECH_ON%Go home, whelp. Every one of these \'relics\' was killing better swordsmen than you before your father was born.%SPEECH_OFF%The young prick only smiles.%SPEECH_ON%My name is %enemy%. Remember it. They tell many tales of the old masters that ride with you, but I didn't come to hear stories. I came to beat one of them, and I want %chosen%. In the glory of my name, I demand a fight to life or death!%SPEECH_OFF%Their blade comes up and points at %chosen%.\n\nYour swordmasters have all been this young and this stupid once, and they know exactly how this conversation ends. | A lean, young, and red-faced %child_enemy% is standing in the road with a sword drawn, shaking with something that isn't fear.%SPEECH_ON%Which one of you old goats is %chosen%?%SPEECH_OFF%Every head in the company turns to look at %chosen%, who squints at the youth without a flicker of recognition.%SPEECH_ON%My name is %enemy%. Twenty years ago you wintered in my mother's house. She fed you, she mended your clothes, she warmed your bed, and come spring you were gone without a word. She sat at that window until the day she died.%SPEECH_OFF%%randombrother% lets out a low whistle. %chosen% scratches %their_champion% chin and thinks about it for a long, long while.%SPEECH_ON%You'll have to narrow it down some.%SPEECH_OFF%The company howls with laughter. The young %child_enemy% does not.%SPEECH_ON%I'll narrow it down with steel, you wrinkled old lecher. In my mother's name, I demand a fight to life or death!%SPEECH_OFF%There's little doubt as to how this ends. | A lean, young %child_enemy% steps into the road ahead of the company, sword in hand, with the look of someone who has practiced this moment in front of a mirror.%SPEECH_ON%%chosen%! My name is %enemy%. Fifteen years ago, you killed my father in a duel outside the gates of %randomtown%. I was there. I watched. I've trained every day since, and today you die.%SPEECH_OFF%%chosen% looks the youth up and down.%SPEECH_ON%Outside the gates, you say. Was he the fat fark with three chins, or the one that howled as I crushed their balls with my boot?%SPEECH_OFF%%randombrother% chokes on a mouthful of water. The young %child_enemy% goes white, then red.%SPEECH_ON%He was the finest swordsman in the province!%SPEECH_OFF%%chosen% shrugs.%SPEECH_ON%Aye. They all are.%SPEECH_OFF%Their blade comes up and points at %chosen%.%SPEECH_ON%In my father's name, I demand a fight to life or death!%SPEECH_OFF%Your swordmasters have all killed somebody's father at one time or another, and they know exactly how this conversation ends.}"
+};
+
+// scripts\events\events\ssu_blade_teaches_perk_event.nut
+::SSU.Strings.ssu_blade_teaches_perk_event <- {
+	Title = "During camp...",
+	Text1 = "[img]gfx/ui/events/event_05.png[/img]{%teacher% has been watching %student% drill for most of the morning, arms folded, saying nothing. That's usually a bad sign. This time, the old %swordsman_teacher% finally grunts and walks over.%SPEECH_ON%You've got the basics. Better than the basics, and I didn't think I'd say that to anyone in this company who still has all their teeth.%SPEECH_OFF%%student% lowers %their_student% blade, not sure if that was praise.%SPEECH_ON%There are three things my own master showed me that I've never shown anyone. I'm too old to take them to the grave out of spite. I'll teach you one. One, mind you. The rest you can earn like I did.%SPEECH_OFF%%teacher% looks over at you.%SPEECH_ON%Well, captain? Which one does this one need?%SPEECH_OFF%}",
+	OptionTeach = "Teach %them_student% the {1}.",
+	OptionDecline = "Not today. There's work to be done.",
+	Text2 = "[img]gfx/ui/events/event_05.png[/img]{It takes the rest of the day and most of the next. %teacher% doesn't explain much. %They_teacher% shows the movement once, slowly, then makes %student% repeat it until the light is gone, correcting a foot here and an elbow there with the flat of a practice blade.\n\nBy the second evening, %student% does it without thinking. %teacher% watches three clean repetitions in a row, nods once, and goes to find something to drink.%SPEECH_ON%Good. Now don't embarrass me with it.%SPEECH_OFF%}",
+	OptionDone = "Now put it to good use.",
+	Learns = "{1} learns {2}",
+	MoodStudent = "Learned from {1}",
+	MoodTeacher = "Has taught {1} something"
+};
+
+// scripts\events\events\ssu_blade_leaves_event.nut
+::SSU.Strings.ssu_blade_leaves_event <- {
+	Title = "During camp...",
+	Text = "[img]gfx/ui/events/event_17.png[/img]{%swordmaster% finds you before the company breaks camp. %They_swordmaster% is already packed, and sets a heavy purse down in front of you before you can ask.%SPEECH_ON%That's every crown I've got left, near enough. I didn't spend much. What's there to spend it on at our age?%SPEECH_OFF%You look at the purse, and then at %swordmaster%.%SPEECH_ON%I've listened to you tell that story about the tree more times than I can count, captain. At first I took you for a liar. Then I watched you fight. Nobody our age can move like that.%SPEECH_OFF%The old %swordsman_swordmaster% looks down at a pair of hands that have started to shake in the mornings.%SPEECH_ON%I know there was no water left for the rest of us. I know it took you forty years. I don't have forty years, but I've got your directions, and that's more than you had. If I find it, I'll find you after. If I don't, well, keep the crowns and drink to me.%SPEECH_OFF%There's no use talking an old fool with a sword out of anything. You know that better than most.}",
+	Option = "Farewell. Mind the whispers.",
+	Crowns = "You gain [color={1}]{2}[/color] Crowns"
+};
+
+// scripts\events\events\ssu_blade_returns_event.nut
+::SSU.Strings.ssu_blade_returns_event <- {
+	Title = "Along the road...",
+	Text = "[img]gfx/ui/events/event_76.png[/img]{You come across a stranger standing in the path, sword on one shoulder, waiting for the company to come to %them_swordmaster%. The sentries don't know the face. Neither do you, not at first.\n\nIt's a stance you recognize. Nobody else stands like that. But the stoop is gone from %their_swordmaster% back, the tremor is gone from %their_swordmaster% hands, and the arm that comes up in greeting is as steady as a stone.%SPEECH_ON%I know you said it was ugly, captain. But you really undersold just how ugly.%SPEECH_OFF%%swordmaster% grins at you with a face thirty years younger than the one that left.%SPEECH_ON%Took some finding. Your directions are shite. But it was there, and it wept for me the same as it wept for you, and here I am.%SPEECH_OFF%The others crowd around, staring, poking at arms that have no business being that solid. %swordmaster% lets them for a while, then looks back to you.%SPEECH_ON%I gave you my crowns, so I reckon my place is still paid for. Got room for one more?%SPEECH_OFF%}",
+	Option = "Welcome back to the %companyname%!",
+	Young = "{1} is no longer Old",
+	Healed = "{1} is healed of all injuries",
+	Mood = "Drank the water of life"
 };

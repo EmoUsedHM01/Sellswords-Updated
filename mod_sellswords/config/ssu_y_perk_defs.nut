@@ -40,10 +40,13 @@ local perks = {
 	SsuDryadForestBlessing = {},
 	SsuDryadNaturalRegrowth = {},
 	SsuTakeAim = {},
-	SsuMasteryFirearm = {}
+	SsuMasteryFirearm = {},
+	SsuBoxstep = {},
+	SsuZornhau = {},
+	SsuAblauffen = {}
 };
 
-// Legends would name them after the table key, the real names are in strings.nut
+// Legends would name them after the table key but I put the actual names in strings.nut
 foreach (name, def in perks)
 {
 	def.Name <- ::Const.Strings.PerkName[name];
