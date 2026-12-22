@@ -486,6 +486,17 @@
   - `scripts/skills/effects/ssu_vampire_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_vampire_effect.nut`
   - `scripts/skills/effects/ssu_wurm_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_wurm_effect.nut`
 
+- Gave the Legendary Flail, Sling, and Crossbow their own effects and moved the passives they granted to them
+  - `mod_sellswords/hooks/config/tactical_entity_common.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/items/weapons/special/ssu_legendary_crossbow.nut`
+  - `scripts/items/weapons/special/ssu_legendary_flail.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sling.nut`
+  - `scripts/skills/actives/ssu_afarit_stone_skill.nut`
+  - `scripts/skills/effects/ssu_legendary_crossbow_effect.nut`
+  - `scripts/skills/effects/ssu_legendary_flail_effect.nut`
+  - `scripts/skills/effects/ssu_legendary_sling_effect.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

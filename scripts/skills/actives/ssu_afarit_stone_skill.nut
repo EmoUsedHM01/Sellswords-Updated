@@ -68,59 +68,12 @@ this.ssu_afarit_stone_skill <- this.inherit("scripts/skills/actives/sling_stone_
 		return success;
 	}
 
-	function getEmptyTiles( _tile, _radius )
-	{
-		local ret = [];
-		local seen = {};
-		local current = [_tile];
-		seen[_tile.ID] <- true;
-
-		for (local r = 0; r < _radius; ++r)
-		{
-			local next = [];
-
-			foreach (tile in current)
-			{
-				for (local i = 0; i < this.Const.Direction.COUNT; ++i)
-				{
-					if (!tile.hasNextTile(i))
-						continue;
-
-					local nextTile = tile.getNextTile(i);
-
-					if (nextTile.ID in seen)
-						continue;
-
-					seen[nextTile.ID] <- true;
-					next.push(nextTile);
-
-					if (nextTile.IsEmpty)
-						ret.push(nextTile);
-				}
-			}
-
-			current = next;
-		}
-
-		return ret;
-	}
-
 	function summonIfrit( _user, _targetTile, _isHit )
 	{
-		local tiles = _isHit ? this.getEmptyTiles(_targetTile, 1) : [];
+		local effect = this.getContainer().getSkillByID("effects.ssu_legendary_sling");
 
-		if (tiles.len() == 0)
-			tiles = this.getEmptyTiles(_targetTile, 2);
-
-		if (tiles.len() == 0)
-			return;
-
-		local tile = tiles[this.Math.rand(0, tiles.len() - 1)];
-		local ifrit = this.Tactical.spawnEntity("scripts/entity/tactical/enemies/ssu_afarit_ifrit", tile.Coords.X, tile.Coords.Y);
-		ifrit.setFaction(_user.getFaction() == this.Const.Faction.Player ? this.Const.Faction.PlayerAnimals : _user.getFaction());
-
-		if (tile.IsVisibleForPlayer)
-			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_afarit_stone_skill.Log, this.Const.UI.getColorizedEntityName(ifrit)));
+		if (effect != null)
+			effect.summonIfrit(_user, _targetTile, _isHit);
 	}
 
 });

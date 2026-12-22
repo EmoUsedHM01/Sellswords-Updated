@@ -66,33 +66,15 @@ this.ssu_legendary_sling <- this.inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
+		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_sling_effect"));
 		this.weapon.onEquip();
 		this.addSkill(this.new("scripts/skills/actives/ssu_afarit_stone_skill"));
 	}
 
-	function onCombatStarted()
+	function onUnequip()
 	{
-		if (!this.isEquipped())
-			return;
-
-		local actor = this.getContainer().getActor();
-
-		if (!actor.isPlacedOnMap())
-			return;
-
-		local tiles = [];
-		this.Tactical.queryTilesInRange(actor.getTile(), 1, 3, false, [], function ( _tile, _tiles )
-		{
-			if (_tile.IsEmpty)
-				_tiles.push(_tile);
-		}, tiles);
-
-		if (tiles.len() == 0)
-			return;
-
-		local tile = tiles[this.Math.rand(0, tiles.len() - 1)];
-		local ifrit = this.Tactical.spawnEntity("scripts/entity/tactical/enemies/ssu_afarit_ifrit_medium", tile.Coords.X, tile.Coords.Y);
-		ifrit.setFaction(actor.getFaction() == this.Const.Faction.Player ? this.Const.Faction.PlayerAnimals : actor.getFaction());
+		this.weapon.onUnequip();
+		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_sling");
 	}
 
 });

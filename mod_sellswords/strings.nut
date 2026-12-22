@@ -4445,6 +4445,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip1 = "The Crossbow of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Shoots poisoned bolas that inflict [color=%negative%]Goblin Poison[/color] and [color=%negative%]Constrained[/color].",
 	Tooltip3 = "Holds [color=%positive%]5[/color] bolas of its own, and also uses any Spiked Bolas carried in the bag.",
+	Tooltip4 = "Attacks are twice as likely to inflict injuries.",
 	NotLoaded = "[color=%negative%]Must be reloaded before firing again[/color]"
 };
 
@@ -5146,6 +5147,11 @@ Unleash an arcing barrage of lightning!
 ::SSU.Strings.ssu_dryad_forest_blessing_effect <- {
 	Name = "Blessed",
 	Text = "You have been blessed with power for [color=%positive%]{1}[/color] more turn(s)."
+};
+
+// scripts\skills\effects\ssu_legendary_flail_effect.nut
+::SSU.Strings.ssu_legendary_flail_effect <- {
+	Log = "{1} breathes in the miasma and heals for {2} points"
 };
 
 // scripts\skills\effects\ssu_legendary_hammer_effect.nut

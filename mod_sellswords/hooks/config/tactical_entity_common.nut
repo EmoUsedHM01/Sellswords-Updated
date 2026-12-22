@@ -120,22 +120,13 @@
 local onApplyMiasma = ::Const.Tactical.Common.onApplyMiasma;
 ::Const.Tactical.Common.onApplyMiasma = function( _tile, _entity, _killer = null )
 {
-	local weapon = _entity.getMainhandItem();
+	local effect = _entity.getSkills().getSkillByID("effects.ssu_legendary_flail");
 
-	if (weapon == null || weapon.getID() != "weapon.ssu_legendary_flail")
+	if (effect == null)
 	{
 		onApplyMiasma(_tile, _entity, _killer);
 		return;
 	}
 
-	local healed = this.Math.min(_entity.getHitpointsMax() - _entity.getHitpoints(), this.Math.rand(5, 10));
-
-	if (healed <= 0)
-		return;
-
-	_entity.setHitpoints(_entity.getHitpoints() + healed);
-	_entity.setDirty(true);
-
-	if (!_entity.isHiddenToPlayer())
-		this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + " breathes in the miasma and heals for " + healed + " points");
+	effect.onMiasma();
 };
