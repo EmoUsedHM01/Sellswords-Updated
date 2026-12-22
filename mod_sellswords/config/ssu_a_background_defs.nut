@@ -1,4 +1,4 @@
-::Legends.Backgrounds.addBackgroundDefObjects({
+::SSU.BackgroundDefs <- {
 	SsuDryadArcher = {
 		Name = ::SSU.Strings.ssu_dryad_archer_background.Name,
 		Icon = "ui/backgrounds/ssu_dryad_archer_background.png"
@@ -117,4 +117,21 @@
 		Name = ::SSU.Strings.ssu_the_blade_background.Name,
 		Icon = "ui/backgrounds/ssu_the_blade.png"
 	}
-});
+};
+
+::Legends.Backgrounds.addBackgroundDefObjects(::SSU.BackgroundDefs);
+
+foreach (name, _ in ::SSU.BackgroundDefs)
+{
+	::Legends.BackgroundModifiers[name] <- {};
+	::Legends.BackgroundsStats[name] <- {
+		Hitpoints = [0, 0],
+		Bravery = [0, 0],
+		Stamina = [0, 0],
+		MeleeSkill = [0, 0],
+		RangedSkill = [0, 0],
+		MeleeDefense = [0, 0],
+		RangedDefense = [0, 0],
+		Initiative = [0, 0]
+	};
+}

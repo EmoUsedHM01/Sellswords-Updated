@@ -2,7 +2,9 @@
 
 ## 9.1.2
 
-- 
+- Fixed an oversight with the new Legends registration
+  - `mod_sellswords/config/ssu_a_background_defs.nut`
+  - `mod_sellswords/hooks/skills/backgrounds/character_background.nut`
 
 
 -----------------------------------------------------------------------------------------------------

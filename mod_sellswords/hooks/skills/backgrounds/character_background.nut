@@ -208,7 +208,9 @@
 	{
 		__original(_properties);
 
-		if (this.m.Modifiers == null || ::Legends.Backgrounds.findById(this.getID()) != null)
+		local def = ::Legends.Backgrounds.findById(this.getID());
+
+		if (this.m.Modifiers == null || def != null && !(def.Const in ::SSU.BackgroundDefs))
 			return;
 
 		foreach( key, value in this.m.Modifiers )
