@@ -26,8 +26,8 @@ this.ssu_orc_staff <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 2;
 		this.m.RangeIdeal = 2;
-		this.m.RegularDamage = 45;
-		this.m.RegularDamageMax = 65;
+		this.m.RegularDamage = 55;
+		this.m.RegularDamageMax = 75;
 		this.m.ArmorDamageMult = 1.6;
 		this.m.DirectDamageMult = 0.35;
 		this.m.IsDroppedAsLoot = true;

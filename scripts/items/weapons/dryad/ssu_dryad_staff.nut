@@ -24,8 +24,8 @@ this.ssu_dryad_staff <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.RangeMin = 1;
 		this.m.RangeMax = 2;
 		this.m.RangeIdeal = 2;
-		this.m.RegularDamage = 35;
-		this.m.RegularDamageMax = 50;
+		this.m.RegularDamage = 20;
+		this.m.RegularDamageMax = 35;
 		this.m.ArmorDamageMult = 0.3;
 		this.m.DirectDamageMult = 0.9;
 	}
