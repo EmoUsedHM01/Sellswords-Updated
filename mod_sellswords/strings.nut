@@ -2607,6 +2607,11 @@ Unleash an arcing barrage of lightning!
 	Tooltip5 = "Limited to character level 10"
 };
 
+// mod_sellswords\hooks\scenarios\world\militia_scenario.nut
+::SSU.Strings.militia_scenario <- {
+	Description = "[p=c][img]gfx/ui/events/event_141.png[/img][/p][p]It started as a ragtag militia made up of anyone brave or desperate enough to volunteer for defending their homes, but has grown into a small army. An army that needs to be fed each day.\n\n[color=#bcad8c]Peasant Army:[/color] Start with a roster of 12 poorly equipped peasants.\n[color=#bcad8c]Human Wave:[/color] Take up to [color=#c90000]22[/color] men into battle at once, with no need to build renown.\n[color=#bcad8c]Dirty Peasants:[/color] Can only hire lowborn peasants.\n[color=#bcad8c]Cheap Labour:[/color] Recruits cost [color=#c90000]50%[/color] less to hire and maintain.\n[color=#c90000]Reduced Scaling:[/color] Each member of your company only counts for two thirds of a person in scaling.\n[color=#c90000]Class Warfare:[/color] Each person you hire gains a hatred of nobles.[/p]"
+};
+
 // mod_sellswords\hooks\scenarios\world\trader_scenario.nut
 ::SSU.Strings.trader_scenario <- {
 	Description = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Trader:[/color] Get better prices for buying and selling.\n[color=#bcad8c]Not a Warrior:[/color] Start with no renown, and gain renown at half the normal rate. Every non-combat recruit gains the Peaceful perk. \n[color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Combat backgrounds cost more to hire, peddlers and donkeys cost less.",

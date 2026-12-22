@@ -527,6 +527,11 @@
   - `unpacked_brushes/ssu_orientation/enemy_icons/ss_nomad_holy_leader.png`
   - `unpacked_brushes/ssu_orientation/metadata.xml`
 
+- Peasant Militia no longer gives recruits a random Specialist perk or loses relations with nobles each day, recruits are instead 50% cheaper to hire and maintain
+  - `mod_sellswords/hooks/scenarios/world/militia_scenario.nut`
+  - `mod_sellswords/hooks/skills/traits/legend_hate_nobles_trait.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
