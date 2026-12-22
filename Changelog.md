@@ -437,6 +437,13 @@
 - The Dryad unit you get from Yggdrasil is now a Tamer (rather than a Warrior) and fixed it ignoring Roster size limit
   - `scripts\events\events\ssu_dryad_tree_enter_event.nut`
 
+- Fixed the Sunken Library event (while playing Lorekeeper) ignoring Roster size limit
+  - `scripts/events/events/dlc6/location/ssu_necro_sunken_library_event.nut`
+
+- Removed the weapon pivot code that was only used by the old Reach Advantage perk
+  - `mod_sellswords/hooks/entity/tactical/actor.nut`
+  - `mod_sellswords/config/ssu_weapon_pivot.nut` (deleted)
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -42,6 +42,8 @@ this.ssu_necro_sunken_library_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
+				if (this.World.getPlayerRoster().getSize() >= this.World.Assets.getBrothersMax())
+					this.Options.remove(2);
 			}
 			
 		});

@@ -328,33 +328,6 @@
 		}
 	}
 
-	q.m.IsSsuWeaponPivoted <- false;
-
-	q.updateSsuWeaponPivot <- function()
-	{
-		if (this.m.IsSsuDualWieldPosed || !this.hasSprite("arms_icon"))
-			return;
-
-		local sprite = this.getSprite("arms_icon");
-		local rotation = sprite.Rotation;
-		local pivot = rotation > -0.01 && rotation < 0.01 || !sprite.HasBrush ? null : ::SSU.WeaponPivot.get(sprite.getBrush().Name);
-
-		if (pivot == null)
-		{
-			if (this.m.IsSsuWeaponPivoted)
-			{
-				this.setSpriteOffset("arms_icon", this.createVec(0, 0));
-				this.m.IsSsuWeaponPivoted = false;
-			}
-
-			return;
-		}
-
-		local offset = ::SSU.WeaponPivot.getOffset(pivot, rotation);
-		this.setSpriteOffset("arms_icon", this.createVec(this.isAlliedWithPlayer() ? offset[0] : -offset[0], offset[1]));
-		this.m.IsSsuWeaponPivoted = true;
-	}
-
 	q.onRender = @(__original) function()
 	{
 		local swinging = this.m.IsLoweringWeapon || this.m.IsRaisingWeapon;
@@ -362,8 +335,6 @@
 
 		if (!swinging)
 			return;
-
-		this.updateSsuWeaponPivot();
 
 		local rotation = this.getSprite("arms_icon").Rotation;
 		local tilted = this.m.SsuDualWieldBase - this.m.SsuDualWieldTilt;
@@ -409,7 +380,6 @@
 		this.m.SsuDualWieldBase = 0;
 		this.m.IsSsuDualWieldPosed = false;
 		this.m.IsSsuDualWieldInBattle = false;
-		this.m.IsSsuWeaponPivoted = false;
 
 		if (!this.hasSprite("shield_icon"))
 			return;
