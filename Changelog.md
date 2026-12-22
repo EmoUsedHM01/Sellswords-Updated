@@ -1,8 +1,14 @@
 # Sellswords Updated Changelog
 
-## 9.1.1
+## 9.1.2
 
 - 
+
+
+-----------------------------------------------------------------------------------------------------
+
+## 9.1.1
+
 - SSU backgrounds are now registered with Legends and created through `::Legends.*` instead of script names
   - `mod_sellswords/config/ssu_a_background_defs.nut`
   - `mod_sellswords/config/ssu_necro_consts.nut`
