@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.1
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.0
 
 - The global table is now `::SSU`, `::Mod_Sellswords` still points at it for other mods
