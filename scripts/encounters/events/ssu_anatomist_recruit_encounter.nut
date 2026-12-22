@@ -40,7 +40,7 @@ this.ssu_anatomist_recruit_encounter <- this.inherit("scripts/encounters/encount
 				local roster = this.World.getTemporaryRoster();
 				_event.m.Dude = roster.create("scripts/entity/tactical/player");
 				_event.m.Dude.setStartValuesEx([
-					"anatomist_background"
+					::Legends.Background.Anatomist
 				]);
 				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_anatomist_recruit_encounter.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);

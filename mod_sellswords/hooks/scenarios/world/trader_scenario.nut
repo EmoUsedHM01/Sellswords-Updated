@@ -42,7 +42,7 @@
 		bros[0].m.PerkPointsSpent += 1;
 
 		bros[1].setStartValuesEx([
-			"caravan_hand_background"
+			::Legends.Background.CaravanHand
 		]);
 		bros[1].setPlaceInFormation(5);
 		bros[1].getBackground().m.RawDescription = ::SSU.Strings.trader_scenario.RawDescription;

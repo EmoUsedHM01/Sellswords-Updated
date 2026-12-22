@@ -13,24 +13,24 @@
 		COUNT =	6
 	},
 	CommonUndeadBackgrounds = [
-		"ssu_necro_ancient_auxiliary",
-		"ssu_necro_embalmbed_slave",
-		"ssu_necro_zombie",
+		::Legends.Background.SsuNecroAncientAuxiliary,
+		::Legends.Background.SsuNecroEmbalmbedSlave,
+		::Legends.Background.SsuNecroZombie,
 		
-		"ssu_necro_ancient_legionary",
-		"ssu_necro_ancient_honour_guard",
-		"ssu_necro_embalmbed_soldier",
-		"ssu_necro_embalmbed_priest",
-		"ssu_necro_necrosavant",
-		"ssu_necro_fallen_hero"
+		::Legends.Background.SsuNecroAncientLegionary,
+		::Legends.Background.SsuNecroAncientHonourGuard,
+		::Legends.Background.SsuNecroEmbalmbedSoldier,
+		::Legends.Background.SsuNecroEmbalmbedPriest,
+		::Legends.Background.SsuNecroNecrosavant,
+		::Legends.Background.SsuNecroFallenHero
 	],
 	GhostUndeadBackgrounds = [
-		"ssu_necro_ghost",
-		"ssu_necro_banshee",
-		"ssu_necro_skeledog"
+		::Legends.Background.SsuNecroGhost,
+		::Legends.Background.SsuNecroBanshee,
+		::Legends.Background.SsuNecroSkeledog
 	],
 	BossUndeadBackgrounds = [
-		"ssu_necro_lorekeeper"
+		::Legends.Background.SsuNecroLorekeeper
 	],
 	InjuryPermanent = [
 		[	// zombie

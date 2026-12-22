@@ -790,7 +790,7 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 	{
 		_backgrounds = this.Const.Necro.GhostUndeadBackgrounds;
 
-		local background = this.new("scripts/skills/backgrounds/" + _backgrounds[this.Math.rand(0, _backgrounds.len() - 1)]);
+		local background = ::Legends.Backgrounds.new(_backgrounds[this.Math.rand(0, _backgrounds.len() - 1)]);
 		this.m.Skills.add(background);
 		background.buildDescription();
 

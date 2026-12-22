@@ -52,7 +52,7 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 		bros[0].getSkills().add(this.new("scripts/skills/traits/loyal_trait"));
 		bros[0].addLightInjury();
 		bros[0].setStartValuesEx([
-			"ssu_sellsword_background"
+			::Legends.Background.SsuSellsword
 		], false);
 		bros[0].setPlaceInFormation(3);
 		local items = bros[0].getItems();
@@ -73,7 +73,7 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 		bros[1].getSkills().add(this.new("scripts/skills/traits/loyal_trait"));
 		bros[1].addLightInjury();
 		bros[1].setStartValuesEx([
-			"ssu_sellsword_background"
+			::Legends.Background.SsuSellsword
 		], false);
 		bros[1].setPlaceInFormation(4);
 		items = bros[1].getItems();
@@ -91,7 +91,7 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 		bros[2].getSkills().add(this.new("scripts/skills/traits/loyal_trait"));
 		bros[2].addLightInjury();
 		bros[2].setStartValuesEx([
-			"ssu_sellsword_background"
+			::Legends.Background.SsuSellsword
 		], false);
 		bros[2].setPlaceInFormation(5);
 
@@ -188,8 +188,8 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 
 	function onUpdateHiringRoster( _roster )
 	{
-		this.addBroToRoster(_roster, "sellsword_background", 8);
-		this.addBroToRoster(_roster, "ssu_sellsword_background", 8);
+		this.addBroToRoster(_roster, ::Legends.Background.Sellsword, 8);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuSellsword, 8);
 	}
 
 	function onBuildPerkTree( _background )

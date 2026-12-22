@@ -11,11 +11,11 @@ this.ssu_dryad_archer_background <- ::inherit("scripts/skills/backgrounds/charac
 		this.m.HiringCost = 0;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
-			"trait.night_blind",
-			"trait.short_sighted",
-			"trait.asthmatic",
-			"trait.clumsy",
-			"trait.cocky"
+			::Legends.Traits.getID(::Legends.Trait.Asthmatic),
+			::Legends.Traits.getID(::Legends.Trait.Clumsy),
+			::Legends.Traits.getID(::Legends.Trait.Cocky),
+			::Legends.Traits.getID(::Legends.Trait.NightBlind),
+			::Legends.Traits.getID(::Legends.Trait.ShortSighted)
 		];
 		this.m.Names = this.Const.Strings.DryadNames;
 		this.m.Faces = ::Const.Dryad.Head;

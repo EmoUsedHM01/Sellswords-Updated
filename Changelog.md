@@ -3,6 +3,13 @@
 ## 9.1.1
 
 - 
+- SSU backgrounds are now registered with Legends and created through `::Legends.*` instead of script names
+  - `mod_sellswords/config/ssu_a_background_defs.nut`
+  - `mod_sellswords/config/ssu_necro_consts.nut`
+  - `mod_sellswords/hook_helper.nut`
+  - `scripts/skills/backgrounds/*.nut`
+  - `scripts/entity/tactical/ssu_necro_*_player.nut`
+  - scenario and event files that create recruits
 
 
 -----------------------------------------------------------------------------------------------------

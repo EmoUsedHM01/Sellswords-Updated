@@ -114,7 +114,7 @@
 		this.addScenarioPerk(bros[3].getBackground(), this.Const.Perks.PerkDefs.Rotation);
 		bros[3].setPlaceInFormation(5);
 		bros[4].setStartValuesEx([
-			"servant_background"
+			::Legends.Background.Servant
 		], false);
 		bros[4].getBackground().m.RawDescription = ::SSU.Strings.legends_noble_scenario.RawDescription4;
 		bros[4].getBackground().buildDescription(true);

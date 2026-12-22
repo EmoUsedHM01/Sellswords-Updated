@@ -32,7 +32,7 @@
 
 		local bros = roster.getAll();
 		bros[0].setStartValuesEx([
-			"legend_magister_background"
+			::Legends.Background.LegendMagister
 		]);
 		bros[0].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription1;
 		bros[0].getSkills().add(this.new("scripts/skills/perks/perk_rally_the_troops"));
@@ -43,7 +43,7 @@
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		items.equip(this.new("scripts/items/weapons/battle_whip"));
 		bros[1].setStartValuesEx([
-			"legend_husk_background"
+			::Legends.Background.LegendHusk
 		]);
 		bros[1].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription2;
 		this.addScenarioPerk(bros[1].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
@@ -54,7 +54,7 @@
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		items.equip(this.new("scripts/items/weapons/two_handed_wooden_flail"));
 		bros[2].setStartValuesEx([
-			"cultist_background"
+			::Legends.Background.Cultist
 		]);
 		bros[2].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription3;
 		this.addScenarioPerk(bros[2].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
@@ -79,7 +79,7 @@
 			]
 		]));
 		bros[3].setStartValuesEx([
-			"cultist_background"
+			::Legends.Background.Cultist
 		]);
 		bros[3].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription4;
 		this.addScenarioPerk(bros[3].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);
@@ -104,7 +104,7 @@
 			]
 		]));
 		bros[4].setStartValuesEx([
-			"legend_lurker_background"
+			::Legends.Background.LegendLurker
 		]);
 		bros[4].getBackground().m.RawDescription = ::SSU.Strings.cultists_scenario.RawDescription4;
 		this.addScenarioPerk(bros[4].getBackground(), this.Const.Perks.PerkDefs.LegendTrueBeliever);

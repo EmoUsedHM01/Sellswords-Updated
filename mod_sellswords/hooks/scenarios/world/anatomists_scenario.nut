@@ -21,7 +21,7 @@
 
 		local bros = roster.getAll();
 		bros[0].setStartValuesEx([
-			"anatomist_background"
+			::Legends.Background.Anatomist
 		]);
 		bros[0].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription1;
 		bros[0].setPlaceInFormation(3);
@@ -53,7 +53,7 @@
 		items.equip(this.new("scripts/items/weapons/crossbow"));
 		items.equip(this.new("scripts/items/ammo/quiver_of_bolts"));
 		bros[1].setStartValuesEx([
-			"anatomist_background"
+			::Legends.Background.Anatomist
 		]);
 		bros[1].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription2;
 		bros[1].setPlaceInFormation(4);
@@ -83,7 +83,7 @@
 		items.equip(hood);
 		items.equip(this.new("scripts/items/weapons/dagger"));
 		bros[2].setStartValuesEx([
-			"anatomist_background"
+			::Legends.Background.Anatomist
 		]);
 		bros[2].getBackground().m.RawDescription = ::SSU.Strings.anatomists_scenario.RawDescription3;
 		bros[2].setPlaceInFormation(5);

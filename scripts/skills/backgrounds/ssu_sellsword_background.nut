@@ -14,22 +14,22 @@ this.ssu_sellsword_background <- this.inherit("scripts/skills/backgrounds/charac
 		this.m.HiringCost = 100;
 		this.m.DailyCost = 30;
 		this.m.Excluded = [
-			"trait.weasel",
-			"trait.night_blind",
-			"trait.ailing",
-			"trait.asthmatic",
-			"trait.clubfooted",
-			"trait.irrational",
-			"trait.hesitant",
-			"trait.loyal",
-			"trait.tiny",
-			"trait.fragile",
-			"trait.clumsy",
-			"trait.fainthearted",
-			"trait.craven",
-			"trait.bleeder",
-			"trait.dastard",
-			"trait.insecure"
+			::Legends.Traits.getID(::Legends.Trait.Ailing),
+			::Legends.Traits.getID(::Legends.Trait.Asthmatic),
+			::Legends.Traits.getID(::Legends.Trait.Bleeder),
+			::Legends.Traits.getID(::Legends.Trait.Clubfooted),
+			::Legends.Traits.getID(::Legends.Trait.Clumsy),
+			::Legends.Traits.getID(::Legends.Trait.Craven),
+			::Legends.Traits.getID(::Legends.Trait.Dastard),
+			::Legends.Traits.getID(::Legends.Trait.Fainthearted),
+			::Legends.Traits.getID(::Legends.Trait.Fragile),
+			::Legends.Traits.getID(::Legends.Trait.Hesitant),
+			::Legends.Traits.getID(::Legends.Trait.Insecure),
+			::Legends.Traits.getID(::Legends.Trait.Irrational),
+			::Legends.Traits.getID(::Legends.Trait.Loyal),
+			::Legends.Traits.getID(::Legends.Trait.NightBlind),
+			::Legends.Traits.getID(::Legends.Trait.Tiny),
+			::Legends.Traits.getID(::Legends.Trait.Weasel)
 		];
 
 		this.m.Faces = this.Const.Faces.AllWhiteMale;

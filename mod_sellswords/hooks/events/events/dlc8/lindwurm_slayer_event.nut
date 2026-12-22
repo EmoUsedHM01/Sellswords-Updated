@@ -15,7 +15,7 @@
 					local roster = this.World.getTemporaryRoster();
 					_event.m.Dude = roster.create("scripts/entity/tactical/player");
 					_event.m.Dude.setStartValuesEx([
-						"lindwurm_slayer_background"
+						::Legends.Background.LindwurmSlayer
 					]);
 					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.lindwurm_slayer_event.RawDescription;
 					_event.m.Dude.getBackground().buildDescription(true);
@@ -67,7 +67,7 @@
 					local roster = this.World.getTemporaryRoster();
 					_event.m.Dude = roster.create("scripts/entity/tactical/player");
 					_event.m.Dude.setStartValuesEx([
-						"lindwurm_slayer_background"
+						::Legends.Background.LindwurmSlayer
 					]);
 					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.lindwurm_slayer_event.RawDescription;
 					_event.m.Dude.getBackground().buildDescription(true);

@@ -69,7 +69,7 @@
 					local roster = this.World.getTemporaryRoster();
 					_event.m.Dude = roster.create("scripts/entity/tactical/player");
 					_event.m.Dude.setStartValuesEx([
-						"paladin_background"
+						::Legends.Background.Paladin
 					]);
 					_event.m.Dude.setTitle(::SSU.Strings.oathbreaker_event.Title);
 					_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.oathbreaker_event.RawDescription;

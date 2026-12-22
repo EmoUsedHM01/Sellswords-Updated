@@ -219,13 +219,13 @@ this.ssu_necro_lorekeeper_scenario <- this.inherit("scripts/scenarios/world/star
 	{
 		local garbage = [];
 		local bros = _roster.getAll();
-		this.addBroToRoster(_roster, "graverobber_background", 4);
-		this.addBroToRoster(_roster, "gravedigger_background", 4);
-		this.addBroToRoster(_roster, "cultist_background", 4);
-		this.addBroToRoster(_roster, "anatomist_background", 5);
-		this.addBroToRoster(_roster, "legend_necromancer_background", 9);
-		this.addBroToRoster(_roster, "legend_preserver_background", 9);
-		this.addBroToRoster(_roster, "legend_puppet_master_background", 9);
+		this.addBroToRoster(_roster, ::Legends.Background.Graverobber, 4);
+		this.addBroToRoster(_roster, ::Legends.Background.Gravedigger, 4);
+		this.addBroToRoster(_roster, ::Legends.Background.Cultist, 4);
+		this.addBroToRoster(_roster, ::Legends.Background.Anatomist, 5);
+		this.addBroToRoster(_roster, ::Legends.Background.LegendNecromancer, 9);
+		this.addBroToRoster(_roster, ::Legends.Background.LegendPreserver, 9);
+		this.addBroToRoster(_roster, ::Legends.Background.LegendPuppetMaster, 9);
 		
 		local chancecommon = 20;
 		local chanceghost = 5;

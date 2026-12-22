@@ -45,7 +45,7 @@ this.ssu_volunteer_event <- this.inherit("scripts/events/event", {
 				local roster = this.World.getTemporaryRoster();
 				_event.m.Dude = roster.create("scripts/entity/tactical/player");
 				_event.m.Dude.setStartValuesEx([
-					"slave_background"
+					::Legends.Background.Slave
 				]);
 				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_volunteer_event.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);

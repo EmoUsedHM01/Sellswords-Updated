@@ -39,7 +39,7 @@ this.ssu_dryad_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		local bros = roster.getAll();
 		local talents;
 		bros[0].setStartValuesEx([
-			"ssu_dryad_avatar_background"
+			::Legends.Background.SsuDryadAvatar
 		]);
 		bros[0].getBackground().m.RawDescription = ::SSU.Strings.ssu_dryad_scenario.RawDescription;
 		bros[0].getSkills().add(this.new("scripts/skills/traits/player_character_trait"));
@@ -157,12 +157,12 @@ this.ssu_dryad_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 			_roster.remove(g);
 		}
 
-		this.addBroToRoster(_roster, "ssu_dryad_grunt_background", 6);
-		this.addBroToRoster(_roster, "legend_druid_background", 8);
-		this.addBroToRoster(_roster, "ssu_dryad_warrior_background", 8);
-		this.addBroToRoster(_roster, "ssu_dryad_archer_background", 8);
-		this.addBroToRoster(_roster, "ssu_dryad_tamer_background", 12);
-		this.addBroToRoster(_roster, "ssu_dryad_shaman_background", 12);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuDryadGrunt, 6);
+		this.addBroToRoster(_roster, ::Legends.Background.LegendDruid, 8);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuDryadWarrior, 8);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuDryadArcher, 8);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuDryadTamer, 12);
+		this.addBroToRoster(_roster, ::Legends.Background.SsuDryadShaman, 12);
 	}
 	
 	function onInit()

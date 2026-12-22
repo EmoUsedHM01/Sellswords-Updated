@@ -11,9 +11,9 @@ this.ssu_dryad_avatar_background <- ::inherit("scripts/skills/backgrounds/charac
 		this.m.HiringCost = 999999;
 		this.m.DailyCost = 0;
 		this.m.Excluded = [
-			"trait.asthmatic",
-			"trait.clumsy",
-			"trait.cocky"
+			::Legends.Traits.getID(::Legends.Trait.Asthmatic),
+			::Legends.Traits.getID(::Legends.Trait.Clumsy),
+			::Legends.Traits.getID(::Legends.Trait.Cocky)
 		];
 		this.m.Names = this.Const.Strings.DryadNames;
 		this.m.Titles = ::SSU.Strings.ssu_dryad_avatar_background.Titles;

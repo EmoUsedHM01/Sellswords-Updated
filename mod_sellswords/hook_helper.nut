@@ -183,7 +183,7 @@
 		foreach (background in _list)
 		{
 			// the pool has been through here already
-			if (background == "ssu_sellsword_background")
+			if (background == ::Legends.Background.SsuSellsword)
 				return;
 
 			if (background == ::Legends.Background.Sellsword || background == "sellsword_background")
@@ -192,7 +192,7 @@
 
 		for (local wanted = regular; wanted > 0; --wanted)
 		{
-			_list.push("ssu_sellsword_background");
+			_list.push(::Legends.Background.SsuSellsword);
 		}
 	},
 

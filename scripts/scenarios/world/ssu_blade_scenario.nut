@@ -20,7 +20,7 @@ this.ssu_blade_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		local roster = ::World.getPlayerRoster();
 		local bro = roster.create("scripts/entity/tactical/player");
 		bro.m.HireTime = ::Time.getVirtualTimeF();
-		bro.setStartValuesEx(["ssu_the_blade_background"]);
+		bro.setStartValuesEx([::Legends.Background.SsuTheBlade]);
 		bro.getBackground().buildDescription(true);
 		bro.setTitle(::SSU.Strings.ssu_blade_scenario.Title);
 		bro.getSprite("miniboss").setBrush("bust_miniboss");
