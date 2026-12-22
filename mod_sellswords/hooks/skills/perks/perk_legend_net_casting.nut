@@ -2,12 +2,12 @@
 
 	q.onAdded <- function ()
 	{
-		this.m.Container.add(this.new("scripts/skills/actives/ssu_throw_net_free"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuThrowNetFree);
 	}
 
 	q.onRemoved <- function ()
 	{
-		this.m.Container.removeByID("actives.ssu_throw_net_free");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuThrowNetFree);
 	}
 
 });

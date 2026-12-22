@@ -69,7 +69,7 @@ this.ssu_dryad_ai_buff <- this.inherit("scripts/ai/tactical/behavior", {
 
 		foreach( a in allAllies )
 		{
-			if (!a.getSkills().hasSkill("racial.ssu_dryad_"))
+			if (!::Legends.Traits.has(a, ::Legends.Trait.RacialSsuDryad))
 				continue;
 
 			if (a.getCurrentProperties().IsStunned)

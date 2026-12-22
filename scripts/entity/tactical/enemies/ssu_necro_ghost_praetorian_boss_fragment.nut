@@ -230,7 +230,7 @@ this.ssu_necro_ghost_praetorian_boss_fragment <- ::inherit("scripts/entity/tacti
 		this.getSprite("status_rooted").Scale = 0.55;
 		this.setSpriteOffset("status_rooted", ::createVec(-5, -5));
 
-		this.m.Skills.add(::new("scripts/skills/racial/ssu_necro_ghastly_touch_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroGhastlyTouch);
 		this.m.Skills.add(::new("scripts/skills/racial/ghost_racial"));
 		local ghastly_touch = ::new("scripts/skills/actives/ghastly_touch");
 		ghastly_touch.m.MaxRange = 2;

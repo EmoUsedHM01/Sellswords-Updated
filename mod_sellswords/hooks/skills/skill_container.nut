@@ -15,7 +15,7 @@
 		local actor = this.getActor();
 
 		// Only attacks made in their own turn count, and an assisting attack never causes another one
-		local assistance = this.getSkillByID("effects.ssu_assistance");
+		local assistance = ::Legends.Effects.get(this, ::Legends.Effect.SsuAssistance);
 
 		if (!actor.isTurnStarted() || assistance != null && assistance.m.IsAssisting)
 			return;
@@ -32,7 +32,7 @@
 			if (ally.getID() == actor.getID() || !ally.isPlacedOnMap() || !ally.isAlliedWith(actor) || ally.isAlliedWith(_targetEntity))
 				continue;
 
-			local effect = ally.getSkills().getSkillByID("effects.ssu_assistance");
+			local effect = ::Legends.Effects.get(ally, ::Legends.Effect.SsuAssistance);
 
 			if (effect != null)
 				effect.onAllyHit(_targetEntity);

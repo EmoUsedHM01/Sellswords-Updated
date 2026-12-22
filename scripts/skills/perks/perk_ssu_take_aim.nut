@@ -7,13 +7,13 @@ this.perk_ssu_take_aim <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.getContainer().hasSkill("actives.ssu_take_aim"))
-			this.getContainer().add(this.new("scripts/skills/actives/ssu_take_aim"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuTakeAim))
+			::Legends.Actives.grant(this, ::Legends.Active.SsuTakeAim);
 	}
 
 	function onRemoved()
 	{
-		this.getContainer().removeByID("actives.ssu_take_aim");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuTakeAim);
 	}
 
 });

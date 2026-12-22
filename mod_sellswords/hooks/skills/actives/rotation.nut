@@ -4,7 +4,7 @@
 	{
 		__original(_properties);
 
-		if (this.getContainer().hasSkill("effects.ssu_sequence_goblin") && !this.getContainer().hasSkill("effects.goblin_grunt_potion"))
+		if (::Legends.Effects.has(this, ::Legends.Effect.SsuSequenceGoblin) && !this.getContainer().hasSkill("effects.goblin_grunt_potion"))
 			this.m.ActionPointCost -= 1;
 	}
 });

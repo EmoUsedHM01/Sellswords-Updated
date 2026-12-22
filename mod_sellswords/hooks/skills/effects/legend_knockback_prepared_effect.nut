@@ -15,10 +15,10 @@
 
 		// refresh the effects
 		::Legends.Effects.remove(_targetEntity, ::Legends.Effect.LegendBaffled);
-		_targetEntity.getSkills().removeByID("effects.ssu_smackdown");
+		::Legends.Effects.remove(_targetEntity, ::Legends.Effect.SsuSmackdown);
 
 		::Legends.Effects.grant(_targetEntity, ::Legends.Effect.LegendBaffled);
-		_targetEntity.getSkills().add(this.new("scripts/skills/effects/ssu_smackdown_effect"));
+		::Legends.Effects.grant(_targetEntity, ::Legends.Effect.SsuSmackdown);
 	}
 
 });

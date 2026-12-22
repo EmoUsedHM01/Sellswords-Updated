@@ -183,7 +183,7 @@ this.ssu_dryad_natural_regrowth <- this.inherit("scripts/skills/skill", {
 
 		target.setHitpoints(this.Math.min(target.getHitpointsMax(), target.getHitpoints() + finalHeal));
 
-		if (target.getSkills().hasSkill("racial.ssu_dryad_"))
+		if (::Legends.Traits.has(target, ::Legends.Trait.RacialSsuDryad))
 		{
 			local head = target.getHeadItem();
 			local headArmor = head == null ? 1 : head.getArmor();

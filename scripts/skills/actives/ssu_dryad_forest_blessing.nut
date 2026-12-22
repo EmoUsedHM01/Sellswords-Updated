@@ -143,12 +143,12 @@ this.ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		local target = _targetTile.getEntity();
-		local effect = target.getSkills().getSkillByID("effects.ssu_dryad_forest_blessing_effect");
+		local effect = ::Legends.Effects.get(target, ::Legends.Effect.SsuDryadForestBlessing);
 
 		if (effect != null)
 			effect.resetTime();
 		else
-			target.getSkills().add(this.new("scripts/skills/effects/ssu_dryad_forest_blessing_effect"));
+			::Legends.Effects.grant(target, ::Legends.Effect.SsuDryadForestBlessing);
 
 		this.consumeAmmo();
 		return true;

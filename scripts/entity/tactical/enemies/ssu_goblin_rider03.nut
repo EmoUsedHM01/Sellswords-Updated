@@ -129,7 +129,7 @@ this.ssu_goblin_rider03 <- this.inherit("scripts/entity/tactical/goblin", {
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_duelist"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_flux"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_lone_wolf"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_throw_net_free"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuThrowNetFree);
 
 		if (("Assets" in this.World) && this.World.Assets != null && this.World.Assets.getCombatDifficulty() == this.Const.Difficulty.Legendary)
 		{

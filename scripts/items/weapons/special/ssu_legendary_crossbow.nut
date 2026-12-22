@@ -147,17 +147,17 @@ this.ssu_legendary_crossbow <- this.inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_crossbow_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryCrossbow);
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/ssu_shoot_bolas_skill"));
-		this.addSkill(this.new("scripts/skills/actives/ssu_reload_bolas_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuShootBolas);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuReloadBolas);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendImprovisedStrike);
 	}
 
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_crossbow");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryCrossbow);
 	}
 
 	function onCombatFinished()

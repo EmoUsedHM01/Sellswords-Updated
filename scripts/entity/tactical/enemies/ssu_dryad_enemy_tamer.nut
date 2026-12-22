@@ -32,10 +32,10 @@ this.ssu_dryad_enemy_tamer <- this.inherit("scripts/entity/tactical/human", {
 		this.setAppearance();
 		this.getSprite("socket").setBrush("ssu_bust_base_dryad");
 		
-		this.m.Skills.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
 
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_dryad_summon_snake"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_dryad_summon_wolf"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonSnake);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonWolf);
 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_pathfinder"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_crippling_strikes"));

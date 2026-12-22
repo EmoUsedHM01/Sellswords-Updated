@@ -46,7 +46,7 @@
 
 	addHoundBonuses = function ( _actor, _entity )
 	{
-		local houndeffect = ::new("scripts/skills/effects/ssu_houndmaster_effect");
+		local houndeffect = ::Legends.Effects.new(::Legends.Effect.SsuHoundmaster);
 
 		if (::Legends.Perks.has(_actor, ::Legends.Perk.LegendDogWhisperer))
 		{

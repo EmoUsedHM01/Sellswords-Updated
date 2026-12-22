@@ -204,7 +204,7 @@ this.ssu_necro_skeledog <- this.inherit("scripts/skills/backgrounds/character_ba
 	function onAdded()
 	{
 		if (this.m.IsNew)
-			this.m.Container.add(this.new("scripts/skills/racial/ssu_necro_fallen_hero_racial"));
+			::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroFallenHero);
 		
 		this.character_background.onAdded();
 	}

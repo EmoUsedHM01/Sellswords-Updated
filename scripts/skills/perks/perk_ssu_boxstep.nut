@@ -11,7 +11,7 @@ this.perk_ssu_boxstep <- this.inherit("scripts/skills/skill", {
 	function isFreeMoveReady()
 	{
 		local actor = this.getContainer().getActor();
-		return !this.m.HasMoved && ::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor);
+		return !this.m.HasMoved && actor.isPlacedOnMap() && ::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor);
 	}
 
 	function isHidden()
@@ -40,7 +40,7 @@ this.perk_ssu_boxstep <- this.inherit("scripts/skills/skill", {
 		if (_skill == null || !_skill.isAttack() || _skill.isRanged())
 			return;
 
-		if (::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor))
+		if (actor.isPlacedOnMap() && ::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor))
 			this.m.HasMoved = false;
 	}
 

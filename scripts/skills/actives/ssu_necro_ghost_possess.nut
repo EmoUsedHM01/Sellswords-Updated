@@ -121,7 +121,7 @@ this.ssu_necro_ghost_possess <- this.inherit("scripts/skills/skill", {
 		if (typeof _user == "instance")
 			_user = _user.get();
 
-		local possessed = this.new("scripts/skills/effects/ssu_necro_ghost_possessed_effect");
+		local possessed = ::Legends.Effects.new(::Legends.Effect.SsuNecroGhostPossessed);
 		possessed.setPossessorFaction(_user.getFaction());
 		possessed.setPossessor(_user);
 		possessed.setEffect(this.m.IsEnhanced);

@@ -26,7 +26,7 @@ this.ssu_necro_ai_flying_skulls_player <- ::inherit("scripts/ai/tactical/behavio
 			return ::Const.AI.Behavior.Score.Zero;
 
 		// Adjust to use the level from the effect
-		local effect = _entity.getSkills().getSkillByID("effects.ssu_necro_lorekeeper_skull_spawn");
+		local effect = ::Legends.Effects.get(_entity, ::Legends.Effect.SsuNecroLorekeeperSkullSpawn);
 		local level = effect != null ? effect.m.Level : 0;
 
 		if (level <= 0)

@@ -35,7 +35,7 @@ this.ssu_afarit <- this.inherit("scripts/entity/tactical/enemies/sand_golem", {
 		body.Saturation = 1.0;
 		this.m.Skills.removeByID("actives.merge_golem");
 		this.m.Skills.removeByID("actives.throw_golem");
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_afarit_boss_throw_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuAfaritBossThrow);
 		::Legends.Perks.grant(this, ::Legends.Perk.BattleForged);
 		::Legends.Perks.grant(this, ::Legends.Perk.LegendClarity);
 		this.m.Skills.update();

@@ -29,7 +29,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 	function getTooltip()
 	{
 		local ret = this.getDefaultUtilityTooltip();
-		local effect = this.new("scripts/skills/effects/ssu_assistance_effect");
+		local effect = ::Legends.Effects.new(::Legends.Effect.SsuAssistance);
 		ret.push({
 			id = 6,
 			type = "text",
@@ -97,7 +97,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 			return false;
 		}
 
-		return this.skill.isUsable() && !this.getContainer().hasSkill("effects.ssu_assistance");
+		return this.skill.isUsable() && !::Legends.Effects.has(this, ::Legends.Effect.SsuAssistance);
 	}
 
 	function isHidden()
@@ -107,7 +107,7 @@ this.ssu_assistance_skill <- this.inherit("scripts/skills/skill", {
 
 	function onUse( _user, _targetTile )
 	{
-		this.m.Container.add(this.new("scripts/skills/effects/ssu_assistance_effect"));
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuAssistance);
 		return true;
 	}
 

@@ -7,15 +7,15 @@ this.perk_ssu_dryad_summon_unhold <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_dryad_summon_unhold"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuDryadSummonUnhold))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_dryad_summon_unhold"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonUnhold);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_dryad_summon_unhold");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuDryadSummonUnhold);
 	}
 
 });

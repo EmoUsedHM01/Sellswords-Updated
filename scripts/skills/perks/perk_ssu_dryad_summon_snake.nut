@@ -7,15 +7,15 @@ this.perk_ssu_dryad_summon_snake <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_dryad_summon_snake"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuDryadSummonSnake))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_dryad_summon_snake"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonSnake);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_dryad_summon_snake");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuDryadSummonSnake);
 	}
 
 });

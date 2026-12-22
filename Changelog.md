@@ -11,6 +11,17 @@
   - `scripts/entity/tactical/ssu_necro_*_player.nut`
   - scenario and event files that create recruits
 
+- SSU skills are now registered with Legends and created through `::Legends.*` instead of script names and IDs
+  - `mod_sellswords/config/ssu_a_skill_defs.nut`
+  - every file that granted, checked or removed an SSU skill
+
+- Fixed Zornhau and Box Step breaking the character screen outside of battle
+  - `scripts/skills/perks/perk_ssu_zornhau.nut`
+  - `scripts/skills/perks/perk_ssu_boxstep.nut`
+
+- Fixed the helmet layer Initiative hook failing to load now that Legends helmet layers have their own `onUpdateProperties`
+  - `mod_sellswords/hooks/items/legend_armor/legend_helmet_upgrade.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

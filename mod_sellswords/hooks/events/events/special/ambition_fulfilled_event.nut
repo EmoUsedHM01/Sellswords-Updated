@@ -64,7 +64,7 @@
 
 						foreach( bro in brothers )
 						{
-							bro.getSkills().add(this.new("scripts/skills/effects_world/ssu_oath_effect"));
+							::Legends.Effects.grant(bro, ::Legends.Effect.SsuOath);
 						}						
 					}					
 				}

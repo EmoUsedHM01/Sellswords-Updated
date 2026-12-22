@@ -43,7 +43,7 @@ this.ssu_orc_staff <- this.inherit("scripts/items/weapons/weapon", {
 			_skill.m.IsStaffKnockOut = true;
 		}.bindenv(this));
 
-		this.addSkill(this.new("scripts/skills/actives/ssu_staff_sweep"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuStaffSweep);
 
 		::Legends.Actives.grant(this, ::Legends.Active.SplitShield, function ( _skill )
 		{

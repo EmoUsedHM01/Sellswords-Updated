@@ -8,15 +8,15 @@ this.perk_ssu_dryad_summon_lindwurm <- this.inherit("scripts/skills/skill", {
 	
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_dryad_summon_lindy"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuDryadSummonLindy))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_dryad_summon_lindy"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonLindy);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_dryad_summon_lindy");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuDryadSummonLindy);
 	}
 
 });

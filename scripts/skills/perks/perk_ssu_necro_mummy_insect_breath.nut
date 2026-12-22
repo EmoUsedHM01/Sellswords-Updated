@@ -15,13 +15,13 @@ this.perk_ssu_necro_mummy_insect_breath <- this.inherit("scripts/skills/skill", 
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_necro_insect_breath"))
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_necro_insect_breath"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuNecroInsectBreath))
+			::Legends.Actives.grant(this, ::Legends.Active.SsuNecroInsectBreath);
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_necro_insect_breath");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuNecroInsectBreath);
 	}
 
 });

@@ -39,9 +39,9 @@ this.ssu_dryad_enemy_boss <- this.inherit("scripts/entity/tactical/human", {
 		local injury = this.addSprite("injury");
 		injury.Visible = false;
 
-		this.m.Skills.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
-		this.m.Skills.add(this.new("scripts/skills/traits/ssu_dryad_thorns_trait"));
-		this.m.Skills.add(this.new("scripts/skills/effects/ssu_dryad_guardian_effect"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
+		::Legends.Traits.grant(this, ::Legends.Trait.SsuDryadThorns);
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuDryadGuardian);
 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_berserk"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_coup_de_grace"));

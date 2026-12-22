@@ -71,7 +71,7 @@ this.ssu_afarit_stone_skill <- this.inherit("scripts/skills/actives/sling_stone_
 
 	function summonIfrit( _user, _targetTile, _isHit )
 	{
-		local effect = this.getContainer().getSkillByID("effects.ssu_legendary_sling");
+		local effect = ::Legends.Effects.get(this, ::Legends.Effect.SsuLegendarySling);
 
 		if (effect != null)
 			effect.summonIfrit(_user, _targetTile, _isHit);

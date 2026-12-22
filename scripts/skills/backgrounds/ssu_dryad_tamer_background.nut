@@ -122,7 +122,7 @@ this.ssu_dryad_tamer_background <- ::inherit("scripts/skills/backgrounds/charact
 	{
 		this.character_background.onAdded();
 		this.setupUpdateInjuryLayer();
-		this.m.Container.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
 	}
 
 	function onChangeAttributes()
@@ -167,7 +167,7 @@ this.ssu_dryad_tamer_background <- ::inherit("scripts/skills/backgrounds/charact
 	function onCombatStarted()
 	{
 		local actor = this.getContainer().getActor();
-		local dryad = this.getContainer().hasSkill("racial.ssu_dryad_");
+		local dryad = ::Legends.Traits.has(this, ::Legends.Trait.RacialSsuDryad);
 
 		if ( dryad )
 		{

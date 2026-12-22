@@ -57,7 +57,7 @@ this.ssu_barbarian_zerker_high <- this.inherit("scripts/entity/tactical/human", 
 		this.m.Skills.update();
 		this.setAppearance();
 		this.getSprite("socket").setBrush("bust_base_wildmen_01");
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_berserker_roar"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuBerserkerRoar);
 		this.m.Skills.add(this.new("scripts/skills/actives/barbarian_fury_skill"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_adrenalin"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_anticipation"));

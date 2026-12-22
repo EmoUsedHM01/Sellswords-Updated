@@ -56,9 +56,9 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.onEquip();
 
-		this.addSkill(this.new("scripts/skills/actives/ssu_ghost_spear_strike"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuGhostSpearStrike);
 
-		local skill = this.new("scripts/skills/actives/ssu_jab");
+		local skill = ::Legends.Actives.new(::Legends.Active.SsuJab);
 		skill.m.Icon = "skills/ssu_ghost_spear_jab.png";
 		skill.m.IconDisabled = "skills/ssu_ghost_spear_jab_sw.png";
 		skill.m.Overlay = "ssu_ghost_spear_jab";
@@ -78,7 +78,7 @@ this.ssu_legendary_spear <- ::inherit("scripts/items/weapons/weapon", {
 	{
 		this.weapon.onUpdateProperties(_properties);
 
-		if (this.getContainer().getActor().getSkills().getSkillByID("racial.ssu_necro_ghost_boss"))
+		if (::Legends.Traits.get(this.getContainer().getActor(), ::Legends.Trait.RacialSsuNecroGhostKnightBoss))
 			this.m.ArmamentIcon = "ssu_legendary_spear_boss";
 		else
 			this.m.ArmamentIcon = "ssu_legendary_spear";

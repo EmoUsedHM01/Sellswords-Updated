@@ -45,7 +45,7 @@ this.ssu_warden <- this.inherit("scripts/entity/tactical/human", {
 			this.getSprite("eye_rings").Visible = true;
 		}
 		
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_whip"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuWhip);
 		this.m.Skills.add(this.new("scripts/skills/actives/throw_dirt_skill"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_quick_hands"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_dodge"));

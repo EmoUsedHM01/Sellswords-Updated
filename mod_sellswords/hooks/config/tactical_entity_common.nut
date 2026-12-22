@@ -59,7 +59,7 @@
 
 	if (_entity.getFlags().has("undead") && !_entity.getFlags().has("ghost"))
 	{
-		local consecrate = _entity.getSkills().getSkillByID("effects.ssu_consecrated");
+		local consecrate = ::Legends.Effects.get(_entity, ::Legends.Effect.SsuConsecrated);
 
 		if (consecrate != null)
 		{
@@ -75,7 +75,7 @@
 		else
 		{
 			local flags = _entity.getFlags();
-			local consecrated = this.new("scripts/skills/effects/ssu_consecrated_effect");
+			local consecrated = ::Legends.Effects.new(::Legends.Effect.SsuConsecrated);
 
 			if (flags.has("zombie_minion"))
 			{
@@ -120,7 +120,7 @@
 local onApplyMiasma = ::Const.Tactical.Common.onApplyMiasma;
 ::Const.Tactical.Common.onApplyMiasma = function( _tile, _entity, _killer = null )
 {
-	local effect = _entity.getSkills().getSkillByID("effects.ssu_legendary_flail");
+	local effect = ::Legends.Effects.get(_entity, ::Legends.Effect.SsuLegendaryFlail);
 
 	if (effect == null)
 	{

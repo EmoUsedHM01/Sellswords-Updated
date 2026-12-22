@@ -67,15 +67,15 @@ this.ssu_whip <- this.inherit("scripts/skills/skill", {
 			local effect = this.new("scripts/skills/effects/bleeding_effect");
 			effect.setDamage(10);
 			_target.getSkills().add(effect);			
-			if (_target.getSkills().hasSkill("effects.ssu_whipped"))
+			if (::Legends.Effects.has(_target, ::Legends.Effect.SsuWhipped))
 			{
-				local s = _target.getSkills().getSkillByID("effects.ssu_whipped");
+				local s = ::Legends.Effects.get(_target, ::Legends.Effect.SsuWhipped);
 				s.onRefresh();
 				_target.getSkills().update();
 			}
 			else
 			{
-				local s = this.new("scripts/skills/effects/ssu_whipped_effect");
+				local s = ::Legends.Effects.new(::Legends.Effect.SsuWhipped);
 				_target.getSkills().add(s);
 			}			
 		}
@@ -85,15 +85,15 @@ this.ssu_whip <- this.inherit("scripts/skills/skill", {
 			local effect = this.new("scripts/skills/effects/bleeding_effect");
 			effect.setDamage(10);
 			_target.getSkills().add(effect);		
-			if (_target.getSkills().hasSkill("effects.ssu_whipped"))
+			if (::Legends.Effects.has(_target, ::Legends.Effect.SsuWhipped))
 			{
-				local s = _target.getSkills().getSkillByID("effects.ssu_whipped");
+				local s = ::Legends.Effects.get(_target, ::Legends.Effect.SsuWhipped);
 				s.onRefresh();
 				_target.getSkills().update();
 			}
 			else
 			{
-				local s = this.new("scripts/skills/effects/ssu_whipped_effect");
+				local s = ::Legends.Effects.new(::Legends.Effect.SsuWhipped);
 				_target.getSkills().add(s);
 			}		
 		}

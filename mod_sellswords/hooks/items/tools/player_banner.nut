@@ -16,7 +16,7 @@
 	{
 		__original();
 
-		local skill = ::new("scripts/skills/actives/ssu_banner_wave");
+		local skill = ::Legends.Actives.new(::Legends.Active.SsuBannerWave);
 		skill.setItem(this);
 		this.addSkill(skill);	
 	};

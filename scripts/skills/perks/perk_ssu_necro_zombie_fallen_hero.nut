@@ -25,8 +25,8 @@ this.perk_ssu_necro_zombie_fallen_hero <- this.inherit("scripts/skills/skill", {
 			actor.m.IsResurrectingOnFatality = true;
 		}
 
-		if (!this.m.Container.hasSkill("racial.ssu_necro_fallen_hero"))
-			this.m.Container.add(this.new("scripts/skills/racial/ssu_necro_fallen_hero_racial"));
+		if (!::Legends.Traits.has(this, ::Legends.Trait.RacialSsuNecroFallenHero))
+			::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroFallenHero);
 	}
 
 	function onRemoved()
@@ -34,7 +34,7 @@ this.perk_ssu_necro_zombie_fallen_hero <- this.inherit("scripts/skills/skill", {
 		if (this.m.IsRightActor)
 			this.getContainer().getActor().m.IsResurrectingOnFatality = false;
 
-		this.m.Container.removeByID("racial.ssu_necro_fallen_hero");
+		::Legends.Traits.remove(this, ::Legends.Trait.RacialSsuNecroFallenHero);
 	}
 
 });

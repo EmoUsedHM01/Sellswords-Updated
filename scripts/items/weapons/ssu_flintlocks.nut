@@ -87,8 +87,8 @@ this.ssu_flintlocks <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/ssu_fire_shot"));
-		this.addSkill(this.new("scripts/skills/actives/ssu_rapid_shots"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuFireShot);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuRapidShots);
 		::Legends.Actives.grant(this, ::Legends.Active.ReloadHandgonne);
 	}
 

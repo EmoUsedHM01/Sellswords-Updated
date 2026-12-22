@@ -126,7 +126,7 @@ this.ssu_take_aim <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		local canWait = _user.isPlayerControlled() && this.Tactical.TurnSequenceBar.canEntityWait(_user);
-		local effect = this.new("scripts/skills/effects/ssu_take_aim_effect");
+		local effect = ::Legends.Effects.new(::Legends.Effect.SsuTakeAim);
 		effect.m.IsSkippingTurnEnd = !canWait;
 		this.getContainer().add(effect);
 

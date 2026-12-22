@@ -59,12 +59,12 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_hammer_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryHammer);
 
 		this.weapon.onEquip();
 		local skill;
 
-		skill = this.new("scripts/skills/actives/ssu_earth_hammer_smite_skill");
+		skill = ::Legends.Actives.new(::Legends.Active.SsuEarthHammerSmite);
 		this.addSkill(skill);
 
 		::Legends.Actives.grant(this, ::Legends.Active.Shatter, function ( _skill )
@@ -90,7 +90,7 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_hammer");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryHammer);
 	}
 
 });

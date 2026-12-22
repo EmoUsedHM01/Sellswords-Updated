@@ -113,7 +113,7 @@ this.ssu_dryad_avatar_background <- ::inherit("scripts/skills/backgrounds/charac
 	{
 		this.character_background.onAdded();
 		this.setupUpdateInjuryLayer();
-		this.m.Container.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
 	}
 
 	function buildPerkTree()
@@ -180,7 +180,7 @@ this.ssu_dryad_avatar_background <- ::inherit("scripts/skills/backgrounds/charac
 	function onCombatStarted()
 	{
 		local actor = this.getContainer().getActor();
-		local dryad = this.getContainer().hasSkill("racial.ssu_dryad_");
+		local dryad = ::Legends.Traits.has(this, ::Legends.Trait.RacialSsuDryad);
 
 		if ( dryad )
 		{

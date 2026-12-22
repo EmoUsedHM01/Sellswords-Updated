@@ -99,13 +99,13 @@ this.ssu_quiver_of_phantom_arrows <- this.inherit("scripts/items/ammo/ammo", {
 	function onEquip()
 	{
 		this.ammo.onEquip();
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_phantom_strike_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuPhantomStrike);
 	}
 
 	function onUnequip()
 	{
 		this.ammo.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_phantom_strike");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuPhantomStrike);
 	}
 
 });

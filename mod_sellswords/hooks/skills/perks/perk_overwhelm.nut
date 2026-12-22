@@ -2,13 +2,13 @@
 
 	q.onAdded <- function ()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_overwhelm_attack") && this.getContainer().getActor().isPlayerControlled())
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_overwhelm_attack"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuOverwhelmAttack) && this.getContainer().getActor().isPlayerControlled())
+			::Legends.Actives.grant(this, ::Legends.Active.SsuOverwhelmAttack);
 	}
 
 	q.onRemoved <- function ()
 	{
-		this.m.Container.removeByID("actives.ssu_overwhelm_attack");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuOverwhelmAttack);
 	}
 
 });

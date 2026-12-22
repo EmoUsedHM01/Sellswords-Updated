@@ -20,7 +20,7 @@ this.perk_ssu_fob <- this.inherit("scripts/skills/skill", {
 		if (!_skill.isAttack() || !_skill.getDamageType().contains(this.Const.Damage.DamageType.Piercing))
 			return;
 
-		local effect = this.new("scripts/skills/effects/ssu_fob_effect");
+		local effect = ::Legends.Effects.new(::Legends.Effect.SsuFob);
 		_targetEntity.getSkills().add(effect);
 
 		if (_damageInflictedHitpoints >= 30)

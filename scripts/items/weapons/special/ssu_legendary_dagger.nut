@@ -59,7 +59,7 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_dagger_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryDagger);
 
 		this.weapon.onEquip();
 		::Legends.Actives.grant(this, ::Legends.Active.Stab);
@@ -71,7 +71,7 @@ this.ssu_legendary_dagger <- this.inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_dagger");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryDagger);
 	}
 
 });

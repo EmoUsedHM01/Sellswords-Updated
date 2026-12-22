@@ -84,10 +84,10 @@ this.ssu_banner_wave <- this.inherit("scripts/skills/skill", {
 		foreach( a in ::SSU.HookHelper.getAllies(_user) )
 		{
 			if (myTile.getDistanceTo(a.getTile()) <= 8)
-				a.getSkills().add(this.new("scripts/skills/effects/ssu_valor_effect"));
+				::Legends.Effects.grant(a, ::Legends.Effect.SsuValor);
 		}
 
-		this.getContainer().add(this.new("scripts/skills/effects/ssu_valor_effect"));
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuValor);
 		return true;
 	}
 

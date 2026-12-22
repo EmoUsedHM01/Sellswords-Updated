@@ -5,7 +5,7 @@
 		__original();
 
 		if (this.m.TurnsLeft <= 0 && this.getContainer().hasSkill("perk.ssu_irresistibleimpulse"))
-			this.getContainer().add(this.new("scripts/skills/effects/ssu_adrenaline_consequential_effect"));
+			::Legends.Effects.grant(this, ::Legends.Effect.SsuAdrenalineConsequential);
 	}
 	q.onUpdate = @(__original) function( _properties )
 	{

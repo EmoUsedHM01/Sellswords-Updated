@@ -1091,8 +1091,8 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 		this.m.SoundPitch = this.Math.rand(90, 110) * 0.01;
 		this.m.Flags.add("ghost");
 		this.m.Skills.add(this.new("scripts/skills/racial/ghost_racial"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_necro_banshee_scream"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_necro_ghost_possess"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroBansheeScream);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroGhostPossess);
 		this.m.MaxTraversibleLevels = 3;
 	}
 
@@ -1122,8 +1122,8 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 		this.m.Flags.add("ghost");
 		this.m.Skills.add(this.new("scripts/skills/racial/ghost_racial"));
 		this.m.Skills.add(this.new("scripts/skills/actives/ghastly_touch"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_necro_horrific_scream"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_necro_ghost_possess"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroHorrificScream);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroGhostPossess);
 		this.m.MaxTraversibleLevels = 3;
 	}
 

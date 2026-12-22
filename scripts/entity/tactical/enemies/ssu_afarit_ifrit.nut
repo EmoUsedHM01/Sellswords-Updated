@@ -16,8 +16,8 @@ this.ssu_afarit_ifrit <- this.inherit("scripts/entity/tactical/enemies/sand_gole
 		this.sand_golem.onInit();
 		this.m.Skills.removeByID("actives.merge_golem");
 		this.m.Skills.removeByID("actives.throw_golem");
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_afarit_merge_skill"));
-		this.m.Skills.add(this.new("scripts/skills/actives/ssu_afarit_throw_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuAfaritMerge);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuAfaritThrow);
 	}
 
 	function getLootForTile( _killer, _loot )

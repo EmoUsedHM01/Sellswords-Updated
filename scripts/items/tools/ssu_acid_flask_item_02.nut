@@ -192,7 +192,7 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 	function onEquip()
 	{
 		this.weapon.onEquip();
-		local skill = this.new("scripts/skills/actives/ssu_throw_acid_flask_02");
+		local skill = ::Legends.Actives.new(::Legends.Active.SsuThrowAcidFlask02);
 		skill.setItem(this);
 		this.addSkill(skill);
 	}

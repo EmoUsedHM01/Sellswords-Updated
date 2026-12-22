@@ -25,7 +25,7 @@
 	q.addPerk = @(__original) function( _perk, _preferredRow = 0, _isRefundable = true )
 	{
 		local ret = __original(_perk, _preferredRow, _isRefundable);
-		local kraken = this.getContainer() != null ? this.getContainer().getSkillByID("trait.ssu_gladiator_kraken") : null;
+		local kraken = this.getContainer() != null ? ::Legends.Traits.get(this, ::Legends.Trait.SsuGladiatorKraken) : null;
 
 		if (kraken != null)
 			kraken.grantMasteries();

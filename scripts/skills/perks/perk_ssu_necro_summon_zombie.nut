@@ -22,13 +22,13 @@ this.perk_ssu_necro_summon_zombie <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_necro_summon_zombie_skill"))
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_necro_summon_zombie"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuNecroSummonZombie))
+			::Legends.Actives.grant(this, ::Legends.Active.SsuNecroSummonZombie);
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_necro_summon_zombie_skill");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuNecroSummonZombie);
 	}
 
 });

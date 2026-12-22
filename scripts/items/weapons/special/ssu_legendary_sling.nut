@@ -66,15 +66,15 @@ this.ssu_legendary_sling <- this.inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_sling_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendarySling);
 		this.weapon.onEquip();
-		this.addSkill(this.new("scripts/skills/actives/ssu_afarit_stone_skill"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuAfaritStone);
 	}
 
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_sling");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendarySling);
 	}
 
 });

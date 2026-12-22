@@ -7,15 +7,15 @@ this.perk_ssu_dryad_forest_blessing <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_dryad_forest_blessing"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuDryadForestBlessing))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_dryad_forest_blessing"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuDryadForestBlessing);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_dryad_forest_blessing");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuDryadForestBlessing);
 	}
 
 });

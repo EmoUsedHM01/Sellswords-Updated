@@ -32,7 +32,7 @@ this.ssu_berserker_roar <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		this.m.Skillcharge = this.m.Skillcharge - 1;
-		this.m.Container.add(this.new("scripts/skills/effects/ssu_berserker_roar_effect"));
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuBerserkerRoar);
 		for( local i = 0; i < this.Const.Tactical.MortarImpactParticles.len(); i = ++i )
 		{
 			this.Tactical.spawnParticleEffect(true, this.Const.Tactical.MortarImpactParticles[i].Brushes, _user.getTile(), this.Const.Tactical.MortarImpactParticles[i].Delay, this.Const.Tactical.MortarImpactParticles[i].Quantity, this.Const.Tactical.MortarImpactParticles[i].LifeTimeQuantity, this.Const.Tactical.MortarImpactParticles[i].SpawnRate, this.Const.Tactical.MortarImpactParticles[i].Stages);

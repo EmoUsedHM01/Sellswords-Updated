@@ -319,11 +319,11 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 		this.getSprite("status_rooted").Scale = 0.55;
 		this.setSpriteOffset("status_rooted", ::createVec(-5, -5));
 
-		this.m.Skills.add(::new("scripts/skills/actives/ssu_necro_ghost_teleport_skill"));
-		this.m.Skills.add(::new("scripts/skills/actives/ssu_necro_ghost_collect_fragment_skill"));
-		this.m.Skills.add(::new("scripts/skills/racial/ssu_necro_ghost_boss_stats_changer"));
-		this.m.Skills.add(::new("scripts/skills/racial/ssu_necro_ghost_knight_boss_racial"));
-		this.m.Skills.add(::new("scripts/skills/racial/ssu_necro_ghastly_touch_racial"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroGhostTeleport);
+		::Legends.Actives.grant(this, ::Legends.Active.SsuNecroGhostCollectFragment);
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroGhostBossStatsChanger);
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroGhostKnightBoss);
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuNecroGhastlyTouch);
 		this.m.Skills.add(::new("scripts/skills/racial/ghost_racial"));
 
 		// need to change perks

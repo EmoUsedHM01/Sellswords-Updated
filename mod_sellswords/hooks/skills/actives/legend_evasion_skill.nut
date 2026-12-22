@@ -12,7 +12,7 @@
 	{
 		this.m.FatigueCostMult = _properties.IsFleetfooted ? 0.5 : 1.0;
 
-		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || this.getContainer().hasSkill("effects.ssu_sequence_goblin"))
+		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || ::Legends.Effects.has(this, ::Legends.Effect.SsuSequenceGoblin))
 		{
 			this.m.ActionPointCost = 3;
 		}

@@ -32,9 +32,9 @@ this.ssu_dryad_enemy_warrior <- this.inherit("scripts/entity/tactical/human", {
 		this.setAppearance();
 		this.getSprite("socket").setBrush("ssu_bust_base_dryad");
 		
-		this.m.Skills.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
 
-		this.m.Skills.add(this.new("scripts/skills/traits/ssu_dryad_thorns_trait"));
+		::Legends.Traits.grant(this, ::Legends.Trait.SsuDryadThorns);
 
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_second_wind"));
 		this.m.Skills.add(this.new("scripts/skills/perks/perk_pathfinder"));

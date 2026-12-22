@@ -7,8 +7,9 @@
 		return this.m.InitiativeModifier;
 	}
 
-	q.onUpdateProperties <- function(_properties)
+	q.onUpdateProperties = @(__original) function(_properties)
 	{
+		__original(_properties);
 		if (this.getInitiativeModifier() != 0) _properties.Initiative += this.getInitiativeModifier();
 	}
 

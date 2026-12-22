@@ -167,7 +167,7 @@
 
 	function addArquebusSkills( _item )
 	{
-		_item.addSkill(::new("scripts/skills/actives/ssu_fire_shot"));
+		_item.addSkill(::Legends.Actives.new(::Legends.Active.SsuFireShot));
 		::Legends.Actives.grant(_item, ::Legends.Active.LegendLineThemUp);
 		::Legends.Actives.grant(_item, ::Legends.Active.LegendImprovisedStrike);
 		::Legends.Actives.grant(_item, ::Legends.Active.ReloadHandgonne);

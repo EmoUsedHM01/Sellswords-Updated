@@ -30,7 +30,7 @@
 
 	q.computeEntityPath = @( __original ) function ( _activeEntity, _mouseEvent )
 	{
-		if (!_activeEntity.getSkills().hasSkill("trait.ssu_gladiator_hornet"))
+		if (!::Legends.Traits.has(_activeEntity, ::Legends.Trait.SsuGladiatorHornet))
 			return __original(_activeEntity, _mouseEvent);
 
 		local getAlliedFactions = _activeEntity.getAlliedFactions;

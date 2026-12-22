@@ -7,15 +7,15 @@ this.perk_ssu_dryad_summon_wolf <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_dryad_summon_wolf"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuDryadSummonWolf))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_dryad_summon_wolf"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuDryadSummonWolf);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_dryad_summon_wolf");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuDryadSummonWolf);
 	}
 
 });

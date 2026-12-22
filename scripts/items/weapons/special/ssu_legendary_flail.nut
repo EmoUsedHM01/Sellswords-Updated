@@ -62,7 +62,7 @@ this.ssu_legendary_flail <- ::inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_flail_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryFlail);
 		this.weapon.onEquip();
 		::Legends.Actives.grant(this, ::Legends.Active.CenserStrike);
 		::Legends.Actives.grant(this, ::Legends.Active.Lash, function ( _skill ) {
@@ -79,7 +79,7 @@ this.ssu_legendary_flail <- ::inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_flail");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendaryFlail);
 	}
 
 });

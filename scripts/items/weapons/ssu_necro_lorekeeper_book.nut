@@ -68,7 +68,7 @@ this.ssu_necro_lorekeeper_book <- ::inherit("scripts/items/weapons/weapon", {
 		if (hasFlags)
 		{
 			this.addSkill(::new("scripts/skills/actives/raise_undead"));
-			this.addSkill(::new("scripts/skills/actives/ssu_necro_raise_all_undead"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuNecroRaiseAllUndead);
 			return;
 		}
 		else

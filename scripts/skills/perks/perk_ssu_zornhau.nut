@@ -30,7 +30,7 @@ this.perk_ssu_zornhau <- this.inherit("scripts/skills/skill", {
 	{
 		local actor = this.getContainer().getActor();
 
-		if (this.isSingleTargetAttack(_skill) && ::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor))
+		if (this.isSingleTargetAttack(_skill) && actor.isPlacedOnMap() && ::SSU.Blade.isHoldingBlade(actor) && ::Tactical.TurnSequenceBar.isActiveEntity(actor))
 			_properties.DamageTotalMult *= this.m.DamageMult;
 	}
 

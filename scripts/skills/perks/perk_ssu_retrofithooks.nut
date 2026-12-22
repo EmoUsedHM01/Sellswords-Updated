@@ -20,15 +20,15 @@ this.perk_ssu_retrofithooks <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_hook_skill"))
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuHook))
 		{
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_hook_skill"));
+			::Legends.Actives.grant(this, ::Legends.Active.SsuHook);
 		}
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_hook_skill");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuHook);
 	}
 
 });

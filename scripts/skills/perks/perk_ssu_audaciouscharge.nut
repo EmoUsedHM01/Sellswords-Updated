@@ -7,8 +7,8 @@ this.perk_ssu_audaciouscharge <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_charge"))
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_charge"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuCharge))
+			::Legends.Actives.grant(this, ::Legends.Active.SsuCharge);
 
 		// taking the perk adds Furinkazan to the perk tree, in the same row as the Fast tree has it
 		if (!this.m.IsNew)
@@ -21,7 +21,7 @@ this.perk_ssu_audaciouscharge <- this.inherit("scripts/skills/skill", {
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_charge");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuCharge);
 	}
 
 	function onSerialize( _out )

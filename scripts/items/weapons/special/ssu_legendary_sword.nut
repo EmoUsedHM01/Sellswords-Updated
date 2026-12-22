@@ -55,7 +55,7 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_sword_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuLegendarySword);
 
 		this.weapon.onEquip();
 		::Legends.Actives.grant(this, ::Legends.Active.OverheadStrike, function ( _skill )
@@ -88,7 +88,7 @@ this.ssu_legendary_sword <- ::inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_sword");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuLegendarySword);
 	}
 
 });

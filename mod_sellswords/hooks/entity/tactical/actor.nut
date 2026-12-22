@@ -3,8 +3,8 @@
 	q.onInit = @(__original) function()
 	{
 		__original();
-		this.getSkills().add(this.new("scripts/skills/effects/ssu_bolstered_effect"));
-		this.getSkills().add(this.new("scripts/skills/effects/ssu_armor_fatigue_recovery_effect"));
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuBolstered);
+		::Legends.Effects.grant(this, ::Legends.Effect.SsuArmorFatigueRecovery);
 	}
 
 	q.getSsuFatigueRecovery <- function()

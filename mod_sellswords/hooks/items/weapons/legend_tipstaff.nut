@@ -14,6 +14,6 @@
 	q.onEquip = @(__original) function()
 	{
 		__original();
-		this.addSkill(this.new("scripts/skills/actives/ssu_staff_sweep"));
+		::Legends.Actives.grant(this, ::Legends.Active.SsuStaffSweep);
 	}
 });	

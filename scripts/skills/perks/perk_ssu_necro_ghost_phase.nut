@@ -15,13 +15,13 @@ this.perk_ssu_necro_ghost_phase <- this.inherit("scripts/skills/skill", {
 
 	function onAdded()
 	{
-		if (!this.m.Container.hasSkill("actives.ssu_necro_ghost_phase"))
-			this.m.Container.add(this.new("scripts/skills/actives/ssu_necro_ghost_phase_through"));
+		if (!::Legends.Actives.has(this, ::Legends.Active.SsuNecroGhostPhaseThrough))
+			::Legends.Actives.grant(this, ::Legends.Active.SsuNecroGhostPhaseThrough);
 	}
 
 	function onRemoved()
 	{
-		this.m.Container.removeByID("actives.ssu_necro_ghost_phase");
+		::Legends.Actives.remove(this, ::Legends.Active.SsuNecroGhostPhaseThrough);
 	}
 
 });

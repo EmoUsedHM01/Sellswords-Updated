@@ -99,13 +99,13 @@ this.ssu_quiver_of_fire_bolts <- this.inherit("scripts/items/ammo/ammo", {
 	function onEquip()
 	{
 		this.ammo.onEquip();
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_flaming_arrows_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuFlamingArrows);
 	}
 
 	function onUnequip()
 	{
 		this.ammo.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_flaming_arrows");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuFlamingArrows);
 	}
 
 });

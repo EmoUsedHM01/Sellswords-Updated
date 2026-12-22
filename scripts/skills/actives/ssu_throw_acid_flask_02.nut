@@ -122,10 +122,10 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 		if ((_target.getFlags().has("body_immune_to_acid") || _target.getArmor(this.Const.BodyPart.Body) <= 0) && (_target.getFlags().has("head_immune_to_acid") || _target.getArmor(this.Const.BodyPart.Head) <= 0))
 			return;
 
-		local poison = _target.getSkills().getSkillByID("effects.ssu_acid_strong");
+		local poison = ::Legends.Effects.get(_target, ::Legends.Effect.SsuAcidEffectStrong);
 
 		if (poison == null)
-			_target.getSkills().add(this.new("scripts/skills/effects/ssu_acid_effect_strong"));
+			::Legends.Effects.grant(_target, ::Legends.Effect.SsuAcidEffectStrong);
 		else
 			poison.resetTime();
 

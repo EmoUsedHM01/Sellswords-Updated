@@ -99,12 +99,12 @@ this.ssu_quiver_of_bleeding_bolts <- this.inherit("scripts/items/ammo/ammo", {
 	function onEquip()
 	{
 		this.ammo.onEquip();
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_bleeding_arrows_effect"));
+		::Legends.Effects.grant(this.getContainer().getActor(), ::Legends.Effect.SsuBleedingArrows);
 	}
 
 	function onUnequip()
 	{
 		this.ammo.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_bleeding_arrows");
+		::Legends.Effects.remove(this.getContainer().getActor(), ::Legends.Effect.SsuBleedingArrows);
 	}
 });

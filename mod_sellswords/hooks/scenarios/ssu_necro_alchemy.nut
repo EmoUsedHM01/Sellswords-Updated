@@ -1,8 +1,8 @@
 // every bro of an undead origin gets the hidden flag for the Zombie and Skeleton potion crafts
 local grant = function( _bro )
 {
-	if (!_bro.getSkills().hasSkill("special.ssu_necro_alchemy"))
-		_bro.getSkills().add(::new("scripts/skills/special/ssu_necro_alchemy"));
+	if (!::Legends.Effects.has(_bro, ::Legends.Effect.SsuNecroAlchemy))
+		::Legends.Effects.grant(_bro, ::Legends.Effect.SsuNecroAlchemy);
 };
 
 foreach (scenario in [

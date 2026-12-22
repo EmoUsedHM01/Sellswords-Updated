@@ -138,7 +138,7 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 	function onAdded()
 	{
 		if (this.m.IsNew)
-			this.m.Container.add(this.new("scripts/skills/effects/ssu_necro_lorekeeper_skull_spawn_effect"));
+			::Legends.Effects.grant(this, ::Legends.Effect.SsuNecroLorekeeperSkullSpawn);
 		
 		this.character_background.onAdded();
 	}

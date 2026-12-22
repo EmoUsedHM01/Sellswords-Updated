@@ -277,7 +277,7 @@ this.ssu_dryad_wolf <- this.inherit("scripts/entity/tactical/actor", {
 		this.setSpriteOffset("arrow", this.createVec(0, 20));
 		
 		this.m.Skills.add(this.new("scripts/skills/racial/legend_werewolf_racial"));
-		this.m.Skills.add(this.new("scripts/skills/racial/ssu_dryad_racial"));
+		::Legends.Traits.grant(this, ::Legends.Trait.RacialSsuDryad);
 		
 		this.m.Skills.add(this.new("scripts/skills/traits/loyal_trait"));
 		
