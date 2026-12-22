@@ -532,6 +532,10 @@
   - `mod_sellswords/hooks/skills/traits/legend_hate_nobles_trait.nut`
   - `mod_sellswords/strings.nut`
 
+- Special arrows and bolts now list their effect and refill cost as tooltip lines instead of in the description
+  - `scripts/items/ammo/ssu_quiver_of_*.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

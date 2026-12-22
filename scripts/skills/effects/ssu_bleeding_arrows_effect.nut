@@ -51,7 +51,7 @@ this.ssu_bleeding_arrows_effect <- this.inherit("scripts/skills/skill", {
 		}
 
 		local effect = this.new("scripts/skills/effects/bleeding_effect");
-		effect.setDamage(10);
+		effect.setDamage(5);
 		if (actor.getFaction() == this.Const.Faction.Player )
 		{
 			effect.setActor(actor);

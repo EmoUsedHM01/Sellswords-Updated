@@ -3547,81 +3547,101 @@ Unleash an arcing barrage of lightning!
 // scripts\items\ammo\ssu_quiver_of_bleeding_arrows.nut
 ::SSU.Strings.ssu_quiver_of_bleeding_arrows <- {
 	Name = "Quiver of Serrated Arrows",
-	Description = "A quiver of arrows, with arrowheads made of sharp serrated metal.\nIt will cause targets to gain a stacking bleed debuff, causing 10 damage per stack for 2 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of arrows, with arrowheads made of sharp serrated metal. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits inflict a stacking bleed that deals [color=%positive%]5[/color] damage per turn for [color=%positive%]2[/color] turns",
+	Tooltip4 = "Each arrow refilled costs [color=%negative%]2[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_bleeding_bolts.nut
 ::SSU.Strings.ssu_quiver_of_bleeding_bolts <- {
 	Name = "Quiver of Serrated Bolts",
-	Description = "A quiver of bolts with arrowheads made of sharp serrated metal.\nIt will cause targets to gain a stacking bleed debuff, causing 10 damage per stack for 2 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of bolts with arrowheads made of sharp serrated metal. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits inflict a stacking bleed that deals [color=%positive%]5[/color] damage per turn for [color=%positive%]2[/color] turns",
+	Tooltip4 = "Each bolt refilled costs [color=%negative%]2[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_fire_arrows.nut
 ::SSU.Strings.ssu_quiver_of_fire_arrows <- {
 	Name = "Quiver of Fire Arrows",
-	Description = "A quiver of arrows with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of arrows with a oiled tip and a sparker on the rim. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Deals fire damage instead of piercing damage, can cause burn injuries, and a hit ignites the ground beneath the target for [color=%positive%]2[/color] turns",
+	Tooltip4 = "Each arrow refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_fire_bolts.nut
 ::SSU.Strings.ssu_quiver_of_fire_bolts <- {
 	Name = "Quiver of Fire Bolts",
-	Description = "A quiver of bolts with a oiled tip and a sparker on the rim.\nIts damage is fire damage instead of piercing damage, and a hit ignites the ground the target stands on for 2 turns.\nCan cause fire related injuries.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of bolts with a oiled tip and a sparker on the rim. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Deals fire damage instead of piercing damage, can cause burn injuries, and a hit ignites the ground beneath the target for [color=%positive%]2[/color] turns",
+	Tooltip4 = "Each bolt refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_freezing_arrows.nut
 ::SSU.Strings.ssu_quiver_of_freezing_arrows <- {
 	Name = "Quiver of Freezing Arrows",
-	Description = "A quiver of arrows, the heads of which are tipped by the Ebonice of the North.\nIt will chill targets for up to two turns, reducing their action points by 3 and initiative by 30.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of arrows, the heads of which are tipped by the Ebonice of the North. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits chill the target for up to [color=%positive%]2[/color] turns, reducing their Action Points by [color=%positive%]3[/color] and Initiative by [color=%positive%]30[/color]",
+	Tooltip4 = "Each arrow refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_freezing_bolts.nut
 ::SSU.Strings.ssu_quiver_of_freezing_bolts <- {
 	Name = "Quiver of Freezing bolts",
-	Description = "A quiver of bolts, the heads of which are tipped by the Ebonice of the North.\nIt will chill targets for up to two turns, reducing their action points by 3 and initiative by 30.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of bolts, the heads of which are tipped by the Ebonice of the North. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits chill the target for up to [color=%positive%]2[/color] turns, reducing their Action Points by [color=%positive%]3[/color] and Initiative by [color=%positive%]30[/color]",
+	Tooltip4 = "Each bolt refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_phantom_arrows.nut
 ::SSU.Strings.ssu_quiver_of_phantom_arrows <- {
 	Name = "Quiver of Phantom Arrows",
-	Description = "A quiver of quietly humming ghostly arrows. You can't see these translucent arrows clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain.\nFires 2 additional phantom arrows, their damage is based on how many consecutive hits you've performed.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of quietly humming ghostly arrows. You can't see these translucent arrows clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Every hit is followed by a phantom strike for [color=%positive%]20%[/color] of the attack\'s damage, increased by [color=%positive%]10%[/color] for each consecutive hit up to [color=%positive%]100%[/color]. A miss starts over",
+	Tooltip4 = "Each arrow refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_phantom_bolts.nut
 ::SSU.Strings.ssu_quiver_of_phantom_bolts <- {
 	Name = "Quiver of Phantom Bolts",
-	Description = "A quiver of quietly humming ghostly bolts. You can't see these translucent bolts clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain.\nFires 2 additional phantom bolts, their damage is based on how many consecutive hits you've performed.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of quietly humming ghostly bolts. You can't see these translucent bolts clearly, with them constantly flickering in and out of your vision as you gaze upon them. What you can clearly see however is the power that they contain. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Every hit is followed by a phantom strike for [color=%positive%]20%[/color] of the attack\'s damage, increased by [color=%positive%]10%[/color] for each consecutive hit up to [color=%positive%]100%[/color]. A miss starts over",
+	Tooltip4 = "Each bolt refilled costs [color=%negative%]3[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_poisoned_arrows.nut
 ::SSU.Strings.ssu_quiver_of_poisoned_arrows <- {
 	Name = "Quiver of Poisoned Arrows",
-	Description = "A quiver of arrows, taken from the corpse of a dead Goblin.\nIt contains a liquid filling the bottom of the quiver to quickly apply the Goblin\'s poison to inserted arrows, the poison lasts for 3 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of arrows, taken from the corpse of a dead Goblin. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] arrows",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits poison the target with Goblin poison for [color=%positive%]3[/color] turns",
+	Tooltip4 = "Each arrow refilled costs [color=%negative%]2[/color] times as much ammunition"
 };
 
 // scripts\items\ammo\ssu_quiver_of_poisoned_bolts.nut
 ::SSU.Strings.ssu_quiver_of_poisoned_bolts <- {
 	Name = "Quiver of Poisoned Bolts",
-	Description = "A quiver of bolts, taken from the corpse of a dead Goblin.\nIt contains a liquid filling the bottom of the quiver to quickly apply the Goblin\'s poison to inserted bolts, the poison lasts for 3 turns.\nEach ammo refilled costs thrice as much compared to conventional ammunition.\nIs automatically refilled after each battle if you have enough ammunition.",
+	Description = "A quiver of bolts, taken from the corpse of a dead Goblin. Is automatically refilled after each battle if you have enough ammunition.",
 	Tooltip1 = "Contains [color=%positive%]{1}[/color] bolts",
-	Tooltip2 = "[color=%negative%]Is empty and useless[/color]"
+	Tooltip2 = "[color=%negative%]Is empty and useless[/color]",
+	Tooltip3 = "Hits poison the target with Goblin poison for [color=%positive%]3[/color] turns",
+	Tooltip4 = "Each bolt refilled costs [color=%negative%]2[/color] times as much ammunition"
 };
 
 // scripts\items\armor\greenskins\ssu_orc_berserker_light_armor.nut
@@ -5111,7 +5131,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\effects\ssu_bleeding_arrows_effect.nut
 ::SSU.Strings.ssu_bleeding_arrows_effect <- {
-	Tooltip = "Inflicts a bleed on the target that does 10 damage per turn, for 2 turns",
+	Tooltip = "Inflicts a bleed on the target that does 5 damage per turn, for 2 turns",
 	Log = "{1} is bleeding"
 };
 
@@ -5303,7 +5323,7 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\effects\ssu_poisoned_arrows_effect.nut
 ::SSU.Strings.ssu_poisoned_arrows_effect <- {
-	Tooltip = "Inflicts a bleed on the target that does 10 damage per turn, for 2 turns",
+	Tooltip = "Poisons the target with Goblin poison for 3 turns",
 	Log = "{1} is poisoned"
 };
 

@@ -17,7 +17,7 @@ this.ssu_quiver_of_bleeding_bolts <- this.inherit("scripts/items/ammo/ammo", {
 		this.m.Value = 1000;
 		this.m.Ammo = 10;
 		this.m.AmmoMax = 10;
-		this.m.AmmoCost = 3;
+		this.m.AmmoCost = 2;
 		this.m.IsDroppedAsLoot = true;
 	}
 
@@ -78,6 +78,20 @@ this.ssu_quiver_of_bleeding_bolts <- this.inherit("scripts/items/ammo/ammo", {
 				text = ::SSU.Strings.ssu_quiver_of_bleeding_bolts.Tooltip2
 			});
 		}
+
+		result.push({
+			id = 7,
+			type = "text",
+			icon = "ui/icons/special.png",
+			text = ::SSU.Strings.ssu_quiver_of_bleeding_bolts.Tooltip3
+		});
+
+		result.push({
+			id = 8,
+			type = "text",
+			icon = "ui/icons/special.png",
+			text = ::SSU.Strings.ssu_quiver_of_bleeding_bolts.Tooltip4
+		});
 
 		return result;
 	}

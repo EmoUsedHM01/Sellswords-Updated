@@ -79,6 +79,20 @@ this.ssu_quiver_of_fire_bolts <- this.inherit("scripts/items/ammo/ammo", {
 			});
 		}
 
+		result.push({
+			id = 7,
+			type = "text",
+			icon = "ui/icons/special.png",
+			text = ::SSU.Strings.ssu_quiver_of_fire_bolts.Tooltip3
+		});
+
+		result.push({
+			id = 8,
+			type = "text",
+			icon = "ui/icons/special.png",
+			text = ::SSU.Strings.ssu_quiver_of_fire_bolts.Tooltip4
+		});
+
 		return result;
 	}
 
