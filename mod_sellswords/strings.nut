@@ -4260,16 +4260,16 @@ Unleash an arcing barrage of lightning!
 // scripts\items\tools\ssu_acid_flask_item_02.nut
 ::SSU.Strings.ssu_acid_flask_item_02 <- {
 	Name1 = "Stollwurm's Acid Flask",
-	Description1 = "A flask filled with the concentrate of a Stollwurm\'s acidic blood. It is highly corrosive to many materials and burns through armor quickly and is more robust than normal acid flasks. Can be thrown at short ranges. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use.",
+	Description1 = "A flask filled with the concentrate of a Stollwurm\'s acidic blood. It is highly corrosive to many materials and burns through armor quickly and is more robust than normal acid flasks. Can be thrown at short ranges. If someone in the company specializes in Alchemy, this item is refilled after each battle, consuming 30 ammunition per use.",
 	Tooltip1 = "Worn in Offhand",
 	Tooltip2 = "Range of [color=%positive%]{1}[/color] tiles",
 	Tooltip3 = "Reduces the target\'s armor by [color=%damage%]25%[/color] each turn for 3 turns",
 	Tooltip4 = "Has a [color=%damage%]33%[/color] chance to hit bystanders at the same or lower height level as well",
 	Tooltip5 = "Lasts for at least [color=%positive%]{1}[/color] turns",
-	Tooltip6 = "Cannot be refilled after battle, because this company has no Alchemy Tools",
-	Name2 = "Acid Flask",
+	Tooltip6 = "Cannot be refilled after battle, because the company has no one specializing in Alchemy",
+	Tooltip7 = "Costs [color=%negative%]{1}[/color] Ammo to refill",
 	Name3 = "Stollwurm's Acid Flask (Used)",
-	Description2 = "A spent and shattered flask. If the company has \"Alchemy Tools\", this item is refilled after each battle, consuming 30 ammunition per use."
+	Description2 = "A spent and shattered flask. If someone in the company specializes in Alchemy, this item is refilled after each battle, consuming 30 ammunition per use."
 };
 
 // scripts\items\weapons\barbarians\ssu_war_axe.nut

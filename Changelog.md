@@ -497,6 +497,11 @@
   - `scripts/skills/effects/ssu_legendary_flail_effect.nut`
   - `scripts/skills/effects/ssu_legendary_sling_effect.nut`
 
+- Fixed the Stollwurm's Acid Flask not being refilled by the Alchemy profession
+  - `mod_sellswords/strings.nut`
+  - `scripts/items/tools/ssu_acid_flask_item_02.nut`
+  - `scripts/skills/actives/ssu_throw_acid_flask_02.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

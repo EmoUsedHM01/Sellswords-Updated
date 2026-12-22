@@ -95,13 +95,22 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 			icon = "ui/icons/special.png",
 			text = ::SSU.text(::SSU.Strings.ssu_acid_flask_item_02.Tooltip5, 2)
 		}]);
-		if (!this.World.Retinue.hasFollower("follower.alchemist"))
+		if (this.World.Assets.m.ProfessionEffect.LegendAlchemy <= 0)
 		{
 			result.push({
 				id = 6,
 				type = "text",
 				icon = "ui/icons/warning.png",
 				text = ::SSU.Strings.ssu_acid_flask_item_02.Tooltip6
+			});
+		}
+		else
+		{
+			result.push({
+				id = 6,
+				type = "text",
+				icon = "ui/icons/ammo.png",
+				text = ::SSU.text(::SSU.Strings.ssu_acid_flask_item_02.Tooltip7, this.m.AmmoCost)
 			});
 		}
 		return result;
@@ -129,9 +138,9 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 		return this.m.Ammo + "/" + this.m.AmmoMax;
 	}
 
-	function getAmmo() // prevent item from being refilled without the retinue
+	function getAmmo()
 	{
-		return m.Ammo == 0 && !this.World.Retinue.hasFollower("follower.alchemist") ? m.AmmoMax + 1 : m.Ammo;
+		return this.m.Ammo == 0 && this.World.Assets.m.ProfessionEffect.LegendAlchemy <= 0 ? this.m.AmmoMax + 1 : this.m.Ammo;
 	}
 
 	function setAmmo( _a )
@@ -140,7 +149,7 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 
 		if (this.m.Ammo > 0)
 		{
-			this.m.Name = ::SSU.Strings.ssu_acid_flask_item_02.Name2;
+			this.m.Name = ::SSU.Strings.ssu_acid_flask_item_02.Name1;
 			this.m.IconLarge = "tools/ssu_acid_flask_02.png";
 			this.m.Icon = "tools/ssu_acid_flask_02_70x70.png";
 			this.m.ShowArmamentIcon = true;
@@ -163,7 +172,7 @@ this.ssu_acid_flask_item_02 <- this.inherit("scripts/items/weapons/weapon", {
 	function onPutIntoBag ()
 	{
 		local skill = ::Legends.Actives.get(this, ::Legends.Active.LegendLaunchAcidFlask);
-		if (skill != null)
+		if (skill != null && this.m.Ammo > 0)
 			skill.setItem(this);
 	}
 

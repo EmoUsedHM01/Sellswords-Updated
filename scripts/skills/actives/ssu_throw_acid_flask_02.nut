@@ -102,7 +102,7 @@ this.ssu_throw_acid_flask_02 <- this.inherit("scripts/skills/skill", {
 
 	function getAmmo()
 	{
-		if (this.m.Item == null && this.m.Item.isNull())
+		if (this.m.Item == null || this.m.Item.isNull())
 			return 0;
 
 		return this.m.Item.getAmmo();
