@@ -502,6 +502,9 @@
   - `scripts/items/tools/ssu_acid_flask_item_02.nut`
   - `scripts/skills/actives/ssu_throw_acid_flask_02.nut`
 
+- Fixed the wiki script after the recent renames
+  - `buildscript/wiki/make_wiki.py`
+
 
 -----------------------------------------------------------------------------------------------------
 

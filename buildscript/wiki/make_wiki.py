@@ -48,6 +48,7 @@ class Mod:
 		self.legends_scripts = {}
 		self.legends_icons = {}
 		self.legends_gfx = self.read_legends_gfx(legends)
+		self.legends_published = self.read_legends_published(legends)
 		self.legends = Path(legends) if legends and Path(legends).exists() else None
 		self.brushes = None
 		self.missing = set()
@@ -124,6 +125,28 @@ class Mod:
 		except (OSError, subprocess.CalledProcessError):
 			return set()
 
+	@staticmethod
+	def read_legends_published(legends):
+		"""the pictures on the Legends branch the wiki links to, None when that can not be told from this checkout"""
+		if not legends or not Path(legends).exists():
+			return None
+		try:
+			listing = subprocess.run(["git", "-C", str(legends), "ls-tree", "-r", "--name-only", "origin/" + LEGENDS_BRANCH, "--", "gfx/ui"],
+									 capture_output=True, text=True, check=True).stdout
+			return set(listing.split()) or None
+		except (OSError, subprocess.CalledProcessError):
+			return None
+
+	def pull_legends(self, rel):
+		"""copies a Legends picture that is not on their published branch yet, so the wiki can show it from here"""
+		if self.legends is None or not (self.legends / rel).exists():
+			return False
+		target = IMAGES_DIR / rel
+		target.parent.mkdir(parents=True, exist_ok=True)
+		shutil.copy2(self.legends / rel, target)
+		self.copied.append(rel)
+		return True
+
 	def pull(self, rel):
 		if self.game is None or not (self.game / rel).exists():
 			return False
@@ -185,9 +208,9 @@ class Mod:
 		rel = "gfx/" + gfx_path.lstrip("/")
 		if (ROOT / rel).exists():
 			url = f"https://raw.githubusercontent.com/{REPO}/{self.branch}/{rel}"
-		elif rel in self.legends_gfx:
+		elif rel in self.legends_gfx and (self.legends_published is None or rel in self.legends_published):
 			url = f"https://raw.githubusercontent.com/{LEGENDS_REPO}/{LEGENDS_BRANCH}/{rel}"
-		elif (IMAGES_DIR / rel).exists() or self.pull(rel):
+		elif (IMAGES_DIR / rel).exists() or self.pull(rel) or self.pull_legends(rel):
 			url = f"https://raw.githubusercontent.com/{REPO}/{self.branch}/buildscript/wiki/images/{rel}"
 		else:
 			self.missing.add(rel)
@@ -1089,7 +1112,7 @@ def build(out_dir, branch, legends, game):
 		print(f"Wrote {page}.md")
 
 	if mod.copied:
-		print(f"Copied {len(mod.copied)} base game pictures into buildscript/wiki/images, commit them so the published wiki shows them")
+		print(f"Copied {len(mod.copied)} base game and Legends pictures into buildscript/wiki/images, commit them so the published wiki shows them")
 	if mod.missing:
 		print("Pictures that are neither in SSU nor Legends, put copies in buildscript/wiki/images to show them:")
 		for rel in sorted(mod.missing):
