@@ -4415,7 +4415,7 @@ Unleash an arcing barrage of lightning!
 	Categories = "Flail, Two-Handed",
 	Tooltip1 = "The Flail of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Leaves a cloud of [color=%positive%]Miasma[/color] on the tiles it strikes.",
-	Tooltip3 = "The wielder is [color=%positive%]healed[/color] by Miasma instead of being harmed by it."
+	Tooltip3 = "The wielder is [color=%positive%]healed[/color] by Miasma and poison instead of being harmed by them."
 };
 
 // scripts\items\weapons\special\ssu_legendary_hammer.nut
@@ -5151,7 +5151,8 @@ Unleash an arcing barrage of lightning!
 
 // scripts\skills\effects\ssu_legendary_flail_effect.nut
 ::SSU.Strings.ssu_legendary_flail_effect <- {
-	Log = "{1} breathes in the miasma and heals for {2} points"
+	Log = "{1} breathes in the miasma and heals for {2} points",
+	LogPoison = "{1} draws strength from the poison and heals for {2} points"
 };
 
 // scripts\skills\effects\ssu_legendary_hammer_effect.nut
