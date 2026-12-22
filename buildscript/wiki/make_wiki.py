@@ -69,12 +69,12 @@ class Mod:
 		for path in nut_files("mod_sellswords/config", "mod_sellswords/hooks/config"):
 			self.config.update(read_assignments(read(path), "Const."))
 			self.config.update(read_assignments(read(path), "Legends."))
-			self.config.update(read_assignments(read(path), "Mod_Sellswords."))
+			self.config.update(read_assignments(read(path), "SSU."))
 
 	# --- lookups
 
 	def lookup(self, path, tables=None):
-		"""the value at a dotted path such as Mod_Sellswords.Strings.ssu_polehammer.Name"""
+		"""the value at a dotted path such as SSU.Strings.ssu_polehammer.Name"""
 		tables = tables or (self.values, self.config)
 		path = path.replace("::", "")
 		if path.startswith("this."):
@@ -108,7 +108,7 @@ class Mod:
 		return ""
 
 	def strings(self, key):
-		return self.lookup("Mod_Sellswords.Strings." + key) or {}
+		return self.lookup("SSU.Strings." + key) or {}
 
 	@staticmethod
 	def read_legends_gfx(legends):
@@ -196,7 +196,7 @@ class Mod:
 		return f'<img src="{url}"{width}/>'
 
 	def entity_name(self, const):
-		names = self.lookup("Mod_Sellswords.Strings.Entity." + const)
+		names = self.lookup("SSU.Strings.Entity." + const)
 		if isinstance(names, list) and names:
 			return names[0]
 		if isinstance(names, str):
@@ -217,7 +217,7 @@ class Mod:
 class Perks:
 	DEF_FILES = ["mod_sellswords/config/ssu_y_perk_defs.nut", "mod_sellswords/config/ssu_necro_perk_defs.nut"]
 	# perks still defined for old saves but no longer given out, see todo.txt
-	HIDDEN = {"SsuReachadvantage", "SsuNavigator"}
+	HIDDEN = set()
 
 	def __init__(self, mod):
 		self.mod = mod
@@ -228,9 +228,22 @@ class Perks:
 			tokens = tokenize(src)
 			for idx, tok in enumerate(tokens):
 				if tok.text == "addPerkDefObjects" and tokens[idx + 1].text == "(":
-					table = parse_value_at(tokens, idx + 2)
+					start = idx + 2
+					# the table can also be a local that is handed over: local perks = {...}; addPerkDefObjects(perks)
+					if tokens[start].text != "{":
+						for i in range(len(tokens) - 3):
+							if tokens[i].text == "local" and tokens[i + 1].text == tokens[start].text and tokens[i + 2].text == "=":
+								start = i + 3
+								break
+					table = parse_value_at(tokens, start)
 					if isinstance(table, dict):
 						self.defs.update({k: v for k, v in table.items() if isinstance(v, dict) and k not in self.HIDDEN})
+		# what Legends fills in for a perk that does not say, all named after its const
+		for const, d in self.defs.items():
+			d.setdefault("Script", "scripts/skills/perks/perk_" + snake(const))
+			d.setdefault("Name", Ref("Const.Strings.PerkName." + const))
+			d.setdefault("Tooltip", Ref("Const.Strings.PerkDescription." + const))
+			d.setdefault("Icon", "ui/perks/" + snake(const) + ".png")
 		self.by_script = {d.get("Script", "").rsplit("/", 1)[-1]: const for const, d in self.defs.items()}
 		self.trees = self.read_trees()
 		self.enemy_users = {}
@@ -399,7 +412,7 @@ class Perks:
 
 	def reworked(self):
 		"""Legends perks whose description SSU replaces, which means SSU changed what they do"""
-		table = self.mod.lookup("Mod_Sellswords.Strings.PerkDescriptions") or {}
+		table = self.mod.lookup("SSU.Strings.PerkDescriptions") or {}
 		out = ["## Reworked Legends perks", "",
 			   "These Legends perks work differently in Sellswords Updated.", ""]
 		for const in sorted((k for k in table if not k.startswith("Ssu")), key=self.name):
@@ -438,31 +451,25 @@ class Perks:
 		return "\n".join(out)
 
 	def specials(self):
-		"""the perks ::Const.Perks.SpecialTrees.addSpecialPerk can roll for a recruit"""
-		rows = []
-		for path in nut_files("mod_sellswords"):
-			src = read(path)
-			if "addSpecialPerk(" not in src or "function addSpecialPerk" in src and src.count("addSpecialPerk(") == 1:
-				continue
-			tokens = tokenize(strip_comments(src))
-			for idx, tok in enumerate(tokens):
-				if tok.text != "addSpecialPerk" or tokens[idx + 1].text != "(" or tokens[idx - 1].text == "function":
-					continue
-				call = parse_value_at(tokens, idx)
-				if not isinstance(call, Call) or len(call.args) < 4 or not isinstance(call.args[1], Ref):
-					continue
-				chance, perk, tier, desc = call.args[:4]
-				rows.append((perk.last, tier, chance, desc))
+		"""the perks of ::SSU.SpecialPerks, which a recruit gets in the perk tree for a talent with enough stars"""
+		perks = self.mod.lookup("SSU.SpecialPerks")
+		if not isinstance(perks, list):
+			return []
+		stars = self.mod.lookup("SSU.SpecialPerkStars")
+		row = self.mod.lookup("SSU.SpecialPerkRow")
+		talents = {"Bravery": "Resolve", "MeleeSkill": "Melee Skill", "RangedSkill": "Ranged Skill",
+				   "MeleeDefense": "Melee Defense", "RangedDefense": "Ranged Defense"}
+		rows = [(p["Perk"].last, p["Attribute"].last) for p in perks
+				if isinstance(p, dict) and isinstance(p.get("Perk"), Ref) and isinstance(p.get("Attribute"), Ref)]
 		if not rows:
 			return []
 		out = ["## Special perks", "",
-			   "Special perks are not part of a normal perk tree. A new recruit has a small chance to roll one, "
-			   "most of them only for recruits with the matching talent or background, and it is added to a special tree of their own.", "",
-			   "| Perk | Tier | Chance | |", "| --- | --- | --- | --- |"]
-		for const, tier, chance, desc in sorted(rows, key=lambda r: self.name(r[0])):
-			out.append("| {} | {} | {} | {} |".format((self.icon(const, 24) + " " + self.name(const)).strip(),
-				tier if isinstance(tier, int) else "?", f"{chance}%" if isinstance(chance, (int, float)) else "?",
-				f"*{to_markdown(desc, True)}*" if isinstance(desc, str) else ""))
+			   "Special perks are not part of a normal perk tree. A character who has {} stars in a talent gets the perk "
+			   "of that talent added to tier {} of their perk tree.".format(
+				   stars if isinstance(stars, int) else 3, row + 1 if isinstance(row, int) else 7), "",
+			   "| Perk | Talent |", "| --- | --- |"]
+		for const, talent in sorted(rows, key=lambda r: self.name(r[0])):
+			out.append("| {} | {} |".format((self.icon(const, 24) + " " + self.name(const)).strip(), talents.get(talent, talent)))
 		out.append("")
 		return out
 
@@ -824,7 +831,7 @@ class Locations:
 		body = function_body(src, "onDropLootForPlayer")
 		for path in re.findall(r"\"(?:scripts/items/)?([\w/]+_item|[\w/]*legendary/\w+|[\w/]+/\w+)\"", body):
 			stem = path.rsplit("/", 1)[-1]
-			name = self.mod.lookup("Mod_Sellswords.Strings." + stem + ".Name")
+			name = self.mod.lookup("SSU.Strings." + stem + ".Name")
 			items.append(to_markdown(name, True) if isinstance(name, str) else humanize(re.sub(r"_item$", "", stem)))
 		return list(dict.fromkeys(items))
 
@@ -879,7 +886,7 @@ class Locations:
 class Sequences:
 	def __init__(self, mod):
 		self.mod = mod
-		self.defs = mod.lookup("Mod_Sellswords.Sequences") or {}
+		self.defs = mod.lookup("SSU.Sequences") or {}
 		self.potions = {}
 		for path in nut_files("scripts/items/misc/anatomist"):
 			v = member_values(function_body(read(path), "create"))
