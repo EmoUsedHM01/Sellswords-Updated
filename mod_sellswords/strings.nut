@@ -4451,7 +4451,7 @@ Unleash an arcing barrage of lightning!
 // scripts\items\weapons\special\ssu_legendary_sling.nut
 ::SSU.Strings.ssu_legendary_sling <- {
 	Name = "[color=#456ca0]Blessings of Afarit[/color]",
-	Description = "The Sling of Legend,\n[color=#456ca0]Blessings of Afarit[/color] is a plain nomad sling, worn smooth by generations of hands. The desert itself answers its stones. Where they land, the sand rises and takes shape.",
+	Description = "The Sling of Legend,\n[color=#456ca0]Blessings of Afarit[/color] is a plain southern sling, worn smooth by generations of hands. The soul of the desert itself answers its stones, for where they land sand rises and takes forme.",
 	Categories = "Sling, One-Handed",
 	Tooltip1 = "The Sling of [color=#456ca0]Legend[/color].",
 	Tooltip2 = "Stones ignore all hit chance penalties from range and cover.",
@@ -5059,8 +5059,8 @@ Unleash an arcing barrage of lightning!
 	Tooltip4 = "Makes enemies [color=%positive%]25%[/color] more likely to target you"
 };
 
-// scripts\skills\effects\ssu_alp_sequence_effect.nut
-::SSU.Strings.ssu_alp_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_alp_effect.nut
+::SSU.Strings.ssu_sequence_alp_effect <- {
 	Name = "Sequence: Alp",
 	Description = "This character\'s eyes have mutated to see through the night as if it were day, and their skin stitches itself back together around small puncture wounds.",
 	Weak = [
@@ -5086,13 +5086,8 @@ Unleash an arcing barrage of lightning!
 	Tooltip6 = "[color=%negative%]-{1}[/color] Ranged Defense."
 };
 
-// scripts\skills\effects\ssu_bandage_effect.nut
-::SSU.Strings.ssu_bandage_effect <- {
-	Name = "Bandaged"
-};
-
-// scripts\skills\effects\ssu_basilisk_sequence_effect.nut
-::SSU.Strings.ssu_basilisk_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_basilisk_effect.nut
+::SSU.Strings.ssu_sequence_basilisk_effect <- {
 	Name = "Sequence: Basilisk",
 	Description = "This character strikes the way a Basilisk pecks: for the eyes, every time.",
 	Weak = [
@@ -5121,8 +5116,8 @@ Unleash an arcing barrage of lightning!
 	Tooltip4 = "[color=%positive%]+{1}[/color] Block"
 };
 
-// scripts\skills\effects\ssu_bone_cleaver_effect.nut
-::SSU.Strings.ssu_bone_cleaver_effect <- {
+// scripts\skills\effects\ssu_legendary_cleaver_effect.nut
+::SSU.Strings.ssu_legendary_cleaver_effect <- {
 	Log = "{1} heals for {2} points"
 };
 
@@ -5133,8 +5128,8 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "Seared by holy light for [color=%negative%]{1}[/color] more turns. Skeletons lose [color=%negative%]1[/color] Action Point while it lasts."
 };
 
-// scripts\skills\effects\ssu_direwolf_sequence_effect.nut
-::SSU.Strings.ssu_direwolf_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_direwolf_effect.nut
+::SSU.Strings.ssu_sequence_direwolf_effect <- {
 	Name = "Sequence: Direwolf",
 	Description = "This character has the sinews and the bloodlust of a Direwolf. Their muscles snap back from a wasted swing, and the closer they are to death the harder they bite.",
 	Weak = [
@@ -5153,8 +5148,8 @@ Unleash an arcing barrage of lightning!
 	Text = "You have been blessed with power for [color=%positive%]{1}[/color] more turn(s)."
 };
 
-// scripts\skills\effects\ssu_earth_hammer_effect.nut
-::SSU.Strings.ssu_earth_hammer_effect <- {
+// scripts\skills\effects\ssu_legendary_hammer_effect.nut
+::SSU.Strings.ssu_legendary_hammer_effect <- {
 	Log = "{1} is rooted"
 };
 
@@ -5185,8 +5180,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} is chilled"
 };
 
-// scripts\skills\effects\ssu_ghoul_sequence_effect.nut
-::SSU.Strings.ssu_ghoul_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_ghoul_effect.nut
+::SSU.Strings.ssu_sequence_ghoul_effect <- {
 	Name = "Sequence: Ghoul",
 	Description = "This character\'s body has mutated to regrow skin and muscle tissue much more quickly than normal and they gain the speed of nachzehrer. Deep injuries heal much faster than normal as a result. They also seem to have developed a hunger for fresh meat, but that\'s probably unrelated.",
 	Weak = [
@@ -5201,8 +5196,8 @@ Unleash an arcing barrage of lightning!
 	]
 };
 
-// scripts\skills\effects\ssu_goblin_sequence_effect.nut
-::SSU.Strings.ssu_goblin_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_goblin_effect.nut
+::SSU.Strings.ssu_sequence_goblin_effect <- {
 	Name = "Sequence: Goblin",
 	Description = "This character has shrunk, and gained the twitching legs and the keen eye of a Goblin in exchange.",
 	Weak = [
@@ -5218,8 +5213,8 @@ Unleash an arcing barrage of lightning!
 	Name = "Well Trianed Hound"
 };
 
-// scripts\skills\effects\ssu_hyena_sequence_effect.nut
-::SSU.Strings.ssu_hyena_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_hyena_effect.nut
+::SSU.Strings.ssu_sequence_hyena_effect <- {
 	Name = "Sequence: Hyena",
 	Description = "This character lopes across the battlefield without tiring, and leaves wounds that refuse to close.",
 	Weak = [
@@ -5233,8 +5228,8 @@ Unleash an arcing barrage of lightning!
 	]
 };
 
-// scripts\skills\effects\ssu_ice_axe_effect.nut
-::SSU.Strings.ssu_ice_axe_effect <- {
+// scripts\skills\effects\ssu_legendary_axe_effect.nut
+::SSU.Strings.ssu_legendary_axe_effect <- {
 	Log = "{1} is chilled"
 };
 
@@ -5259,14 +5254,14 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} has summoned Screaming Skulls!"
 };
 
-// scripts\skills\effects\ssu_obsidian_dagger_effect.nut
-::SSU.Strings.ssu_obsidian_dagger_effect <- {
+// scripts\skills\effects\ssu_legendary_dagger_effect.nut
+::SSU.Strings.ssu_legendary_dagger_effect <- {
 	Log1 = "{1} is withered",
 	Log2 = "{1} heals for {2} points"
 };
 
-// scripts\skills\effects\ssu_orc_sequence_effect.nut
-::SSU.Strings.ssu_orc_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_orc_effect.nut
+::SSU.Strings.ssu_sequence_orc_effect <- {
 	Name = "Sequence: Orc",
 	Description = "This character has grown to the size of a greenskin, and hits and endures like one.",
 	Weak = [
@@ -5306,8 +5301,8 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} assists against {2}"
 };
 
-// scripts\skills\effects\ssu_schrat_sequence_effect.nut
-::SSU.Strings.ssu_schrat_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_schrat_effect.nut
+::SSU.Strings.ssu_sequence_schrat_effect <- {
 	Name = "Sequence: Schrat",
 	Description = "With the proper concoction, and implanting the heart of schrat into the body, the test subject can form a symbiosis with the heart, gaining the abilities and properties of a Schrat.",
 	Weak = [
@@ -5331,8 +5326,8 @@ Unleash an arcing barrage of lightning!
 	LogBodyArmor = "{1} regenerates {2} points of body armor"
 };
 
-// scripts\skills\effects\ssu_serpent_sequence_effect.nut
-::SSU.Strings.ssu_serpent_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_serpent_effect.nut
+::SSU.Strings.ssu_sequence_serpent_effect <- {
 	Name = "Sequence: Snake",
 	Description = "This character has developed venom glands that allow them to produce poison strong enough to kill any man. Sadly they do not have the fangs of a snake or spider to deliver this venom and have to resort using piercing or cutting weapons to apply it.",
 	Weak = [
@@ -5347,8 +5342,8 @@ Unleash an arcing barrage of lightning!
 	Name = "Smacked Down"
 };
 
-// scripts\skills\effects\ssu_spider_sequence_effect.nut
-::SSU.Strings.ssu_spider_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_spider_effect.nut
+::SSU.Strings.ssu_sequence_spider_effect <- {
 	Name = "Sequence: Spider",
 	Description = "This character has grown the venom glands of a Webknecht, along with its indifference to poison and to the dark.",
 	Weak = [
@@ -5362,8 +5357,8 @@ Unleash an arcing barrage of lightning!
 	]
 };
 
-// scripts\skills\effects\ssu_unhold_sequence_effect.nut
-::SSU.Strings.ssu_unhold_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_unhold_effect.nut
+::SSU.Strings.ssu_sequence_unhold_effect <- {
 	Name = "Sequence: Unhold",
 	Description = "This character\'s body grows at an unnatural pace. Wounds close within moments, and the growths that come with it are best not asked about.",
 	Weak = [
@@ -5384,8 +5379,8 @@ Unleash an arcing barrage of lightning!
 	Description = "I can do this for the company! This character has been inspired by just the right words, and is ready to go to his limits and beyond."
 };
 
-// scripts\skills\effects\ssu_vampire_sequence_effect.nut
-::SSU.Strings.ssu_vampire_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_vampire_effect.nut
+::SSU.Strings.ssu_sequence_vampire_effect <- {
 	Name = "Sequence: Vampyre",
 	Description = "This character\'s body takes in the blood of others and makes it its own, closing wounds as fast as it can open them in someone else.",
 	Weak = [
@@ -5413,8 +5408,8 @@ Unleash an arcing barrage of lightning!
 	Tooltip6 = "[color=%positive%]+5[/color] Ranged Defense"
 };
 
-// scripts\skills\effects\ssu_wurm_sequence_effect.nut
-::SSU.Strings.ssu_wurm_sequence_effect <- {
+// scripts\skills\effects\ssu_sequence_wurm_effect.nut
+::SSU.Strings.ssu_sequence_wurm_effect <- {
 	Name = "Sequence: Lindwurm",
 	Description = "This character has the blood of Dragons coursing through them. It has perfected their physique, and it burns whoever spills it.",
 	Weak = [

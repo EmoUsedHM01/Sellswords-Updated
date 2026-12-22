@@ -48,7 +48,7 @@ this.ssu_sequence_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 		}
 
 		// the stronger Strain comes with everything of the weaker one
-		local strings = ::SSU.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
+		local strings = ::SSU.Strings["ssu_sequence_" + this.m.Sequence + "_effect"];
 		local texts = clone strings.Weak;
 
 		if (this.m.IsStrong)

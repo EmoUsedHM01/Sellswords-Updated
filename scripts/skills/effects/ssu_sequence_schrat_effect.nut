@@ -1,4 +1,4 @@
-this.ssu_schrat_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
+this.ssu_sequence_schrat_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
 	m = {},
 	function create()
 	{

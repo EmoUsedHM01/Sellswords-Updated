@@ -444,6 +444,48 @@
   - `mod_sellswords/hooks/entity/tactical/actor.nut`
   - `mod_sellswords/config/ssu_weapon_pivot.nut` (deleted)
 
+- Removed the unused Bandage effect
+  - `mod_sellswords/strings.nut`
+  - `scripts/skills/effects/ssu_bandage_effect.nut` (deleted)
+
+- Renamed the Legendary Weapon effects to `ssu_legendary_*_effect`, IDs included
+  - `buildscript/wiki/make_wiki.py`
+  - `mod_sellswords/strings.nut`
+  - `scripts/items/weapons/special/ssu_legendary_axe.nut`
+  - `scripts/items/weapons/special/ssu_legendary_cleaver.nut`
+  - `scripts/items/weapons/special/ssu_legendary_dagger.nut`
+  - `scripts/items/weapons/special/ssu_legendary_hammer.nut`
+  - `scripts/items/weapons/special/ssu_legendary_sword.nut`
+  - `scripts/skills/effects/ssu_bone_cleaver_effect.nut` -> `scripts/skills/effects/ssu_legendary_cleaver_effect.nut`
+  - `scripts/skills/effects/ssu_earth_hammer_effect.nut` -> `scripts/skills/effects/ssu_legendary_hammer_effect.nut`
+  - `scripts/skills/effects/ssu_ice_axe_effect.nut` -> `scripts/skills/effects/ssu_legendary_axe_effect.nut`
+  - `scripts/skills/effects/ssu_lightning_sword_effect.nut` -> `scripts/skills/effects/ssu_legendary_sword_effect.nut`
+  - `scripts/skills/effects/ssu_obsidian_dagger_effect.nut` -> `scripts/skills/effects/ssu_legendary_dagger_effect.nut`
+
+- Renamed the Sequence effects to `ssu_sequence_*_effect`, IDs included
+  - `buildscript/wiki/make_wiki.py`
+  - `mod_sellswords/config/ssu_sequence_logic.nut`
+  - `mod_sellswords/hooks/skills/actives/footwork.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_climb_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_evasion_skill.nut`
+  - `mod_sellswords/hooks/skills/actives/rotation.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/items/misc/anatomist/ssu_sequence_item.nut`
+  - `scripts/skills/effects/ssu_sequence_effect.nut`
+  - `scripts/skills/effects/ssu_alp_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_alp_effect.nut`
+  - `scripts/skills/effects/ssu_basilisk_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_basilisk_effect.nut`
+  - `scripts/skills/effects/ssu_direwolf_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_direwolf_effect.nut`
+  - `scripts/skills/effects/ssu_ghoul_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_ghoul_effect.nut`
+  - `scripts/skills/effects/ssu_goblin_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_goblin_effect.nut`
+  - `scripts/skills/effects/ssu_hyena_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_hyena_effect.nut`
+  - `scripts/skills/effects/ssu_orc_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_orc_effect.nut`
+  - `scripts/skills/effects/ssu_schrat_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_schrat_effect.nut`
+  - `scripts/skills/effects/ssu_serpent_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_serpent_effect.nut`
+  - `scripts/skills/effects/ssu_spider_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_spider_effect.nut`
+  - `scripts/skills/effects/ssu_unhold_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_unhold_effect.nut`
+  - `scripts/skills/effects/ssu_vampire_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_vampire_effect.nut`
+  - `scripts/skills/effects/ssu_wurm_sequence_effect.nut` -> `scripts/skills/effects/ssu_sequence_wurm_effect.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

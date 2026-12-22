@@ -9,7 +9,7 @@
 			this.m.MaxRange = 2;
 		}
 		
-		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || this.getContainer().hasSkill("effects.ssu_goblin_sequence"))
+		if (this.getContainer().hasSkill("effects.goblin_grunt_potion") || this.getContainer().hasSkill("effects.ssu_sequence_goblin"))
 		{
 			this.m.ActionPointCost = 2;
 		}

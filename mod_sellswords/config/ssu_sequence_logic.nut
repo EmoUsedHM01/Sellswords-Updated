@@ -1,5 +1,5 @@
 // Flag marks a character as having the Sequence, StrongFlag as having its stronger Strain.
-// The effect of a Sequence is scripts/skills/effects/ssu_<key>_sequence_effect, its texts are ::SSU.Strings.ssu_<key>_sequence_effect
+// The effect of a Sequence is scripts/skills/effects/ssu_sequence_<key>_effect, its texts are ::SSU.Strings.ssu_sequence_<key>_effect
 ::SSU.Sequences <- {
 	alp = {
 		Flag = "alp",
@@ -64,11 +64,11 @@
 	if (_isStrong && def.StrongFlag != null)
 		_actor.getFlags().add(def.StrongFlag);
 
-	local effect = _actor.getSkills().getSkillByID("effects.ssu_" + _sequence + "_sequence");
+	local effect = _actor.getSkills().getSkillByID("effects.ssu_sequence_" + _sequence);
 
 	if (effect == null)
 	{
-		effect = ::new("scripts/skills/effects/ssu_" + _sequence + "_sequence_effect");
+		effect = ::new("scripts/skills/effects/ssu_sequence_" + _sequence + "_effect");
 		_actor.getSkills().add(effect);
 	}
 

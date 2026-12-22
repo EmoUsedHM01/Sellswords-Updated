@@ -924,13 +924,13 @@ class Sequences:
 		out += ["## Contents"]
 		names = {}
 		for key in self.defs:
-			effect = self.mod.strings(f"ssu_{key}_sequence_effect")
+			effect = self.mod.strings(f"ssu_sequence_{key}_effect")
 			names[key] = to_markdown(effect.get("Name"), True) if isinstance(effect.get("Name"), str) else humanize(key)
 			out.append(f"- [{names[key]}](#{anchor(names[key])})")
 		out += ["- [Where to find strains](#where-to-find-strains)", ""]
 
 		for key in self.defs:
-			effect = self.mod.strings(f"ssu_{key}_sequence_effect")
+			effect = self.mod.strings(f"ssu_sequence_{key}_effect")
 			out += [f"## {names[key]}", ""]
 			if isinstance(effect.get("Description"), str):
 				out += [f"*{to_markdown(effect['Description'], True)}*", ""]

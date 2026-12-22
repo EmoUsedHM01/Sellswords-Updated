@@ -8,7 +8,7 @@
 		// Legends lowers the cost when used to step to a tile, and handles Fleet-footed and the goblin grunt potion
 		__original(_properties);
 
-		if (this.getContainer().hasSkill("effects.ssu_goblin_sequence") && !this.getContainer().hasSkill("effects.goblin_grunt_potion"))
+		if (this.getContainer().hasSkill("effects.ssu_sequence_goblin") && !this.getContainer().hasSkill("effects.goblin_grunt_potion"))
 			this.m.ActionPointCost = ::Math.min(this.m.ActionPointCost, 2);
 	};
 });

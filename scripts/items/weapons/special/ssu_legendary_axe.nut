@@ -58,7 +58,7 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_ice_axe_effect"));
+		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_axe_effect"));
 
 		this.weapon.onEquip();
 		::Legends.Actives.grant(this, ::Legends.Active.Chop, function ( _skill )
@@ -85,7 +85,7 @@ this.ssu_legendary_axe <- ::inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_ice_axe");
+		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_axe");
 	}
 
 });

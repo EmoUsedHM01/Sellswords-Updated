@@ -1,8 +1,8 @@
-this.ssu_ice_axe_effect <- this.inherit("scripts/skills/skill", {
+this.ssu_legendary_axe_effect <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "effects.ssu_ice_axe";
+		this.m.ID = "effects.ssu_legendary_axe";
 		this.m.Name = " ";
 		this.m.Description = " ";
 		this.m.Icon = "";
@@ -34,7 +34,7 @@ this.ssu_ice_axe_effect <- this.inherit("scripts/skills/skill", {
 			return;
 
 		if (!_targetEntity.isHiddenToPlayer())
-			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_ice_axe_effect.Log, this.Const.UI.getColorizedEntityName(_targetEntity)));
+			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_legendary_axe_effect.Log, this.Const.UI.getColorizedEntityName(_targetEntity)));
 
 		local chilled = _targetEntity.getSkills().getSkillByID("effects.chilled");
 

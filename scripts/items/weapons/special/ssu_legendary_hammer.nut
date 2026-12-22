@@ -59,7 +59,7 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 
 	function onEquip()
 	{
-		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_earth_hammer_effect"));
+		this.getContainer().getActor().getSkills().add(this.new("scripts/skills/effects/ssu_legendary_hammer_effect"));
 
 		this.weapon.onEquip();
 		local skill;
@@ -90,7 +90,7 @@ this.ssu_legendary_hammer <- ::inherit("scripts/items/weapons/weapon", {
 	function onUnequip()
 	{
 		this.weapon.onUnequip();
-		this.getContainer().getActor().getSkills().removeByID("effects.ssu_earth_hammer");
+		this.getContainer().getActor().getSkills().removeByID("effects.ssu_legendary_hammer");
 	}
 
 });

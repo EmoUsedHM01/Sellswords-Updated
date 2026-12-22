@@ -91,7 +91,7 @@ this.ssu_legendary_cleaver <- ::inherit("scripts/items/weapons/weapon", {
 		// the blade in the main hand carries the skills and the effect of the united blades
 		if (this.getCurrentSlotType() == ::Const.ItemSlot.Mainhand)
 		{
-			this.addSkill(this.new("scripts/skills/effects/ssu_bone_cleaver_effect"));
+			this.addSkill(this.new("scripts/skills/effects/ssu_legendary_cleaver_effect"));
 			this.addSkill(this.new("scripts/skills/actives/ssu_bone_cleaver_slash"));
 			this.addSkill(this.new("scripts/skills/actives/ssu_bone_cleaver_flurry"));
 			this.addSkill(this.new("scripts/skills/actives/ssu_bone_cleaver_swing"));

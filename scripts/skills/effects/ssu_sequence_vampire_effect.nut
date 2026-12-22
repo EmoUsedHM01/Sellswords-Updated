@@ -1,4 +1,4 @@
-this.ssu_vampire_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
+this.ssu_sequence_vampire_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
 	m = {
 		ShouldHeal = false
 	},

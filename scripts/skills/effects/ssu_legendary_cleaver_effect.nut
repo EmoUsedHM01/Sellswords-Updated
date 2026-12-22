@@ -1,8 +1,8 @@
-this.ssu_bone_cleaver_effect <- this.inherit("scripts/skills/skill", {
+this.ssu_legendary_cleaver_effect <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
-		this.m.ID = "effects.ssu_bone_cleaver";
+		this.m.ID = "effects.ssu_legendary_cleaver";
 		this.m.Name = " ";
 		this.m.Description = " ";
 		this.m.Icon = "";
@@ -42,7 +42,7 @@ this.ssu_bone_cleaver_effect <- this.inherit("scripts/skills/skill", {
 				if (this.m.SoundOnUse.len() != 0)
 					this.Sound.play(this.m.SoundOnUse[this.Math.rand(0, this.m.SoundOnUse.len() - 1)], this.Const.Sound.Volume.RacialEffect, actor.getPos());
 
-				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_bone_cleaver_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Math.min(actor.getHitpointsMax() - actor.getHitpoints(), this.Math.round(_damageInflictedHitpoints * 1.0))));
+				this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_legendary_cleaver_effect.Log, this.Const.UI.getColorizedEntityName(actor), this.Math.min(actor.getHitpointsMax() - actor.getHitpoints(), this.Math.round(_damageInflictedHitpoints * 1.0))));
 			}
 
 			actor.setHitpoints(this.Math.min(actor.getHitpointsMax(), actor.getHitpoints() + this.Math.round(_damageInflictedHitpoints * 1.0)));

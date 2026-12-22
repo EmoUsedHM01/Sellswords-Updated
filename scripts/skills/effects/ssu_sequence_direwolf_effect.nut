@@ -1,4 +1,4 @@
-this.ssu_direwolf_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
+this.ssu_sequence_direwolf_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
 	m = {
 		MissCount = 0,
 		HitCount = 0

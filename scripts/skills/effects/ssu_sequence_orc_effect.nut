@@ -1,4 +1,4 @@
-this.ssu_orc_sequence_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
+this.ssu_sequence_orc_effect <- this.inherit("scripts/skills/effects/ssu_sequence_effect", {
 	m = {
 		SkillCount = 0,
 		Rage = 0

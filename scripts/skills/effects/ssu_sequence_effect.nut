@@ -18,14 +18,14 @@ this.ssu_sequence_effect <- this.inherit("scripts/skills/skill", {
 	function setSequence( _sequence )
 	{
 		this.m.Sequence = _sequence;
-		this.m.ID = "effects.ssu_" + _sequence + "_sequence";
+		this.m.ID = "effects.ssu_sequence_" + _sequence;
 		this.m.Name = this.getStrings().Name;
 		this.m.Description = this.getStrings().Description;
 	}
 
 	function getStrings()
 	{
-		return ::SSU.Strings["ssu_" + this.m.Sequence + "_sequence_effect"];
+		return ::SSU.Strings["ssu_sequence_" + this.m.Sequence + "_effect"];
 	}
 
 	function isStrong()

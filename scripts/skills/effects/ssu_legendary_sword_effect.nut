@@ -1,4 +1,4 @@
-this.ssu_lightning_sword_effect <- this.inherit("scripts/skills/skill", {
+this.ssu_legendary_sword_effect <- this.inherit("scripts/skills/skill", {
 	m = {
 		SoundOnLightning = [
 			"sounds/combat/dlc2/legendary_lightning_01.wav",
@@ -8,7 +8,7 @@ this.ssu_lightning_sword_effect <- this.inherit("scripts/skills/skill", {
 	},
 	function create()
 	{
-		this.m.ID = "effects.ssu_lightning_sword";
+		this.m.ID = "effects.ssu_legendary_sword";
 		this.m.Name = " ";
 		this.m.Description = " ";
 		this.m.Icon = "";
