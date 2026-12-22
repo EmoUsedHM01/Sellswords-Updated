@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.3
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.2
 
 - Fixed an oversight with the new Legends registration
