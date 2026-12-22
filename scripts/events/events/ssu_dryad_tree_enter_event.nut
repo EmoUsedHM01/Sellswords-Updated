@@ -251,6 +251,9 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 
 				if (::World.State.getLastLocation() != null)
 					::World.State.getLastLocation().die();
+
+				if (this.World.getPlayerRoster().getSize() >= this.World.Assets.getBrothersMax())
+					this.Options.remove(0);
 			}
 
 		});
@@ -303,7 +306,7 @@ this.ssu_dryad_tree_enter_event <- ::inherit("scripts/events/event", {
 			{
 				local roster = this.World.getTemporaryRoster();
 				_event.m.Dude = roster.create("scripts/entity/tactical/player");
-				_event.m.Dude.setStartValuesEx(["ssu_dryad_warrior_background"]);
+				_event.m.Dude.setStartValuesEx(["ssu_dryad_tamer_background"]);
 				_event.m.Dude.setTitle(::SSU.Strings.ssu_dryad_tree_enter_event.Title3);
 				_event.m.Dude.getBackground().m.RawDescription = ::SSU.Strings.ssu_dryad_tree_enter_event.RawDescription;
 				_event.m.Dude.getBackground().buildDescription(true);

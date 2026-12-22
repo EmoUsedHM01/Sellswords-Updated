@@ -434,6 +434,9 @@
   - `gfx/ssu_dryad_entities.png` (deleted)
   - `gfx/ssu_necro_entities.png` (deleted)
 
+- The Dryad unit you get from Yggdrasil is now a Tamer (rather than a Warrior) and fixed it ignoring Roster size limit
+  - `scripts\events\events\ssu_dryad_tree_enter_event.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
