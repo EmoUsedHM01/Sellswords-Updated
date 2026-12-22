@@ -4,6 +4,7 @@ this.ssu_goblin_king <- this.inherit("scripts/entity/tactical/enemies/goblin_lea
 	{
 		this.goblin_leader.create();
 		this.m.Type = this.Const.EntityType.SsuGoblinKing;
+		this.m.Name = this.Const.Strings.EntityName[this.m.Type];
 		this.m.XP = 1200;
 		this.m.IsGeneratingKillName = false;
 	}

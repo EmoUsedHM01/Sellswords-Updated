@@ -48,9 +48,20 @@
 	MinDistToSettlements = 40
 };
 
+::Legends.World.LegendaryLocations.SsuOasisParadise <- {
+	ID = "location.ssu_oasis_paradise",
+	Script = "scripts/entity/world/locations/ssu_oasis_paradise_location",
+	AllowedTerrainTypes = [
+		::Const.World.TerrainType.Desert,
+		::Const.World.TerrainType.Oasis
+	],
+	MinDistToSettlements = 20
+};
+
 ::Legends.World.LegendaryLocations.Order.extend([
 	"SsuSellswordTower",
 	"SsuOrcFortress",
 	"SsuUndeadStronghold",
-	"SsuDryadTree"
+	"SsuDryadTree",
+	"SsuOasisParadise"
 ]);

@@ -4,6 +4,7 @@ this.ssu_afarit_ifrit <- this.inherit("scripts/entity/tactical/enemies/sand_gole
 	{
 		this.sand_golem.create();
 		this.m.Type = this.Const.EntityType.SsuAfaritIfrit;
+		this.m.Name = this.Const.Strings.EntityName[this.m.Type];
 		this.m.XP = 0;
 		this.m.OnDeathLootTable = [];
 		this.m.AIAgent = this.new("scripts/ai/tactical/agents/ssu_afarit_ifrit_agent");
@@ -55,9 +56,7 @@ this.ssu_afarit_ifrit <- this.inherit("scripts/entity/tactical/enemies/sand_gole
 			if (freeTiles.len() != 0)
 			{
 				local n = 2;
-				n = --n;
-
-				while (n >= 0 && freeTiles.len() >= 1)
+				while (--n >= 0 && freeTiles.len() >= 1)
 				{
 					local r = this.Math.rand(0, freeTiles.len() - 1);
 					local tile = freeTiles[r];

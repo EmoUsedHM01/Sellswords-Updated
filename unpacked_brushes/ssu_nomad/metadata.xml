@@ -1,0 +1,8 @@
+<brush name="gfx/ssu_nomad.png" version="17">
+
+	<sprite id="ssu_bust_afarit_body" offsetY="35" ic="FF38678A" width="340" height="558" img="entity\bust_afarit_body.png" left="-97" right="82" top="-65" bottom="163" />
+	<sprite id="ssu_bust_afarit_body_dead" offsetX="-3" offsetY="98" f="6403" ic="FF345B79" width="340" height="558" img="entity\bust_afarit_body_dead.png" left="-63" right="75" top="-118" bottom="-12" />
+	<sprite id="ssu_nomad_holy_eyes" offsetY="35" ic="FFFFFFFE" width="104" height="142" img="effects\nomad_holy_eyes.png" left="-4" right="34" top="7" bottom="29" />
+	<sprite id="ssu_world_nomad_legendary_location" ic="FF29435A" img="world_entity\location\nomad_legendary_location.png" left="-160" right="161" />
+
+</brush>

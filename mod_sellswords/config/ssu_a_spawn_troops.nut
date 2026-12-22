@@ -1382,3 +1382,33 @@
 	Row = 2,
 	Script = "scripts/entity/tactical/enemies/ssu_goblin_king"
 }
+
+::Const.World.Spawn.Troops.SsuAfarit <-
+{
+	ID = this.Const.EntityType.SsuAfarit,
+	Variant = 0,
+	Strength = 250,
+	Cost = 250,
+	Row = -1,
+	Script = "scripts/entity/tactical/enemies/ssu_afarit"
+}
+
+::Const.World.Spawn.Troops.SsuNomadHolyLeader <-
+{
+	ID = this.Const.EntityType.SsuNomadHolyLeader,
+	Variant = 0,
+	Strength = 80,
+	Cost = 80,
+	Row = 3,
+	Script = "scripts/entity/tactical/humans/ssu_nomad_holy_leader"
+}
+
+::Const.World.Spawn.Troops.SsuNomadBlessed <-
+{
+	ID = this.Const.EntityType.SsuNomadBlessed,
+	Variant = 0,
+	Strength = 60,
+	Cost = 60,
+	Row = 2,
+	Script = "scripts/entity/tactical/humans/ssu_nomad_blessed"
+}

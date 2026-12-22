@@ -5,5 +5,6 @@
 	q.m.BuildSsuOrcFortress <- true;
 	q.m.BuildSsuUndeadStronghold <- true;
 	q.m.BuildSsuDryadTree <- true;
+	q.m.BuildSsuOasisParadise <- true;
 
 });

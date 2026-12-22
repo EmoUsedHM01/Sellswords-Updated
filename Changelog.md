@@ -505,6 +505,28 @@
 - Fixed the wiki script after the recent renames
   - `buildscript/wiki/make_wiki.py`
 
+- Added the new Nomad Legendary Location and its residents
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_armors.nut`
+  - `mod_sellswords/config/ssu_helmets.nut`
+  - `mod_sellswords/config/ssu_legendary_locations.nut`
+  - `mod_sellswords/hooks/ai/tactical/behaviors/ai_attack_bow.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/entity/tactical/enemies/ssu_afarit.nut`
+  - `scripts/entity/tactical/humans/ssu_nomad_blessed.nut`
+  - `scripts/entity/tactical/humans/ssu_nomad_holy_leader.nut`
+  - `scripts/entity/world/locations/ssu_oasis_paradise_location.nut`
+  - `scripts/events/events/ssu_oasis_paradise_enter_event.nut`
+  - `scripts/mapgen/templates/tactical/ssu_tactical_oasis_paradise.nut`
+  - `scripts/skills/actives/ssu_afarit_boss_throw_skill.nut`
+  - `scripts/skills/effects/ssu_legendary_sling_effect.nut`
+  - `unpacked_brushes/ssu_nomad/metadata.xml`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_afarit.png`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_nomad_blessed.png`
+  - `unpacked_brushes/ssu_orientation/enemy_icons/ss_nomad_holy_leader.png`
+  - `unpacked_brushes/ssu_orientation/metadata.xml`
+
 
 -----------------------------------------------------------------------------------------------------
 

@@ -198,6 +198,12 @@
 	::Const.EntityType.addNew("sand_golem_orientation", ::SSU.Strings.Entity.SsuAfaritIfrit[0], ::SSU.Strings.Entity.SsuAfaritIfrit[1]);
 ::Const.EntityType.SsuGoblinKing <-
 	::Const.EntityType.addNew("ssu_king_gob_orientation", ::SSU.Strings.Entity.SsuGoblinKing[0], ::SSU.Strings.Entity.SsuGoblinKing[1], ::Const.FactionType.Goblins);
+::Const.EntityType.SsuAfarit <-
+	::Const.EntityType.addNew("ssu_afarit_orientation", ::SSU.Strings.Entity.SsuAfarit[0], ::SSU.Strings.Entity.SsuAfarit[1], ::Const.FactionType.Beasts);
+::Const.EntityType.SsuNomadHolyLeader <-
+	::Const.EntityType.addNew("ssu_nomad_holy_leader_orientation", ::SSU.Strings.Entity.SsuNomadHolyLeader[0], ::SSU.Strings.Entity.SsuNomadHolyLeader[1], ::Const.FactionType.OrientalBandits);
+::Const.EntityType.SsuNomadBlessed <-
+	::Const.EntityType.addNew("ssu_nomad_blessed_orientation", ::SSU.Strings.Entity.SsuNomadBlessed[0], ::SSU.Strings.Entity.SsuNomadBlessed[1], ::Const.FactionType.OrientalBandits);
 ::Const.EntityType.SsuBaron02 <-
 	::Const.EntityType.addNew("ssu_baron_orientation", ::SSU.Strings.Entity.SsuBaron02[0], ::SSU.Strings.Entity.SsuBaron02[1]);
 ::Const.EntityType.SsuGoblinRider01 <-

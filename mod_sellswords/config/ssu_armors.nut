@@ -5702,5 +5702,29 @@
 			]
 		}
 	]
+},
+{
+	ID = "ssu_nomad_holy_leader_armor",   // 172-202, -8--10
+	Script = "",
+	Sets = [
+		{
+			Cloth = [
+				[1, "cloth/legend_armor_tunic_noble_named"],					// 42-52, 0, 1500
+			],
+			Chain = [
+				[1, "chain/legend_armor_southern_cloth"],						// 30, -2, 50
+			],
+			Plate = [
+				[1, "plate/legend_armor_leather_brigandine_named"],				// 80-100, -5--7, 2500
+			],
+			Cloak = [
+				[1, "cloak/legend_armor_southern_scarf_wrap"],					// 15, -1, 150
+			],
+			Tabard = [
+				[1, "tabard/legend_armor_southern_tabard"],						// 5, 0, 200
+			],
+			Attachments = []
+		}
+	]
 }
 ]);

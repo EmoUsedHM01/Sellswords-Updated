@@ -178,9 +178,7 @@ this.ssu_afarit_throw_skill <- this.inherit("scripts/skills/actives/throw_golem_
 				n = 1;
 			}
 
-			n = --n;
-
-			while (n >= 0 && freeTiles.len() >= 1)
+			while (--n >= 0 && freeTiles.len() >= 1)
 			{
 				local tile = freeTiles[0].Tile;
 				freeTiles.remove(0);
@@ -216,9 +214,7 @@ this.ssu_afarit_throw_skill <- this.inherit("scripts/skills/actives/throw_golem_
 				n = 1;
 			}
 
-			n = --n;
-
-			while (n >= 0 && freeTiles.len() >= 1)
+			while (--n >= 0 && freeTiles.len() >= 1)
 			{
 				local tile = freeTiles[0].Tile;
 				freeTiles.remove(0);

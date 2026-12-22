@@ -39,6 +39,9 @@
 	<sprite id="ssu_dryad_unhold_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_unhold.png" />
 	<sprite id="ssu_dryad_lindy_orientation" ic="FF22200A" img="enemy_icons\ss_dryad_lindy.png" />
 	<sprite id="ssu_king_gob_orientation" ic="FF22200A" img="enemy_icons\ss_king_gob.png" />
+	<sprite id="ssu_afarit_orientation" ic="FF22200A" img="enemy_icons\ss_afarit.png" />
+	<sprite id="ssu_nomad_blessed_orientation" ic="FF22200A" img="enemy_icons\ss_nomad_blessed.png" />
+	<sprite id="ssu_nomad_holy_leader_orientation" ic="FF22200A" img="enemy_icons\ss_nomad_holy_leader.png" />
 
 	
 	<sprite id="ssu_figure_ss_dryad_enemy" offsetY="20" ic="FF2D3643" width="68" height="106" img="world_entity\party\figure_ss_dryad_enemy.png" left="-17" right="23" top="-53" bottom="5" />

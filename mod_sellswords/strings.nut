@@ -45,6 +45,9 @@
 // ---------------------------------------------------------------------------
 ::SSU.Strings.Entity <- {
 	SsuGoblinKing = ["King Gob", "King Gobs"],
+	SsuAfarit = ["Afarit, Desert\'s Soul", "Afarit, Desert\'s Soul"],
+	SsuNomadHolyLeader = ["Holy Leader", "Holy Leaders"],
+	SsuNomadBlessed = ["Nomad Blessed", "Nomad Blessed"],
 	SsuAfaritIfrit = ["Blessed Ifrit", "Blessed Ifrits"],
 	SsuSellswordRanger = ["Sellsword Ranger", "Sellsword Rangers"],
 	SsuSellsword = ["Sellsword", "Sellswords"],
@@ -6013,4 +6016,25 @@ Let the blows run off your blade.
 	Ammo = "Has [color=%positive%]{1}[/color] bolas left",
 	NoAmmo = "[color=%negative%]No bolas left[/color]",
 	Log = "{1} is poisoned"
+};
+
+// scripts\entity\world\locations\ssu_oasis_paradise_location.nut
+::SSU.Strings.ssu_oasis_paradise_location <- {
+	Text = "A green oasis ringed by walls of rock, with a great stone monument rising from the middle of it. Figures kneel in the sand around its base.",
+	Name = "Oasis Paradise"
+};
+
+// scripts\events\events\ssu_oasis_paradise_enter_event.nut
+::SSU.Strings.ssu_oasis_paradise_enter_event <- {
+	Title = "As you approach...",
+	TitleAfter = "After the battle...",
+	Text = "[img]gfx/ui/events/event_170.png[/img]{The dunes fall away and there it is, an oasis so green it hurts to look at after days of sand. Walls of rock ring it on all sides, as if the desert itself had cupped its hands around the water. In the middle of it stands a monument of weathered stone, taller than any tower you've seen in the south, and around its base kneel dozens of nomads with their foreheads pressed to the ground.\n\nYou are still counting them when a voice calls down from the cliffs. A figure stands on the rocks above with a bow hanging loose from one hand.%SPEECH_ON%No further, crownling. This is holy ground, and it is not yours to walk on. Drink from your own skins and turn your men around. You will not be asked again.%SPEECH_OFF%The praying has stopped. Every head by the water has turned to look at you.}",
+	OptionFight = "We go where we please.",
+	OptionLeave = "We'll leave you to your prayers.",
+	TextFight = "[img]gfx/ui/events/event_153.png[/img]{You tell the scout that the %companyname% has never needed permission to walk anywhere. He does not answer you. He looks to the monument instead, and so do all the others.\n\nThe ground moves. Sand runs out from under your boots like water down a drain, and the men stagger as the dunes behind you sink and the land ahead rears up into a slope that was not there a moment ago. When it stops you are standing ankle-deep in the oasis, and the nomads are looking down at you from high ground with their slings already turning.\n\nThen the monument opens its eyes. It tears itself out of the earth, shedding rock the size of wagons, and the sand around it stands up with it, heap after heap rising into shapes with arms and heads and far too much purpose. %randombrother% uses the opportunity to share some choice words about you and your mother. You instead draw your weapon.}",
+	OptionToArms = "To arms!",
+	TextVictory = "[img]gfx/ui/events/event_160.png[/img]{The thing that was a monument lies in pieces across the slope, and the sand that marched beside it is only sand again. The water of the oasis has gone the color of rust. The nomads who could still run have run, and the ones who could not are being looked over by the men for anything worth carrying.\n\n%randombrother% sits down heavily at the water's edge and scrubs grit out of his hair.%SPEECH_ON%Holy ground, eh?%SPEECH_OFF%Nobody laughs. The wind picks up, and for a moment you could swear the dunes are watching you leave.}",
+	OptionVictory = "Take what we can carry.",
+	TextDefeat = "[img]gfx/ui/events/event_170.png[/img]{You get the men out, those of them who can still be gotten out. Nobody follows. When you look back from the top of the last dune, the slope has already sunk flat again and the monument stands in the middle of the oasis as if it had never moved, with the nomads kneeling around it once more.}",
+	OptionDefeat = "We will be back."
 };

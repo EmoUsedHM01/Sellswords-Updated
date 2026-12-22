@@ -66,8 +66,19 @@ this.ssu_legendary_sling_effect <- this.inherit("scripts/skills/skill", {
 			return;
 
 		local tile = tiles[this.Math.rand(0, tiles.len() - 1)];
-		local ifrit = this.Tactical.spawnEntity("scripts/entity/tactical/enemies/ssu_afarit_ifrit", tile.Coords.X, tile.Coords.Y);
-		ifrit.setFaction(_user.getFaction() == this.Const.Faction.Player ? this.Const.Faction.PlayerAnimals : _user.getFaction());
+		local ifrit;
+
+		if (_user.getFaction() == this.Const.Faction.Player)
+		{
+			ifrit = this.Tactical.spawnEntity("scripts/entity/tactical/enemies/ssu_afarit_ifrit", tile.Coords.X, tile.Coords.Y);
+			ifrit.setFaction(this.Const.Faction.PlayerAnimals);
+		}
+		else
+		{
+			ifrit = this.Tactical.spawnEntity("scripts/entity/tactical/enemies/sand_golem", tile.Coords.X, tile.Coords.Y);
+			ifrit.setFaction(_user.getFaction());
+			ifrit.m.OnDeathLootTable = [];
+		}
 
 		if (tile.IsVisibleForPlayer)
 			this.Tactical.EventLog.log(::SSU.text(::SSU.Strings.ssu_afarit_stone_skill.Log, this.Const.UI.getColorizedEntityName(ifrit)));

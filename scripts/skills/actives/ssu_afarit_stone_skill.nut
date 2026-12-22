@@ -4,6 +4,7 @@ this.ssu_afarit_stone_skill <- this.inherit("scripts/skills/actives/sling_stone_
 	{
 		this.sling_stone_skill.create();
 		this.m.ID = "actives.ssu_afarit_stone";
+		this.m.IsShowingBlockedTiles = false;
 		this.m.Description = ::SSU.Strings.ssu_afarit_stone_skill.Description;
 	}
 

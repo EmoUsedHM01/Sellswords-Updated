@@ -5514,6 +5514,26 @@
 				]
 			}
 		]
+	},
+	{
+		ID = "ssu_nomad_holy_leader_helmet",	// 145-170, -3--5
+		Script = "",
+		Sets = [
+			{
+				Hoods = [
+					[1, "hood/legend_helmet_southern_open_hood"],	// 40, -1, 90
+				],
+				Helms = [
+					[1, "helm/legend_helmet_bascinet_named"],		// 90-115, -2--4, 1700, -1-0
+				],
+				Tops = [
+					[1, "top/legend_helmet_undertakers_scarf"],		// 5, 20
+				],
+				Vanity = [
+					[1, "vanity/ssu_southern_wrap_vanity"],			// 10, 100
+				]
+			}
+		]
 	}
 ]);
 
