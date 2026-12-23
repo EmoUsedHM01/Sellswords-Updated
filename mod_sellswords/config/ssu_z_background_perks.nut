@@ -299,6 +299,8 @@
 
 ::SSU.setupBackground("scripts/skills/backgrounds/ssu_sellsword_background", ["scripts/skills/perks/perk_legend_battleheart"], [{def = ::Legends.Perk.LegendBattleheart, level = 0, optional = false}]);
 
+::SSU.setupBackground("scripts/skills/backgrounds/ssu_the_blade_background", ["scripts/skills/perks/perk_duelist"], [{def = ::Legends.Perk.Duelist, level = 0, optional = false}]);
+
 ::SSU.setupBackground("scripts/skills/backgrounds/servant_background", ["scripts/skills/perks/perk_legend_alert"], [{def = ::Legends.Perk.LegendAlert, level = 0, optional = false}]);
 
 ::SSU.setupBackground("scripts/skills/backgrounds/shepherd_background", ["scripts/skills/perks/perk_legend_mastery_slings"], [{def = ::Legends.Perk.LegendMasterySlings, level = 0, optional = false}]);

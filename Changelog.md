@@ -2,7 +2,8 @@
 
 ## 9.1.3
 
-- 
+- Forgot to give The Blade a background perk
+  - `mod_sellswords\config\ssu_z_background_perks.nut`
 
 
 -----------------------------------------------------------------------------------------------------
