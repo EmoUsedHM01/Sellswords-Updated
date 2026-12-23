@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.5
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.4
 
 - Fixed Furinkazan not halving the Fatigue cost of its skills
