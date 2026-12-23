@@ -3072,8 +3072,8 @@ Unleash an arcing barrage of lightning!
 
 // mod_sellswords\hooks\skills\traits\huge_trait.nut
 ::SSU.Strings.huge_trait <- {
-	Tooltip1 = "Weapons with extra Fatigue build-up on skills have no penalty for this character",
-	Tooltip2 = "Weapons with extra Fatigue build-up on skills have this penalty reduced by [color=%positive%]-3[/color]"
+	Tooltip1 = "Dual Wielding or using Weapons with extra Fatigue build-up on skills have no penalty for this character",
+	Tooltip2 = "Dual Wielding or using Weapons with extra Fatigue build-up on skills have the penalty reduced by [color=%positive%]-3[/color]",
 };
 
 // mod_sellswords\hooks\skills\traits\oath_of_fortification_trait.nut

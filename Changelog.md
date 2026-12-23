@@ -9,6 +9,11 @@
   - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
   - `mod_sellswords/strings.nut`
 
+- Huge affects dual-wielding
+  - `mod_sellswords/hooks/skills/effects/legend_dual_wielding_effect.nut`
+  - `mod_sellswords/hooks/skills/traits/huge_trait.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

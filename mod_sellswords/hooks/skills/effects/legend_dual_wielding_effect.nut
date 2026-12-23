@@ -12,6 +12,16 @@
 		]);
 	}
 
+	q.getWeaponWeight = @(__original) function( _actor, _weapon )
+	{
+		local weight = __original(_actor, _weapon);
+
+		if (!::Legends.Traits.has(_actor, ::Legends.Trait.Huge))
+			return weight;
+
+		return ::Legends.Traits.has(_actor, ::Legends.Trait.Strong) ? 0 : ::Math.max(0, weight - 3);
+	}
+
 	q.onAnySkillExecuted = @(__original) function( _skill, _targetTile, _targetEntity, _forFree )
 	{
 		::SSU.DualWield.MatchSkillID = _skill.getID();
