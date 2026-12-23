@@ -4,14 +4,17 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 	{
 		this.m.ID = "scenario.ssu_sellswords";
 		this.m.Name = ::SSU.Strings.ssu_sellswords_scenario.Name;
-		local perk = ::SSU.SellswordsPerk;
-		this.m.Description = format("[p=c][img]gfx/ui/events/event_113.png[/img][/p][p]Most sellswords were from the upper classes, third sons with little hope of marriage or a home. They were trained in arms, and given their first set of armor, but then sent out to earn their own way. The best became part of an established Lord's menie, the worst died, the in-betweens bounced from pillar to post with the occasional bout of outlawry or perils.\n[color=#bcad8c]Versatile and Circumspect:[/color] Everyone in your company begins with [color=#008060]%s[/color] (check mod config).\n[color=#bcad8c]Mercenary:[/color] All your recruits will have 20%% higher daily wages.\n[color=#bcad8c]Lifelong Allies:[/color] If all three of your starting men should die, the campaign ends.[/p]", perk);
 		this.m.Difficulty = 1;
 		this.m.Order = 710;
 		this.m.IsFixedLook = true;
 		this.m.StartingRosterTier = this.Const.Roster.getTierForSize(3);
 		this.m.StartingBusinessReputation = 900;
 		this.setRosterReputationTiers(this.Const.Roster.createReputationTiers(this.m.StartingBusinessReputation));
+	}
+
+	function getDescription()
+	{
+		return ::SSU.text(::SSU.Strings.ssu_sellswords_scenario.Description, ::SSU.SellswordsPerk);
 	}
 
 	function onSpawnAssets()
@@ -25,8 +28,7 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 			bro = roster.create("scripts/entity/tactical/player");
 			bro.m.HireTime = this.Time.getVirtualTimeF();
 			bro.improveMood(0.5, "A brand new day");
-			bro.getFlags().set("IsPlayerCharacter", true);
-			
+
 			local traits = bro.getSkills().getAllSkillsOfType(this.Const.SkillType.Trait);
 			foreach( t in traits )
 				if (!t.isType(this.Const.SkillType.Special) && !t.isType(this.Const.SkillType.Background))
@@ -95,6 +97,11 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 		], false);
 		bros[2].setPlaceInFormation(5);
 
+		foreach (bro in bros)
+		{
+			::Legends.Traits.grant(bro, ::Legends.Trait.Greedy);
+		}
+
 		this.World.Assets.addMoralReputation(-20);
 		this.World.Assets.addBusinessReputation(this.m.StartingBusinessReputation);
 		this.World.Assets.getStash().add(this.new("scripts/items/supplies/cured_rations_item"));
@@ -162,28 +169,24 @@ this.ssu_sellswords_scenario <- this.inherit("scripts/scenarios/world/starting_s
 		}, null);
 	}
 
-	function onCombatFinished()
-	{
-		local roster = this.World.getPlayerRoster().getAll();
-		local sellswords = 0;
-
-		foreach( bro in roster )
-			if (bro.getFlags().get("IsPlayerCharacter"))
-				++sellswords;
-
-		return sellswords != 0;
-	}
-
 	function onGenerateBro( bro )
 	{
-		bro.getBaseProperties().DailyWageMult *= 1.2;
-		bro.getSkills().update();
-
 		if (bro.getBackground().getID() == "background.slave" || bro.getBackground().getID() == "background.legend_donkey")
 		{
 			bro.getBaseProperties().DailyWageMult *= 0.0;
 			bro.getSkills().update();
+			return;
 		}
+
+		::Legends.Traits.grant(bro, ::Legends.Trait.Greedy);
+	}
+
+	function onHiredByScenario( _bro )
+	{
+		local id = _bro.getBackground().getID();
+
+		if (id != "background.slave" && id != "background.legend_donkey")
+			::Legends.Traits.grant(_bro, ::Legends.Trait.Greedy);
 	}
 
 	function onUpdateHiringRoster( _roster )

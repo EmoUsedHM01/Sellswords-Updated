@@ -5,6 +5,10 @@
 - Forgot to give The Blade a background perk
   - `mod_sellswords\config\ssu_z_background_perks.nut`
 
+- Sellswords origin changes. Everyone now has the Greedy trait instead of 20% higher wages and the starting three are no longer Avatars
+  - `scripts/scenarios/world/ssu_sellswords_scenario.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
