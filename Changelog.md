@@ -2,7 +2,8 @@
 
 ## 9.1.4
 
-- 
+- Fixed Furinkazan not halving the Fatigue cost of its skills
+  - `scripts/skills/perks/perk_ssu_furinkazan.nut`
 
 
 -----------------------------------------------------------------------------------------------------

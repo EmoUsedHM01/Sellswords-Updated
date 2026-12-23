@@ -11,9 +11,10 @@ this.perk_ssu_furinkazan <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuFurinkazan);
+		this.m.Order = ::Const.SkillOrder.VeryLast;
 	}
 
-	function onUpdate( _properties )
+	function onAfterUpdate( _properties )
 	{
 		foreach (id in this.m.Skills)
 		{

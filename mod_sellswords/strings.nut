@@ -4576,7 +4576,7 @@ Unleash an arcing barrage of lightning!
 // scripts\scenarios\world\ssu_sellswords_scenario.nut
 ::SSU.Strings.ssu_sellswords_scenario <- {
 	Name = "Veteran Sellswords",
-	Description = "[p=c][img]gfx/ui/events/event_113.png[/img][/p][p]Most sellswords were from the upper classes, third sons with little hope of marriage or a home. They were trained in arms, and given their first set of armor, but then sent out to earn their own way. The best became part of an established Lord\'s menie, the worst died, the in-betweens bounced from pillar to post with the occasional bout of outlawry or perils.\n\n[color=#bcad8c]Versatile and Circumspect:[/color] Everyone in your company begins with [color=%skill%]{1}[/color] (check mod config).\n[color=#bcad8c]Mercenary:[/color] Everyone in your company has the Greedy trait and Sellsword recruits are more likely.[/p]"
+	Description = "[p=c][img]gfx/ui/events/event_113.png[/img][/p][p]Most sellswords were from the upper classes, third sons with little hope of marriage or a home. They were trained in arms, and given their first set of armor, but then sent out to earn their own way. The best became part of an established Lord\'s menie, the worst died, the in-betweens bounced from pillar to post with the occasional bout of outlawry or perils.\n\n[color=#bcad8c]Versatile and Circumspect:[/color] Everyone in your company begins with [color=%positive%]{1}[/color] (check mod config).\n[color=#bcad8c]Mercenary:[/color] Everyone in your company has the Greedy trait and Sellsword recruits are more likely.[/p]"
 };
 
 // scripts\skills\actives\ssu_banner_wave.nut
