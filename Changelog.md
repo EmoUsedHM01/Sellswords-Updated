@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.4
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.3
 
 - Forgot to give The Blade a background perk
