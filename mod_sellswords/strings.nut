@@ -1410,7 +1410,7 @@ Learn to persevere in the face of adversity.
 Learn to beat down your opponents.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Gain scaling buffs to Fatigue and Armor damage based on the damage from your Mainhand weapon. Every [color=%positive%]2[/color] points of maximum damage grants and additional [color=%positive%]+1%[/color] Armor damage and [color=%positive%]+6%[/color] Fatigue damage.
+• Gain scaling buffs to Fatigue and Armor damage based on the damage from your Mainhand weapon. Every [color=%positive%]3[/color] points of maximum damage grants and additional [color=%positive%]+1%[/color] Armor damage and [color=%positive%]+5%[/color] Fatigue damage.
 ";
 
 ::Const.Strings.PerkName.SsuTrumpcard <- "Trump Card";
@@ -5533,6 +5533,24 @@ Unleash an arcing barrage of lightning!
 // scripts\skills\perks\perk_ssu_special_initiative.nut
 ::SSU.Strings.perk_ssu_special_initiative <- {
 	Tooltip = "First to act this round: [color=%positive%]+{1}%[/color] damage"
+};
+
+// scripts\skills\perks\perk_ssu_bruiser.nut
+::SSU.Strings.perk_ssu_bruiser <- {
+	Tooltip1 = "[color=%positive%]+{1}%[/color] Armor damage",
+	Tooltip2 = "[color=%positive%]+{1}%[/color] Fatigue damage"
+};
+
+// scripts\skills\perks\perk_ssu_special_rangedskill.nut
+::SSU.Strings.perk_ssu_special_rangedskill <- {
+	Tooltip1 = "[color=%positive%]+{1}%[/color] chance to hit the head",
+	Tooltip2 = "Ranged enemies killed: [color=%positive%]{1}[/color]"
+};
+
+// scripts\skills\perks\perk_ssu_special_meleedefense.nut
+::SSU.Strings.perk_ssu_special_meleedefense <- {
+	Tooltip1 = "[color=%positive%]+{1}[/color] Block from Melee Defense",
+	Tooltip2 = "Adjacent allies gain up to [color=%positive%]{1}[/color] Block"
 };
 
 // scripts\skills\perks\perk_ssu_necro_ghost_soul_eater.nut

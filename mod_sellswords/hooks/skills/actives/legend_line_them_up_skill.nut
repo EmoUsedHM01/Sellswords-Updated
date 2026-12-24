@@ -19,6 +19,12 @@
 		this.m.Description = ::SSU.Strings.legend_line_them_up_skill.Description;
 	}
 
+	q.setItem = @(__original) function( _item )
+	{
+		__original(_item);
+		this.m.IsHidden = !::SSU.Firearms.isArquebus(_item);
+	}
+
 	q.getTooltip = @(__original) function()
 	{
 		local actor = this.getContainer().getActor();

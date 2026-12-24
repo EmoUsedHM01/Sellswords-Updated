@@ -5,6 +5,30 @@ this.perk_ssu_special_meleedefense <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		::Legends.Perks.onCreate(this, ::Legends.Perk.SsuSpecialMeleedefense);
+		this.m.Type = this.Const.SkillType.Perk | this.Const.SkillType.StatusEffect;
+	}
+
+	function isHidden()
+	{
+		return !this.isInEffect();
+	}
+
+	function getTooltip()
+	{
+		local tooltip = this.skill.getTooltip();
+		tooltip.push({
+			id = 6,
+			type = "text",
+			icon = "ui/icons/block.png",
+			text = ::SSU.text(::SSU.Strings.perk_ssu_special_meleedefense.Tooltip1, ::Math.max(0, ::Math.floor(this.getContainer().getActor().getCurrentProperties().getMeleeDefense() * this.m.BlockFromDefense)))
+		});
+		tooltip.push({
+			id = 7,
+			type = "text",
+			icon = "ui/icons/special.png",
+			text = ::SSU.text(::SSU.Strings.perk_ssu_special_meleedefense.Tooltip2, this.getSharedBlock())
+		});
+		return tooltip;
 	}
 
 	function isInEffect()

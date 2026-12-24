@@ -12,6 +12,19 @@
 - Updated Portable Net height difference
  - `scripts\skills\actives\ssu_throw_net_free.nut`
 
+- Fixed the Handgonne tooltips listing Line Them Up as one of their skills
+  - `mod_sellswords/hooks/skills/actives/legend_line_them_up_skill.nut`
+
+- Bruiser, The Ace of Aces and Total Cover now show as status effects with the values they currently give
+  - `scripts/skills/perks/perk_ssu_bruiser.nut`
+  - `scripts/skills/perks/perk_ssu_special_rangedskill.nut`
+  - `scripts/skills/perks/perk_ssu_special_meleedefense.nut`
+  - `mod_sellswords/strings.nut`
+
+- Bruiser now grants +1% Armor damage and +5% Fatigue damage for every 3 points of maximum damage instead of +1% and +6% for every 2
+  - `scripts/skills/perks/perk_ssu_bruiser.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
