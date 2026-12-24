@@ -1419,7 +1419,7 @@ Learn to beat down your opponents.
 This character is quick to understand the fighting style of their opponents, getting better at fighting them as the combat draws on.
 
 [color=%passive%][u]Passive:[/u][/color]
-• Your first melee attack against each enemy, hit or miss, leaves them [color=%status%]Distracted[/color]. This can only happen once per enemy in each battle.
+• Your first melee attack against each enemy leaves them [color=%status%]Distracted[/color] before it is rolled, hit or miss. This can only happen once per enemy in each battle.
 
 • [color=%status%]Distracted[/color] enemies have their damage, Initiative, and Block reduced by [color=%negative%]35%[/color] for one turn.
 ";

@@ -39,7 +39,7 @@ this.ssu_throw_net_free <- this.inherit("scripts/skills/skill", {
 		this.m.FatigueCost = 25;
 		this.m.MinRange = 1;
 		this.m.MaxRange = 5;
-		this.m.MaxLevelDifference = 1;
+		this.m.MaxLevelDifference = 4;
 	}
 	
 	function isUsable()

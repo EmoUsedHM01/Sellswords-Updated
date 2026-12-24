@@ -2,7 +2,15 @@
 
 ## 9.1.5
 
-- 
+- Trump Card now distracts the target before the attack is rolled instead of after it
+  - `scripts/skills/perks/perk_ssu_trumpcard.nut`
+  - `mod_sellswords/strings.nut`
+
+- Fixed hostile sellswords throwing errors when the town they go to be hired at has no owner (submods)
+  - `mod_sellswords/hooks/ai/world/orders/mercenary_order.nut`
+
+- Updated Portable Net height difference
+ - `scripts\skills\actives\ssu_throw_net_free.nut`
 
 
 -----------------------------------------------------------------------------------------------------

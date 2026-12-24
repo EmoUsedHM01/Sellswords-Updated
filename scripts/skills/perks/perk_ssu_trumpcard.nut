@@ -71,7 +71,7 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 			return;
 		}
 
-		if (_skill == null || !_skill.isAttack() || _entity == null || _entity.isAlliedWith(actor))
+		if (_skill == null || !_skill.isAttack() || _skill.isRanged() || _entity == null || _entity.isAlliedWith(actor))
 		{
 			return;
 		}
@@ -99,42 +99,39 @@ this.perk_ssu_trumpcard <- this.inherit("scripts/skills/skill", {
 		}
 	}
 
+	// distracts an opponent the first time they are attacked in melee
+	function distract( _entity, _skill )
+	{
+		if (_entity == null || _skill == null || !_skill.isAttack() || _skill.isRanged())
+			return;
+
+		if (!_entity.isAlive() || _entity.isDying() || this.getOpponentEntry(_entity.getID()) != null)
+			return;
+
+		_entity.getSkills().add(this.new("scripts/skills/effects/distracted_effect"));
+	}
+
+	// the target of the attack is distracted before the attack is rolled
+	function onBeforeAnySkillExecuted( _skill, _targetTile, _targetEntity, _forFree )
+	{
+		this.distract(_targetEntity, _skill);
+		this.procIfApplicable(_targetEntity, _skill);
+	}
+
+	// anyone else the attack reaches is distracted as it lands
 	function onTargetHit( _skill, _targetEntity, _bodyPart, _damageInflictedHitpoints, _damageInflictedArmor )
 	{
-		if (!_targetEntity.isAlive() || _targetEntity.isDying())
-		{
-			return;
-		}
-			
-		if (_targetEntity != null && _skill != null && !_skill.isRanged() && _skill.isAttack())
-		{
-			local opponentEntry = this.getOpponentEntry(_targetEntity.getID());
-			if (opponentEntry == null)
-			{
-				_targetEntity.getSkills().add(this.new("scripts/skills/effects/distracted_effect"));
-			}
-		}			
-
-		this.procIfApplicable(_targetEntity, _skill);			
+		this.distract(_targetEntity, _skill);
+		this.procIfApplicable(_targetEntity, _skill);
 	}
 
 	function onTargetMissed( _skill, _targetEntity )
 	{
-		if (_targetEntity == null)
+		if (_targetEntity == null || !_targetEntity.isAttackable())
 			return;
 
-		if (!_targetEntity.isAttackable())
-			return;
-			
-		if (_skill != null && !_skill.isRanged() && _skill.isAttack())
-		{
-			local opponentEntry = this.getOpponentEntry(_targetEntity.getID());
-			if (opponentEntry == null)
-			{
-				_targetEntity.getSkills().add(this.new("scripts/skills/effects/distracted_effect"));
-			}
-		}	
-		this.procIfApplicable(_targetEntity, _skill);		
+		this.distract(_targetEntity, _skill);
+		this.procIfApplicable(_targetEntity, _skill);
 	}
 
 	function onCombatFinished()

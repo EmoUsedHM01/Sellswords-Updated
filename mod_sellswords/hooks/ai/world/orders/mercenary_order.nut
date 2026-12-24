@@ -23,14 +23,13 @@
 		this.Const.World.Common.assignTroops(_entity, this.Const.World.Spawn.SsuMercenariesHIGH, this.Math.rand(r * 0.8, r * 1.2));
 		_entity.getSprite("body").setBrush(brush);
 
-		if (this.m.TargetSettlement.getFactions().len() == 1)
-		{
-			_entity.setFaction(this.m.TargetSettlement.getOwner().getID());
-		}
-		else
-		{
-			_entity.setFaction(this.m.TargetSettlement.getFactionOfType(this.Const.FactionType.Settlement).getID());
-		}
+		local employer = this.m.TargetSettlement.getFactionOfType(this.Const.FactionType.Settlement);
+
+		if (employer == null)
+			employer = this.m.TargetSettlement.getOwner();
+
+		if (!::MSU.isNull(employer))
+			_entity.setFaction(employer.getID());
 
 		this.getController().popOrder();
 		return true;
