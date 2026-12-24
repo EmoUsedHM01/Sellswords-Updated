@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.6
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.5
 
 - Trump Card now distracts the target before the attack is rolled instead of after it
