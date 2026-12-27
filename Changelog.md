@@ -2,7 +2,10 @@
 
 ## 9.1.6
 
-- 
+- Fixed Orc units sometimes wearing their helmets backwards
+  - `scripts/entity/tactical/enemies/ssu_orc_grunt.nut`
+  - `scripts/entity/tactical/enemies/ssu_orc_packleader.nut`
+  - `scripts/entity/tactical/enemies/ssu_orc_pillager.nut`
 
 
 -----------------------------------------------------------------------------------------------------

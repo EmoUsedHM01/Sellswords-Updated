@@ -227,6 +227,21 @@ this.ssu_orc_packleader <- this.inherit("scripts/entity/tactical/actor", {
 		::SSU.doPotionDrop(_killer, _skill, _tile, _fatalityType, chance, item);
 	}
 
+	function onFactionChanged()
+	{
+		this.actor.onFactionChanged();
+		local flip = !this.isAlliedWithPlayer();
+
+		foreach (a in this.Const.CharacterSprites.Helmets)
+		{
+			if (!this.hasSprite(a))
+				continue;
+
+			this.getSprite(a).setHorizontalFlipping(flip);
+			this.setSpriteOffset(a, this.createVec(flip ? -6 : 6, 1));
+		}
+	}
+
 	function onInit()
 	{
 		this.actor.onInit();

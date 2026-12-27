@@ -216,6 +216,7 @@ this.ssu_orc_pillager <- this.inherit("scripts/entity/tactical/actor", {
 				continue;
 			}
 			this.getSprite(a).setHorizontalFlipping(flip);
+			this.setSpriteOffset(a, this.createVec(flip ? -6 : 6, 1));
 		}
 	}
 
