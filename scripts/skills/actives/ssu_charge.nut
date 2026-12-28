@@ -1,6 +1,5 @@
 this.ssu_charge <- this.inherit("scripts/skills/skill", {
 	m = {
-		IsSpent = false,
 		IsCharging = false,
 		Onlyapplystaggered = false
 	},
@@ -61,9 +60,35 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 		];
 	}
 
+	function isInActiveZoneOfControl( _tile )
+	{
+		local actor = this.getContainer().getActor();
+
+		if (!_tile.hasZoneOfControlOtherThan(actor.getAlliedFactions()))
+			return false;
+
+		for( local i = 0; i != 6; i = ++i )
+		{
+			if (!_tile.hasNextTile(i))
+				continue;
+
+			local tile = _tile.getNextTile(i);
+
+			if (!tile.IsOccupiedByActor)
+				continue;
+
+			local entity = tile.getEntity();
+
+			if (!entity.isAlliedWith(actor) && entity.isExertingZoneOfControl() && entity.hasZoneOfControl())
+				return true;
+		}
+
+		return false;
+	}
+
 	function isUsable()
 	{
-		return this.skill.isUsable() && !this.m.IsSpent && !this.getContainer().getActor().getTile().hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()) && !this.getContainer().getActor().getCurrentProperties().IsRooted;
+		return this.skill.isUsable() && !this.isInActiveZoneOfControl(this.getContainer().getActor().getTile()) && !this.getContainer().getActor().getCurrentProperties().IsRooted;
 	}
 
 	function onVerifyTarget( _originTile, _targetTile )
@@ -90,7 +115,7 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 			if (!tile.IsOccupiedByActor && !tile.IsEmpty)
 				return false;
 
-			if (tile.hasZoneOfControlOtherThan(this.getContainer().getActor().getAlliedFactions()))
+			if (this.isInActiveZoneOfControl(tile))
 				return false;
 
 			if (this.Math.abs(tile.Level - _originTile.Level) > 1)
@@ -100,14 +125,8 @@ this.ssu_charge <- this.inherit("scripts/skills/skill", {
 		return true;
 	}
 
-	function onTurnStart()
-	{
-		this.m.IsSpent = false;
-	}
-
 	function onUse( _user, _targetTile )
 	{
-		this.m.IsSpent = true;
 		local tag = {
 			Skill = this,
 			User = _user,

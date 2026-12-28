@@ -2,7 +2,8 @@
 
 ## 9.1.7
 
-- 
+- Audacious Charge is now only blocked by Zones of Control (instead of enemies just existing)
+  - `scripts/skills/actives/ssu_charge.nut`
 
 
 -----------------------------------------------------------------------------------------------------
