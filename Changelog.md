@@ -7,6 +7,13 @@
   - `scripts/entity/tactical/enemies/ssu_orc_packleader.nut`
   - `scripts/entity/tactical/enemies/ssu_orc_pillager.nut`
 
+- Merged SSU Consecrated effect into the Legends one
+  - `mod_sellswords/hooks/skills/effects/legend_consecrated_effect.nut`
+  - `mod_sellswords/hooks/config/tactical_entity_common.nut`
+  - `mod_sellswords/config/ssu_a_skill_defs.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/skills/effects/ssu_consecrated_effect.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

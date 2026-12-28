@@ -37,84 +37,18 @@
 		this.updateAchievement("BurnThemAll", 1, 1);
 };
 
+local onApplyHolyFlame = ::Const.Tactical.Common.onApplyHolyFlame;
 ::Const.Tactical.Common.onApplyHolyFlame = function( _tile, _entity, _killer = null )
 {
-	local sounds = [
-		"sounds/combat/fire_01.wav",
-		"sounds/combat/fire_02.wav",
-		"sounds/combat/fire_03.wav",
-		"sounds/combat/fire_04.wav",
-		"sounds/combat/fire_05.wav",
-		"sounds/combat/fire_06.wav"
-	];
-	this.Sound.play(sounds[this.Math.rand(0, sounds.len() - 1)], this.Const.Sound.Volume.Actor, _entity.getPos());
+	onApplyHolyFlame(_tile, _entity, _killer);
 
-	if (_entity.isNonCombatant())
+	if (::Legends.S.isEntityNullOrDead(_entity))
 		return;
 
-	local faction = _entity.getFaction();
-	local actor = _entity;
-	if (!::MSU.isNull(_killer) && _killer.getID() != _entity.getID() && _killer.isAlive() && _killer.isPlacedOnMap())
-		actor = _killer;
+	local effect = ::Legends.Effects.get(_entity, ::Legends.Effect.LegendConsecrated);
 
-	if (_entity.getFlags().has("undead") && !_entity.getFlags().has("ghost"))
-	{
-		local consecrate = ::Legends.Effects.get(_entity, ::Legends.Effect.SsuConsecrated);
-
-		if (consecrate != null)
-		{
-			consecrate.onRefresh();
-			local hitInfo = clone this.Const.Tactical.HitInfo;
-			hitInfo.DamageRegular = this.Math.max(10, 0.1 * _entity.getHitpointsMax());
-			hitInfo.DamageDirect = 1.0;
-			hitInfo.BodyPart = this.Const.BodyPart.Body;
-			hitInfo.BodyDamageMult = 1.0;
-			hitInfo.FatalityChanceMult = 0.0;
-			_tile.getEntity().onDamageReceived(actor, null, hitInfo);
-		}
-		else
-		{
-			local flags = _entity.getFlags();
-			local consecrated = ::Legends.Effects.new(::Legends.Effect.SsuConsecrated);
-
-			if (flags.has("zombie_minion"))
-			{
-				local bleed = this.new("scripts/skills/effects/bleeding_effect");
-				bleed.setDamage(10);
-				bleed.m.bleed_type = 3;
-				_entity.getSkills().add(bleed);
-			}
-			else if (!flags.has("ghost") && !flags.has("ghoul") && !flags.has("vampire"))
-				consecrated.m.Skeleton = true;
-
-			_entity.getSkills().add(consecrated);
-			local hitInfo = clone this.Const.Tactical.HitInfo;
-			hitInfo.DamageRegular = this.Math.max(10, 0.1 * _entity.getHitpointsMax());
-			hitInfo.DamageDirect = 1.0;
-			hitInfo.BodyPart = this.Const.BodyPart.Body;
-			hitInfo.BodyDamageMult = 1.0;
-			hitInfo.FatalityChanceMult = 0.0;
-			_tile.getEntity().onDamageReceived(actor, null, hitInfo);
-		}
-
-		return;
-	}
-
-	if (faction == this.Const.Faction.Player || faction == this.Const.Faction.Civilian || faction == this.Const.Faction.NobleHouse)
-	{
-		if (faction == this.Const.Faction.Player && _entity.getBackground() != null && _entity.getBackground().isBackgroundType(this.Const.BackgroundType.ConvertedCultist))
-		{
-			local hitInfo = clone this.Const.Tactical.HitInfo;
-			hitInfo.DamageRegular = this.Math.rand(10, 20);
-			hitInfo.DamageDirect = 1.0;
-			hitInfo.BodyPart = this.Const.BodyPart.Body;
-			hitInfo.BodyDamageMult = 1.0;
-			hitInfo.FatalityChanceMult = 0.0;
-			_tile.getEntity().onDamageReceived(actor, null, hitInfo);
-		}
-		else
-			_entity.getSkills().add(this.new("scripts/skills/effects/legend_sanctified_effect"));
-	}
+	if (effect != null)
+		effect.onSsuHolyFlame();
 };
 
 local onApplyMiasma = ::Const.Tactical.Common.onApplyMiasma;

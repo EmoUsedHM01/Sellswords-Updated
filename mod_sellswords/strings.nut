@@ -5151,11 +5151,9 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} heals for {2} points"
 };
 
-// scripts\skills\effects\ssu_consecrated_effect.nut
-::SSU.Strings.ssu_consecrated_effect <- {
-	Name = "Consecrated",
-	Description = "This character is being consecrated by holy light",
-	Tooltip = "Seared by holy light for [color=%negative%]{1}[/color] more turns. Skeletons lose [color=%negative%]1[/color] Action Point while it lasts."
+// mod_sellswords\hooks\skills\effects\legend_consecrated_effect.nut
+::SSU.Strings.legend_consecrated_effect <- {
+	Tooltip = "[color=%negative%]-1[/color] Action Point"
 };
 
 // scripts\skills\effects\ssu_sequence_direwolf_effect.nut

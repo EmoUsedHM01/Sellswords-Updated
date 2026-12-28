@@ -35,12 +35,6 @@
 		Icon = "ui/perks/ssu_special_meleedefense.png",
 		IconMini = "ssu_totalcover_mini"
 	},
-	SsuConsecrated = {
-		Name = ::SSU.Strings.ssu_consecrated_effect.Name,
-		Icon = "ui/perks/holyfire_circle.png",
-		IconMini = "mini_fire_circle",
-		Overlay = "legend_consecrated_effect"
-	},
 	SsuDryadForestBlessing = {
 		ID = "effects.ssu_dryad_forest_blessing_effect",
 		Name = ::SSU.Strings.ssu_dryad_forest_blessing_effect.Name,

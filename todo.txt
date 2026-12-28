@@ -18,3 +18,4 @@ clean up their references in:
   */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
   */mod_sellswords/strings.nut
 
+delete */scripts/skills/effects/ssu_consecrated_effect.nut
