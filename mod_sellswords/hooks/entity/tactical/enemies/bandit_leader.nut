@@ -4,7 +4,7 @@
 	{
 		__original();
 
-		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 40)
+		if (!("isScenarioMode" in this.Tactical.State && this.Tactical.State.isScenarioMode()) && this.World.getTime().Days >= 40)
 		{
 			this.m.BaseProperties.MeleeSkill += 2;
 			this.m.BaseProperties.Initiative += 2;

@@ -14,6 +14,13 @@
   - `mod_sellswords/strings.nut`
   - `scripts/skills/effects/ssu_consecrated_effect.nut`
 
+- Fixed a crash when the Kriegsgeist was killed by a second hit before its teleport went off
+  - `scripts/skills/racial/ssu_necro_ghost_knight_boss_racial.nut`
+
+- Fixed an error when an event creates a Hedge Knight or Bandit Leader outside of battle
+  - `mod_sellswords/hooks/entity/tactical/humans/hedge_knight.nut`
+  - `mod_sellswords/hooks/entity/tactical/enemies/bandit_leader.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

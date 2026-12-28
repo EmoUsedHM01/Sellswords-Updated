@@ -17,7 +17,7 @@
 		else if(dc > 140 && blk >= 60)
 			::SSU.HookHelper.addBlock(this);
 
-		if (!this.Tactical.State.isScenarioMode() && this.World.getTime().Days >= 80)
+		if (!("isScenarioMode" in this.Tactical.State && this.Tactical.State.isScenarioMode()) && this.World.getTime().Days >= 80)
 		{
 			this.m.Skills.add(this.new("scripts/skills/perks/perk_legend_true_believer"));
 			this.m.BaseProperties.Stamina += 5;

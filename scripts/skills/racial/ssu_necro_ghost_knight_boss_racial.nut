@@ -56,7 +56,13 @@ this.ssu_necro_ghost_knight_boss_racial <- ::inherit("scripts/skills/skill", {
 
 	function teleport( _tag )
 	{
+		if (this.getContainer() == null)
+			return;
+
 		local actor = this.getContainer().getActor();
+
+		if (::Legends.S.isEntityNullOrDead(actor) || !actor.isPlacedOnMap())
+			return;
 
 		// Teleport away
 		local b = actor.getAIAgent().getBehavior(70);
