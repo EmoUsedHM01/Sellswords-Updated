@@ -33,7 +33,8 @@
 		_user.getSprite("status_rooted").Visible = false;
 		_user.getSprite("status_rooted_back").Visible = false;
 
-		local breakfreeDecal = _user.getSkills().getSkillByID("actives.break_free").m.Decal;
+		local breakfree = _user.getSkills().getSkillByID("actives.break_free");
+		local breakfreeDecal = breakfree != null ? breakfree.m.Decal : "";
 		if (breakfreeDecal != "") {
 			local ourTile = _user.getTile();
 			local candidates = [];
@@ -60,9 +61,10 @@
 		}
 
 		_user.setDirty(true);
+		local skills = _user.getSkills();
 		foreach (id in skillsToCheck)
-			_skill.getContainer().removeByID(id);
-		_skill.getContainer().removeByID("actives.break_free");
+			skills.removeByID(id);
+		skills.removeByID("actives.break_free");
 		return true;
 	} 
 	else 

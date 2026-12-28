@@ -5,6 +5,9 @@
 - Audacious Charge is now only blocked by Zones of Control (instead of enemies just existing)
   - `scripts/skills/actives/ssu_charge.nut`
 
+- Fixed an error when Freedom of Movement slips free of a net, web, or roots as they are applied
+  - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
