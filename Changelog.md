@@ -8,6 +8,9 @@
 - Fixed an error when Freedom of Movement slips free of a net, web, or roots as they are applied
   - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
 
+- Removed Nimble/Lithe from Brigand Pirates
+  - `scripts\entity\tactical\enemies\ssu_brigand.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

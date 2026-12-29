@@ -107,11 +107,6 @@ this.ssu_brigand <- this.inherit("scripts/entity/tactical/human", {
 			if (item != null)
 				weight -= item.getStaminaModifier();
 		}
-
-		if (weight >= 20)
-			::Legends.Perks.grant(this, ::Legends.Perk.LegendLithe);
-		else
-			::Legends.Perks.grant(this, ::Legends.Perk.Nimble);
 	}
 
 });
