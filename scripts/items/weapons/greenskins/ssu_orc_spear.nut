@@ -22,6 +22,9 @@ this.ssu_orc_spear <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.StaminaModifier = -12;
 		this.m.RegularDamage = 30;
 		this.m.RegularDamageMax = 40;
+		this.m.Ammo = 1;
+		this.m.AmmoMax = 1;
+		this.m.AmmoCost = 5;
 		this.m.ArmorDamageMult = 0.9;
 		this.m.DirectDamageMult = 0.25;
 		this.m.FatigueOnSkillUse = 2;

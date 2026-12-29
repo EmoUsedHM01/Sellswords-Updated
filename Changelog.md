@@ -11,6 +11,12 @@
 - Removed Nimble/Lithe from Brigand Pirates
   - `scripts\entity\tactical\enemies\ssu_brigand.nut`
 
+- Fixed the War Axe, Dryad Spear, Orc Spear, and Orc Infantry Axe having no ammo (backup throwing weapon)
+  - `scripts/items/weapons/barbarians/ssu_war_axe.nut`
+  - `scripts/items/weapons/dryad/ssu_dryad_spear.nut`
+  - `scripts/items/weapons/greenskins/ssu_orc_spear.nut`
+  - `scripts/items/weapons/named/ssu_named_orc_axe_infantry.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

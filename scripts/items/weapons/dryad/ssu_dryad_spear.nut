@@ -22,6 +22,9 @@ this.ssu_dryad_spear <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.StaminaModifier = -8;
 		this.m.RegularDamage = 35;
 		this.m.RegularDamageMax = 45;
+		this.m.Ammo = 1;
+		this.m.AmmoMax = 1;
+		this.m.AmmoCost = 5;
 		this.m.ArmorDamageMult = 0.95;
 		this.m.DirectDamageMult = 0.3;
 	}

@@ -25,6 +25,9 @@ this.ssu_war_axe <- this.inherit("scripts/items/weapons/weapon", {
 		this.m.StaminaModifier = -14;
 		this.m.RegularDamage = 40;
 		this.m.RegularDamageMax = 55;
+		this.m.Ammo = 1;
+		this.m.AmmoMax = 1;
+		this.m.AmmoCost = 5;
 		this.m.ArmorDamageMult = 1.35;
 		this.m.DirectDamageMult = 0.3;
 		this.m.DirectDamageAdd = 0.1;

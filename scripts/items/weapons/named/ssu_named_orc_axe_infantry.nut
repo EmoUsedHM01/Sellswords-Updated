@@ -25,6 +25,9 @@ this.ssu_named_orc_axe_infantry <- this.inherit("scripts/items/weapons/named/nam
 		this.m.StaminaModifier = -18;
 		this.m.RegularDamage = 45;
 		this.m.RegularDamageMax = 65;
+		this.m.Ammo = 1;
+		this.m.AmmoMax = 1;
+		this.m.AmmoCost = 5;
 		this.m.ArmorDamageMult = 1.2;
 		this.m.DirectDamageMult = 0.35;
 		this.m.ChanceToHitHead = 0;
@@ -57,11 +60,21 @@ this.ssu_named_orc_axe_infantry <- this.inherit("scripts/items/weapons/named/nam
 		::Legends.Actives.grant(this, ::Legends.Active.LegendCull);
 		::Legends.Actives.grant(this, ::Legends.Active.LegendThrowBackupAxe);
 	}
-	
+
+	function onDeserialize( _in )
+	{
+		this.named_weapon.onDeserialize(_in);
+
+		if (this.m.AmmoMax == 0)
+		{
+			this.m.AmmoMax = 1;
+			this.m.Ammo = 1;
+		}
+	}
+
 	function onUpdateProperties( _properties )
 	{
 		this.weapon.onUpdateProperties(_properties);
-	}	
+	}
 
 });
-
