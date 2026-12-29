@@ -22,7 +22,7 @@
 				// the twinblades are two weapons that are always handed out together
 				for (local i = 0; i < 2; i++)
 				{
-					local item = this.new("scripts/items/weapons/special/ssu_legendary_cleaver");
+					local item = this.new("scripts/items/weapons/legendary/ssu_legendary_cleaver");
 					this.World.Assets.getStash().add(item);
 					this.List.push({
 						id = 10,

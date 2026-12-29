@@ -4404,7 +4404,7 @@ Unleash an arcing barrage of lightning!
 	Name = "Great Bunt"
 };
 
-// scripts\items\weapons\special\ssu_legendary_axe.nut
+// scripts\items\weapons\legendary\ssu_legendary_axe.nut
 ::SSU.Strings.ssu_legendary_axe <- {
 	Name = "[color=#456ca0]Winter\'s Touch, the Ijirok\'s Remembrance[/color]",
 	Description = "The Axe of Legend,\n[color=#456ca0]Winter\'s Touch[/color] is the embodiment of death\'s cold embrace.\nCreated from the frozen lake of the Hunting Grounds, the bitterly cold ice this blade has growing from it never seems to melt.",
@@ -4414,7 +4414,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "Inflicts the [color=%positive%]Staggered[/color] status effect on hit."
 };
 
-// scripts\items\weapons\special\ssu_legendary_cleaver.nut
+// scripts\items\weapons\legendary\ssu_legendary_cleaver.nut
 ::SSU.Strings.ssu_legendary_cleaver <- {
 	Name = "[color=#456ca0]Bloodfang Twinblade[/color]",
 	Description = "The Cleaver of Legend,\n[color=#456ca0]Bloodfang Twinblades[/color] gleam with a sinister light, their edges serrated like the fangs they were crafted from.\nIndividually, they are lifeless, but when united, they pulse with a thirst for blood, their true power unleashed in a symphony of blood, bone, and steel.\nThe blades can cut through the toughest armor, leaving behind wounds that never fully heal.",
@@ -4426,7 +4426,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip5 = "Lifeless on its own. Hold one of the two blades in each hand to unite them, which replaces their skills with [color=%positive%]Rend Flesh[/color], [color=%positive%]Mince[/color], and [color=%positive%]Swing[/color] and grants:"
 };
 
-// scripts\items\weapons\special\ssu_legendary_dagger.nut
+// scripts\items\weapons\legendary\ssu_legendary_dagger.nut
 ::SSU.Strings.ssu_legendary_dagger <- {
 	Name = "[color=#456ca0]Obsidian Dagger[/color]",
 	Description = "The Dagger of Legend,\nthe [color=#456ca0]Obsidian Dagger[/color] was given to you by a witch after tempering it with your blood.\nReflections in its glass seem to move on their own, but this is clearly a trick of the eye.\nVery curiously, however, blood never seems to dry if it rests upon the obsidian.",
@@ -4436,7 +4436,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip4 = "Resurrects any human killed with it as a Wiederganger fighting for you."
 };
 
-// scripts\items\weapons\special\ssu_legendary_flail.nut
+// scripts\items\weapons\legendary\ssu_legendary_flail.nut
 ::SSU.Strings.ssu_legendary_flail <- {
 	Name = "[color=#456ca0]Censer of the Diviner[/color]",
 	Description = "The Flail of Legend,\nthe [color=#456ca0]Censer of the Diviner[/color] is a heavy censer, repurposed into a vicious flail-head on a long handle.\nYou know not what incense the Grand Diviner used to fuel his mad visions, but it burns like poison and the weapon produces it from some unknown, inexorable source.",
@@ -4446,7 +4446,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "The wielder is [color=%positive%]healed[/color] by Miasma and poison instead of being harmed by them."
 };
 
-// scripts\items\weapons\special\ssu_legendary_hammer.nut
+// scripts\items\weapons\legendary\ssu_legendary_hammer.nut
 ::SSU.Strings.ssu_legendary_hammer <- {
 	Name = "[color=#679d5e]Nature\'s Judgement[/color]",
 	Description = "The Hammer of Legend,\n[color=#679d5e]Nature\'s Judgement[/color] is forged from the heartwood of the oldest living tree in the forest and imbued with the essence of nature itself.\nIts construction is entwined with living roots and mystical runes that glow with green light. The sheer force its blows can bring will shatter flesh and steel alike.",
@@ -4456,7 +4456,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip3 = "Inflicts the [color=%positive%]Rooted[/color] status effect on hit."
 };
 
-// scripts\items\weapons\special\ssu_legendary_spear.nut
+// scripts\items\weapons\legendary\ssu_legendary_spear.nut
 ::SSU.Strings.ssu_legendary_spear <- {
 	Name = "[color=#456ca0]Specter\'s Requiem[/color]",
 	Description = "The Spear of Legend,\n[color=#456ca0]Specter\'s Requiem[/color] emits a low, mournful wail that echoes through the air when swung, freezing the blood of any nearby foes. Said to be wielded by a forgotten warrior cursed to eternal unrest, this weapon can phase through armor and shields, leaving only ghostly wounds that fester in the soul of those unfortunate enough to face against the wielder.",
@@ -4465,7 +4465,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip2 = "Attacks from this weapon [color=%negative%]ignore[/color] armor."
 };
 
-// scripts\items\weapons\special\ssu_legendary_crossbow.nut
+// scripts\items\weapons\legendary\ssu_legendary_crossbow.nut
 ::SSU.Strings.ssu_legendary_crossbow <- {
 	Name = "[color=#456ca0]King Gob\'s Big Chukka[/color]",
 	Description = "The Crossbow of Legend,\n[color=#456ca0]King Gob\'s Big Chukka[/color] is an oversized goblin contraption of wood, sinew, and spite. Instead of bolts, its cradle hurls spiked bolas slick with poison, tangling the legs of whatever is unlucky enough to be in front of it.",
@@ -4477,7 +4477,7 @@ Unleash an arcing barrage of lightning!
 	NotLoaded = "[color=%negative%]Must be reloaded before firing again[/color]"
 };
 
-// scripts\items\weapons\special\ssu_legendary_sling.nut
+// scripts\items\weapons\legendary\ssu_legendary_sling.nut
 ::SSU.Strings.ssu_legendary_sling <- {
 	Name = "[color=#456ca0]Blessings of Afarit[/color]",
 	Description = "The Sling of Legend,\n[color=#456ca0]Blessings of Afarit[/color] is a plain southern sling, worn smooth by generations of hands. The soul of the desert itself answers its stones, for where they land sand rises and takes forme.",
@@ -4488,7 +4488,7 @@ Unleash an arcing barrage of lightning!
 	Tooltip4 = "The wielder starts every battle guarded by a larger [color=%positive%]Ifrit[/color]."
 };
 
-// scripts\items\weapons\special\ssu_legendary_sword.nut
+// scripts\items\weapons\legendary\ssu_legendary_sword.nut
 ::SSU.Strings.ssu_legendary_sword <- {
 	Name = "[color=#456ca0]Reproach of the Old Gods[/color]",
 	Description = "The Sword of Legend,\n[color=#456ca0]Reproach of the Old Gods[/color] bends purples and oranges until it seemingly carries twilight itself in its fuller.\nHeld to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel\'s true charge.",

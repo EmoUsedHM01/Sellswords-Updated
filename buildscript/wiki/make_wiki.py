@@ -533,7 +533,7 @@ class Enemies:
 				"group": self.group(path),
 				"stats": stats if isinstance(stats, dict) else {},
 				"perks": self.read_perks(src),
-				"drops": sorted(set(re.findall(r"weapons/special/(ssu_legendary_\w+)", src))),
+				"drops": sorted(set(re.findall(r"weapons/legendary/(ssu_legendary_\w+)", src))),
 			})
 		self.drops = {}
 		self.perk_users = {}

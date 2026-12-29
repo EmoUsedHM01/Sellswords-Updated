@@ -30,7 +30,7 @@ this.ssu_barbarian_madman_frozen <- this.inherit("scripts/entity/tactical/humans
 
 	function assignRandomEquipment()
 	{
-		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_axe"));
+		this.m.Items.equip(this.new("scripts/items/weapons/legendary/ssu_legendary_axe"));
 		this.barbarian_madman.assignRandomEquipment();
 	}
 

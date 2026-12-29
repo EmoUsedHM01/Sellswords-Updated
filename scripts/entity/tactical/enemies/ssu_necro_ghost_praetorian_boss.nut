@@ -404,7 +404,7 @@ this.ssu_necro_ghost_praetorian_boss <- ::inherit("scripts/entity/tactical/actor
 
 	function assignRandomEquipment()
 	{
-		this.m.Items.equip(::new("scripts/items/weapons/special/ssu_legendary_spear"));
+		this.m.Items.equip(::new("scripts/items/weapons/legendary/ssu_legendary_spear"));
 	}
 
 });

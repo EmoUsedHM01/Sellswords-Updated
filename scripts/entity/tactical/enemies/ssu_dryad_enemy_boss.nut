@@ -72,7 +72,7 @@ this.ssu_dryad_enemy_boss <- this.inherit("scripts/entity/tactical/human", {
 
 	function assignRandomEquipment()
 	{
-		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_hammer"));
+		this.m.Items.equip(this.new("scripts/items/weapons/legendary/ssu_legendary_hammer"));
 		this.m.Items.equip(::Legends.Items.pickArmor([
 			[
 				1,

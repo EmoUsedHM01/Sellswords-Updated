@@ -25,7 +25,7 @@
 
 	q.assignRandomEquipment = @(__original) function()
 	{
-		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_sword"));
+		this.m.Items.equip(this.new("scripts/items/weapons/legendary/ssu_legendary_sword"));
 	}
 
 });

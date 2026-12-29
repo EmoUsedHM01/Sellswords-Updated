@@ -52,7 +52,7 @@ this.ssu_goblin_king <- this.inherit("scripts/entity/tactical/enemies/goblin_lea
 
 	function assignRandomEquipment()
 	{
-		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_crossbow"));
+		this.m.Items.equip(this.new("scripts/items/weapons/legendary/ssu_legendary_crossbow"));
 		this.m.Items.addToBag(this.new("scripts/items/weapons/greenskins/goblin_spiked_balls"));
 		this.m.Items.addToBag(this.new("scripts/items/weapons/greenskins/goblin_spiked_balls"));
 	}

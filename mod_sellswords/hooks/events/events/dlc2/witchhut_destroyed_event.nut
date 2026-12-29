@@ -11,7 +11,7 @@
 			screen.start = function( _event )
 			{
 				this.World.Assets.getStash().makeEmptySlots(1);
-				local item = this.new("scripts/items/weapons/special/ssu_legendary_dagger");
+				local item = this.new("scripts/items/weapons/legendary/ssu_legendary_dagger");
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,

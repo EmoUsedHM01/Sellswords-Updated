@@ -43,7 +43,7 @@ this.ssu_nomad_holy_leader <- this.inherit("scripts/entity/tactical/humans/nomad
 
 	function assignRandomEquipment()
 	{
-		this.m.Items.equip(this.new("scripts/items/weapons/special/ssu_legendary_sling"));
+		this.m.Items.equip(this.new("scripts/items/weapons/legendary/ssu_legendary_sling"));
 		this.m.Items.addToBag(this.new("scripts/items/weapons/shamshir"));
 		this.m.Items.equip(::Legends.Items.pickArmor([
 			[1, "ssu_nomad_holy_leader_armor"]

@@ -26,7 +26,7 @@
 				}
 
 				stash.makeEmptySlots(1);
-				local item = this.new("scripts/items/weapons/special/ssu_legendary_flail");
+				local item = this.new("scripts/items/weapons/legendary/ssu_legendary_flail");
 				stash.add(item);
 				this.List.push({
 					id = 10,
