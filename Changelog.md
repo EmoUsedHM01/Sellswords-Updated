@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.8
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.7
 
 - Audacious Charge is now only blocked by Zones of Control (instead of enemies just existing)
