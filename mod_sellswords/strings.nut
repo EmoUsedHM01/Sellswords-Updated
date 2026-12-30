@@ -4368,6 +4368,14 @@ Unleash an arcing barrage of lightning!
 	Description = "A huge two-handed blade with a rough, jagged edge. The Orcs use this for carving through giants. Not well suited for human hands."
 };
 
+// scripts\items\weapons\higgarian\*.nut
+::SSU.Strings.ssu_higgarian_weapon <- {
+	Name = "Higgarian {1}",
+	Description = "{1} This one is of Higgarian make, its blessed steel never dulls or breaks and burns the unholy.",
+	Tooltip1 = "Deals [color=%positive%]+25%[/color] damage as Fire damage to Undead and Occult enemies",
+	Tooltip2 = "Inflicts the [color=%positive%]Consecrated[/color] status effect on Undead on a hit"
+};
+
 // scripts\items\weapons\named\ssu_named_bastardsword.nut
 ::SSU.Strings.ssu_named_bastardsword <- {
 	Description = "This longsword is a true masterpiece, with a blade that is both flexible yet extremely durable."

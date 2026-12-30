@@ -56,6 +56,7 @@
 		Overlay = "status_effect_01"
 	},
 	SsuFreezingArrows = {},
+	SsuHiggarianWeapon = {},
 	SsuHoundmaster = {
 		ID = "effects.ssu_houndmaster_01",
 		Name = ::SSU.Strings.ssu_houndmaster_effect.Name,

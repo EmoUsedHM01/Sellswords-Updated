@@ -8,7 +8,7 @@
 - Fixed an error when Freedom of Movement slips free of a net, web, or roots as they are applied
   - `mod_sellswords/hooks/skills/perks/perk_legend_freedom_of_movement.nut`
 
-- Removed Nimble/Lithe from Brigand Pirates
+- Removed Nimble/Lithe from Brigand Pirates (they were too strong)
   - `scripts\entity\tactical\enemies\ssu_brigand.nut`
 
 - Fixed the War Axe, Dryad Spear, Orc Spear, and Orc Infantry Axe having no ammo (backup throwing weapon)
@@ -16,6 +16,16 @@
   - `scripts/items/weapons/dryad/ssu_dryad_spear.nut`
   - `scripts/items/weapons/greenskins/ssu_orc_spear.nut`
   - `scripts/items/weapons/named/ssu_named_orc_axe_infantry.nut`
+
+- Added (invulnerable) Higgarian Steel weapons (from the books, idk if you fellas have read them but they are excellent)
+  - `scripts/items/weapons/higgarian/*`
+  - `scripts/skills/effects/ssu_higgarian_weapon_effect.nut`
+  - `mod_sellswords/config/ssu_a_skill_defs.nut`
+  - `mod_sellswords/strings.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
+
+- Fixed an enemy turning invisible when an Assistance attack hit it while it was still being knocked back
+  - `scripts/skills/effects/ssu_assistance_effect.nut`
 
 
 -----------------------------------------------------------------------------------------------------

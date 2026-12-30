@@ -44,6 +44,58 @@
 	<sprite id="ssu_legendary_spear_boss_bloodied" offsetY="35" f2="-50" ic="FF3D4758" width="130" height="142" img="weapon\icon_ghost_spear_boss_bloodied.png" left="-55" right="15" top="-64" bottom="86" />
 	<sprite id="ssu_legendary_sword" offsetY="35" f2="-50" ic="FF575759" width="130" height="142" img="weapon\icon_lightning_sword.png" left="-64" right="32" top="-61" bottom="49" />
 	<sprite id="ssu_legendary_sword_bloodied" offsetY="35" f2="-50" ic="FF4E4E54" width="130" height="142" img="weapon\icon_lightning_sword_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_higgarian_axe_1h" offsetY="35" ic="FF434546" width="130" height="142" img="weapon\icon_ssu_higgarian_axe_1h.png" left="-9" right="53" top="-65" bottom="5" />
+	<sprite id="ssu_higgarian_axe_1h_bloodied" offsetY="35" ic="FF434546" width="130" height="142" img="weapon\icon_ssu_higgarian_axe_1h_bloodied.png" left="-9" right="53" top="-65" bottom="5" />
+	<sprite id="ssu_higgarian_axe_2h" offsetY="35" ic="FF525661" width="170" height="142" img="weapon\icon_ssu_higgarian_axe_2h.png" left="-80" right="10" top="-56" bottom="50" />
+	<sprite id="ssu_higgarian_axe_2h_bloodied" offsetY="35" ic="FF525661" width="170" height="142" img="weapon\icon_ssu_higgarian_axe_2h_bloodied.png" left="-80" right="10" top="-56" bottom="50" />
+	<sprite id="ssu_higgarian_axe_polearm" offsetY="35" ic="FF363842" width="130" height="142" img="weapon\icon_ssu_higgarian_axe_polearm.png" left="-65" right="19" top="-46" bottom="52" />
+	<sprite id="ssu_higgarian_axe_polearm_bloodied" offsetY="35" ic="FF363842" width="130" height="142" img="weapon\icon_ssu_higgarian_axe_polearm_bloodied.png" left="-65" right="19" top="-46" bottom="52" />
+	<sprite id="ssu_higgarian_cleaver_1h" offsetY="35" ic="FF68696B" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_1h.png" left="1" right="49" top="-59" bottom="13" />
+	<sprite id="ssu_higgarian_cleaver_1h_bloodied" offsetY="35" ic="FF68696B" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_1h_bloodied.png" left="1" right="49" top="-59" bottom="13" />
+	<sprite id="ssu_higgarian_cleaver_2h" offsetY="35" ic="FF636A72" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_2h.png" left="-65" right="17" top="-55" bottom="57" />
+	<sprite id="ssu_higgarian_cleaver_2h_bloodied" offsetY="35" ic="FF636A72" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_2h_bloodied.png" left="-65" right="17" top="-55" bottom="57" />
+	<sprite id="ssu_higgarian_cleaver_polearm" offsetY="35" ic="FF464D55" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_polearm.png" left="-64" right="0" top="-51" bottom="71" />
+	<sprite id="ssu_higgarian_cleaver_polearm_bloodied" offsetY="35" ic="FF464D55" width="130" height="142" img="weapon\icon_ssu_higgarian_cleaver_polearm_bloodied.png" left="-64" right="0" top="-51" bottom="71" />
+	<sprite id="ssu_higgarian_dagger_1h" offsetY="35" ic="FF506878" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_1h.png" left="2" right="42" top="-55" bottom="-3" />
+	<sprite id="ssu_higgarian_dagger_1h_bloodied" offsetY="35" ic="FF506878" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_1h_bloodied.png" left="2" right="42" top="-55" bottom="-3" />
+	<sprite id="ssu_higgarian_dagger_2h" offsetY="35" ic="FF6D6E70" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_2h.png" left="-57" right="11" top="-65" bottom="55" />
+	<sprite id="ssu_higgarian_dagger_2h_bloodied" offsetY="35" ic="FF6D6E70" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_2h_bloodied.png" left="-57" right="11" top="-65" bottom="55" />
+	<sprite id="ssu_higgarian_dagger_southern" offsetY="35" ic="FF5A5E63" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_southern.png" left="6" right="40" top="-56" bottom="8" />
+	<sprite id="ssu_higgarian_dagger_southern_bloodied" offsetY="35" ic="FF5A5E63" width="130" height="142" img="weapon\icon_ssu_higgarian_dagger_southern_bloodied.png" left="6" right="40" top="-56" bottom="8" />
+	<sprite id="ssu_higgarian_flail_1h" offsetY="35" ic="FF363C43" width="104" height="142" img="weapon\icon_ssu_higgarian_flail_1h.png" left="10" right="52" top="-67" bottom="17" />
+	<sprite id="ssu_higgarian_flail_1h_bloodied" offsetY="35" ic="FF363C43" width="104" height="142" img="weapon\icon_ssu_higgarian_flail_1h_bloodied.png" left="10" right="52" top="-67" bottom="17" />
+	<sprite id="ssu_higgarian_flail_2h" offsetY="35" ic="FF3A3E4A" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_2h.png" left="-65" right="17" top="-50" bottom="64" />
+	<sprite id="ssu_higgarian_flail_2h_bloodied" offsetY="35" ic="FF3A3E4A" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_2h_bloodied.png" left="-65" right="17" top="-50" bottom="64" />
+	<sprite id="ssu_higgarian_flail_3h" offsetY="35" ic="FF2F3342" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_3h.png" left="5" right="63" top="-64" bottom="26" />
+	<sprite id="ssu_higgarian_flail_3h_bloodied" offsetY="35" ic="FF2F3342" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_3h_bloodied.png" left="5" right="63" top="-64" bottom="26" />
+	<sprite id="ssu_higgarian_hammer_1h" offsetY="35" ic="FF2F343D" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_1h.png" left="5" right="51" top="-71" bottom="1" />
+	<sprite id="ssu_higgarian_hammer_1h_bloodied" offsetY="35" ic="FF2F343D" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_1h_bloodied.png" left="5" right="51" top="-71" bottom="1" />
+	<sprite id="ssu_higgarian_hammer_2h" offsetY="35" ic="FF42515D" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_2h.png" left="-65" right="19" top="-64" bottom="62" />
+	<sprite id="ssu_higgarian_hammer_2h_bloodied" offsetY="35" ic="FF42515D" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_2h_bloodied.png" left="-65" right="19" top="-64" bottom="62" />
+	<sprite id="ssu_higgarian_hammer_polearm" offsetY="35" ic="FF3F4756" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_polearm.png" left="-56" right="14" top="-57" bottom="53" />
+	<sprite id="ssu_higgarian_hammer_polearm_bloodied" offsetY="35" ic="FF3F4756" width="130" height="142" img="weapon\icon_ssu_higgarian_hammer_polearm_bloodied.png" left="-56" right="14" top="-57" bottom="53" />
+	<sprite id="ssu_higgarian_mace_1h" offsetY="35" ic="FF535358" width="104" height="142" img="weapon\icon_ssu_higgarian_mace_1h.png" left="-2" right="48" top="-57" bottom="11" />
+	<sprite id="ssu_higgarian_mace_1h_bloodied" offsetY="35" ic="FF535358" width="104" height="142" img="weapon\icon_ssu_higgarian_mace_1h_bloodied.png" left="-2" right="48" top="-57" bottom="11" />
+	<sprite id="ssu_higgarian_mace_2h" offsetY="35" ic="FF40454C" width="130" height="142" img="weapon\icon_ssu_higgarian_mace_2h.png" left="-63" right="27" top="-53" bottom="37" />
+	<sprite id="ssu_higgarian_mace_2h_bloodied" offsetY="35" ic="FF40454C" width="130" height="142" img="weapon\icon_ssu_higgarian_mace_2h_bloodied.png" left="-63" right="27" top="-53" bottom="37" />
+	<sprite id="ssu_higgarian_polearm" offsetY="35" ic="FF484B50" width="130" height="142" img="weapon\icon_ssu_higgarian_polearm.png" left="-65" right="15" top="-70" bottom="60" />
+	<sprite id="ssu_higgarian_polearm_bloodied" offsetY="35" ic="FF484B50" width="130" height="142" img="weapon\icon_ssu_higgarian_polearm_bloodied.png" left="-65" right="15" top="-70" bottom="60" />
+	<sprite id="ssu_higgarian_spear_1h" offsetY="35" f1="20" f2="-45" ic="FF586573" width="130" height="142" img="weapon\icon_ssu_higgarian_spear_1h.png" left="-7" right="55" top="-61" bottom="21" />
+	<sprite id="ssu_higgarian_spear_1h_bloodied" offsetY="35" f1="20" f2="-45" ic="FF586573" width="130" height="142" img="weapon\icon_ssu_higgarian_spear_1h_bloodied.png" left="-7" right="55" top="-61" bottom="21" />
+	<sprite id="ssu_higgarian_sword_1h" offsetY="35" ic="FF727171" width="104" height="142" img="weapon\icon_ssu_higgarian_sword_1h.png" left="-4" right="50" top="-64" bottom="16" />
+	<sprite id="ssu_higgarian_sword_1h_bloodied" offsetY="35" ic="FF727171" width="104" height="142" img="weapon\icon_ssu_higgarian_sword_1h_bloodied.png" left="-4" right="50" top="-64" bottom="16" />
+	<sprite id="ssu_higgarian_sword_2h" offsetY="35" ic="FF62656A" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_2h.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_higgarian_sword_2h_bloodied" offsetY="35" ic="FF62656A" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_2h_bloodied.png" left="-64" right="32" top="-61" bottom="49" />
+	<sprite id="ssu_higgarian_sword_fencing" offsetY="35" ic="FF78777A" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_fencing.png" left="-2" right="48" top="-56" bottom="28" />
+	<sprite id="ssu_higgarian_sword_fencing_bloodied" offsetY="35" ic="FF78777A" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_fencing_bloodied.png" left="-2" right="48" top="-56" bottom="28" />
+	<sprite id="ssu_higgarian_sword_southern" offsetY="35" ic="FF76838F" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_southern.png" left="-12" right="54" top="-60" bottom="26" />
+	<sprite id="ssu_higgarian_sword_southern_bloodied" offsetY="35" ic="FF76838F" width="130" height="142" img="weapon\icon_ssu_higgarian_sword_southern_bloodied.png" left="-12" right="54" top="-60" bottom="26" />
+	<sprite id="ssu_higgarian_whip" offsetY="35" ic="FF23263E" width="130" height="142" img="weapon\icon_ssu_higgarian_whip.png" left="-1" right="65" top="-68" bottom="14" />
+	<sprite id="ssu_higgarian_whip_bloodied" offsetY="35" ic="FF23263E" width="130" height="142" img="weapon\icon_ssu_higgarian_whip_bloodied.png" left="-1" right="65" top="-68" bottom="14" />
+	<sprite id="ssu_higgarian_flail_polearm" offsetY="35" f2="-50" ic="FF424B55" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_polearm.png" left="-62" right="22" />
+	<sprite id="ssu_higgarian_flail_polearm_bloodied" offsetY="35" f2="-50" ic="FF424B55" width="130" height="142" img="weapon\icon_ssu_higgarian_flail_polearm_bloodied.png" left="-62" right="22" />
+	<sprite id="ssu_higgarian_mace_polearm" offsetY="35" ic="FF394359" width="130" height="142" img="weapon\icon_ssu_higgarian_mace_polearm.png" left="-63" right="3" top="-55" bottom="65" />
+	<sprite id="ssu_higgarian_mace_polearm_bloodied" offsetY="35" ic="FF394359" width="130" height="142" img="weapon\icon_ssu_higgarian_mace_polearm_bloodied.png" left="-63" right="3" top="-55" bottom="65" />
 
 
 </brush>
