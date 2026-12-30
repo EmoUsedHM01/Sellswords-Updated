@@ -11,21 +11,27 @@
 - Removed Nimble/Lithe from Brigand Pirates (they were too strong)
   - `scripts\entity\tactical\enemies\ssu_brigand.nut`
 
-- Fixed the War Axe, Dryad Spear, Orc Spear, and Orc Infantry Axe having no ammo (backup throwing weapon)
+- Fixed the War Axe, Dryad Spear, Orc Spear, and Orc Infantry Axe having no ammo for their backup throwing skills
   - `scripts/items/weapons/barbarians/ssu_war_axe.nut`
   - `scripts/items/weapons/dryad/ssu_dryad_spear.nut`
   - `scripts/items/weapons/greenskins/ssu_orc_spear.nut`
   - `scripts/items/weapons/named/ssu_named_orc_axe_infantry.nut`
 
-- Added (invulnerable) Higgarian Steel weapons (from the books, idk if you fellas have read them but they are excellent)
+- Fixed an enemy turning invisible when an Assistance attack hit it while it was still being knocked back
+  - `scripts/skills/effects/ssu_assistance_effect.nut`
+
+- Added Higgarian Steel weapons (from the books, idk if you fellas have read them but they are excellent)
   - `scripts/items/weapons/higgarian/*`
   - `scripts/skills/effects/ssu_higgarian_weapon_effect.nut`
   - `mod_sellswords/config/ssu_a_skill_defs.nut`
   - `mod_sellswords/strings.nut`
   - `unpacked_brushes/ssu_weapons/metadata.xml`
 
-- Fixed an enemy turning invisible when an Assistance attack hit it while it was still being knocked back
-  - `scripts/skills/effects/ssu_assistance_effect.nut`
+- Higgarian weapons can now be found at Weaponsmiths or as an alternative to a Named weapon on Champions
+  - `mod_sellswords/config/ssu_higgarian.nut`
+  - `mod_sellswords/hooks/entity/tactical/z_higgarian_minibosses.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut`
+  - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_oriental_building.nut`
 
 
 -----------------------------------------------------------------------------------------------------

@@ -60,6 +60,35 @@
 			}
 		]);
 
+		foreach (name in [
+			"axe_1h",
+			"axe_2h",
+			"axe_polearm",
+			"cleaver_1h",
+			"dagger_1h",
+			"dagger_2h",
+			"flail_1h",
+			"flail_2h",
+			"flail_3h",
+			"flail_polearm",
+			"hammer_1h",
+			"hammer_2h",
+			"hammer_polearm",
+			"mace_1h",
+			"mace_2h",
+			"polearm",
+			"sword_1h",
+			"sword_2h",
+			"sword_fencing"
+		])
+		{
+			_list.push({
+				R = 99,
+				P = 1.0,
+				S = "weapons/higgarian/ssu_higgarian_" + name
+			});
+		}
+
 		__original(_list, _stash, _priceMult, _allowDamagedEquipment);
 	}
 

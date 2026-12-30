@@ -4371,9 +4371,9 @@ Unleash an arcing barrage of lightning!
 // scripts\items\weapons\higgarian\*.nut
 ::SSU.Strings.ssu_higgarian_weapon <- {
 	Name = "Higgarian {1}",
-	Description = "{1} This one is of Higgarian make, its blessed steel never dulls or breaks and burns the unholy.",
-	Tooltip1 = "Deals [color=%positive%]+25%[/color] damage as Fire damage to Undead and Occult enemies",
-	Tooltip2 = "Inflicts the [color=%positive%]Consecrated[/color] status effect on Undead on a hit"
+	Description = "{1} This one is forged from Higgarian steel, a rare pale metal that can only be refined in the volcanic Higgarian mountains. Flawless and all but unbreakable, it holds on to heat like nothing else and is always warm to the touch, growing hot near the unnatural and searing the flesh of the dead.",
+	Tooltip1 = "Gains [color=%positive%]+25%[/color] damage and has its damage type changed to Fire against Undead and Occult enemies",
+	Tooltip2 = "Inflicts the [color=%positive%]Consecrated[/color] status effect to Undead on hit"
 };
 
 // scripts\items\weapons\named\ssu_named_bastardsword.nut
