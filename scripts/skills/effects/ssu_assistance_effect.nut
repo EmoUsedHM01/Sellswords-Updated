@@ -75,27 +75,42 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 			return;
 		}
 
-		if (actor.isHiddenToPlayer() && !targetTile.IsVisibleForPlayer)
+		if (actor.isHiddenToPlayer() && !targetTile.IsVisibleForPlayer && !this.Tactical.getNavigator().isTravelling(_target))
 		{
 			this.assist(attack, _target);
 			return;
 		}
 
 		this.getContainer().setBusy(true);
-		this.Time.scheduleEvent(this.TimeUnit.Virtual, 300, function ( _effect )
+		this.Time.scheduleEvent(this.TimeUnit.Virtual, 300, this.onDelayedAssist.bindenv(this), {
+			Attack = attack,
+			Target = _target,
+			Retries = 0
+		});
+	}
+
+	function onDelayedAssist( _tag )
+	{
+		local actor = this.getContainer().getActor();
+
+		if (!actor.isAlive())
 		{
-			if (!actor.isAlive())
-			{
-				return;
-			}
+			return;
+		}
 
-			if (!_effect.isGarbage())
-			{
-				_effect.assist(attack, _target);
-			}
+		if (_tag.Target.isAlive() && this.Tactical.getNavigator().isTravelling(_tag.Target) && _tag.Retries < 40)
+		{
+			++_tag.Retries;
+			this.Time.scheduleEvent(this.TimeUnit.Virtual, 50, this.onDelayedAssist.bindenv(this), _tag);
+			return;
+		}
 
-			actor.getSkills().setBusy(false);
-		}, this);
+		if (!this.isGarbage())
+		{
+			this.assist(_tag.Attack, _tag.Target);
+		}
+
+		actor.getSkills().setBusy(false);
 	}
 
 	function assist( _attack, _target )
@@ -106,6 +121,12 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 		}
 
 		local actor = this.getContainer().getActor();
+		local targetTile = _target.getTile();
+
+		if (this.Tactical.getNavigator().isTravelling(_target) || !_attack.onVerifyTarget(actor.getTile(), targetTile) || !_attack.isInRange(targetTile))
+		{
+			return;
+		}
 
 		if (!actor.isHiddenToPlayer() && _target.getTile().IsVisibleForPlayer)
 		{
