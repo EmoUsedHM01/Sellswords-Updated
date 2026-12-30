@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.9
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.8
 
 - Fixed old saves needing to convert their pre-existing legendary weps
