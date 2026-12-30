@@ -2,7 +2,11 @@
 
 ## 9.1.8
 
-- 
+- Fixed old saves needing to convert their pre-existing legendary weps
+  - `scripts/items/weapons/special/*`
+  - `mod_sellswords/config/ssu_legacy_items.nut`
+  - `mod_sellswords/hooks/items/item_container.nut`
+  - `mod_sellswords/hooks/items/stash_container.nut`
 
 
 -----------------------------------------------------------------------------------------------------

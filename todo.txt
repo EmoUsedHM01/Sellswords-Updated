@@ -19,3 +19,7 @@ clean up their references in:
   */mod_sellswords/strings.nut
 
 delete */scripts/skills/effects/ssu_consecrated_effect.nut
+delete */scripts/items/weapons/special/ (dead copies of the legendary weapons)
+delete */mod_sellswords/config/ssu_legacy_items.nut and the onDeserialize hooks that use it:
+  */mod_sellswords/hooks/items/item_container.nut
+  */mod_sellswords/hooks/items/stash_container.nut
