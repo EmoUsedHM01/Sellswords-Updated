@@ -24,14 +24,12 @@
   - `scripts/items/weapons/higgarian/*`
   - `scripts/skills/effects/ssu_higgarian_weapon_effect.nut`
   - `mod_sellswords/config/ssu_a_skill_defs.nut`
-  - `mod_sellswords/strings.nut`
-  - `unpacked_brushes/ssu_weapons/metadata.xml`
-
-- Higgarian weapons can now be found at Weaponsmiths or as an alternative to a Named weapon on Champions
   - `mod_sellswords/config/ssu_higgarian.nut`
   - `mod_sellswords/hooks/entity/tactical/z_higgarian_minibosses.nut`
   - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_building.nut`
   - `mod_sellswords/hooks/entity/world/settlements/buildings/weaponsmith_oriental_building.nut`
+  - `mod_sellswords/strings.nut`
+  - `unpacked_brushes/ssu_weapons/metadata.xml`
 
 
 -----------------------------------------------------------------------------------------------------
