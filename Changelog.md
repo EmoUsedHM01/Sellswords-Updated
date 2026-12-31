@@ -1,5 +1,12 @@
 # Sellswords Updated Changelog
 
+## 9.1.10
+
+- 
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.9
 
 - Fixed an incorrect icon call for Kriegsgeist
