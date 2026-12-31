@@ -41,6 +41,9 @@
 - A pending Assistance attack is now dropped as soon as its target is dead or dying
   - `scripts/skills/effects/ssu_assistance_effect.nut`
 
+- Fixed the follow-up attack of Unpredictible Attacker
+  - `scripts/skills/perks/perk_ssu_special_meleeskill.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
