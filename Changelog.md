@@ -41,7 +41,7 @@
   - `scripts/items/misc/ssu_necro_skeleton_potion.nut`
   - `scripts/items/misc/ssu_necro_zombie_potion.nut`
 
-- The Purge Infection contract moved to Legends 20.1
+- The Purge Infection contract moved to Legends
   - `mod_sellswords/config/ssu_factions.nut`
   - `mod_sellswords/strings.nut`
   - `scripts/contracts/contracts/ssu_purge_infection_contract.nut`
@@ -54,7 +54,7 @@
   - `scripts/items/weapons/special/`
   - `scripts/skills/effects/ssu_consecrated_effect.nut`
 
-- The Hyena Helm moved to Legends 20.1
+- The Hyena Helm moved to Legends
   - `gfx/ui/items/legend_helmets/ssu_inventory_hyena_helm_01.png`
   - `mod_sellswords/config/ssu_z_blueprint_defs.nut`
   - `mod_sellswords/hooks/items/legend_armor/legend_helmet_upgrade.nut`
