@@ -9,7 +9,7 @@
 		if (_caller == null || !_caller.isAttack() || _caller.isRanged())
 			return;
 
-		if (_targetEntity == null || !_targetEntity.isAlive() || _targetEntity.isDying())
+		if (::Legends.S.isEntityNullOrDead(_targetEntity))
 			return;
 
 		local actor = this.getActor();

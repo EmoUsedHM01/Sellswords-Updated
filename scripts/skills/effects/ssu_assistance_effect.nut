@@ -93,12 +93,20 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 	{
 		local actor = this.getContainer().getActor();
 
-		if (!actor.isAlive())
+		if (::Legends.S.isEntityNullOrDead(actor))
 		{
 			return;
 		}
 
-		if (_tag.Target.isAlive() && this.Tactical.getNavigator().isTravelling(_tag.Target) && _tag.Retries < 40)
+		local target = _tag.Target;
+
+		if (::Legends.S.isEntityNullOrDead(target) || !target.isPlacedOnMap())
+		{
+			actor.getSkills().setBusy(false);
+			return;
+		}
+
+		if (this.Tactical.getNavigator().isTravelling(target) && _tag.Retries < 40)
 		{
 			++_tag.Retries;
 			this.Time.scheduleEvent(this.TimeUnit.Virtual, 50, this.onDelayedAssist.bindenv(this), _tag);
@@ -115,7 +123,7 @@ this.ssu_assistance_effect <- this.inherit("scripts/skills/skill", {
 
 	function assist( _attack, _target )
 	{
-		if (!_target.isAlive() || _target.isDying() || !_target.isPlacedOnMap())
+		if (::Legends.S.isEntityNullOrDead(_target) || !_target.isPlacedOnMap())
 		{
 			return;
 		}

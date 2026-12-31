@@ -2,7 +2,8 @@
 
 ## 9.1.10
 
-- 
+- A pending Assistance attack is now dropped as soon as its target is dead or dying
+  - `scripts/skills/effects/ssu_assistance_effect.nut`
 
 
 -----------------------------------------------------------------------------------------------------
