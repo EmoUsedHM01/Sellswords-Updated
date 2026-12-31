@@ -62,7 +62,7 @@ this.perk_ssu_special_meleeskill <- this.inherit("scripts/skills/skill", {
 			return;
 
 		this.m.IsFollowingUp = true;
-		this.onScheduledTargetHit({
+		_tag.Skill.onScheduledTargetHit({
 			Skill = _tag.Skill,
 			Container = this.getContainer(),
 			User = actor,
