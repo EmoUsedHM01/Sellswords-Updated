@@ -98,7 +98,7 @@ this.ssu_necro_kriegsgeist_castle_enter_event <- ::inherit("scripts/events/event
 
 				this.List.push({
 					id = 10,
-					icon = "ui/items/weapons/melee/ssu_ghost_spear_70x70.png",
+					icon = "ui/items/weapons/melee/ssu_legendary_spear_70x70.png",
 					text = ::SSU.Strings.ssu_necro_kriegsgeist_castle_enter_event.Tooltip
 				});
 

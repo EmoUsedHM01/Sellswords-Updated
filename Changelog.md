@@ -2,7 +2,8 @@
 
 ## 9.1.9
 
-- 
+- Fixed an incorrect icon call for Kriegsgeist
+  - `scripts\events\events\ssu_necro_kriegsgeist_castle_enter_event.nut`
 
 
 -----------------------------------------------------------------------------------------------------
