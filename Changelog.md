@@ -63,6 +63,12 @@
   - `scripts/items/legend_helmets/vanity/ssu_hyena_helm.nut`
   - `unpacked_brushes/ssu_equipment/`
 
+- Moved the Skin Ghoul armor hook to follow the script
+  - `mod_sellswords/hooks/items/legend_armor/named/legend_skin_armor.nut`
+
+- The Sellsword Tower loot uses the new Legends 20.1 outfit names for the Mountain Armor and Mountain Helmet
+  - `scripts/entity/world/locations/ssu_ss_camp_location.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

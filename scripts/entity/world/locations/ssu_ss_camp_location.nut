@@ -343,13 +343,13 @@ this.ssu_ss_camp_location <- this.inherit("scripts/entity/world/location", {
 		_lootTable.push(::Legends.Items.pickArmor([
 			[
 				1,
-				"legendary/legend_mountain_armor"
+				"named/legend_mountain_armor"
 			]
 		]));
 		_lootTable.push(::Legends.Items.pickHelmet([
 			[
 				1,
-				"legendary/legend_mountain_helmet"
+				"named/legend_mountain_helmet"
 			]
 		]));			
 	}
