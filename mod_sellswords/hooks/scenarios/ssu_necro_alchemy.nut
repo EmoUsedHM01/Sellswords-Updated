@@ -8,7 +8,7 @@ local grant = function( _bro )
 foreach (scenario in [
 	"scripts/scenarios/world/legends_necro_scenario",
 	"scripts/scenarios/world/legends_risen_legion_scenario",
-	"scripts/scenarios/world/legends_solo_necro_scenario",
+	"scripts/scenarios/world/legends_necromancer_scenario",
 	"scripts/scenarios/world/ssu_necro_lorekeeper_scenario"
 ])
 {

@@ -86,7 +86,7 @@ this.ssu_necro_embalmbed_priest <- this.inherit("scripts/skills/backgrounds/char
 		this.m.PerkTreeDynamic = {
 			Weapon = [
 				this.Const.Perks.SwordTree,
-				this.Const.Perks.WarlockMagicTree
+				this.Const.Perks.DreadTouchMagicTree
 			],
 			Defense = [
 				this.Const.Perks.ClothArmorTree

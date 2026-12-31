@@ -22,20 +22,20 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 ::Const.Perks.PuppetMasterMagicTree <- {
 	ID = "PuppetMasterMagicTree",
 	Name = S.PuppetMasterName,
-	Icon = icon(P.LegendPossession),
+	Icon = icon(P.LegendExtendedControl),
 	Descriptions = S.PuppetMasterDescriptions,
 	Tree = [
-		[P.LegendPossession],
+		[P.LegendExtendedControl],
 		[P.LegendWither],
 		[P.LegendRust],
 		[],
 		[P.LegendInsectSwarm],
-		[P.LegendDrainingTouch, P.LegendViolentDecomposition],
-		[P.LegendMiasma, P.LegendDeathTouch]
+		[P.LegendDrainingTouch, P.LegendCorpseExplosion],
+		[P.LegendDeathTouch]
 	]
 };
 
-// SSU's summons replace Legends' Mold Carrion, Fashion Body and Remake Man
+// SSU's summons are the Reanimator's summoning perks
 ::Const.Perks.ReanimatorMagicTree <- {
 	ID = "ReanimatorMagicTree",
 	Name = S.ReanimatorName,
@@ -45,7 +45,7 @@ local icon = @(_perk) ::Const.Perks.PerkDefObjects[_perk].Icon;
 		[P.SsuNecroSummonZombie],
 		[],
 		[P.SsuNecroSummonZombieDog],
-		[P.LegendExtendedAura],
+		[],
 		[P.LegendReclamation],
 		[P.SsuNecroSummonSkeleton],
 		[P.LegendManipulative]

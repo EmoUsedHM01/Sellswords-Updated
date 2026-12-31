@@ -42,7 +42,7 @@ this.ssu_necro_lorekeeper_scenario <- this.inherit("scripts/scenarios/world/star
 		bro.getSkills().add(this.new("scripts/skills/traits/mad_trait"));
 		bro.getSkills().add(this.new("scripts/skills/traits/player_character_trait"));
 		bro.getSkills().add(this.new("scripts/skills/traits/legend_fleshless_trait"));
-		bro.getSkills().add(this.new("scripts/skills/perks/perk_legend_possession"));
+		bro.getSkills().add(this.new("scripts/skills/perks/perk_legend_extended_control"));
 		bro.getSkills().add(this.new("scripts/skills/perks/perk_ssu_necro_summon_skeleton"));
 		bro.setTitle(::SSU.Strings.ssu_necro_lorekeeper_scenario.Title);
 
@@ -207,11 +207,6 @@ this.ssu_necro_lorekeeper_scenario <- this.inherit("scripts/scenarios/world/star
 		{
 			bro.getSprite("socket").setBrush("bust_base_undead");
 			bro.getBaseProperties().DailyWageMult *= 0;
-		}
-		else
-		{
-			bro.getSkills().add(this.new("scripts/skills/traits/legend_withering_aura_trait"));
-			bro.getSkills().update();
 		}
 	}
 

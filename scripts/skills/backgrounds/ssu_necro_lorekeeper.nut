@@ -53,7 +53,7 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 		this.m.CustomPerkTree = [
 			[],
 			[
-				this.Const.Perks.PerkDefs.LegendMiasma
+				this.Const.Perks.PerkDefs.LegendCorpseExplosion
 			],
 			[],
 			[],
@@ -147,7 +147,7 @@ this.ssu_necro_lorekeeper <- this.inherit("scripts/skills/backgrounds/character_
 	{
 		this.character_background.buildPerkTree();
 
-		this.addPerkGroup(::Const.Perks.ZombieMagicTree.Tree);
+		this.addPerkGroup(::Const.Perks.FleshShapingMagicTree.Tree);
 		this.addPerkGroup(::Const.Perks.ValaRuneMagicTree.Tree);
 		this.addPerkGroup(::Const.Perks.StavesMagicTree.Tree);
 		this.addPerkGroup(::Const.Perks.ClothArmorTree.Tree);

@@ -97,9 +97,9 @@
 };
 
 // SSU summon perks go into the Legends zombie tree
-::Const.Perks.ZombieMagicTree.Tree[3].push(::Const.Perks.PerkDefs.SsuNecroSummonZombieDog);
-::Const.Perks.ZombieMagicTree.Tree[5].push(::Const.Perks.PerkDefs.SsuNecroSummonZombie);
-::Const.Perks.ZombieMagicTree.Tree[5].push(::Const.Perks.PerkDefs.SsuNecroSummonSkeleton);
+::Const.Perks.FleshShapingMagicTree.Tree[3].push(::Const.Perks.PerkDefs.SsuNecroSummonZombieDog);
+::Const.Perks.FleshShapingMagicTree.Tree[5].push(::Const.Perks.PerkDefs.SsuNecroSummonZombie);
+::Const.Perks.FleshShapingMagicTree.Tree[5].push(::Const.Perks.PerkDefs.SsuNecroSummonSkeleton);
 
 ::Const.Perks.UndeadTrees <- {
 	Tree = [

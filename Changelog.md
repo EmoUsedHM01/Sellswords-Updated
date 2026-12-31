@@ -1,5 +1,41 @@
 # Sellswords Updated Changelog
 
+## 9.2.0
+
+- Possession is now Extended Control
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
+  - `mod_sellswords/config/ssu_z_cabal_perk_trees.nut`
+  - `scripts/scenarios/world/ssu_necro_lorekeeper_scenario.nut`
+
+- Miasma was removed in Legends 20.1, Corpse Explosion takes its place
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
+  - `mod_sellswords/config/ssu_z_cabal_perk_trees.nut`
+  - `mod_sellswords/hooks/skills/actives/legend_miasma_skill.nut` (removed)
+  - `mod_sellswords/strings.nut`
+  - `scripts/skills/backgrounds/ssu_necro_lorekeeper.nut`
+
+- Violent Decomposition was removed in Legends 20.1, Corpse Explosion takes its place
+  - `mod_sellswords/config/ssu_z_cabal_perk_trees.nut`
+
+- Extended Aura was removed in Legends 20.1
+  - `mod_sellswords/config/ssu_z_cabal_perk_trees.nut`
+
+- SSU's summon perks are now added to the Flesh Shaping tree (was Zombie) and the Embalmed Priest uses the Dread Touch tree (was Sorcery)
+  - `mod_sellswords/config/ssu_necro_perk_trees.nut`
+  - `scripts/skills/backgrounds/ssu_necro_embalmbed_priest.nut`
+  - `scripts/skills/backgrounds/ssu_necro_lorekeeper.nut`
+
+- Living recruits of the Lorekeeper origin no longer get Withering Aura (removed in Legends 20.1)
+  - `scripts/scenarios/world/ssu_necro_lorekeeper_scenario.nut`
+
+- Updated for the Legends 20.1 renames of the Necromancer commander background, the Necromancer origin and the dynamic troop builder
+  - `mod_sellswords/config/ssu_z_background_perks.nut`
+  - `mod_sellswords/hooks/entity/world/location.nut`
+  - `mod_sellswords/hooks/scenarios/ssu_necro_alchemy.nut`
+
+
+-----------------------------------------------------------------------------------------------------
+
 ## 9.1.10
 
 - A pending Assistance attack is now dropped as soon as its target is dead or dying

@@ -1,7 +1,7 @@
 ::SSU <- {
 	ID = "mod_sellswords",
 	Name = "Sellswords Updated",
-	Version = "9.1.10",
+	Version = "9.2.0",
 	EnableEnemySS = true,
 	KeepSpawningEnemySS = false,
 	SellswordStrengthMultiplier = 100,

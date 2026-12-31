@@ -2714,14 +2714,6 @@ Unleash an arcing barrage of lightning!
 	Tooltip = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy"
 };
 
-// mod_sellswords\hooks\skills\actives\legend_miasma_skill.nut
-::SSU.Strings.legend_miasma_skill <- {
-	Description = "Release a dense cloud of noxious gas that only effects living beings",
-	Tooltip1 = "Has a range of [color=%positive%]{1}[/color] tiles",
-	Tooltip2 = "Deals 5-10 damage directly to hitpoints to any living units that end their turn in the miasma",
-	Tooltip3 = "Lasts for four turns. While the damage can't stack, you reset the duration if you overlap the tiles with subsequent casts"
-};
-
 // mod_sellswords\hooks\skills\actives\legend_piercing_bolt_skill.nut
 ::SSU.Strings.legend_piercing_bolt_skill <- {
 	Name = "Piercing Shot",

@@ -28,7 +28,7 @@
 
 		if (this.m.DefenderSpawnList && "Name" in this.m.DefenderSpawnList)
 		{
-			best = this.Const.World.Common.buildDynamicTroopList(this.m.DefenderSpawnList, resources);
+			best = ::Legends.DynamicTroops.buildDynamicTroopList(this.m.DefenderSpawnList, resources);
 		}
 		else
 		{

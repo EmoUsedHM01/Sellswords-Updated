@@ -126,7 +126,7 @@
 
 ::SSU.setupBackground("scripts/skills/backgrounds/legend_commander_crusader_background", ["scripts/skills/perks/perk_legend_true_believer", "scripts/skills/perks/perk_legend_holy_flame"], [{def = ::Legends.Perk.LegendTrueBeliever, level = 0, optional = false}, {def = ::Legends.Perk.LegendHolyFlame, level = 0, optional = false}]);
 
-::SSU.setupBackground("scripts/skills/backgrounds/legend_commander_necro_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
+::SSU.setupBackground("scripts/skills/backgrounds/legend_commander_necromancer_background", ["scripts/skills/perks/perk_legend_conservation"], [{def = ::Legends.Perk.LegendConservation, level = 0, optional = false}]);
 
 ::SSU.setupBackground("scripts/skills/backgrounds/legend_commander_noble_background", ["scripts/skills/perks/perk_legend_assured_conquest"], [{def = ::Legends.Perk.LegendAssuredConquest, level = 0, optional = false}]);
 
@@ -197,7 +197,7 @@
 
 ::SSU.setupBackground("scripts/skills/backgrounds/legend_puppet_background", ["scripts/skills/perks/perk_colossus"], [{def = ::Legends.Perk.Colossus, level = 0, optional = false}]);
 
-::SSU.setupBackground("scripts/skills/backgrounds/legend_puppet_master_background", ["scripts/skills/perks/perk_legend_possession"], [{def = ::Legends.Perk.LegendPossession, level = 0, optional = false}]);
+::SSU.setupBackground("scripts/skills/backgrounds/legend_puppet_master_background", ["scripts/skills/perks/perk_legend_extended_control"], [{def = ::Legends.Perk.LegendExtendedControl, level = 0, optional = false}]);
 
 ::SSU.setupBackground("scripts/skills/backgrounds/legend_reanimator_background", ["scripts/skills/perks/perk_ssu_necro_summon_zombie"], [{def = ::Legends.Perk.SsuNecroSummonZombie, level = 0, optional = false}]);
 
@@ -285,7 +285,7 @@
 
 ::SSU.setupBackground("scripts/skills/backgrounds/ssu_necro_ancient_legionary", ["scripts/skills/perks/perk_reach_advantage"], [{def = ::Legends.Perk.ReachAdvantage, level = 0, optional = false}]);
 
-::SSU.setupBackground("scripts/skills/backgrounds/ssu_necro_embalmbed_priest", ["scripts/skills/perks/perk_legend_miasma"], [{def = ::Legends.Perk.LegendMiasma, level = 0, optional = false}]);
+::SSU.setupBackground("scripts/skills/backgrounds/ssu_necro_embalmbed_priest", ["scripts/skills/perks/perk_legend_corpse_explosion"], [{def = ::Legends.Perk.LegendCorpseExplosion, level = 0, optional = false}]);
 
 ::SSU.setupBackground("scripts/skills/backgrounds/ssu_necro_embalmbed_slave", ["scripts/skills/perks/perk_nine_lives"], [{def = ::Legends.Perk.NineLives, level = 0, optional = false}]);
 
