@@ -34,10 +34,10 @@
 
 ::mods_hookNewObject("items/item_container", function ( o ) {
 
-	local canDualWield = o.canDualWield;
-	o.canDualWield = function( _actor, _item )
+	local canBeDualWielded = o.canBeDualWielded;
+	o.canBeDualWielded = function( _item )
 	{
-		return ::SSU.Firearms.isPistol(_item) || canDualWield(_actor, _item);
+		return ::SSU.Firearms.isPistol(_item) || canBeDualWielded(_item);
 	}
 
 });

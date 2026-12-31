@@ -21,7 +21,7 @@ this.ssu_ai_equip_offhand <- this.inherit("scripts/ai/tactical/behavior", {
 		local items = _entity.getItems();
 		local mainhand = items.getItemAtSlot(this.Const.ItemSlot.Mainhand);
 
-		if (mainhand == null || !mainhand.isItemType(this.Const.Items.ItemType.MeleeWeapon) || !items.hasEmptySlot(this.Const.ItemSlot.Offhand) || items.hasBlockedSlot(this.Const.ItemSlot.Offhand) || !items.canDualWield(_entity, mainhand))
+		if (mainhand == null || !mainhand.isItemType(this.Const.Items.ItemType.MeleeWeapon) || !items.hasEmptySlot(this.Const.ItemSlot.Offhand) || items.hasBlockedSlot(this.Const.ItemSlot.Offhand) || !items.canBeDualWielded(mainhand))
 		{
 			return this.Const.AI.Behavior.Score.Zero;
 		}
@@ -35,7 +35,7 @@ this.ssu_ai_equip_offhand <- this.inherit("scripts/ai/tactical/behavior", {
 
 		foreach (item in items.getAllItemsAtSlot(this.Const.ItemSlot.Bag))
 		{
-			if (item.isItemType(this.Const.Items.ItemType.MeleeWeapon) && item.getSlotType() == this.Const.ItemSlot.Mainhand && item.getBlockedSlotType() == null && items.canDualWield(_entity, item))
+			if (item.isItemType(this.Const.Items.ItemType.MeleeWeapon) && item.getSlotType() == this.Const.ItemSlot.Mainhand && item.getBlockedSlotType() == null && items.canBeDualWielded(item))
 			{
 				this.m.WeaponToEquip = item;
 				break;

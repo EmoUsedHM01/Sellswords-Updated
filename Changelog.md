@@ -33,6 +33,14 @@
   - `mod_sellswords/hooks/entity/world/location.nut`
   - `mod_sellswords/hooks/scenarios/ssu_necro_alchemy.nut`
 
+- Pistols are dual wieldable again through the new Legends 20.1 dual wield check
+  - `mod_sellswords/hooks/items/item_container.nut`
+  - `scripts/ai/tactical/behaviors/ssu_ai_equip_offhand.nut`
+
+- The Zombie and Skeleton potions no longer look for the Withering Aura and Deathly Spectre traits (removed in Legends 20.1)
+  - `scripts/items/misc/ssu_necro_skeleton_potion.nut`
+  - `scripts/items/misc/ssu_necro_zombie_potion.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

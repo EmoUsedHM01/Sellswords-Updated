@@ -78,12 +78,6 @@ this.ssu_necro_zombie_potion <- this.inherit("scripts/items/item", {
 		if (_actor.getFlags().has("undead"))
 			return false;
 
-		if (_actor.getSkills().getSkillByID("trait.legend_withering_aura"))
-			_actor.getSkills().removeByID("trait.legend_withering_aura");
-
-		if (_actor.getSkills().getSkillByID("trait.legend_deathly_spectre"))
-			_actor.getSkills().removeByID("trait.legend_deathly_spectre");
-
 		if (!_actor.getSkills().getSkillByID("trait.legend_rotting_flesh"))
 			_actor.getSkills().add(this.new("scripts/skills/traits/legend_rotting_flesh_trait"));
 
