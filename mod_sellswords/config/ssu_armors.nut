@@ -525,7 +525,7 @@
 				[1, "plate/legend_armor_plate_full_greaves_named"],				// 185-225, -23--25, 10000
 			],
 			Cloak = [
-				[1, "named/legend_armor_cloak_rich"],							// 30-40, -2, 10000
+				[1, "named/legend_named_cloak_rich"],							// 30-40, -2, 10000
 			],
 			Tabard = [
 				[1, "tabard/ssu_horn_tabard"],									// 40, -4, 4000
@@ -717,7 +717,7 @@
 				[1, "cloak/legend_armor_noble_shawl"],							// 10, 0, 250
 			],
 			Tabard = [
-				[1, "named/legend_armor_named_tabard"],							// 10-15, 0, 6000
+				[1, "named/legend_named_tabard"],							// 10-15, 0, 6000
 			],
 			Attachments = []
 		}
@@ -742,7 +742,7 @@
 				[1, "cloak/legend_unhold_fur_cloak"],							// 25, -2, 1000
 			],
 			Tabard = [
-				[1, "named/legend_armor_named_tabard"],							// 10-15, 0, 6000
+				[1, "named/legend_named_tabard"],							// 10-15, 0, 6000
 			],
 			Attachments = [
 				[3, "armor_upgrades/legend_additional_padding_upgrade"],		// 5, -1, 1200
@@ -1429,7 +1429,7 @@
 			Plate = [
 				[1, "plate/ssu_named_noble_mail_armor"],						// 115-130, -8--10, 4000
 				[1, "plate/legend_armor_scale_coat_named"],						// 130-160, -10--14, 5000
-				[1, "named/legend_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
+				[1, "named/legend_named_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
 				[1, "plate/legend_armor_leather_lamellar_heavy_named"],			// 175-195, -19--23, 7500
 				[1, "plate/legend_armor_southern_named_plate"],					// 210-230, -23--26, 9000
 				[1, "plate/ssu_named_heraldic_mail"],							// 225-245, -22--24, 12500
@@ -5247,7 +5247,7 @@
 			],
 			Plate = [
 				[1, "plate/ssu_named_noble_mail_armor"],						// 115-130, -8--10, 4000
-				[1, "named/legend_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
+				[1, "named/legend_named_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
 			],
 			Cloak = [],
 			Tabard = [],
@@ -5270,7 +5270,7 @@
 				[1, "legendary/legend_emperors_armor"],							// 350, -35, 20000
 			],
 			Cloak = [
-				[1, "named/legend_armor_cloak_emperors"],						// 30-40, -3, 15000
+				[1, "legendary/legend_armor_cloak_emperors"],						// 30-40, -3, 15000
 			],
 			Tabard = [],
 			Attachments = []
@@ -5289,7 +5289,7 @@
 				[1, "chain/legend_armor_basic_mail"],							// 85, -12, 800
 			],
 			Plate = [
-				[1, "named/legend_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
+				[1, "named/legend_named_lindwurm_scale_armor"],						// 143-162, -8--11, 3000
 			],
 			Cloak = [],
 			Tabard = [],

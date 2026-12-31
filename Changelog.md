@@ -69,6 +69,9 @@
 - The Sellsword Tower loot uses the new Legends 20.1 outfit names for the Mountain Armor and Mountain Helmet
   - `scripts/entity/world/locations/ssu_ss_camp_location.nut`
 
+- Updated the armor outfits for the named layer scripts Legends 20.1 renamed or moved
+  - `mod_sellswords/config/ssu_armors.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
