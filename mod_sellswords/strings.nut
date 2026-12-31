@@ -4040,13 +4040,6 @@ Unleash an arcing barrage of lightning!
 	Log = "{1} repaired for {2} points"
 };
 
-// scripts\items\legend_helmets\vanity\ssu_hyena_helm.nut
-::SSU.Strings.ssu_hyena_helm <- {
-	Name = "Hyena Helm",
-	Description = "An impressive hyena head covering.",
-	Tooltip = "[color=%positive%]+10[/color] Initiative"
-};
-
 // scripts\items\legend_helmets\vanity\ssu_necro_lorekeeper_head.nut
 ::SSU.Strings.ssu_necro_lorekeeper_head <- {
 	Name = "Lorekeeper\'s Headpiece",

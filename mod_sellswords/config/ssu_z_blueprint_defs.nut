@@ -104,19 +104,6 @@
 		],
 		Category = ::Legends.Profession.LegendMetalworking
 	},
-	SsuHyenaHelmet = {
-		ID = "blueprint.ssu_hyena_helmet_layered",
-		Script = "scripts/crafting/blueprints/ssu_hyena_helmet_layered_blueprint",
-		ItemScript = "scripts/items/legend_helmets/vanity/ssu_hyena_helm",
-		Cost = 200,
-		Ingredients = [
-			{
-				Script = "scripts/items/misc/hyena_fur_item",
-				Num = 2
-			}
-		],
-		Category = ::Legends.Profession.LegendLeatherworking
-	},
 	SsuNecroDogBody = {
 		ID = "blueprint.ssu_necro_dog_body",
 		Script = "scripts/crafting/blueprints/ssu_necro_dog_body_blueprint",

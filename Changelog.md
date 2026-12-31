@@ -54,6 +54,15 @@
   - `scripts/items/weapons/special/`
   - `scripts/skills/effects/ssu_consecrated_effect.nut`
 
+- The Hyena Helm moved to Legends 20.1
+  - `gfx/ui/items/legend_helmets/ssu_inventory_hyena_helm_01.png`
+  - `mod_sellswords/config/ssu_z_blueprint_defs.nut`
+  - `mod_sellswords/hooks/items/legend_armor/legend_helmet_upgrade.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/crafting/blueprints/ssu_hyena_helmet_layered_blueprint.nut`
+  - `scripts/items/legend_helmets/vanity/ssu_hyena_helm.nut`
+  - `unpacked_brushes/ssu_equipment/`
+
 
 -----------------------------------------------------------------------------------------------------
 

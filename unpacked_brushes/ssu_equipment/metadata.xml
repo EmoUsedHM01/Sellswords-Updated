@@ -1,8 +1,5 @@
 <brush name="gfx/ssu_equipment.png" version="17">
 
-	<sprite id="ssu_bust_hyena_helm_01" offsetY="35" ic="FF3B4B5C" width="140" height="248" img="entity\helmets\bust_hyena_helm_01.png" left="-31" right="47" top="-29" bottom="61" />
-	<sprite id="ssu_bust_hyena_helm_01_damaged" offsetY="35" ic="FF394758" width="140" height="248" img="entity\helmets\bust_hyena_helm_01_damaged.png" left="-31" right="47" top="-29" bottom="61" />
-	<sprite id="ssu_bust_hyena_helm_01_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF3A4959" width="191" height="185" img="entity\helmets\bust_hyena_helm_01_dead.png" left="-72" right="20" top="-70" bottom="8" />
 	<sprite id="ssu_bust_death_knight_great_helm" offsetY="35" ic="FF34425E" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm.png" left="-28" right="46" top="-25" bottom="82" />
 	<sprite id="ssu_bust_death_knight_great_helm_damaged" offsetY="35" ic="FF34415B" width="140" height="248" img="entity\helmets\bust_death_knight_great_helm_damaged.png" left="-28" right="46" top="-25" bottom="82" />
 	<sprite id="ssu_bust_death_knight_great_helm_dead" offsetX="6" offsetY="10" f="64F0" f1="-15" f2="-15" ic="FF35425C" width="191" height="185" img="entity\helmets\bust_death_knight_great_helm_dead.png" left="-79" right="25" top="-69" bottom="7" />
