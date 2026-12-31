@@ -17,9 +17,3 @@ clean up their references in:
   */mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut
   */mod_sellswords/hooks/config/z_legends_fav_enemies.nut
   */mod_sellswords/strings.nut
-
-delete */scripts/skills/effects/ssu_consecrated_effect.nut
-delete */scripts/items/weapons/special/ (dead copies of the legendary weapons)
-delete */mod_sellswords/config/ssu_legacy_items.nut and the onDeserialize hooks that use it:
-  */mod_sellswords/hooks/items/item_container.nut
-  */mod_sellswords/hooks/items/stash_container.nut

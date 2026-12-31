@@ -41,6 +41,19 @@
   - `scripts/items/misc/ssu_necro_skeleton_potion.nut`
   - `scripts/items/misc/ssu_necro_zombie_potion.nut`
 
+- The Purge Infection contract moved to Legends 20.1
+  - `mod_sellswords/config/ssu_factions.nut`
+  - `mod_sellswords/strings.nut`
+  - `scripts/contracts/contracts/ssu_purge_infection_contract.nut`
+  - `scripts/factions/contracts/ssu_purge_infection_action.nut`
+
+- Removed the dead scripts and save conversions kept for older saves
+  - `mod_sellswords/config/ssu_legacy_items.nut`
+  - `mod_sellswords/hooks/items/item_container.nut`
+  - `mod_sellswords/hooks/items/stash_container.nut`
+  - `scripts/items/weapons/special/`
+  - `scripts/skills/effects/ssu_consecrated_effect.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
