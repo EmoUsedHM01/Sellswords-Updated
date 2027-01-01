@@ -1,10 +1,10 @@
-::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_peasant_monk", function( q ) {
+::SSU.HooksMod.hook("scripts/entity/tactical/humans/legend_monk", function( q ) {
 
 	q.onInit = @(__original) function()
 	{
 		this.human.onInit();
 		local b = this.m.BaseProperties;
-		b.setValues(this.Const.Tactical.Actor.LegendPeasantMonk);
+		b.setValues(this.Const.Tactical.Actor.LegendMonk);
 		this.m.ActionPoints = b.ActionPoints;
 		this.m.Hitpoints = b.Hitpoints;
 		this.m.CurrentProperties = clone b;

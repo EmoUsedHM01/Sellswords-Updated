@@ -297,42 +297,6 @@
 	NameList = null,
 }
 
-::Const.World.Spawn.Troops.SsuPeasantblacksmith <-
-{
-	ID = this.Const.EntityType.SsuPeasantblacksmith,
-	Variant = 1,
-	Strength = 10,
-	Cost = 20,
-	Row = -1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantblacksmith",
-	NameList = this.Const.Strings.crBlacksmithNames,
-	TitleList = this.Const.Strings.crBlacksmithTitles
-}
-
-::Const.World.Spawn.Troops.SsuPeasantbutcher <-
-{
-	ID = this.Const.EntityType.SsuPeasantbutcher,
-	Variant = 1,
-	Strength = 10,
-	Cost = 20,
-	Row = -1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantbutcher",
-	NameList = this.Const.Strings.PeasantButcherNames,
-	TitleList = this.Const.Strings.PeasantButcherTitles
-}
-
-::Const.World.Spawn.Troops.SsuPeasantminstrel <-
-{
-	ID = this.Const.EntityType.SsuPeasantminstrel,
-	Variant = 1,
-	Strength = 5,
-	Cost = 10,
-	Row = 1,
-	Script = "scripts/entity/tactical/humans/ssu_peasantminstrel",
-	NameList = this.Const.Strings.BanditLeaderNames,
-	TitleList = null
-}
-
 ::Const.World.Spawn.Troops.SsuBanditleaderwolf <-
 {
 	ID = this.Const.EntityType.Direwolf,

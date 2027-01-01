@@ -1068,21 +1068,13 @@ if (!("Spawn" in ::Const.World))
 		]
 	},
 	{
-		Join = ::Const.World.Spawn.Troops.LegendPeasantMinstrel,
+		Join = ::Const.World.Spawn.Troops.LegendMinstrel,
 		Weight = 10,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 15
 			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 15
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				Cost = 15
-			}
 		]
 	}
 ]);

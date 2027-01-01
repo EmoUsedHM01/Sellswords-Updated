@@ -16,11 +16,6 @@ local copied = {
 	SsuMercenary = "Mercenary",
 
 	// nobles and their guests
-	SsuSquire = "LegendPeasantSquire",
-	SsuSquireLow = "LegendPeasantSquire",
-	SsuSquireNormal = "LegendPeasantSquire",
-	SsuSquireFencer = "LegendPeasantSquire",
-	SsuSquireGuest = "LegendPeasantSquire",
 	SsuKnight = "Knight",
 	SsuKnightGuest = "Knight",
 	SsuKnightcommander = "Knight",
@@ -46,11 +41,6 @@ local copied = {
 	SsuSlayer = "BountyHunter",
 	SsuLindwurmSlayer = "BountyHunter",
 
-	// peasants
-	SsuPeasantblacksmith = "LegendPeasantBlacksmith",
-	SsuPeasantbutcher = "LegendPeasantButcher",
-	SsuPeasantminstrel = "LegendPeasantMinstrel",
-
 	// bandits and brigands
 	SsuBanditFootman = "BanditRaider",
 	SsuBanditBillman = "BanditRaider",
@@ -75,7 +65,6 @@ local copied = {
 	SsuImmortal = "BarbarianChosen",
 	SsuBarbarianKing = "BarbarianChosen",
 	SsuBarbhunter = "BarbarianBeastmaster",
-	SsuBarbblacksmith = "LegendPeasantBlacksmith",
 
 	// southerners
 	SsuNomadFootman = "NomadOutlaw",
@@ -155,6 +144,37 @@ foreach (ssu, from in copied)
 
 foreach (ssu, background in dryads)
 	copyEntry(ssu, "Wildman", background);
+
+// units whose Legends counterpart no longer exists keep their own entry
+local own = {
+	SsuSquire = "Squire",
+	SsuSquireLow = "Squire",
+	SsuSquireNormal = "Squire",
+	SsuSquireFencer = "Squire",
+	SsuSquireGuest = "Squire",
+	SsuBarbblacksmith = "Blacksmith",
+};
+local ownEntries = {
+	Squire = {
+		StatMod = { Hitpoints = [-30, -10], Bravery = [-25, -15], Stamina = [0, 0], MeleeSkill = [-20, -15], RangedSkill = [0, 0], MeleeDefense = [-15, -10], RangedDefense = [-10, -5], Initiative = [-20, -20] },
+		Perks = ["LegendBackToBasics"],
+		Requirements = ["NggHCharmWords"],
+		Background = "squire_background",
+		Difficulty = 21,
+	},
+	Blacksmith = {
+		StatMod = { Hitpoints = [-20, -10], Bravery = [-5, 0], Stamina = [-40, -25], MeleeSkill = [-20, -10], RangedSkill = [10, 10], MeleeDefense = [-10, -10], RangedDefense = [-10, -5], Initiative = [-5, 0] },
+		Perks = ["LegendSpecialistBlacksmith"],
+		Background = "legend_blacksmith_background",
+		Difficulty = 0,
+	},
+};
+
+foreach (ssu, entry in own)
+{
+	if (ssu in ::Const.EntityType)
+		::Const.CharmedUnits.addDefaultEntry(::Const.EntityType[ssu], ::nggh_deepCopy(ownEntries[entry]));
+}
 
 foreach (ssu, to in remapped)
 {

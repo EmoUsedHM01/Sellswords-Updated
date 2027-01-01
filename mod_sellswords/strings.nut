@@ -76,9 +76,6 @@
 	SsuOathbringer = ["Oathbringer", "Oathbringers"],
 	SsuBarbhunter = ["Barbarian Hunter", "Barbarian Hunters"],
 	SsuMercenary = ["Mercenary", "Mercenaries"],
-	SsuPeasantblacksmith = ["Blacksmith", "Blacksmiths"],
-	SsuPeasantbutcher = ["Butcher", "Butchers"],
-	SsuPeasantminstrel = ["Minstrel", "Minstrels"],
 	SsuBanditleaderwolf = ["Disguised Bandit Leader", "Disguised Bandit Leaders"],
 	SsuDesperadoHigh = ["Desperado", "Desperados"],
 	SsuHashshashinHigh = ["Hashshashin", "Hashshashins"],
@@ -1433,8 +1430,6 @@ You have learned to block blows with your weapon.
 • Whenever you are attacked by an adjacent opponent, they roll the attack a second time against your Melee Skill.
 
 • On a success, you receive only [color=%negative%]40%[/color] of the attack's damage. Otherwise gain between [color=%positive%]0-20%[/color] damage reduction based on the result.
-
-• Skilled and master blockers receive only [color=%negative%]35%[/color] and [color=%negative%]30%[/color] on a success, and up to [color=%positive%]30%[/color] and [color=%positive%]40%[/color] damage reduction otherwise.
 ";
 
 ::Const.Strings.PerkName.SsuDiscipline <- "Discipline";

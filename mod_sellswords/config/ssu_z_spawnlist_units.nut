@@ -646,7 +646,7 @@ if (!("Spawn" in ::Const.World))
 			MinCount = 1,
 			MaxCount = 3,
 			Weight = 50,
-			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+			Type = this.Const.World.Spawn.Troops.LegendMonk,
 			Cost = 5
 		},
 		{
@@ -654,7 +654,7 @@ if (!("Spawn" in ::Const.World))
 			MinCount = 1,
 			MaxCount = 3,
 			Weight = 50,
-			Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
+			Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 			Cost = 5
 		}
 	],	
@@ -714,7 +714,7 @@ if (!("Spawn" in ::Const.World))
 					MaxGuardsWeight = 100,
 					Guards = [
 						{
-							Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+							Type = this.Const.World.Spawn.Troops.LegendMonk,
 							Cost = 10,
 							function Weight( scale )
 							{
@@ -1124,7 +1124,7 @@ if (!("Spawn" in ::Const.World))
 		{
 			Weight = 100,
 			MinR = 200,
-			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+			Type = this.Const.World.Spawn.Troops.LegendMonk,
 			Cost = 20
 		},
 		{
@@ -1269,38 +1269,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 175,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantWoodsman,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantMiner,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-					MinR = 0.7 * 385,					
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantPoacher,
-					MinR = 0.6 * 385,					
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantWitchHunter,
-					MinR = 0.6 * 385,					
-					Cost = 20
-				},					
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantFarmhand,
+					Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 					Cost = 20
 				},
 				{
@@ -1315,7 +1284,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 0.5 * 385,			
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+					Type = this.Const.World.Spawn.Troops.LegendMonk,
 					Cost = 20,
 					Roll = true					
 				}
@@ -1592,45 +1561,14 @@ if (!("Spawn" in ::Const.World))
 			MinR = 175,
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
+					Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 					Cost = 20
 				},
-				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantWoodsman,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantMiner,
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-					MinR = 0.7 * 385,					
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantPoacher,
-					MinR = 0.6 * 385,					
-					Cost = 20
-				},
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantWitchHunter,
-					MinR = 0.6 * 385,					
-					Cost = 20
-				},	
 				{
 					Type = this.Const.World.Spawn.Troops.SsuOutlander,
 					MinR = 0.6 * 385,					
 					Cost = 20
 				},					
-				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantFarmhand,
-					Cost = 20
-				}
 			]
 		},
 		{
@@ -1638,7 +1576,7 @@ if (!("Spawn" in ::Const.World))
 			MinR = 0.5 * 385,			
 			Types = [
 				{
-					Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+					Type = this.Const.World.Spawn.Troops.LegendMonk,
 					Cost = 20,
 					Roll = true					
 				}
@@ -2371,7 +2309,7 @@ if (!("Spawn" in ::Const.World))
 	Body = "figure_bandit_01",
 	Fixed = [
 		{
-			Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+			Type = this.Const.World.Spawn.Troops.LegendMonk,
 			Weight = 100,
 			Cost = 10
 		},
@@ -2455,7 +2393,7 @@ if (!("Spawn" in ::Const.World))
 					MaxGuardsWeight = 100,
 					Guards = [
 						{
-							Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+							Type = this.Const.World.Spawn.Troops.LegendMonk,
 							Cost = 10,
 							function Weight( scale )
 							{

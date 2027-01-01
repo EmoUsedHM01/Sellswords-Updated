@@ -52,12 +52,6 @@
 	::Const.EntityType.addNew("poacher_orientation", ::SSU.Strings.Entity.SsuBarbhunter[0], ::SSU.Strings.Entity.SsuBarbhunter[1]);
 ::Const.EntityType.SsuMercenary <-
 	::Const.EntityType.addNew("mercenary_orientation", ::SSU.Strings.Entity.SsuMercenary[0], ::SSU.Strings.Entity.SsuMercenary[1]);									//test_sellswords
-::Const.EntityType.SsuPeasantblacksmith <-
-	::Const.EntityType.addNew("blacksmith_orientation", ::SSU.Strings.Entity.SsuPeasantblacksmith[0], ::SSU.Strings.Entity.SsuPeasantblacksmith[1]);
-::Const.EntityType.SsuPeasantbutcher <-
-	::Const.EntityType.addNew("butcher_orientation", ::SSU.Strings.Entity.SsuPeasantbutcher[0], ::SSU.Strings.Entity.SsuPeasantbutcher[1]);
-::Const.EntityType.SsuPeasantminstrel <-
-	::Const.EntityType.addNew("minstrel_orientation", ::SSU.Strings.Entity.SsuPeasantminstrel[0], ::SSU.Strings.Entity.SsuPeasantminstrel[1]);
 ::Const.EntityType.SsuBanditleaderwolf <-
 	::Const.EntityType.addNew("bandit_leader_orientation", ::SSU.Strings.Entity.SsuBanditleaderwolf[0], ::SSU.Strings.Entity.SsuBanditleaderwolf[1]);
 ::Const.EntityType.SsuDesperadoHigh <-

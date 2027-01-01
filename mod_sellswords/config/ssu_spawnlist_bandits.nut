@@ -15,21 +15,10 @@
 		MinR = 0.4 * 385,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 20,
 				MaxCount = 2
 			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				MinR = 0.7 * 385,
-				Cost = 20,
-				MaxCount = 2
-			}
 		]
 	}
 ]);
@@ -51,21 +40,10 @@
 		MinR = 150,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 20,
 				MaxCount = 2
 			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				MinR = 0.7 * 385,
-				Cost = 20,
-				MaxCount = 2
-			}
 		]
 	}
 ]);
@@ -169,18 +147,7 @@
 		MinR = 175,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				MinR = 0.7 * 385,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 20,
 				MaxCount = 2
 			},
@@ -256,18 +223,7 @@
 		MinR = 130,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				MinR = 0.7 * 385,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 20,
 				MaxCount = 2
 			},
@@ -339,7 +295,7 @@
 	{
 		Weight = 100,
 		MinR = 180,
-		Type = this.Const.World.Spawn.Troops.LegendPeasantMonk,
+		Type = this.Const.World.Spawn.Troops.LegendMonk,
 		Cost = 40
 	},
 	{
@@ -527,18 +483,7 @@
 		MinR = 130,
 		Types = [
 			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantbutcher,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantminstrel,
-				Cost = 20,
-				MaxCount = 2
-			},
-			{
-				Type = this.Const.World.Spawn.Troops.SsuPeasantblacksmith,
-				MinR = 0.7 * 385,
+				Type = this.Const.World.Spawn.Troops.LegendMinstrel,
 				Cost = 20,
 				MaxCount = 2
 			},

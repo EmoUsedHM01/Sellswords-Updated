@@ -72,6 +72,21 @@
 - Updated the armor outfits for the named layer scripts Legends 20.1 renamed or moved
   - `mod_sellswords/config/ssu_armors.nut`
 
+- Removed the SSU peasant Blacksmith, Butcher and Minstrel along with the Legends peasant enemies, bandit and militia parties now bring the Legends Minstrel instead
+  - `scripts/entity/tactical/humans/ssu_peasantblacksmith.nut`
+  - `scripts/entity/tactical/humans/ssu_peasantbutcher.nut`
+  - `scripts/entity/tactical/humans/ssu_peasantminstrel.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/legend_peasant_*.nut`
+  - `mod_sellswords/hooks/entity/tactical/humans/legend_monk.nut`
+  - `mod_sellswords/config/ssu_a_global.nut`
+  - `mod_sellswords/config/ssu_a_spawn_troops.nut`
+  - `mod_sellswords/config/ssu_spawnlist_bandits.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_units.nut`
+  - `mod_sellswords/config/ssu_z_spawnlist_enhanced_units.nut`
+  - `mod_sellswords/hooks/config/z_legends_fav_enemies.nut`
+  - `mod_sellswords/hooks_mc/charmed_units.nut`
+  - `mod_sellswords/strings.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
