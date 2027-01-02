@@ -99,6 +99,9 @@
   - `scripts/entity/tactical/ssu_necro_ghost_player.nut`
   - `scripts/entity/tactical/ssu_necro_boss_undead_player.nut`
 
+- Fixed Geist and Demon Hound player units erroring when their appearance is set
+  - `scripts/entity/tactical/ssu_necro_ghost_player.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

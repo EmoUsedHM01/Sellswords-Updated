@@ -962,8 +962,8 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 		switch (this.m.UndeadType)
 		{
 		case this.Const.Necro.UndeadType.DemonHound:
-			local _body = this.Math.rand(1,3);
-			local _spirit = this.Math.rand(1,3);
+			local _body = this.Math.rand(1,2);
+			local _spirit = 1;
 			local body = this.getSprite("body");
 			body.setBrush("bust_demon_hound_0" + _body);
 			local injury = this.getSprite("injury_body");
@@ -993,13 +993,13 @@ this.ssu_necro_ghost_player <- this.inherit("scripts/entity/tactical/ssu_necro_u
 		default:
 			local fog = this.getSprite("fog");
 			fog.setBrush("bust_ghost_fog_02");
-			local body = this.addSprite("body");
+			local body = this.getSprite("body");
 			body.setBrush("bust_ghost_01");
-			local head = this.addSprite("head");
+			local head = this.getSprite("head");
 			head.setBrush("bust_ghost_01");
-			local blur_1 = this.addSprite("blur_1");
+			local blur_1 = this.getSprite("blur_1");
 			blur_1.setBrush("bust_ghost_01");
-			local blur_2 = this.addSprite("blur_2");
+			local blur_2 = this.getSprite("blur_2");
 			blur_2.setBrush("bust_ghost_01");
 		}
 
