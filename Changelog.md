@@ -90,6 +90,10 @@
 - Embalmed player units use the new Legends sprites
   - `scripts/entity/tactical/ssu_necro_undead_player.nut`
 
+- Fixed the Dryad Grunt and Embalmed Slave having the Organised perk group (Legends removed it)
+  - `scripts/skills/backgrounds/ssu_dryad_grunt_background.nut`
+  - `scripts/skills/backgrounds/ssu_necro_embalmbed_slave.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 

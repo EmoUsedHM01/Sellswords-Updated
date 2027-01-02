@@ -69,7 +69,6 @@ this.ssu_dryad_grunt_background <- ::inherit("scripts/skills/backgrounds/charact
 				this.Const.Perks.LightArmorTree
 			],
 			Traits = [
-				this.Const.Perks.OrganisedTree,
 				this.Const.Perks.CalmTree,
 				this.Const.Perks.IntelligentTree,
 				this.Const.Perks.FastTree

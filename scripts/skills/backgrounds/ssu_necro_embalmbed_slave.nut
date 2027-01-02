@@ -101,7 +101,6 @@ this.ssu_necro_embalmbed_slave <- this.inherit("scripts/skills/backgrounds/chara
 				this.Const.Perks.LightArmorTree
 			],
 			Traits = [
-				this.Const.Perks.OrganisedTree,
 				this.Const.Perks.FitTree
 			],
 			Class = [
