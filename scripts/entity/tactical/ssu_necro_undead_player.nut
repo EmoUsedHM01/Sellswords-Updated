@@ -1117,7 +1117,11 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 
 	function setStartValuesEx( _backgrounds, _addTraits = true, _gender = -1, _addEquipment = true )
 	{
-		_backgrounds = this.Const.Necro.CommonUndeadBackgrounds;
+		local allowed = this.Const.Necro.CommonUndeadBackgrounds;
+		_backgrounds = _backgrounds.filter(@(_, _b) allowed.find(_b) != null);
+
+		if (_backgrounds.len() == 0)
+			_backgrounds = allowed;
 
 		local background = ::Legends.Backgrounds.new(_backgrounds[this.Math.rand(0, _backgrounds.len() - 1)]);
 		this.m.Skills.add(background);

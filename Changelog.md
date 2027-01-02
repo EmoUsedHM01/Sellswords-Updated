@@ -94,6 +94,11 @@
   - `scripts/skills/backgrounds/ssu_dryad_grunt_background.nut`
   - `scripts/skills/backgrounds/ssu_necro_embalmbed_slave.nut`
 
+- The undead player entities use the backgrounds they are given in `setStartValuesEx` when those belong to their kind
+  - `scripts/entity/tactical/ssu_necro_undead_player.nut`
+  - `scripts/entity/tactical/ssu_necro_ghost_player.nut`
+  - `scripts/entity/tactical/ssu_necro_boss_undead_player.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
