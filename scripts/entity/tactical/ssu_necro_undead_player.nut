@@ -480,7 +480,7 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 			local decal = _stub.addSprite("body");
 
 			if (this.m.UndeadType == this.Const.Necro.UndeadType.Mummy)
-				decal.setBrush("mummy_dead");
+				decal.setBrush("bust_mummy_body_01_dead");
 			else
 				decal.setBrush(sprite_body.getBrush().Name + "_dead");
 			
@@ -641,7 +641,7 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 		{	
 			if (!isVampire)
 			{
-				local decal = _tile.spawnDetail(isMummy ? "mummy_dead" : sprite_body.getBrush().Name + "_dead", this.Const.Tactical.DetailFlag.Corpse, flip, false, this.Const.Combat.HumanCorpseOffset);
+				local decal = _tile.spawnDetail(isMummy ? "bust_mummy_body_01_dead" : sprite_body.getBrush().Name + "_dead", this.Const.Tactical.DetailFlag.Corpse, flip, false, this.Const.Combat.HumanCorpseOffset);
 				decal.Color = sprite_body.Color;
 				decal.Saturation = sprite_body.Saturation;
 				decal.Scale = 0.9;
@@ -1303,7 +1303,7 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 		case this.Const.Necro.UndeadType.Mummy:
 			local hairColor = this.Const.HairColors.Zombie[this.Math.rand(0, this.Const.HairColors.Zombie.len() - 1)];
 			local body = this.getSprite("body");
-			body.setBrush("mummy_body_01");
+			body.setBrush("bust_mummy_body_01");
 			
 			this.m.BloodColor = body.Color;
 			this.m.BloodSaturation = body.Saturation;
@@ -1321,7 +1321,7 @@ this.ssu_necro_undead_player <- this.inherit("scripts/entity/tactical/player", {
 				beard.setBrush("beard_" + hairColor + "_" + this.Const.Beards.ZombieOnly[this.Math.rand(0, this.Const.Beards.ZombieOnly.len() - 1)]);
 
 			local face = this.getSprite("scar_head");
-			face.setBrush("mummy_head_0" + this.Math.rand(1, 4));
+			face.setBrush("bust_mummy_head_0" + this.Math.rand(1, 4));
 
 			local hair = this.getSprite("hair");
 			hair.Color = beard.Color;

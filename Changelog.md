@@ -87,6 +87,9 @@
   - `mod_sellswords/hooks_mc/charmed_units.nut`
   - `mod_sellswords/strings.nut`
 
+- Embalmed player units use the new Legends sprites
+  - `scripts/entity/tactical/ssu_necro_undead_player.nut`
+
 
 -----------------------------------------------------------------------------------------------------
 
